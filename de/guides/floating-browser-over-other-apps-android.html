@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>Android: Website in einem schwebenden Fenster über anderen Apps öffnen | CodeDAC</title>
+  <meta name="description" content="Behalte eine Website oder ein Video auf dem Bildschirm, während du eine andere App nutzt. Drei Wege, ein Browserfenster auf Android schweben zu lassen: Pop-up-Ansicht, Bild-im-Bild und ein schwebender Browser." />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/de/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/floating-browser-over-other-apps-android.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="Android: Website in einem schwebenden Fenster über anderen Apps öffnen | CodeDAC" />
+  <meta property="og:description" content="Behalte eine Website oder ein Video auf dem Bildschirm, während du eine andere App nutzt. Drei Wege, ein Browserfenster auf Android schweben zu lassen: Pop-up-Ansicht, Bild-im-Bild und ein schwebender Browser." />
+  <meta property="og:url" content="https://codedac.com/de/guides/floating-browser-over-other-apps-android.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/floatweb.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Android: Website in einem schwebenden Fenster über anderen Apps öffnen | CodeDAC" />
+  <meta name="twitter:description" content="Behalte eine Website oder ein Video auf dem Bildschirm, während du eine andere App nutzt. Drei Wege, ein Browserfenster auf Android schweben zu lassen: Pop-up-Ansicht, Bild-im-Bild und ein schwebender Browser." />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/floatweb.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=130" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Android: Website in einem schwebenden Fenster über anderen Apps öffnen",
+  "description": "Behalte eine Website oder ein Video auf dem Bildschirm, während du eine andere App nutzt. Drei Wege, ein Browserfenster auf Android schweben zu lassen: Pop-up-Ansicht, Bild-im-Bild und ein schwebender Browser.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "mainEntityOfPage": "https://codedac.com/de/guides/floating-browser-over-other-apps-android.html",
+  "image": "https://codedac.com/images/icons/floatweb.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "FloatWeb+",
+    "url": "https://codedac.com/de/apps/floatweb.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FloatWeb+",
+      "item": "https://codedac.com/de/apps/floatweb.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Android: Website in einem schwebenden Fenster über anderen Apps öffnen",
+      "item": "https://codedac.com/de/guides/floating-browser-over-other-apps-android.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Das Fenster erscheint nicht über anderen Apps. Was sollte ich prüfen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Android braucht die Berechtigung „Über anderen Apps einblenden“. Schalte sie für FloatWeb+ in den Einstellungen deines Handys unter Apps ein und tippe dann erneut auf die Website. Manche Handys mit Android Go und wenig Arbeitsspeicher erlauben Apps nicht, über anderen Apps einzublenden; dort funktionieren schwebende Fenster nicht."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich mich im schwebenden Fenster bei Websites anmelden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Die Anmeldung funktioniert im Fenster, auch die Anmeldung mit Google, und du bleibst angemeldet, wenn du die Website das nächste Mal öffnest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich die App darunter weiter benutzen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Nur das Fenster nimmt Berührungen an; der Rest des Bildschirms funktioniert wie gewohnt. Klapp das Fenster zu einem Symbol oder Chip ein, wenn du den ganzen Bildschirm brauchst."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sieht FloatWeb+ die Websites, die ich besuche?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Es gibt kein Konto und keinen Server. Deine gespeicherten Websites, Cookies und Anmeldungen bleiben auf deinem Handy."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/de/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/de/examscan.html">Schummel-Detektor</a>
+        <a href="/de/#apps">Apps</a>
+        <a href="/de/#reviews">Bewertungen</a>
+        <a href="/de/guides/">Anleitungen</a>
+        <a href="/de/#about">Über uns</a>
+        <a href="/de/#contact">Zusammenarbeit</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Dunkelmodus umschalten" title="Dunkelmodus umschalten">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Deutsch"><span class="lang-name">Deutsch</span><span class="lang-code" aria-hidden="true">DE</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/floating-browser-over-other-apps-android.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/floating-browser-over-other-apps-android.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/floating-browser-over-other-apps-android.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/floating-browser-over-other-apps-android.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/floating-browser-over-other-apps-android.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item is-active" data-lang="de" href="/de/guides/floating-browser-over-other-apps-android.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/floating-browser-over-other-apps-android.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/floating-browser-over-other-apps-android.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/floating-browser-over-other-apps-android.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/floating-browser-over-other-apps-android.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item" data-lang="zh" href="/zh/guides/floating-browser-over-other-apps-android.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/floating-browser-over-other-apps-android.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/floating-browser-over-other-apps-android.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/floating-browser-over-other-apps-android.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/floating-browser-over-other-apps-android.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/floating-browser-over-other-apps-android.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/floating-browser-over-other-apps-android.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/floating-browser-over-other-apps-android.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/floating-browser-over-other-apps-android.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/floating-browser-over-other-apps-android.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/floating-browser-over-other-apps-android.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-android guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/de/">Startseite</a>
+        <span class="sep">/</span>
+        <a href="/de/apps/floatweb.html"><bdi>FloatWeb+</bdi></a>
+        <span class="sep">/</span>
+        <a href="/de/guides/">Anleitungen</a>
+      </nav>
+      <h1>Android: Website in einem schwebenden Fenster über anderen Apps öffnen</h1>
+      <p class="guide-meta">Aktualisiert <time datetime="2026-12-02">2026-12-02</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">Du chattest und willst eine Karte oder eine Produktseite neben dem Gespräch haben, oder du machst Notizen und willst ein Vorlesungsvideo auf dem Bildschirm behalten. Ein App-Wechsel ersetzt den ganzen Bildschirm, und jedes Mal verlierst du die Stelle. Android bietet ein paar Wege, eine Webseite über einer anderen App schweben zu lassen. Hier sind sie – von denen, für die du nichts installieren musst, bis zum schwebenden Browser.</p>
+
+        <h2>Weg 1: Pop-up-Ansicht auf Samsung Galaxy</h2>
+        <p>Galaxy-Handys können die meisten Apps, auch Chrome oder Samsung Internet, in einem kleinen Pop-up-Fenster öffnen.</p>
+        <ol class="guide-steps">
+          <li>Öffne „Letzte Apps“ (die Taste □ oder nach oben wischen und halten).</li>
+          <li>Tippe oben auf der Karte des Browsers auf das App-Symbol.</li>
+          <li>Wähle „In Pop-up-Ansicht öffnen“.</li>
+        </ol>
+
+        <h2>Was die Pop-up-Ansicht nicht kann</h2>
+        <p>Du musst nichts installieren, aber der ganze Browser kommt ins Fenster, samt Adressleiste und Symbolleiste – in einem kleinen Fenster bleibt so wenig Platz für die Seite. Es gibt keine Liste von Websites, die du mit einem Tipp öffnest, und der Menüname unterscheidet sich je nach Modell und Version von One UI etwas. Andere Android-Handys bieten stattdessen vielleicht den geteilten Bildschirm, der den Bildschirm halbiert, statt ein Fenster schweben zu lassen.</p>
+
+        <h2>Weg 2: Bild-im-Bild in der YouTube-App</h2>
+        <p>Wenn du nur ein YouTube-Video auf dem Bildschirm haben willst, drück während der Wiedergabe die Home-Taste – dann schrumpft es zu einem kleinen Bild-im-Bild-Fenster. Ob das klappt, hängt von deinem Abo und deiner Region ab, und es gilt nur für YouTube-Videos, nicht für Websites oder andere Videoseiten.</p>
+
+        <h2>Weg 3: ein schwebender Browser (FloatWeb+)</h2>
+        <p>Wenn deine oft genutzten Websites über jeder App schweben sollen, brauchst du einen schwebenden Browser. FloatWeb+ (unsere App) öffnet eine Website in einem kleinen Fenster über der App, die du gerade nutzt.</p>
+        <ol class="guide-steps">
+          <li>Installiere FloatWeb+ aus Google Play und wähle beim ersten Start ein paar Websites aus, die du oft nutzt.</li>
+          <li>Tippe auf eine Website. Erlaube beim ersten Mal „Über anderen Apps einblenden“, damit das Fenster im Vordergrund bleiben kann.</li>
+          <li>Zieh das Fenster an der Titelleiste, ändere die Größe an der unteren rechten Ecke und lass es an einem Bildschirmrand andocken.</li>
+          <li>Zum Wegräumen tippe auf ⌄ in der Titelleiste und wähle „Zum Symbol minimieren“ oder „Zum Titel-Chip minimieren“. Tippe auf das Symbol oder den Chip, um das Fenster wieder zu öffnen.</li>
+        </ol>
+
+        <h2>Titelleiste ausblenden für einen Bild-im-Bild-Look</h2>
+        <p>Wähle „Titelleiste ausblenden“ im ⌄-Menü oder tippe doppelt auf die Titelleiste – dann bleibt nur die Seite oder das Video auf dem Bildschirm. Das funktioniert mit jeder Website, nicht nur mit YouTube. Berührst du das Fenster, erscheint oben für 3 Sekunden ein Griff: Zieh daran, um das Fenster zu verschieben, tippe darauf für Zurück, Menü und Schließen, oder tippe doppelt darauf, um die Titelleiste zurückzuholen.</p>
+        <p>Eine gespeicherte Videoseite öffnet sich beim ersten Mal so. Danach kommt jede gespeicherte Website so zurück, wie du sie verlassen hast: geöffnet oder zu einem Symbol oder Chip eingeklappt, mit oder ohne Titelleiste, an derselben Stelle.</p>
+
+        <h2>Nur das Video ansehen oder einen Link aus jeder App öffnen</h2>
+        <p>Wähle auf einer Videoseite „Nur Video“ im ⋮-Menü: Nur der Player bleibt im Fenster, das Fenster passt sich der Form des Videos an, und die Wiedergabe läuft an derselben Stelle weiter. Die Fenstergröße kannst du auch während der Wiedergabe ändern.</p>
+        <p>Teile in einer anderen App einen Link und wähle „Schwebendes Fenster“ (FloatWeb+). Er öffnet sich in einem Fenster über der App, in der du gerade bist; ein Videolink öffnet sich direkt als „Nur Video“. Du kannst auch mehrere Websites in getrennten Fenstern öffnen und eine Website mit eigenem Symbol auf den Startbildschirm legen, um sie mit einem Tipp schwebend zu öffnen. Wenn sich das Fenster nicht versehentlich bewegen soll, schalte „Fenster fixieren“ im ⋮-Menü ein.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">Die App in dieser Anleitung</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/floatweb.png?v=130" alt="FloatWeb+ icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>FloatWeb+</bdi></p>
+          <p class="rc-desc">Ein schwebender Browser, der jede Website in einem kleinen Fenster über deinen anderen Apps öffnet – mit Bild-im-Bild-Modus, Nur Video und Einstellungen pro Website.</p>
+          <div class="guide-app-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.codedac.floatweb&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Dguide%26utm_campaign%3Dde" class="btn btn-primary" target="_blank" rel="noopener">Bei Google Play ansehen →</a>
+            <a href="/de/apps/floatweb.html" class="btn btn-ghost">App-Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">Fragen</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">Das Fenster erscheint nicht über anderen Apps. Was sollte ich prüfen?</p><p class="faq-a">Android braucht die Berechtigung „Über anderen Apps einblenden“. Schalte sie für FloatWeb+ in den Einstellungen deines Handys unter Apps ein und tippe dann erneut auf die Website. Manche Handys mit Android Go und wenig Arbeitsspeicher erlauben Apps nicht, über anderen Apps einzublenden; dort funktionieren schwebende Fenster nicht.</p></div>
+        <div class="faq-item"><p class="faq-q">Kann ich mich im schwebenden Fenster bei Websites anmelden?</p><p class="faq-a">Ja. Die Anmeldung funktioniert im Fenster, auch die Anmeldung mit Google, und du bleibst angemeldet, wenn du die Website das nächste Mal öffnest.</p></div>
+        <div class="faq-item"><p class="faq-q">Kann ich die App darunter weiter benutzen?</p><p class="faq-a">Ja. Nur das Fenster nimmt Berührungen an; der Rest des Bildschirms funktioniert wie gewohnt. Klapp das Fenster zu einem Symbol oder Chip ein, wenn du den ganzen Bildschirm brauchst.</p></div>
+        <div class="faq-item"><p class="faq-q">Sieht FloatWeb+ die Websites, die ich besuche?</p><p class="faq-a">Nein. Es gibt kein Konto und keinen Server. Deine gespeicherten Websites, Cookies und Anmeldungen bleiben auf deinem Handy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">Weitere Anleitungen</h2>
+      <ul class="guide-links">
+        <li><a href="/de/guides/android-clipboard-history.html">Zwischenablage-Verlauf auf Android anzeigen</a></li>
+        <li><a href="/de/guides/open-app-automatically-after-reboot-android.html">Android: App nach Neustart automatisch öffnen (ohne Root)</a></li>
+        <li><a href="/de/guides/floating-notes-over-other-apps-android.html">Android: Notiz über anderen Apps im Vordergrund halten</a></li>
+        <li><a href="/de/guides/floating-timer-over-other-apps-android.html">Android: Timer sichtbar lassen, während du andere Apps nutzt</a></li>
+        <li><a href="/de/guides/hide-personal-info-in-screenshots.html">Persönliche Daten im Screenshot schwärzen, bevor du ihn teilst</a></li>
+        <li><a href="/de/guides/sticky-notes-always-on-top-windows.html">Windows: Haftnotiz immer im Vordergrund halten</a></li>
+        <li><a href="/de/guides/clipboard-history-windows.html">Zwischenablageverlauf unter Windows anzeigen</a></li>
+        <li><a href="/de/guides/timer-always-on-top-windows.html">Windows: Timer immer im Vordergrund über anderen Fenstern</a></li>
+        <li><a href="/de/guides/reading-ruler-dyslexia-adhd-android.html">Leselineal bei Legasthenie und ADHS auf Android: beim Lesen die Zeile halten</a></li>
+        <li><a href="/de/guides/reading-ruler-windows.html">Leselineal unter Windows nutzen (bei Legasthenie und ADHS)</a></li>
+        <li><a href="/de/guides/floating-calculator-over-other-apps-android.html">Android: Taschenrechner über anderen Apps nutzen</a></li>
+        <li><a href="/de/guides/crypto-price-ticker-over-other-apps-android.html">Android: Krypto-Kurse sehen, während du andere Apps nutzt</a></li>
+        <li><a href="/de/guides/make-android-phone-louder.html">Android-Handy lauter machen</a></li>
+        <li><a href="/de/guides/hide-personal-info-in-screenshots-windows.html">Windows: Persönliche Daten in Screenshots und PDFs schwärzen</a></li>
+        <li><a href="/de/guides/crypto-price-ticker-on-top-windows.html">Windows: Live-Krypto-Ticker immer über anderen Fenstern</a></li>
+        <li><a href="/de/guides/floating-stopwatch-windows.html">Windows: Stoppuhr immer im Vordergrund auf dem Bildschirm behalten</a></li>
+        <li><a href="/de/guides/choose-clipboard-manager-android.html">Zwischenablage-Manager für Android: worauf achten?</a></li>
+        <li><a href="/de/guides/force-screen-rotation-per-app-android.html">Android: Bildschirmdrehung pro App erzwingen (ohne Root)</a></li>
+        <li><a href="/de/guides/teleprompter-over-camera-app-android.html">Teleprompter über der Kamera-App auf Android nutzen</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">Südkorea</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/de/guides/">Anleitungen</a>
+        <a class="footer-email" href="/de/privacy.html">Datenschutzerklärung</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"de","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/floating-browser-over-other-apps-android.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/floating-browser-over-other-apps-android.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=130"></script>
+</body>
+</html>

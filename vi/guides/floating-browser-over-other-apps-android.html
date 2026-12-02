@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android | CodeDAC</title>
+  <meta name="description" content="Giữ một trang web hoặc video trên màn hình trong khi dùng ứng dụng khác. Ba cách cho cửa sổ trình duyệt nổi trên Android: chế độ xem pop-up, hình trong hình và trình duyệt nổi." />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/vi/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/floating-browser-over-other-apps-android.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/floating-browser-over-other-apps-android.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android | CodeDAC" />
+  <meta property="og:description" content="Giữ một trang web hoặc video trên màn hình trong khi dùng ứng dụng khác. Ba cách cho cửa sổ trình duyệt nổi trên Android: chế độ xem pop-up, hình trong hình và trình duyệt nổi." />
+  <meta property="og:url" content="https://codedac.com/vi/guides/floating-browser-over-other-apps-android.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/floatweb.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android | CodeDAC" />
+  <meta name="twitter:description" content="Giữ một trang web hoặc video trên màn hình trong khi dùng ứng dụng khác. Ba cách cho cửa sổ trình duyệt nổi trên Android: chế độ xem pop-up, hình trong hình và trình duyệt nổi." />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/floatweb.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=130" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android",
+  "description": "Giữ một trang web hoặc video trên màn hình trong khi dùng ứng dụng khác. Ba cách cho cửa sổ trình duyệt nổi trên Android: chế độ xem pop-up, hình trong hình và trình duyệt nổi.",
+  "inLanguage": "vi",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "mainEntityOfPage": "https://codedac.com/vi/guides/floating-browser-over-other-apps-android.html",
+  "image": "https://codedac.com/images/icons/floatweb.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "FloatWeb+",
+    "url": "https://codedac.com/vi/apps/floatweb.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/vi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FloatWeb+",
+      "item": "https://codedac.com/vi/apps/floatweb.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android",
+      "item": "https://codedac.com/vi/guides/floating-browser-over-other-apps-android.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Cửa sổ không hiện trên các ứng dụng khác. Tôi nên kiểm tra gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Android cần quyền “Hiển thị trên các ứng dụng khác”. Hãy bật quyền này cho FloatWeb+ trong Cài đặt → Ứng dụng của điện thoại, rồi chạm lại vào trang. Một số điện thoại Android Go ít bộ nhớ không cho ứng dụng hiển thị trên ứng dụng khác, và cửa sổ nổi không hoạt động trên các máy đó."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có thể đăng nhập trang web trong cửa sổ nổi không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Đăng nhập hoạt động ngay trong cửa sổ, kể cả đăng nhập bằng Google, và bạn vẫn giữ trạng thái đăng nhập ở lần mở trang tiếp theo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi vẫn dùng được ứng dụng bên dưới chứ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Chỉ cửa sổ nhận thao tác chạm; phần còn lại của màn hình vẫn hoạt động như bình thường. Thu gọn cửa sổ thành biểu tượng hoặc thẻ khi bạn cần cả màn hình."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FloatWeb+ có thấy các trang tôi truy cập không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Không có tài khoản và không có máy chủ. Các trang đã lưu, cookie và thông tin đăng nhập của bạn nằm trên điện thoại của bạn."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/vi/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/vi/examscan.html">Máy dò gian lận</a>
+        <a href="/vi/#apps">Ứng dụng</a>
+        <a href="/vi/#reviews">Đánh giá</a>
+        <a href="/vi/guides/">Hướng dẫn</a>
+        <a href="/vi/#about">Giới thiệu</a>
+        <a href="/vi/#contact">Hợp tác</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Chuyển chế độ tối" title="Chuyển chế độ tối">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Tiếng Việt"><span class="lang-name">Tiếng Việt</span><span class="lang-code" aria-hidden="true">VI</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/floating-browser-over-other-apps-android.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/floating-browser-over-other-apps-android.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/floating-browser-over-other-apps-android.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/floating-browser-over-other-apps-android.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/floating-browser-over-other-apps-android.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/floating-browser-over-other-apps-android.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/floating-browser-over-other-apps-android.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/floating-browser-over-other-apps-android.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/floating-browser-over-other-apps-android.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item is-active" data-lang="vi" href="/vi/guides/floating-browser-over-other-apps-android.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item" data-lang="zh" href="/zh/guides/floating-browser-over-other-apps-android.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/floating-browser-over-other-apps-android.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/floating-browser-over-other-apps-android.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/floating-browser-over-other-apps-android.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/floating-browser-over-other-apps-android.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/floating-browser-over-other-apps-android.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/floating-browser-over-other-apps-android.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/floating-browser-over-other-apps-android.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/floating-browser-over-other-apps-android.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/floating-browser-over-other-apps-android.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/floating-browser-over-other-apps-android.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-android guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/vi/">Trang chủ</a>
+        <span class="sep">/</span>
+        <a href="/vi/apps/floatweb.html"><bdi>FloatWeb+</bdi></a>
+        <span class="sep">/</span>
+        <a href="/vi/guides/">Hướng dẫn</a>
+      </nav>
+      <h1>Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android</h1>
+      <p class="guide-meta">Cập nhật <time datetime="2026-12-02">2026-12-02</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">Bạn đang trò chuyện và muốn có bản đồ hay trang sản phẩm bên cạnh cuộc trò chuyện, hoặc bạn đang ghi chép và muốn video bài giảng luôn trên màn hình. Chuyển ứng dụng là thay cả màn hình, và mỗi lần như vậy bạn lại mất chỗ đang xem. Android có vài cách để giữ một trang web nổi trên ứng dụng khác. Dưới đây là các cách đó, từ những cách không cần cài gì đến trình duyệt nổi.</p>
+
+        <h2>Cách 1: chế độ xem pop-up trên Samsung Galaxy</h2>
+        <p>Điện thoại Galaxy có thể mở hầu hết ứng dụng, kể cả Chrome hay Samsung Internet, trong một cửa sổ pop-up nhỏ.</p>
+        <ol class="guide-steps">
+          <li>Mở Ứng dụng gần đây (nút □ hoặc vuốt lên và giữ).</li>
+          <li>Chạm vào biểu tượng ứng dụng ở đầu thẻ của trình duyệt.</li>
+          <li>Chọn “Open in pop-up view”.</li>
+        </ol>
+
+        <h2>Những gì chế độ xem pop-up không làm được</h2>
+        <p>Cách này không cần cài gì, nhưng cả trình duyệt nằm trong cửa sổ, kèm thanh địa chỉ và thanh công cụ, nên cửa sổ nhỏ chỉ còn ít chỗ cho trang web. Không có danh sách trang để mở bằng một chạm, và tên trình đơn hơi khác nhau giữa các mẫu máy và phiên bản One UI. Các điện thoại Android khác có thể có chia đôi màn hình thay thế, cắt màn hình làm đôi chứ không cho cửa sổ nổi.</p>
+
+        <h2>Cách 2: hình trong hình trong ứng dụng YouTube</h2>
+        <p>Nếu bạn chỉ cần một video YouTube trên màn hình, hãy nhấn nút Màn hình chính khi video đang phát, video sẽ thu nhỏ thành một cửa sổ hình trong hình nhỏ. Cách này có dùng được hay không tùy vào gói và khu vực của bạn, và nó chỉ áp dụng cho video YouTube, không áp dụng cho trang web hay các trang video khác.</p>
+
+        <h2>Cách 3: trình duyệt nổi (FloatWeb+)</h2>
+        <p>Nếu bạn muốn các trang hay dùng nổi trên mọi ứng dụng, bạn cần một trình duyệt nổi. FloatWeb+ (ứng dụng của chúng tôi) mở trang web trong một cửa sổ nhỏ trên bất kỳ ứng dụng nào bạn đang dùng.</p>
+        <ol class="guide-steps">
+          <li>Cài FloatWeb+ từ Google Play và chọn vài trang bạn hay dùng ở lần mở đầu tiên.</li>
+          <li>Chạm vào một trang. Lần đầu, hãy cho phép “Hiển thị trên các ứng dụng khác” để cửa sổ có thể nằm trên cùng.</li>
+          <li>Kéo cửa sổ bằng thanh tiêu đề, đổi kích thước từ góc dưới bên phải, và để cửa sổ bám vào cạnh màn hình.</li>
+          <li>Để cất đi, chạm ⌄ trên thanh tiêu đề và chọn “Thu nhỏ thành biểu tượng” hoặc “Thu nhỏ thành thẻ tiêu đề”. Chạm vào biểu tượng hoặc thẻ để mở lại cửa sổ.</li>
+        </ol>
+
+        <h2>Ẩn thanh tiêu đề để trông như hình trong hình</h2>
+        <p>Chọn “Ẩn thanh tiêu đề” trong trình đơn ⌄, hoặc chạm hai lần vào thanh tiêu đề, và trên màn hình chỉ còn trang web hoặc video. Cách này dùng được với mọi trang web, không chỉ YouTube. Chạm vào cửa sổ, một tay nắm sẽ hiện ở phía trên trong 3 giây: kéo nó để di chuyển cửa sổ, chạm vào để có nút quay lại, trình đơn và đóng, hoặc chạm hai lần để hiện lại thanh tiêu đề.</p>
+        <p>Trang video đã lưu sẽ mở theo cách này ở lần đầu. Sau đó, mỗi trang đã lưu sẽ trở lại đúng như lúc bạn rời đi: đang mở, thu gọn thành biểu tượng hay thẻ, có hay không có thanh tiêu đề, ở cùng vị trí.</p>
+
+        <h2>Chỉ xem video, hoặc mở liên kết từ bất kỳ ứng dụng nào</h2>
+        <p>Trên trang video, chọn “Chỉ xem video” trong trình đơn ⋮: cửa sổ chỉ còn trình phát, vừa với khung hình của video, và video tiếp tục phát từ chỗ đang xem. Bạn vẫn có thể đổi kích thước cửa sổ khi video đang phát.</p>
+        <p>Trong ứng dụng khác, hãy chia sẻ một liên kết và chọn “Cửa sổ nổi” (FloatWeb+). Liên kết mở trong một cửa sổ trên ứng dụng bạn đang dùng; liên kết video mở thẳng ở chế độ chỉ xem video. Bạn cũng có thể mở nhiều trang trong các cửa sổ riêng, và đặt một trang lên màn hình chính với biểu tượng riêng để mở nổi chỉ bằng một chạm. Nếu không muốn cửa sổ vô tình bị xê dịch, hãy bật “Khóa cửa sổ” trong trình đơn ⋮.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">Ứng dụng trong hướng dẫn này</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/floatweb.png?v=130" alt="FloatWeb+ icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>FloatWeb+</bdi></p>
+          <p class="rc-desc">Trình duyệt nổi mở mọi trang web trong một cửa sổ nhỏ trên các ứng dụng khác, có chế độ hình trong hình, Chỉ xem video và cài đặt riêng cho từng trang.</p>
+          <div class="guide-app-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.codedac.floatweb&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Dguide%26utm_campaign%3Dvi" class="btn btn-primary" target="_blank" rel="noopener">Xem trên Google Play →</a>
+            <a href="/vi/apps/floatweb.html" class="btn btn-ghost">Chi tiết ứng dụng</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">Câu hỏi thường gặp</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">Cửa sổ không hiện trên các ứng dụng khác. Tôi nên kiểm tra gì?</p><p class="faq-a">Android cần quyền “Hiển thị trên các ứng dụng khác”. Hãy bật quyền này cho FloatWeb+ trong Cài đặt → Ứng dụng của điện thoại, rồi chạm lại vào trang. Một số điện thoại Android Go ít bộ nhớ không cho ứng dụng hiển thị trên ứng dụng khác, và cửa sổ nổi không hoạt động trên các máy đó.</p></div>
+        <div class="faq-item"><p class="faq-q">Tôi có thể đăng nhập trang web trong cửa sổ nổi không?</p><p class="faq-a">Có. Đăng nhập hoạt động ngay trong cửa sổ, kể cả đăng nhập bằng Google, và bạn vẫn giữ trạng thái đăng nhập ở lần mở trang tiếp theo.</p></div>
+        <div class="faq-item"><p class="faq-q">Tôi vẫn dùng được ứng dụng bên dưới chứ?</p><p class="faq-a">Có. Chỉ cửa sổ nhận thao tác chạm; phần còn lại của màn hình vẫn hoạt động như bình thường. Thu gọn cửa sổ thành biểu tượng hoặc thẻ khi bạn cần cả màn hình.</p></div>
+        <div class="faq-item"><p class="faq-q">FloatWeb+ có thấy các trang tôi truy cập không?</p><p class="faq-a">Không. Không có tài khoản và không có máy chủ. Các trang đã lưu, cookie và thông tin đăng nhập của bạn nằm trên điện thoại của bạn.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">Hướng dẫn khác</h2>
+      <ul class="guide-links">
+        <li><a href="/vi/guides/android-clipboard-history.html">Cách xem lịch sử bộ nhớ tạm (clipboard) trên Android</a></li>
+        <li><a href="/vi/guides/open-app-automatically-after-reboot-android.html">Cách tự động mở ứng dụng sau khi khởi động lại Android (không cần root)</a></li>
+        <li><a href="/vi/guides/floating-notes-over-other-apps-android.html">Cách giữ ghi chú nổi trên các ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/floating-timer-over-other-apps-android.html">Cách giữ bộ hẹn giờ trên màn hình khi dùng ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/hide-personal-info-in-screenshots.html">Cách che thông tin cá nhân trong ảnh chụp màn hình trước khi chia sẻ</a></li>
+        <li><a href="/vi/guides/sticky-notes-always-on-top-windows.html">Cách giữ ghi chú dán luôn ở trên cùng trên Windows</a></li>
+        <li><a href="/vi/guides/clipboard-history-windows.html">Cách xem lịch sử bộ nhớ tạm (clipboard) trên Windows</a></li>
+        <li><a href="/vi/guides/timer-always-on-top-windows.html">Cách giữ bộ hẹn giờ luôn nằm trên các cửa sổ khác trên Windows</a></li>
+        <li><a href="/vi/guides/reading-ruler-dyslexia-adhd-android.html">Thước đọc cho người khó đọc và ADHD trên Android: không lạc dòng khi đọc</a></li>
+        <li><a href="/vi/guides/reading-ruler-windows.html">Cách dùng thước đọc trên Windows (cho người khó đọc và ADHD)</a></li>
+        <li><a href="/vi/guides/floating-calculator-over-other-apps-android.html">Cách dùng máy tính nổi trên các ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/crypto-price-ticker-over-other-apps-android.html">Cách xem giá crypto khi đang dùng ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/make-android-phone-louder.html">Cách làm điện thoại Android to tiếng hơn</a></li>
+        <li><a href="/vi/guides/hide-personal-info-in-screenshots-windows.html">Cách che thông tin cá nhân trong ảnh chụp màn hình và PDF trên Windows</a></li>
+        <li><a href="/vi/guides/crypto-price-ticker-on-top-windows.html">Cách giữ thanh giá crypto trực tiếp trên các cửa sổ khác trên Windows</a></li>
+        <li><a href="/vi/guides/floating-stopwatch-windows.html">Cách giữ đồng hồ bấm giờ luôn hiện trên màn hình PC Windows</a></li>
+        <li><a href="/vi/guides/choose-clipboard-manager-android.html">Chọn ứng dụng quản lý bộ nhớ tạm (clipboard) cho Android: cần xem gì</a></li>
+        <li><a href="/vi/guides/force-screen-rotation-per-app-android.html">Cách ép xoay màn hình theo từng ứng dụng trên Android (không cần root)</a></li>
+        <li><a href="/vi/guides/teleprompter-over-camera-app-android.html">Cách dùng máy nhắc chữ ngay trên ứng dụng camera trên Android</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">Hàn Quốc</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/vi/guides/">Hướng dẫn</a>
+        <a class="footer-email" href="/vi/privacy.html">Chính sách bảo mật</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"vi","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/floating-browser-over-other-apps-android.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/floating-browser-over-other-apps-android.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/floating-browser-over-other-apps-android.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=130"></script>
+</body>
+</html>
