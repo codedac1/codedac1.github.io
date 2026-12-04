@@ -55,7 +55,7 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/css/style.css?v=131" />
+  <link rel="stylesheet" href="/css/style.css?v=132" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,7 +63,7 @@
   "name": "VolumeBooster+",
   "operatingSystem": "Android",
   "applicationCategory": "UtilitiesApplication",
-  "description": "手机声音太小？VolumeBooster+ 提升的是整个系统输出，而不只是某一个应用 — 音量偏低的扬声器、耳机、听不清的视频、音乐和游戏都能听清楚。点一下档位 — 100%、125%、150% 或“最大” — 它会先调高设备音量，再在此基础上叠加增强，最高 225%（+15 dB）。主界面在增强旁边显示设备音量，音量键仍然控制手机音量。根据世界卫生组织听力建议设定的安全 / 注意 / 危险颜色，让你看清自己调到了多高。响度最大化、带 9 种预设的 5 段均衡器、低音增强、3D 虚拟环绕，以及基于 2,456 条实测耳机曲线的 AutoEQ 校正都在同一个应用里。",
+  "description": "手机声音太小？VolumeBooster+ 是一款音量增强器和声音放大器，提升的是整个系统输出，而不只是某一个应用 — 声音偏小的扬声器、音量不够的耳机、听不清的视频都能调大，最高 225%（+15 dB），并配有常驻限制器和分贝安全区间。点一下档位 — 100%、125%、150% 或 225% — 它会先调高设备音量，再在此基础上叠加增强；音量键仍然控制手机音量。根据世界卫生组织听力指南设定的安全 / 注意 / 危险颜色，让你看清自己调到了多高，听力保护则显示有多少聆听时间保持在安全音量以下。在 AutoEQ 耳机均衡器中，从 357 个品牌、2,456 条实测曲线里选择你的耳机，5 段均衡器就会按你的型号调音。9 种预设（部分内置低音增强与 3D 扩展），以及可在任何应用上调节增强的悬浮面板，都在同一个应用里。",
   "image": "https://codedac.com/images/icons/volumebooster.png",
   "url": "https://codedac.com/zh/apps/volumebooster.html",
   "inLanguage": "zh-Hans",
@@ -129,15 +129,23 @@
       "name": "真的能让手机更响吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "会。档位按钮会先调高设备音量 — 使用扬声器时调到最大，使用耳机时调到 60% — 再通过多频段压缩和补偿增益的响度最大化叠加增强。它提升的是整个系统输出，所以音乐、视频、YouTube 和游戏会一起变响。如果听起来仍然太小，请检查主界面上的设备音量；应用内的帮助也可以切换到兼容模式。"
+        "text": "能。档位按钮会先调高设备音量，再通过多频段压缩加补偿增益的响度最大化叠加增强。它提升的是整个系统输出，所以大多数音乐、视频和游戏应用无需逐个设置，就会同时变响。如果仍然觉得小声，请先在主界面查看设备音量 — 增强叠加在设备音量之上，音量低时差别就小。应用内的帮助也可以切换到兼容模式。"
       }
     },
     {
       "@type": "Question",
-      "name": "150% 和 225% 是什么意思？",
+      "name": "对耳朵安全吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "它们是增强档位的名称：100% 是正常声音，125% 增加 3 dB，150% 增加 6 dB，225% 则是完整的 +15 dB。确切的 dB 值显示在大数字下方。该数值是根据系统音量和所应用的增益得出的估算值，实际响度会因设备、耳机和内容而异。本应用不是医疗器械，如出现耳痛或耳鸣，请调低音量并咨询专业人士。"
+        "text": "增强后的声音始终经过限制器，分贝值旁会显示依据世界卫生组织建议的安全 / 注意 / 危险区间 — 125% 增加 3 dB，150% 增加 6 dB，225% 即完整的 +15 dB。该数值是根据系统音量和所施加增益估算的，实际响度因设备、耳机和内容而异。本应用不是医疗器械，如果感到耳朵疼痛或耳鸣，请调低音量并咨询专业人士。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以按我的耳机调音吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。在 AutoEQ 中选择你的耳机型号，就会从 357 个品牌、2,456 条实测曲线中找到对应曲线并应用到 5 段均衡器。你也可以从 9 种预设开始，或自己微调五个频段。"
       }
     },
     {
@@ -226,7 +234,7 @@
       <div class="app-hero-inner">
         <div class="app-hero-text">
           <div class="app-hero-id">
-            <img class="app-icon-lg" src="/images/icons/volumebooster.png?v=131" alt="VolumeBooster+ icon" width="96" height="96" />
+            <img class="app-icon-lg" src="/images/icons/volumebooster.png?v=132" alt="VolumeBooster+ icon" width="96" height="96" />
             <div class="app-hero-name">
               <span class="app-meta-row"><span class="app-tag">音频</span><span class="app-langs" aria-label="21 种语言"><span class="globe" aria-hidden="true">🌐</span>21 种语言</span></span>
               <h1><bdi>VolumeBooster+</bdi></h1>
@@ -247,9 +255,9 @@
           </div>
         </div>
         <div class="app-hero-shots app-hero-shots-android">
-          <img class="shot" src="/images/shots/zh/volumebooster-1.jpg?v=131" alt="VolumeBooster+ 截图 1" data-idx="0" />
-          <img class="shot" src="/images/shots/zh/volumebooster-2.jpg?v=131" alt="VolumeBooster+ 截图 2" data-idx="1" />
-          <img class="shot" src="/images/shots/zh/volumebooster-3.jpg?v=131" alt="VolumeBooster+ 截图 3" data-idx="2" />
+          <img class="shot" src="/images/shots/zh/volumebooster-1.jpg?v=132" alt="VolumeBooster+ 截图 1" data-idx="0" />
+          <img class="shot" src="/images/shots/zh/volumebooster-2.jpg?v=132" alt="VolumeBooster+ 截图 2" data-idx="1" />
+          <img class="shot" src="/images/shots/zh/volumebooster-3.jpg?v=132" alt="VolumeBooster+ 截图 3" data-idx="2" />
         </div>
       </div>
     </div>
@@ -259,12 +267,12 @@
     <div class="container">
       <h2 class="detail-title">主要功能</h2>
       <ul class="feature-grid">
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>一键档位 100%、125%、150% 和“最大”：每一档都会先调高设备音量，再为大多数应用增强，最高 225%（+15 dB）</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>主界面直接提供设备音量滑块，音量键控制设备音量 — 手机音量偏低也不会埋没增强效果</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>响度最大化 — 多频段压缩、补偿增益与常驻峰值限制器，更大声且不削波</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>均衡器标签页：5 段均衡器与 9 种预设，另有低音增强、3D 虚拟环绕与 AutoEQ — 2,456 条实测耳机曲线，覆盖 357 个品牌</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>可悬浮在任何应用之上的悬浮面板，菜单里有同样的档位；另有听力保护统计、淡出睡眠定时器、左右声道平衡、快捷设置磁贴、主屏幕小组件与通知栏操作</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>根据世界卫生组织听力建议设定的安全 / 注意 / 危险颜色，让你看清音量调到了多高</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>一键档位 100%、125%、150% 和 225%：每一档都会先调高设备音量，再为大多数应用增强，最高 225%（+15 dB）</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>响度最大化：多频段压缩加补偿增益，配合常驻峰值限制器保持声音干净 — 更响且不削波</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>AutoEQ 耳机均衡器：从 357 个品牌、2,456 条实测曲线中选择你的型号，5 段均衡器随之调音</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>5 段均衡器与 9 种预设，部分预设内置低音增强与 3D 扩展</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>可在任何应用上调节增强的悬浮面板，另有渐弱睡眠定时器、左右声道平衡、快捷设置磁贴、主屏幕小组件和通知栏操作</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>依据世界卫生组织听力指南的安全、注意、危险颜色，以及显示多少聆听时间保持在安全音量以下的听力保护统计</span></li>
         </ul>
     </div>
   </section>
@@ -274,12 +282,12 @@
       <h2 class="detail-title">截图</h2>
       <p class="detail-lead">点击截图可放大查看。</p>
       <div class="detail-shots" id="d-shots">
-          <button type="button" class="shot-video" data-yt="tg7VE35Gl5A" aria-label="Volume maxed out and still too quiet? +10 dB free, over any app (Android)"><img src="/images/videos/tg7VE35Gl5A.webp?v=131" alt="" loading="lazy" width="214" height="380" /><span class="sv-play" aria-hidden="true"></span></button>
-          <img class="shot" src="/images/shots/zh/volumebooster-1.jpg?v=131" alt="VolumeBooster+ 截图 1" loading="lazy" data-idx="0" />
-          <img class="shot" src="/images/shots/zh/volumebooster-2.jpg?v=131" alt="VolumeBooster+ 截图 2" loading="lazy" data-idx="1" />
-          <img class="shot" src="/images/shots/zh/volumebooster-3.jpg?v=131" alt="VolumeBooster+ 截图 3" loading="lazy" data-idx="2" />
-          <img class="shot" src="/images/shots/zh/volumebooster-4.jpg?v=131" alt="VolumeBooster+ 截图 4" loading="lazy" data-idx="3" />
-          <img class="shot" src="/images/shots/zh/volumebooster-5.jpg?v=131" alt="VolumeBooster+ 截图 5" loading="lazy" data-idx="4" />
+          <button type="button" class="shot-video" data-yt="tg7VE35Gl5A" aria-label="Volume maxed out and still too quiet? +10 dB free, over any app (Android)"><img src="/images/videos/tg7VE35Gl5A.webp?v=132" alt="" loading="lazy" width="214" height="380" /><span class="sv-play" aria-hidden="true"></span></button>
+          <img class="shot" src="/images/shots/zh/volumebooster-1.jpg?v=132" alt="VolumeBooster+ 截图 1" loading="lazy" data-idx="0" />
+          <img class="shot" src="/images/shots/zh/volumebooster-2.jpg?v=132" alt="VolumeBooster+ 截图 2" loading="lazy" data-idx="1" />
+          <img class="shot" src="/images/shots/zh/volumebooster-3.jpg?v=132" alt="VolumeBooster+ 截图 3" loading="lazy" data-idx="2" />
+          <img class="shot" src="/images/shots/zh/volumebooster-4.jpg?v=132" alt="VolumeBooster+ 截图 4" loading="lazy" data-idx="3" />
+          <img class="shot" src="/images/shots/zh/volumebooster-5.jpg?v=132" alt="VolumeBooster+ 截图 5" loading="lazy" data-idx="4" />
         </div>
     </div>
   </section>
@@ -288,8 +296,8 @@
     <div class="container">
       <h2 class="detail-title">概览</h2>
       <div class="detail-long">
-          <p>手机声音太小？VolumeBooster+ 提升的是整个系统输出，而不只是某一个应用 — 音量偏低的扬声器、耳机、听不清的视频、音乐和游戏都能听清楚。点一下档位 — 100%、125%、150% 或“最大” — 它会先调高设备音量，再在此基础上叠加增强，最高 225%（+15 dB）。</p>
-          <p>主界面在增强旁边显示设备音量，音量键仍然控制手机音量。根据世界卫生组织听力建议设定的安全 / 注意 / 危险颜色，让你看清自己调到了多高。响度最大化、带 9 种预设的 5 段均衡器、低音增强、3D 虚拟环绕，以及基于 2,456 条实测耳机曲线的 AutoEQ 校正都在同一个应用里。</p>
+          <p>手机声音太小？VolumeBooster+ 是一款音量增强器和声音放大器，提升的是整个系统输出，而不只是某一个应用 — 声音偏小的扬声器、音量不够的耳机、听不清的视频都能调大，最高 225%（+15 dB），并配有常驻限制器和分贝安全区间。点一下档位 — 100%、125%、150% 或 225% — 它会先调高设备音量，再在此基础上叠加增强；音量键仍然控制手机音量。</p>
+          <p>根据世界卫生组织听力指南设定的安全 / 注意 / 危险颜色，让你看清自己调到了多高，听力保护则显示有多少聆听时间保持在安全音量以下。在 AutoEQ 耳机均衡器中，从 357 个品牌、2,456 条实测曲线里选择你的耳机，5 段均衡器就会按你的型号调音。9 种预设（部分内置低音增强与 3D 扩展），以及可在任何应用上调节增强的悬浮面板，都在同一个应用里。</p>
         </div>
     </div>
   </section>
@@ -321,8 +329,9 @@
     <div class="container">
       <h2 class="detail-title">常见问题</h2>
       <div class="faq-list">
-          <div class="faq-item"><p class="faq-q">真的能让手机更响吗？</p><p class="faq-a">会。档位按钮会先调高设备音量 — 使用扬声器时调到最大，使用耳机时调到 60% — 再通过多频段压缩和补偿增益的响度最大化叠加增强。它提升的是整个系统输出，所以音乐、视频、YouTube 和游戏会一起变响。如果听起来仍然太小，请检查主界面上的设备音量；应用内的帮助也可以切换到兼容模式。</p></div>
-          <div class="faq-item"><p class="faq-q">150% 和 225% 是什么意思？</p><p class="faq-a">它们是增强档位的名称：100% 是正常声音，125% 增加 3 dB，150% 增加 6 dB，225% 则是完整的 +15 dB。确切的 dB 值显示在大数字下方。该数值是根据系统音量和所应用的增益得出的估算值，实际响度会因设备、耳机和内容而异。本应用不是医疗器械，如出现耳痛或耳鸣，请调低音量并咨询专业人士。</p></div>
+          <div class="faq-item"><p class="faq-q">真的能让手机更响吗？</p><p class="faq-a">能。档位按钮会先调高设备音量，再通过多频段压缩加补偿增益的响度最大化叠加增强。它提升的是整个系统输出，所以大多数音乐、视频和游戏应用无需逐个设置，就会同时变响。如果仍然觉得小声，请先在主界面查看设备音量 — 增强叠加在设备音量之上，音量低时差别就小。应用内的帮助也可以切换到兼容模式。</p></div>
+          <div class="faq-item"><p class="faq-q">对耳朵安全吗？</p><p class="faq-a">增强后的声音始终经过限制器，分贝值旁会显示依据世界卫生组织建议的安全 / 注意 / 危险区间 — 125% 增加 3 dB，150% 增加 6 dB，225% 即完整的 +15 dB。该数值是根据系统音量和所施加增益估算的，实际响度因设备、耳机和内容而异。本应用不是医疗器械，如果感到耳朵疼痛或耳鸣，请调低音量并咨询专业人士。</p></div>
+          <div class="faq-item"><p class="faq-q">可以按我的耳机调音吗？</p><p class="faq-a">可以。在 AutoEQ 中选择你的耳机型号，就会从 357 个品牌、2,456 条实测曲线中找到对应曲线并应用到 5 段均衡器。你也可以从 9 种预设开始，或自己微调五个频段。</p></div>
           <div class="faq-item"><p class="faq-q">VolumeBooster+ 能在安卓车机上使用吗？</p><p class="faq-a">可以。只要车机装有 Google Play，且系统为 Android 7.0 或更高版本即可使用。初始设置界面已适配宽而矮的横屏。能增大多少取决于车机自身的功放和扬声器。</p></div>
         </div>
     </div>
@@ -333,22 +342,22 @@
       <h2 class="detail-title">探索更多应用</h2>
       <div class="related-grid">
           <a class="related-card" href="/zh/apps/photocleaner.html">
-            <img class="app-icon" src="/images/icons/photocleaner.png?v=131" alt="PhotoCleaner+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/photocleaner.png?v=132" alt="PhotoCleaner+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>PhotoCleaner+</bdi></span><span class="rc-desc">在设备本地完全隐藏照片和 PDF 中的个人信息。</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/zh/apps/readfocus.html">
-            <img class="app-icon" src="/images/icons/readfocus.png?v=131" alt="ReadFocus+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/readfocus.png?v=132" alt="ReadFocus+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>ReadFocus+</bdi></span><span class="rc-desc">面向阅读障碍与多动症的阅读辅助，行高亮和阅读遮罩助你定位。</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/zh/apps/floatnote.html">
-            <img class="app-icon" src="/images/icons/floatnote.png?v=131" alt="FloatNote+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/floatnote.png?v=132" alt="FloatNote+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>FloatNote+</bdi></span><span class="rc-desc">悬浮于任何应用之上的便签笔记。可收起为图标或标题标签，也可隐藏标题栏，支持颜色、富文本与清单。</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/zh/apps/rotate.html">
-            <img class="app-icon" src="/images/icons/rotate.png?v=131" alt="Rotate+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/rotate.png?v=132" alt="Rotate+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>Rotate+</bdi></span><span class="rc-desc">为整部手机或每个应用强制设置屏幕方向：竖屏、横屏或自动。无需 root。</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
@@ -372,7 +381,7 @@
   </footer>
 
   <div class="install-bar" id="installBar" inert>
-    <img class="ib-icon" src="/images/icons/volumebooster.png?v=131" alt="" width="40" height="40" loading="lazy" />
+    <img class="ib-icon" src="/images/icons/volumebooster.png?v=132" alt="" width="40" height="40" loading="lazy" />
     <span class="ib-name"><bdi>VolumeBooster+</bdi></span>
     <a class="btn btn-primary ib-btn" href="https://play.google.com/store/apps/details?id=com.codedac.volumebooster&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Ddetail-sticky%26utm_campaign%3Dzh" target="_blank" rel="noopener">Google Play</a>
   </div>
@@ -384,6 +393,6 @@
     <button class="lb-nav lb-next" id="lbNext" aria-label="next">&#8250;</button>
   </div>
   <script>window.__LANG_BANNER={"cur":"zh","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/apps/volumebooster.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/apps/volumebooster.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/apps/volumebooster.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/apps/volumebooster.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/apps/volumebooster.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/apps/volumebooster.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/apps/volumebooster.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/apps/volumebooster.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/apps/volumebooster.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/apps/volumebooster.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/apps/volumebooster.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/apps/volumebooster.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/apps/volumebooster.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/apps/volumebooster.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/apps/volumebooster.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/apps/volumebooster.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/apps/volumebooster.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/apps/volumebooster.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/apps/volumebooster.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/apps/volumebooster.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/apps/volumebooster.html","r":"ltr"}}};</script>
-  <script src="/js/site.js?v=131"></script>
+  <script src="/js/site.js?v=132"></script>
 </body>
 </html>
