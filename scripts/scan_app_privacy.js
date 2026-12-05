@@ -30,6 +30,7 @@ const WINDOWS_PROJECT = {
   floatnotewin: 'FloatNoteWin', floattimerwin: 'FloatTimerWin',
   photocleanerwin: 'PhotoCleanerWin',
   floatcryptowin: 'FloatCryptoWin',
+  floatwebwin: 'FloatWebWin',
 };
 
 // 표에 싣는 권한 → 코드 (i18n/privacy/<lang>.json 의 perms 키)
@@ -89,7 +90,8 @@ const HOST_CODE = {
 };
 // openxmlformats.org: Office 파일(xlsx·docx·pptx)의 XML 네임스페이스 — 접속하는 주소가 아니다.
 // youtube.com·wikipedia.org: FloatWeb+ 추천 사이트 목록(사용자가 고르면 창에서 직접 연다, 방침 4항) — 앱이 데이터를 주고받는 API 가 아니다.
-const HOST_IGNORE = /(^|\.)(android\.com|google\.com|youtube\.com|wikipedia\.org|googleusercontent\.com|microsoft\.com|codedac\.com|github\.com|apache\.org|w3\.org|openxmlformats\.org|schemas\.|example\.|play\.google\.com)$/;
+// youtu.be: FloatWeb+ Windows '영상만 보기'가 사용자가 연 영상 주소를 알아보는 접두사 — 접속하는 API 가 아니다.
+const HOST_IGNORE = /(^|\.)(android\.com|google\.com|youtube\.com|youtu\.be|wikipedia\.org|googleusercontent\.com|microsoft\.com|codedac\.com|github\.com|apache\.org|w3\.org|openxmlformats\.org|schemas\.|example\.|play\.google\.com)$/;
 
 function walk(dir, test, acc = []) {
   let entries;
