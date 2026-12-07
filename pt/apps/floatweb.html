@@ -55,7 +55,7 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/css/style.css?v=133" />
+  <link rel="stylesheet" href="/css/style.css?v=134" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,7 +63,7 @@
   "name": "FloatWeb+",
   "operatingSystem": "Android",
   "applicationCategory": "UtilitiesApplication",
-  "description": "O FloatWeb+ é um navegador que abre um site numa janela pequena flutuando por cima de qualquer app que você esteja usando. Deixe uma videoaula sobre as suas anotações, a wiki de um jogo sobre o jogo, um tradutor sobre um documento, ou uma receita ou um mapa ao lado de uma conversa. Arraste a janela pela barra de título, redimensione pelo canto e encaixe na borda da tela. Quando precisar da tela inteira, minimize para o ícone do site ou para um chip de título; toque nele para abrir de novo. Oculte a barra de título — ou toque duas vezes nela — e só a página ou o vídeo fica na tela, como um picture-in-picture para qualquer site. Numa página de vídeo, Só o vídeo mantém apenas o player numa janela do tamanho do vídeo. Cada site salvo volta do jeito que você deixou: aberto, minimizado ou sem a barra de título, no mesmo lugar. Compartilhe um link de qualquer app para abri-lo flutuando, bloqueie uma janela para ela não se mover sem querer, silencie com um toque e bloqueie pop-ups e redirecionamentos; Voltar segue o histórico da página e puxar para atualizar funciona como num navegador comum. Salve os sites que você usa com frequência, abra mais de um ao mesmo tempo e coloque qualquer um deles na tela inicial com o próprio ícone, para que abra flutuando com um toque. As configurações podem ser feitas por site — modo desktop, tamanho do texto, travar zoom, JavaScript, cookies, reprodução automática, opacidade e permissões — e você pode fazer login nos sites, inclusive com o Google, e continuar conectado. Não há conta nem servidor: seus sites, cookies e logins ficam no seu celular.",
+  "description": "O FloatWeb+ é um navegador que abre um site numa janela pequena flutuando por cima de qualquer app que você esteja usando. Deixe uma videoaula sobre as suas anotações, a wiki de um jogo sobre o jogo, um tradutor sobre um documento, ou uma receita ou um mapa ao lado de uma conversa. Arraste a janela pela barra de título, redimensione pelo canto e encaixe na borda da tela. Quando precisar da tela inteira, minimize para o ícone do site ou para um chip de título; toque nele para abrir de novo. Oculte a barra de título — ou toque duas vezes nela — e só a página ou o vídeo fica na tela, como um picture-in-picture para qualquer site. Numa página de vídeo, Só o vídeo mantém apenas o player numa janela do tamanho do vídeo. Cada site salvo volta do jeito que você deixou: aberto, minimizado ou sem a barra de título, no mesmo lugar. Compartilhe um link de qualquer app para abri-lo flutuando, bloqueie uma janela para ela não se mover sem querer, silencie com um toque e bloqueie pop-ups e redirecionamentos; Voltar segue o histórico da página e puxar para atualizar funciona como num navegador comum. Salve os sites que você usa com frequência, abra mais de um ao mesmo tempo e coloque qualquer um deles na tela inicial com o próprio ícone, para que abra flutuando com um toque. As configurações podem ser feitas por site — modo desktop, tamanho do texto, travar zoom, JavaScript, cookies, reprodução automática, opacidade e permissões — e você pode fazer login nos sites, inclusive com o Google, e continuar conectado. Coloque uma janela em tela cheia e aquele site abre em tela cheia da próxima vez. Os pop-ups de login abrem dentro da janela, e “Abrir todos os sites” traz de volta todos os sites salvos com um toque. A sincronização mantém seus sites salvos e as configurações de cada site iguais nos celulares e no app para PC (Windows), por uma pasta privada do app no seu próprio Google Drive, nunca por um servidor da CodeDAC. O app não coleta dados de navegação, e cookies e logins ficam no seu celular.",
   "image": "https://codedac.com/images/icons/floatweb.png",
   "url": "https://codedac.com/pt/apps/floatweb.html",
   "inLanguage": "pt-BR",
@@ -140,7 +140,7 @@
       "name": "Posso fazer login em sites na janela flutuante?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. O login funciona dentro da janela, inclusive com o Google, e você continua conectado na próxima vez que abrir o site. Quando um site pede sua localização, câmera ou microfone, a janela pergunta a você primeiro e lembra a resposta para aquele site. O envio de arquivos também funciona."
+        "text": "Sim. O login funciona dentro da janela, inclusive com o Google, e você continua conectado na próxima vez que abrir o site. Quando um site pede sua localização, câmera ou microfone, a janela pergunta a você primeiro e lembra a resposta para aquele site. O envio de arquivos também funciona. Os pop-ups de login também abrem dentro da janela."
       }
     },
     {
@@ -148,7 +148,15 @@
       "name": "O FloatWeb+ vê os sites que eu visito?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. Não há conta nem servidor, e o app não coleta o que você navega. Seus sites salvos, cookies e logins ficam no seu celular. Os sites que você abre seguem as próprias políticas de privacidade."
+        "text": "Não. O app não coleta dados de navegação. Cookies e logins ficam no seu celular. A sincronização guarda sua lista de sites numa pasta privada do app no seu próprio Google Drive. Os sites que você abre seguem as próprias políticas de privacidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usar meus sites no PC também?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Instale o FloatWeb+ para Windows, entre com a mesma conta do Google nos dois apps e ative a sincronização. Seus sites salvos e as configurações de cada site passam por uma pasta privada do app no seu próprio Google Drive, nunca por um servidor da CodeDAC. A posição das janelas e os logins ficam em cada dispositivo."
       }
     }
   ]
@@ -229,7 +237,7 @@
       <div class="app-hero-inner">
         <div class="app-hero-text">
           <div class="app-hero-id">
-            <img class="app-icon-lg" src="/images/icons/floatweb.png?v=133" alt="FloatWeb+ icon" width="96" height="96" />
+            <img class="app-icon-lg" src="/images/icons/floatweb.png?v=134" alt="FloatWeb+ icon" width="96" height="96" />
             <div class="app-hero-name">
               <span class="app-meta-row"><span class="app-tag">Navegador</span><span class="app-langs" aria-label="21 idiomas"><span class="globe" aria-hidden="true">🌐</span>21 idiomas</span></span>
               <h1><bdi>FloatWeb+</bdi></h1>
@@ -250,9 +258,9 @@
           </div>
         </div>
         <div class="app-hero-shots app-hero-shots-android">
-          <img class="shot" src="/images/shots/pt/floatweb-1.jpg?v=133" alt="FloatWeb+ Capturas de tela 1" data-idx="0" />
-          <img class="shot" src="/images/shots/pt/floatweb-2.jpg?v=133" alt="FloatWeb+ Capturas de tela 2" data-idx="1" />
-          <img class="shot" src="/images/shots/pt/floatweb-3.jpg?v=133" alt="FloatWeb+ Capturas de tela 3" data-idx="2" />
+          <img class="shot" src="/images/shots/pt/floatweb-1.jpg?v=134" alt="FloatWeb+ Capturas de tela 1" data-idx="0" />
+          <img class="shot" src="/images/shots/pt/floatweb-2.jpg?v=134" alt="FloatWeb+ Capturas de tela 2" data-idx="1" />
+          <img class="shot" src="/images/shots/pt/floatweb-3.jpg?v=134" alt="FloatWeb+ Capturas de tela 3" data-idx="2" />
         </div>
       </div>
     </div>
@@ -263,10 +271,10 @@
       <h2 class="detail-title">Principais recursos</h2>
       <ul class="feature-grid">
           <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Qualquer site numa janela flutuante por cima de outros apps: arraste, redimensione pelo canto e encaixe na borda da tela</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Minimize a janela para o ícone do site ou para um chip de título, ou oculte a barra de título para um visual de picture-in-picture</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Escolha o estilo da janela no ⌄: com barra de título, PIP sem ela, ícone ou chip com título. O áudio continua minimizado e cada site reabre como você deixou</span></li>
           <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Só o vídeo: apenas o player, numa janela do tamanho do vídeo; abra links de qualquer app com Compartilhar</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Sites salvos, várias janelas ao mesmo tempo, bloqueio de janela, e cada site volta do jeito que você deixou</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Atalho na tela inicial para cada site com o próprio ícone, um bloco nas Configurações rápidas e sites recentes na notificação</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Sites salvos com “Abrir todos os sites”, várias janelas ao mesmo tempo, bloqueio de janela e tela cheia lembrada para cada site</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Sincronize seus sites salvos e as configurações de cada site com seus outros celulares e o app para PC (Windows) por uma pasta privada do app no seu próprio Google Drive</span></li>
           <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Configurações por site: modo desktop, tamanho do texto, travar zoom, JavaScript, cookies, reprodução automática, opacidade, borda e permissões</span></li>
         </ul>
     </div>
@@ -277,15 +285,15 @@
       <h2 class="detail-title">Capturas de tela</h2>
       <p class="detail-lead">Toque em uma captura de tela para vê-la ampliada.</p>
       <div class="detail-shots" id="d-shots">
-          <button type="button" class="shot-video" data-yt="O1z1RPUvnZc" aria-label="Take notes while the video floats on top — web windows over any app (Android)"><img src="/images/videos/O1z1RPUvnZc.webp?v=133" alt="" loading="lazy" width="214" height="380" /><span class="sv-play" aria-hidden="true"></span></button>
-          <img class="shot" src="/images/shots/pt/floatweb-1.jpg?v=133" alt="FloatWeb+ Capturas de tela 1" loading="lazy" data-idx="0" />
-          <img class="shot" src="/images/shots/pt/floatweb-2.jpg?v=133" alt="FloatWeb+ Capturas de tela 2" loading="lazy" data-idx="1" />
-          <img class="shot" src="/images/shots/pt/floatweb-3.jpg?v=133" alt="FloatWeb+ Capturas de tela 3" loading="lazy" data-idx="2" />
-          <img class="shot" src="/images/shots/pt/floatweb-4.jpg?v=133" alt="FloatWeb+ Capturas de tela 4" loading="lazy" data-idx="3" />
-          <img class="shot" src="/images/shots/pt/floatweb-5.jpg?v=133" alt="FloatWeb+ Capturas de tela 5" loading="lazy" data-idx="4" />
-          <img class="shot" src="/images/shots/pt/floatweb-6.jpg?v=133" alt="FloatWeb+ Capturas de tela 6" loading="lazy" data-idx="5" />
-          <img class="shot" src="/images/shots/pt/floatweb-7.jpg?v=133" alt="FloatWeb+ Capturas de tela 7" loading="lazy" data-idx="6" />
-          <img class="shot" src="/images/shots/pt/floatweb-8.jpg?v=133" alt="FloatWeb+ Capturas de tela 8" loading="lazy" data-idx="7" />
+          <button type="button" class="shot-video" data-yt="O1z1RPUvnZc" aria-label="Take notes while the video floats on top — web windows over any app (Android)"><img src="/images/videos/O1z1RPUvnZc.webp?v=134" alt="" loading="lazy" width="214" height="380" /><span class="sv-play" aria-hidden="true"></span></button>
+          <img class="shot" src="/images/shots/pt/floatweb-1.jpg?v=134" alt="FloatWeb+ Capturas de tela 1" loading="lazy" data-idx="0" />
+          <img class="shot" src="/images/shots/pt/floatweb-2.jpg?v=134" alt="FloatWeb+ Capturas de tela 2" loading="lazy" data-idx="1" />
+          <img class="shot" src="/images/shots/pt/floatweb-3.jpg?v=134" alt="FloatWeb+ Capturas de tela 3" loading="lazy" data-idx="2" />
+          <img class="shot" src="/images/shots/pt/floatweb-4.jpg?v=134" alt="FloatWeb+ Capturas de tela 4" loading="lazy" data-idx="3" />
+          <img class="shot" src="/images/shots/pt/floatweb-5.jpg?v=134" alt="FloatWeb+ Capturas de tela 5" loading="lazy" data-idx="4" />
+          <img class="shot" src="/images/shots/pt/floatweb-6.jpg?v=134" alt="FloatWeb+ Capturas de tela 6" loading="lazy" data-idx="5" />
+          <img class="shot" src="/images/shots/pt/floatweb-7.jpg?v=134" alt="FloatWeb+ Capturas de tela 7" loading="lazy" data-idx="6" />
+          <img class="shot" src="/images/shots/pt/floatweb-8.jpg?v=134" alt="FloatWeb+ Capturas de tela 8" loading="lazy" data-idx="7" />
         </div>
     </div>
   </section>
@@ -294,9 +302,9 @@
     <div class="container">
       <h2 class="detail-title">Visão geral</h2>
       <div class="detail-long">
-          <p>O FloatWeb+ é um navegador que abre um site numa janela pequena flutuando por cima de qualquer app que você esteja usando. Deixe uma videoaula sobre as suas anotações, a wiki de um jogo sobre o jogo, um tradutor sobre um documento, ou uma receita ou um mapa ao lado de uma conversa. Arraste a janela pela barra de título, redimensione pelo canto e encaixe na borda da tela. Quando precisar da tela inteira, minimize para o ícone do site ou para um chip de título; toque nele para abrir de novo.</p>
-          <p>Oculte a barra de título — ou toque duas vezes nela — e só a página ou o vídeo fica na tela, como um picture-in-picture para qualquer site. Numa página de vídeo, Só o vídeo mantém apenas o player numa janela do tamanho do vídeo. Cada site salvo volta do jeito que você deixou: aberto, minimizado ou sem a barra de título, no mesmo lugar. Compartilhe um link de qualquer app para abri-lo flutuando, bloqueie uma janela para ela não se mover sem querer, silencie com um toque e bloqueie pop-ups e redirecionamentos; Voltar segue o histórico da página e puxar para atualizar funciona como num navegador comum.</p>
-          <p>Salve os sites que você usa com frequência, abra mais de um ao mesmo tempo e coloque qualquer um deles na tela inicial com o próprio ícone, para que abra flutuando com um toque. As configurações podem ser feitas por site — modo desktop, tamanho do texto, travar zoom, JavaScript, cookies, reprodução automática, opacidade e permissões — e você pode fazer login nos sites, inclusive com o Google, e continuar conectado. Não há conta nem servidor: seus sites, cookies e logins ficam no seu celular.</p>
+          <p>O FloatWeb+ é um navegador que abre um site numa janela pequena flutuando por cima de qualquer app que você esteja usando. Deixe uma videoaula sobre as suas anotações, a wiki de um jogo sobre o jogo, um tradutor sobre um documento, ou uma receita ou um mapa ao lado de uma conversa. Arraste a janela pela barra de título, redimensione pelo canto e encaixe na borda da tela. Quando precisar da tela inteira, minimize para o ícone do site ou para um chip de título; toque nele para abrir de novo. Oculte a barra de título — ou toque duas vezes nela — e só a página ou o vídeo fica na tela, como um picture-in-picture para qualquer site.</p>
+          <p>Numa página de vídeo, Só o vídeo mantém apenas o player numa janela do tamanho do vídeo. Cada site salvo volta do jeito que você deixou: aberto, minimizado ou sem a barra de título, no mesmo lugar. Compartilhe um link de qualquer app para abri-lo flutuando, bloqueie uma janela para ela não se mover sem querer, silencie com um toque e bloqueie pop-ups e redirecionamentos; Voltar segue o histórico da página e puxar para atualizar funciona como num navegador comum. Salve os sites que você usa com frequência, abra mais de um ao mesmo tempo e coloque qualquer um deles na tela inicial com o próprio ícone, para que abra flutuando com um toque.</p>
+          <p>As configurações podem ser feitas por site — modo desktop, tamanho do texto, travar zoom, JavaScript, cookies, reprodução automática, opacidade e permissões — e você pode fazer login nos sites, inclusive com o Google, e continuar conectado. Coloque uma janela em tela cheia e aquele site abre em tela cheia da próxima vez. Os pop-ups de login abrem dentro da janela, e “Abrir todos os sites” traz de volta todos os sites salvos com um toque. A sincronização mantém seus sites salvos e as configurações de cada site iguais nos celulares e no app para PC (Windows), por uma pasta privada do app no seu próprio Google Drive, nunca por um servidor da CodeDAC. O app não coleta dados de navegação, e cookies e logins ficam no seu celular.</p>
         </div>
     </div>
   </section>
@@ -315,33 +323,48 @@
       <h2 class="detail-title">Perguntas frequentes</h2>
       <div class="faq-list">
           <div class="faq-item"><p class="faq-q">A janela não aparece por cima de outros apps. O que eu faço?</p><p class="faq-a">O Android exige a permissão “Sobrepor a outros apps” para isso. O FloatWeb+ pede essa permissão na primeira vez que você abre um site; se você pulou essa etapa, ative-a para o FloatWeb+ em Configurações → Apps do celular. Depois disso, o site que você tocar fica por cima de todos os apps até você fechá-lo.</p></div>
-          <div class="faq-item"><p class="faq-q">Posso fazer login em sites na janela flutuante?</p><p class="faq-a">Sim. O login funciona dentro da janela, inclusive com o Google, e você continua conectado na próxima vez que abrir o site. Quando um site pede sua localização, câmera ou microfone, a janela pergunta a você primeiro e lembra a resposta para aquele site. O envio de arquivos também funciona.</p></div>
-          <div class="faq-item"><p class="faq-q">O FloatWeb+ vê os sites que eu visito?</p><p class="faq-a">Não. Não há conta nem servidor, e o app não coleta o que você navega. Seus sites salvos, cookies e logins ficam no seu celular. Os sites que você abre seguem as próprias políticas de privacidade.</p></div>
+          <div class="faq-item"><p class="faq-q">Posso fazer login em sites na janela flutuante?</p><p class="faq-a">Sim. O login funciona dentro da janela, inclusive com o Google, e você continua conectado na próxima vez que abrir o site. Quando um site pede sua localização, câmera ou microfone, a janela pergunta a você primeiro e lembra a resposta para aquele site. O envio de arquivos também funciona. Os pop-ups de login também abrem dentro da janela.</p></div>
+          <div class="faq-item"><p class="faq-q">O FloatWeb+ vê os sites que eu visito?</p><p class="faq-a">Não. O app não coleta dados de navegação. Cookies e logins ficam no seu celular. A sincronização guarda sua lista de sites numa pasta privada do app no seu próprio Google Drive. Os sites que você abre seguem as próprias políticas de privacidade.</p></div>
+          <div class="faq-item"><p class="faq-q">Posso usar meus sites no PC também?</p><p class="faq-a">Sim. Instale o FloatWeb+ para Windows, entre com a mesma conta do Google nos dois apps e ative a sincronização. Seus sites salvos e as configurações de cada site passam por uma pasta privada do app no seu próprio Google Drive, nunca por um servidor da CodeDAC. A posição das janelas e os logins ficam em cada dispositivo.</p></div>
         </div>
     </div>
   </section>
 
   <section class="detail-section is-alt">
     <div class="container">
+      <h2 class="detail-title">Também disponível no Windows</h2>
+      <a class="counterpart" href="/pt/apps/floatwebwin.html">
+        <img class="app-icon" src="/images/icons/floatwebwin.png?v=134" alt="FloatWeb+ for Windows icon" loading="lazy" width="56" height="56" />
+        <span class="cp-text">
+          <span class="cp-name"><bdi>FloatWeb+ for Windows</bdi></span>
+          <span class="cp-desc">Abra qualquer site em uma janela de navegador flutuante que fica sempre por cima dos seus outros apps, com opacidade, clique através e modo picture-in-picture (PiP).</span>
+        </span>
+        <span class="cp-go" aria-hidden="true">&#8250;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
       <h2 class="detail-title">Explorar mais apps</h2>
       <div class="related-grid">
           <a class="related-card" href="/pt/apps/clipboard.html">
-            <img class="app-icon" src="/images/icons/clipboard.png?v=133" alt="Clipboard+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/clipboard.png?v=134" alt="Clipboard+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>Clipboard+</bdi></span><span class="rc-desc">Histórico da área de transferência: texto e imagens. Busque e sincronize no PC.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/pt/apps/autostart.html">
-            <img class="app-icon" src="/images/icons/autostart.png?v=133" alt="AutoStart+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/autostart.png?v=134" alt="AutoStart+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>AutoStart+</bdi></span><span class="rc-desc">Inicie seus apps automaticamente ao ligar o celular. Sem root, configure uma vez.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/pt/apps/floatcalc.html">
-            <img class="app-icon" src="/images/icons/floatcalc.png?v=133" alt="FloatCalc+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/floatcalc.png?v=134" alt="FloatCalc+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>FloatCalc+</bdi></span><span class="rc-desc">Calculadora flutuante com conversor de câmbio e unidades sobre qualquer app.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/pt/apps/floatcrypto.html">
-            <img class="app-icon" src="/images/icons/floatcrypto.png?v=133" alt="FloatCrypto+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/floatcrypto.png?v=134" alt="FloatCrypto+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>FloatCrypto+</bdi></span><span class="rc-desc">Ticker cripto ao vivo flutuando sobre qualquer app, com alertas e gráficos.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
@@ -365,7 +388,7 @@
   </footer>
 
   <div class="install-bar" id="installBar" inert>
-    <img class="ib-icon" src="/images/icons/floatweb.png?v=133" alt="" width="40" height="40" loading="lazy" />
+    <img class="ib-icon" src="/images/icons/floatweb.png?v=134" alt="" width="40" height="40" loading="lazy" />
     <span class="ib-name"><bdi>FloatWeb+</bdi></span>
     <a class="btn btn-primary ib-btn" href="https://play.google.com/store/apps/details?id=com.codedac.floatweb&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Ddetail-sticky%26utm_campaign%3Dpt" target="_blank" rel="noopener">Google Play</a>
   </div>
@@ -377,6 +400,6 @@
     <button class="lb-nav lb-next" id="lbNext" aria-label="next">&#8250;</button>
   </div>
   <script>window.__LANG_BANNER={"cur":"pt","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/apps/floatweb.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/apps/floatweb.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/apps/floatweb.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/apps/floatweb.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/apps/floatweb.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/apps/floatweb.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/apps/floatweb.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/apps/floatweb.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/apps/floatweb.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/apps/floatweb.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/apps/floatweb.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/apps/floatweb.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/apps/floatweb.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/apps/floatweb.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/apps/floatweb.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/apps/floatweb.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/apps/floatweb.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/apps/floatweb.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/apps/floatweb.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/apps/floatweb.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/apps/floatweb.html","r":"ltr"}}};</script>
-  <script src="/js/site.js?v=133"></script>
+  <script src="/js/site.js?v=134"></script>
 </body>
 </html>

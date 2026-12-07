@@ -49,8 +49,11 @@ APPS = {
     "rotate":        (r"Rotate\Resource\icon_512.png", r"Rotate\Resource\PlayStore등록자료\en", "screenshot_*.png"),
     # FloatPrompter+ (2026-11-11 Play 공개). Rotate 와 같은 배치 — 태블릿 4장을 빼고 폰 5장만.
     "floatprompter": (r"FloatPrompter\Resource\icon_512.png", r"FloatPrompter\Resource\PlayStore등록자료\en", "screenshot_*.png"),
-    # FloatWeb+ (2026-11-26 Play 공개). 태블릿 4장을 빼고 폰 6장만.
+    # FloatWeb+ (2026-11-26 Play 공개). 태블릿(tablet_*)을 빼고 폰 8장(12-07 스토어판).
     "floatweb":      (r"FloatWeb\Resource\icon_512.png", r"FloatWeb\Resource\PlayStore등록자료\en", "screenshot_*.png"),
+    # FloatWeb+ for Windows (2026-12-07 사이트 추가). 스크린샷은 한 폴더에 <lang>-N.png 로 모여 있고
+    # 중국어도 zh 그대로다 — 패턴의 {lang} 자리에 사이트 언어 코드를 넣는다.
+    "floatwebwin":   (r"FloatWebWin\src\FloatWebPlus\Assets\app.ico", r"FloatWebWin\packaging\store-shots\out", "{lang}-*.png"),
 }
 
 def rounded_mask(size, radius):
@@ -133,7 +136,8 @@ for slug, (icon, shotdir, pat) in APPS.items():
         for lang in LANGS:
             src_lang = WIN_LANG.get(lang, lang) if "store-screenshots" in shotdir else lang
             d = shotdir[:-2] + src_lang if shotdir.endswith(os.sep + "en") else shotdir
-            p = pat.replace("-en-", f"-{src_lang}-").replace("_en", f"_{src_lang}")
+            p = (pat.replace("{lang}", lang) if "{lang}" in pat
+                 else pat.replace("-en-", f"-{src_lang}-").replace("_en", f"_{src_lang}"))
             files = sorted(f for f in glob.glob(os.path.join(ROOT, d, p))
                            if not os.path.basename(f).startswith("tablet"))[:MAX_SHOTS]
             if not files:

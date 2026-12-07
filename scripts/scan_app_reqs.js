@@ -26,6 +26,7 @@ const WINDOWS_PROJECT = {
   floatnotewin: 'FloatNoteWin', floattimerwin: 'FloatTimerWin',
   photocleanerwin: 'PhotoCleanerWin',
   floatcryptowin: 'FloatCryptoWin',
+  floatwebwin: 'FloatWebWin',
 };
 
 // API 레벨 → 사용자에게 보이는 Android 버전

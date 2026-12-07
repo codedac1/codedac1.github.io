@@ -505,13 +505,13 @@
       "seo": "Floating Browser sa Ibabaw ng Ibang Apps",
       "desc": "Floating browser na nagbubukas ng kahit anong website sa maliit na window sa ibabaw ng ibang apps, may picture-in-picture mode, Video lang at settings sa bawat site.",
       "tagline": "Panatilihing bukas ang isang website habang gumagamit ng ibang app. Pinalulutang ng FloatWeb+ ang kahit anong site sa maliit na window na puwede mong ilipat, i-resize, i-minimize o ipakita nang walang title bar.",
-      "long": "Ang FloatWeb+ ay browser na nagbubukas ng website sa maliit na window na lumulutang sa ibabaw ng kahit anong app na ginagamit mo. Ilagay ang lecture video sa ibabaw ng notes mo, ang game wiki sa ibabaw ng laro, ang translator sa ibabaw ng dokumento, o ang recipe o mapa sa tabi ng chat. I-drag ang window mula sa title bar, i-resize mula sa sulok, at i-snap sa gilid ng screen. Kapag kailangan mo ang buong screen, i-minimize ito bilang icon ng site o title chip; i-tap ito para buksan ulit. Itago ang title bar — o i-double tap ito — at ang page o video na lang ang matitira sa screen, parang picture-in-picture para sa kahit anong website. Sa video page, player lang ang iniiwan ng Video lang, sa window na kasya sa video. Bumabalik ang bawat naka-save na site kung paano mo ito iniwan: bukas, naka-minimize o walang title bar, sa parehong puwesto. Mag-share ng link mula sa kahit anong app para buksan ito nang lumulutang, i-lock ang window para hindi ito magalaw nang di sinasadya, i-mute ito sa isang tap, at i-block ang mga pop-up at redirect; sinusundan ng Back ang history ng page, at gumagana ang pull to refresh gaya sa karaniwang browser. I-save ang mga site na madalas mong gamitin, magbukas ng higit sa isa nang sabay, at ilagay ang kahit alin sa home screen gamit ang sarili nitong icon para bumukas ito nang lumulutang sa isang tap. Puwedeng itakda ang settings sa bawat site — desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity at permissions — at puwede kang mag-sign in sa mga site, kasama ang Google, at manatiling naka-sign in. Walang account at walang server: nananatili sa phone mo ang mga site, cookies at login mo.",
+      "long": "Ang FloatWeb+ ay browser na nagbubukas ng website sa maliit na window na lumulutang sa ibabaw ng kahit anong app na ginagamit mo. Ilagay ang lecture video sa ibabaw ng notes mo, ang game wiki sa ibabaw ng laro, ang translator sa ibabaw ng dokumento, o ang recipe o mapa sa tabi ng chat. I-drag ang window mula sa title bar, i-resize mula sa sulok, at i-snap sa gilid ng screen. Kapag kailangan mo ang buong screen, i-minimize ito bilang icon ng site o title chip; i-tap ito para buksan ulit. Itago ang title bar — o i-double tap ito — at ang page o video na lang ang matitira sa screen, parang picture-in-picture para sa kahit anong website. Sa video page, player lang ang iniiwan ng Video lang, sa window na kasya sa video. Bumabalik ang bawat naka-save na site kung paano mo ito iniwan: bukas, naka-minimize o walang title bar, sa parehong puwesto. Mag-share ng link mula sa kahit anong app para buksan ito nang lumulutang, i-lock ang window para hindi ito magalaw nang di sinasadya, i-mute ito sa isang tap, at i-block ang mga pop-up at redirect; sinusundan ng Back ang history ng page, at gumagana ang pull to refresh gaya sa karaniwang browser. I-save ang mga site na madalas mong gamitin, magbukas ng higit sa isa nang sabay, at ilagay ang kahit alin sa home screen gamit ang sarili nitong icon para bumukas ito nang lumulutang sa isang tap. Puwedeng itakda ang settings sa bawat site — desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity at permissions — at puwede kang mag-sign in sa mga site, kasama ang Google, at manatiling naka-sign in. Gawing full screen ang window at magbubukas din nang full screen ang site na iyon sa susunod. Bumubukas mismo sa loob ng window ang mga sign-in pop-up, at ibinabalik ng Buksan lahat ng site ang lahat ng naka-save mong site sa isang tap. Pinapanatiling pareho ng sync ang mga naka-save mong site at setting ng site sa iyong mga phone at sa PC app (Windows) sa pamamagitan ng pribadong app folder sa sarili mong Google Drive — hindi kailanman dumadaan sa server ng CodeDAC. Walang kinokolektang browsing data ang app, at nananatili sa phone mo ang cookies at logins.",
       "features": [
         "Kahit anong website sa floating window sa ibabaw ng ibang apps: i-drag, i-resize mula sa sulok at i-snap sa gilid ng screen",
-        "I-minimize ang window bilang icon ng site o title chip, o itago ang title bar para magmukhang picture-in-picture",
+        "Pumili ng hitsura ng window sa ⌄ button: may title bar, PIP na wala nito, bubble icon o title chip. Tuloy ang audio habang naka-minimize, at bumabalik ang bawat site sa huling hitsura nito",
         "Video lang: player lang, sa window na kasya sa video; buksan ang mga link mula sa kahit anong app gamit ang Share",
-        "Mga naka-save na site, ilang window nang sabay, pag-lock ng window, at bumabalik ang bawat site kung paano mo ito iniwan",
-        "Home-screen shortcut sa bawat site na may sariling icon, Quick Settings tile at recent sites sa notification",
+        "Mga naka-save na site na may Buksan lahat ng site, ilang window nang sabay, I-lock ang window, at full screen na natatandaan sa bawat site",
+        "I-sync ang mga naka-save na site at setting ng site sa iba mong phone at sa PC app (Windows) sa pamamagitan ng pribadong app folder sa sarili mong Google Drive",
         "Settings sa bawat site: desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity, border at permissions"
       ],
       "faq": [
@@ -521,11 +521,15 @@
         },
         {
           "q": "Puwede ba akong mag-sign in sa mga website sa loob ng floating window?",
-          "a": "Oo. Gumagana ang sign-in sa loob ng window, kasama ang Google sign-in, at naka-sign in ka pa rin sa susunod mong pagbukas ng site. Kapag humingi ang site ng location, camera o mic, tatanungin ka muna ng window at tatandaan ang sagot mo para sa site na iyon. Gumagana rin ang file upload."
+          "a": "Oo. Gumagana ang sign-in sa loob ng window, kasama ang Google sign-in, at naka-sign in ka pa rin sa susunod mong pagbukas ng site. Kapag humingi ang site ng location, camera o mic, tatanungin ka muna ng window at tatandaan ang sagot mo para sa site na iyon. Gumagana rin ang file upload. Sa loob din ng window bumubukas ang mga sign-in pop-up."
         },
         {
           "q": "Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?",
-          "a": "Hindi. Walang account at walang server, at hindi kinokolekta ng app ang bina-browse mo. Nananatili sa phone mo ang mga naka-save na site, cookies at login. Sinusunod ng mga website na binubuksan mo ang sarili nilang privacy policy."
+          "a": "Hindi. Walang kinokolektang browsing data ang app. Nananatili sa phone mo ang cookies at logins. Itinatago ng sync ang listahan ng site mo sa pribadong app folder sa sarili mong Google Drive. Sinusunod ng mga website na binubuksan mo ang sarili nilang privacy policy."
+        },
+        {
+          "q": "Magagamit ko rin ba ang mga site ko sa PC?",
+          "a": "Oo. I-install ang FloatWeb+ para sa Windows, mag-sign in gamit ang parehong Google account sa dalawang app at i-on ang sync. Dumadaan ang mga naka-save mong site at setting ng site sa pribadong app folder sa sarili mong Google Drive, hindi kailanman sa server ng CodeDAC. Hiwalay sa bawat device ang puwesto ng mga window at ang mga login."
         }
       ]
     },
@@ -706,6 +710,36 @@
         {
           "q": "Saan galing ang mga presyo?",
           "a": "Sa pampublikong market data ng Binance, na may awtomatikong paglipat sa mga alternatibong server at sa CoinGecko para tuloy-tuloy ang ticker kapag hindi maabot ang isang pinagkukunan. Maaaring maantala ang presyo nang hanggang 10 segundo at pang-impormasyon lamang. Hindi nagte-trade ang FloatCrypto+, hindi kumokonekta sa exchange account at hindi humahawak ng anumang pondo, at walang anuman dito na payo sa pamumuhunan."
+        }
+      ]
+    },
+    "floatwebwin": {
+      "name": "FloatWeb+ for Windows",
+      "tag": "Browser",
+      "seo": "Floating browser para sa Windows",
+      "desc": "Buksan ang kahit anong website sa isang floating browser window na laging nasa ibabaw ng iba mong app, na may opacity, paglusot ng click, at picture-in-picture (PiP) mode.",
+      "tagline": "Panatilihing nakalutang ang kahit anong website sa ibabaw ng iba mong window sa PC, may PiP, opacity at paglusot ng click.",
+      "long": "Ang FloatWeb+ ay floating browser para sa Windows: binubuksan nito ang kahit anong website sa isang window na laging nasa itaas ng iba mong app. Gamitin ito bilang overlay browser, transparent browser, o PiP browser. Manood ng lumulutang na video habang nagtatrabaho, ilagay ang AI chat sa tabi ng dokumento mo, ang dashboard sa ibabaw ng spreadsheet, o ang gabay sa ibabaw ng laro mo. Bawat site ay muling bumubukas kung saan mo ito iniwan, sa laki, mode, at opacity na pinili mo. Mag-sign in sa isang site nang isang beses at mananatili kang naka-sign in: iisang browser storage ang gamit ng lahat ng window.",
+      "features": [
+        "Lumulutang na web window na laging nasa itaas, para sa kahit anong site. I-drag ito, baguhin ang laki mula sa gilid, at idikit sa tabi ng screen",
+        "Mga mode ng window mula sa ⌄ button: may title bar, PiP na walang title bar, title chip, o maliit na icon. I-double click ang title bar para lumipat sa PiP",
+        "Opacity mula 100% hanggang 30%, at paglusot ng click para umabot ang mga click mo sa window sa likod. Pinapatay ng Ctrl+Alt+T ang paglusot ng click mula kahit saan",
+        "Video lang: sa mga suportadong video page, video lang ang ipinapakita at iniaangkop ang window dito",
+        "I-sync ang mga naka-save na site at setting ng site sa iba mong PC at sa FloatWeb+ sa Android gamit ang sarili mong Google Drive",
+        "Menu sa system tray na may mga kamakailang site, global na keyboard shortcut, pagbukas ng link mula sa clipboard, pagsisimula kasabay ng Windows, 21 wika"
+      ],
+      "faq": [
+        {
+          "q": "Ano ang kasama sa sync?",
+          "a": "Ang mga naka-save mong site at mga setting ng site. Nananatili sa bawat device ang posisyon ng mga window at ang mga sign-in. Gumagamit ang sync ng pribadong folder ng app sa sarili mong Google Drive."
+        },
+        {
+          "q": "Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?",
+          "a": "Hindi. Ang mga page na binibisita mo, ang mga sign-in, at cookie ay nananatili sa PC mo at hindi kailanman ipinapadala sa amin. Sinusunod ng mga website na binubuksan mo ang sarili nilang patakaran sa privacy."
+        },
+        {
+          "q": "Binuksan ko ang paglusot ng click at hindi ko na ma-click ang window.",
+          "a": "Pindutin ang Ctrl+Alt+T, o gamitin ang icon ng FloatWeb+ sa system tray, para i-off ang paglusot ng click."
         }
       ]
     }

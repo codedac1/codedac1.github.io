@@ -55,7 +55,7 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/css/style.css?v=133" />
+  <link rel="stylesheet" href="/css/style.css?v=134" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,7 +63,7 @@
   "name": "FloatWeb+",
   "operatingSystem": "Android",
   "applicationCategory": "UtilitiesApplication",
-  "description": "Ang FloatWeb+ ay browser na nagbubukas ng website sa maliit na window na lumulutang sa ibabaw ng kahit anong app na ginagamit mo. Ilagay ang lecture video sa ibabaw ng notes mo, ang game wiki sa ibabaw ng laro, ang translator sa ibabaw ng dokumento, o ang recipe o mapa sa tabi ng chat. I-drag ang window mula sa title bar, i-resize mula sa sulok, at i-snap sa gilid ng screen. Kapag kailangan mo ang buong screen, i-minimize ito bilang icon ng site o title chip; i-tap ito para buksan ulit. Itago ang title bar — o i-double tap ito — at ang page o video na lang ang matitira sa screen, parang picture-in-picture para sa kahit anong website. Sa video page, player lang ang iniiwan ng Video lang, sa window na kasya sa video. Bumabalik ang bawat naka-save na site kung paano mo ito iniwan: bukas, naka-minimize o walang title bar, sa parehong puwesto. Mag-share ng link mula sa kahit anong app para buksan ito nang lumulutang, i-lock ang window para hindi ito magalaw nang di sinasadya, i-mute ito sa isang tap, at i-block ang mga pop-up at redirect; sinusundan ng Back ang history ng page, at gumagana ang pull to refresh gaya sa karaniwang browser. I-save ang mga site na madalas mong gamitin, magbukas ng higit sa isa nang sabay, at ilagay ang kahit alin sa home screen gamit ang sarili nitong icon para bumukas ito nang lumulutang sa isang tap. Puwedeng itakda ang settings sa bawat site — desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity at permissions — at puwede kang mag-sign in sa mga site, kasama ang Google, at manatiling naka-sign in. Walang account at walang server: nananatili sa phone mo ang mga site, cookies at login mo.",
+  "description": "Ang FloatWeb+ ay browser na nagbubukas ng website sa maliit na window na lumulutang sa ibabaw ng kahit anong app na ginagamit mo. Ilagay ang lecture video sa ibabaw ng notes mo, ang game wiki sa ibabaw ng laro, ang translator sa ibabaw ng dokumento, o ang recipe o mapa sa tabi ng chat. I-drag ang window mula sa title bar, i-resize mula sa sulok, at i-snap sa gilid ng screen. Kapag kailangan mo ang buong screen, i-minimize ito bilang icon ng site o title chip; i-tap ito para buksan ulit. Itago ang title bar — o i-double tap ito — at ang page o video na lang ang matitira sa screen, parang picture-in-picture para sa kahit anong website. Sa video page, player lang ang iniiwan ng Video lang, sa window na kasya sa video. Bumabalik ang bawat naka-save na site kung paano mo ito iniwan: bukas, naka-minimize o walang title bar, sa parehong puwesto. Mag-share ng link mula sa kahit anong app para buksan ito nang lumulutang, i-lock ang window para hindi ito magalaw nang di sinasadya, i-mute ito sa isang tap, at i-block ang mga pop-up at redirect; sinusundan ng Back ang history ng page, at gumagana ang pull to refresh gaya sa karaniwang browser. I-save ang mga site na madalas mong gamitin, magbukas ng higit sa isa nang sabay, at ilagay ang kahit alin sa home screen gamit ang sarili nitong icon para bumukas ito nang lumulutang sa isang tap. Puwedeng itakda ang settings sa bawat site — desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity at permissions — at puwede kang mag-sign in sa mga site, kasama ang Google, at manatiling naka-sign in. Gawing full screen ang window at magbubukas din nang full screen ang site na iyon sa susunod. Bumubukas mismo sa loob ng window ang mga sign-in pop-up, at ibinabalik ng Buksan lahat ng site ang lahat ng naka-save mong site sa isang tap. Pinapanatiling pareho ng sync ang mga naka-save mong site at setting ng site sa iyong mga phone at sa PC app (Windows) sa pamamagitan ng pribadong app folder sa sarili mong Google Drive — hindi kailanman dumadaan sa server ng CodeDAC. Walang kinokolektang browsing data ang app, at nananatili sa phone mo ang cookies at logins.",
   "image": "https://codedac.com/images/icons/floatweb.png",
   "url": "https://codedac.com/fil/apps/floatweb.html",
   "inLanguage": "tl",
@@ -140,7 +140,7 @@
       "name": "Puwede ba akong mag-sign in sa mga website sa loob ng floating window?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oo. Gumagana ang sign-in sa loob ng window, kasama ang Google sign-in, at naka-sign in ka pa rin sa susunod mong pagbukas ng site. Kapag humingi ang site ng location, camera o mic, tatanungin ka muna ng window at tatandaan ang sagot mo para sa site na iyon. Gumagana rin ang file upload."
+        "text": "Oo. Gumagana ang sign-in sa loob ng window, kasama ang Google sign-in, at naka-sign in ka pa rin sa susunod mong pagbukas ng site. Kapag humingi ang site ng location, camera o mic, tatanungin ka muna ng window at tatandaan ang sagot mo para sa site na iyon. Gumagana rin ang file upload. Sa loob din ng window bumubukas ang mga sign-in pop-up."
       }
     },
     {
@@ -148,7 +148,15 @@
       "name": "Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hindi. Walang account at walang server, at hindi kinokolekta ng app ang bina-browse mo. Nananatili sa phone mo ang mga naka-save na site, cookies at login. Sinusunod ng mga website na binubuksan mo ang sarili nilang privacy policy."
+        "text": "Hindi. Walang kinokolektang browsing data ang app. Nananatili sa phone mo ang cookies at logins. Itinatago ng sync ang listahan ng site mo sa pribadong app folder sa sarili mong Google Drive. Sinusunod ng mga website na binubuksan mo ang sarili nilang privacy policy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Magagamit ko rin ba ang mga site ko sa PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oo. I-install ang FloatWeb+ para sa Windows, mag-sign in gamit ang parehong Google account sa dalawang app at i-on ang sync. Dumadaan ang mga naka-save mong site at setting ng site sa pribadong app folder sa sarili mong Google Drive, hindi kailanman sa server ng CodeDAC. Hiwalay sa bawat device ang puwesto ng mga window at ang mga login."
       }
     }
   ]
@@ -229,7 +237,7 @@
       <div class="app-hero-inner">
         <div class="app-hero-text">
           <div class="app-hero-id">
-            <img class="app-icon-lg" src="/images/icons/floatweb.png?v=133" alt="FloatWeb+ icon" width="96" height="96" />
+            <img class="app-icon-lg" src="/images/icons/floatweb.png?v=134" alt="FloatWeb+ icon" width="96" height="96" />
             <div class="app-hero-name">
               <span class="app-meta-row"><span class="app-tag">Browser</span><span class="app-langs" aria-label="21 na wika"><span class="globe" aria-hidden="true">🌐</span>21 na wika</span></span>
               <h1><bdi>FloatWeb+</bdi></h1>
@@ -250,9 +258,9 @@
           </div>
         </div>
         <div class="app-hero-shots app-hero-shots-android">
-          <img class="shot" src="/images/shots/fil/floatweb-1.jpg?v=133" alt="FloatWeb+ Mga Screenshot 1" data-idx="0" />
-          <img class="shot" src="/images/shots/fil/floatweb-2.jpg?v=133" alt="FloatWeb+ Mga Screenshot 2" data-idx="1" />
-          <img class="shot" src="/images/shots/fil/floatweb-3.jpg?v=133" alt="FloatWeb+ Mga Screenshot 3" data-idx="2" />
+          <img class="shot" src="/images/shots/fil/floatweb-1.jpg?v=134" alt="FloatWeb+ Mga Screenshot 1" data-idx="0" />
+          <img class="shot" src="/images/shots/fil/floatweb-2.jpg?v=134" alt="FloatWeb+ Mga Screenshot 2" data-idx="1" />
+          <img class="shot" src="/images/shots/fil/floatweb-3.jpg?v=134" alt="FloatWeb+ Mga Screenshot 3" data-idx="2" />
         </div>
       </div>
     </div>
@@ -263,10 +271,10 @@
       <h2 class="detail-title">Mga Pangunahing Feature</h2>
       <ul class="feature-grid">
           <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Kahit anong website sa floating window sa ibabaw ng ibang apps: i-drag, i-resize mula sa sulok at i-snap sa gilid ng screen</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>I-minimize ang window bilang icon ng site o title chip, o itago ang title bar para magmukhang picture-in-picture</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Pumili ng hitsura ng window sa ⌄ button: may title bar, PIP na wala nito, bubble icon o title chip. Tuloy ang audio habang naka-minimize, at bumabalik ang bawat site sa huling hitsura nito</span></li>
           <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Video lang: player lang, sa window na kasya sa video; buksan ang mga link mula sa kahit anong app gamit ang Share</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Mga naka-save na site, ilang window nang sabay, pag-lock ng window, at bumabalik ang bawat site kung paano mo ito iniwan</span></li>
-          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Home-screen shortcut sa bawat site na may sariling icon, Quick Settings tile at recent sites sa notification</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Mga naka-save na site na may Buksan lahat ng site, ilang window nang sabay, I-lock ang window, at full screen na natatandaan sa bawat site</span></li>
+          <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>I-sync ang mga naka-save na site at setting ng site sa iba mong phone at sa PC app (Windows) sa pamamagitan ng pribadong app folder sa sarili mong Google Drive</span></li>
           <li><span class="fg-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Settings sa bawat site: desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity, border at permissions</span></li>
         </ul>
     </div>
@@ -277,15 +285,15 @@
       <h2 class="detail-title">Mga Screenshot</h2>
       <p class="detail-lead">I-tap ang isang screenshot para tingnan ito nang mas malaki.</p>
       <div class="detail-shots" id="d-shots">
-          <button type="button" class="shot-video" data-yt="O1z1RPUvnZc" aria-label="Take notes while the video floats on top — web windows over any app (Android)"><img src="/images/videos/O1z1RPUvnZc.webp?v=133" alt="" loading="lazy" width="214" height="380" /><span class="sv-play" aria-hidden="true"></span></button>
-          <img class="shot" src="/images/shots/fil/floatweb-1.jpg?v=133" alt="FloatWeb+ Mga Screenshot 1" loading="lazy" data-idx="0" />
-          <img class="shot" src="/images/shots/fil/floatweb-2.jpg?v=133" alt="FloatWeb+ Mga Screenshot 2" loading="lazy" data-idx="1" />
-          <img class="shot" src="/images/shots/fil/floatweb-3.jpg?v=133" alt="FloatWeb+ Mga Screenshot 3" loading="lazy" data-idx="2" />
-          <img class="shot" src="/images/shots/fil/floatweb-4.jpg?v=133" alt="FloatWeb+ Mga Screenshot 4" loading="lazy" data-idx="3" />
-          <img class="shot" src="/images/shots/fil/floatweb-5.jpg?v=133" alt="FloatWeb+ Mga Screenshot 5" loading="lazy" data-idx="4" />
-          <img class="shot" src="/images/shots/fil/floatweb-6.jpg?v=133" alt="FloatWeb+ Mga Screenshot 6" loading="lazy" data-idx="5" />
-          <img class="shot" src="/images/shots/fil/floatweb-7.jpg?v=133" alt="FloatWeb+ Mga Screenshot 7" loading="lazy" data-idx="6" />
-          <img class="shot" src="/images/shots/fil/floatweb-8.jpg?v=133" alt="FloatWeb+ Mga Screenshot 8" loading="lazy" data-idx="7" />
+          <button type="button" class="shot-video" data-yt="O1z1RPUvnZc" aria-label="Take notes while the video floats on top — web windows over any app (Android)"><img src="/images/videos/O1z1RPUvnZc.webp?v=134" alt="" loading="lazy" width="214" height="380" /><span class="sv-play" aria-hidden="true"></span></button>
+          <img class="shot" src="/images/shots/fil/floatweb-1.jpg?v=134" alt="FloatWeb+ Mga Screenshot 1" loading="lazy" data-idx="0" />
+          <img class="shot" src="/images/shots/fil/floatweb-2.jpg?v=134" alt="FloatWeb+ Mga Screenshot 2" loading="lazy" data-idx="1" />
+          <img class="shot" src="/images/shots/fil/floatweb-3.jpg?v=134" alt="FloatWeb+ Mga Screenshot 3" loading="lazy" data-idx="2" />
+          <img class="shot" src="/images/shots/fil/floatweb-4.jpg?v=134" alt="FloatWeb+ Mga Screenshot 4" loading="lazy" data-idx="3" />
+          <img class="shot" src="/images/shots/fil/floatweb-5.jpg?v=134" alt="FloatWeb+ Mga Screenshot 5" loading="lazy" data-idx="4" />
+          <img class="shot" src="/images/shots/fil/floatweb-6.jpg?v=134" alt="FloatWeb+ Mga Screenshot 6" loading="lazy" data-idx="5" />
+          <img class="shot" src="/images/shots/fil/floatweb-7.jpg?v=134" alt="FloatWeb+ Mga Screenshot 7" loading="lazy" data-idx="6" />
+          <img class="shot" src="/images/shots/fil/floatweb-8.jpg?v=134" alt="FloatWeb+ Mga Screenshot 8" loading="lazy" data-idx="7" />
         </div>
     </div>
   </section>
@@ -294,9 +302,9 @@
     <div class="container">
       <h2 class="detail-title">Pangkalahatang-tanaw</h2>
       <div class="detail-long">
-          <p>Ang FloatWeb+ ay browser na nagbubukas ng website sa maliit na window na lumulutang sa ibabaw ng kahit anong app na ginagamit mo. Ilagay ang lecture video sa ibabaw ng notes mo, ang game wiki sa ibabaw ng laro, ang translator sa ibabaw ng dokumento, o ang recipe o mapa sa tabi ng chat. I-drag ang window mula sa title bar, i-resize mula sa sulok, at i-snap sa gilid ng screen. Kapag kailangan mo ang buong screen, i-minimize ito bilang icon ng site o title chip; i-tap ito para buksan ulit.</p>
-          <p>Itago ang title bar — o i-double tap ito — at ang page o video na lang ang matitira sa screen, parang picture-in-picture para sa kahit anong website. Sa video page, player lang ang iniiwan ng Video lang, sa window na kasya sa video. Bumabalik ang bawat naka-save na site kung paano mo ito iniwan: bukas, naka-minimize o walang title bar, sa parehong puwesto. Mag-share ng link mula sa kahit anong app para buksan ito nang lumulutang, i-lock ang window para hindi ito magalaw nang di sinasadya, i-mute ito sa isang tap, at i-block ang mga pop-up at redirect; sinusundan ng Back ang history ng page, at gumagana ang pull to refresh gaya sa karaniwang browser.</p>
-          <p>I-save ang mga site na madalas mong gamitin, magbukas ng higit sa isa nang sabay, at ilagay ang kahit alin sa home screen gamit ang sarili nitong icon para bumukas ito nang lumulutang sa isang tap. Puwedeng itakda ang settings sa bawat site — desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity at permissions — at puwede kang mag-sign in sa mga site, kasama ang Google, at manatiling naka-sign in. Walang account at walang server: nananatili sa phone mo ang mga site, cookies at login mo.</p>
+          <p>Ang FloatWeb+ ay browser na nagbubukas ng website sa maliit na window na lumulutang sa ibabaw ng kahit anong app na ginagamit mo. Ilagay ang lecture video sa ibabaw ng notes mo, ang game wiki sa ibabaw ng laro, ang translator sa ibabaw ng dokumento, o ang recipe o mapa sa tabi ng chat. I-drag ang window mula sa title bar, i-resize mula sa sulok, at i-snap sa gilid ng screen. Kapag kailangan mo ang buong screen, i-minimize ito bilang icon ng site o title chip; i-tap ito para buksan ulit. Itago ang title bar — o i-double tap ito — at ang page o video na lang ang matitira sa screen, parang picture-in-picture para sa kahit anong website. Sa video page, player lang ang iniiwan ng Video lang, sa window na kasya sa video.</p>
+          <p>Bumabalik ang bawat naka-save na site kung paano mo ito iniwan: bukas, naka-minimize o walang title bar, sa parehong puwesto. Mag-share ng link mula sa kahit anong app para buksan ito nang lumulutang, i-lock ang window para hindi ito magalaw nang di sinasadya, i-mute ito sa isang tap, at i-block ang mga pop-up at redirect; sinusundan ng Back ang history ng page, at gumagana ang pull to refresh gaya sa karaniwang browser. I-save ang mga site na madalas mong gamitin, magbukas ng higit sa isa nang sabay, at ilagay ang kahit alin sa home screen gamit ang sarili nitong icon para bumukas ito nang lumulutang sa isang tap.</p>
+          <p>Puwedeng itakda ang settings sa bawat site — desktop mode, laki ng text, zoom lock, JavaScript, cookies, autoplay, opacity at permissions — at puwede kang mag-sign in sa mga site, kasama ang Google, at manatiling naka-sign in. Gawing full screen ang window at magbubukas din nang full screen ang site na iyon sa susunod. Bumubukas mismo sa loob ng window ang mga sign-in pop-up, at ibinabalik ng Buksan lahat ng site ang lahat ng naka-save mong site sa isang tap. Pinapanatiling pareho ng sync ang mga naka-save mong site at setting ng site sa iyong mga phone at sa PC app (Windows) sa pamamagitan ng pribadong app folder sa sarili mong Google Drive — hindi kailanman dumadaan sa server ng CodeDAC. Walang kinokolektang browsing data ang app, at nananatili sa phone mo ang cookies at logins.</p>
         </div>
     </div>
   </section>
@@ -315,33 +323,48 @@
       <h2 class="detail-title">FAQ</h2>
       <div class="faq-list">
           <div class="faq-item"><p class="faq-q">Hindi lumalabas ang window sa ibabaw ng ibang apps. Ano ang gagawin ko?</p><p class="faq-a">Kailangan ng Android ang pahintulot na “Display over other apps” para dito. Hinihingi ito ng FloatWeb+ sa unang beses mong pagbukas ng site; kung nilaktawan mo, i-on ito para sa FloatWeb+ sa Settings → Apps ng phone mo. Pagkatapos noon, mananatili sa ibabaw ng lahat ng app ang site na i-tap mo hanggang isara mo ito.</p></div>
-          <div class="faq-item"><p class="faq-q">Puwede ba akong mag-sign in sa mga website sa loob ng floating window?</p><p class="faq-a">Oo. Gumagana ang sign-in sa loob ng window, kasama ang Google sign-in, at naka-sign in ka pa rin sa susunod mong pagbukas ng site. Kapag humingi ang site ng location, camera o mic, tatanungin ka muna ng window at tatandaan ang sagot mo para sa site na iyon. Gumagana rin ang file upload.</p></div>
-          <div class="faq-item"><p class="faq-q">Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?</p><p class="faq-a">Hindi. Walang account at walang server, at hindi kinokolekta ng app ang bina-browse mo. Nananatili sa phone mo ang mga naka-save na site, cookies at login. Sinusunod ng mga website na binubuksan mo ang sarili nilang privacy policy.</p></div>
+          <div class="faq-item"><p class="faq-q">Puwede ba akong mag-sign in sa mga website sa loob ng floating window?</p><p class="faq-a">Oo. Gumagana ang sign-in sa loob ng window, kasama ang Google sign-in, at naka-sign in ka pa rin sa susunod mong pagbukas ng site. Kapag humingi ang site ng location, camera o mic, tatanungin ka muna ng window at tatandaan ang sagot mo para sa site na iyon. Gumagana rin ang file upload. Sa loob din ng window bumubukas ang mga sign-in pop-up.</p></div>
+          <div class="faq-item"><p class="faq-q">Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?</p><p class="faq-a">Hindi. Walang kinokolektang browsing data ang app. Nananatili sa phone mo ang cookies at logins. Itinatago ng sync ang listahan ng site mo sa pribadong app folder sa sarili mong Google Drive. Sinusunod ng mga website na binubuksan mo ang sarili nilang privacy policy.</p></div>
+          <div class="faq-item"><p class="faq-q">Magagamit ko rin ba ang mga site ko sa PC?</p><p class="faq-a">Oo. I-install ang FloatWeb+ para sa Windows, mag-sign in gamit ang parehong Google account sa dalawang app at i-on ang sync. Dumadaan ang mga naka-save mong site at setting ng site sa pribadong app folder sa sarili mong Google Drive, hindi kailanman sa server ng CodeDAC. Hiwalay sa bawat device ang puwesto ng mga window at ang mga login.</p></div>
         </div>
     </div>
   </section>
 
   <section class="detail-section is-alt">
     <div class="container">
+      <h2 class="detail-title">Available din sa Windows</h2>
+      <a class="counterpart" href="/fil/apps/floatwebwin.html">
+        <img class="app-icon" src="/images/icons/floatwebwin.png?v=134" alt="FloatWeb+ for Windows icon" loading="lazy" width="56" height="56" />
+        <span class="cp-text">
+          <span class="cp-name"><bdi>FloatWeb+ for Windows</bdi></span>
+          <span class="cp-desc">Buksan ang kahit anong website sa isang floating browser window na laging nasa ibabaw ng iba mong app, na may opacity, paglusot ng click, at picture-in-picture (PiP) mode.</span>
+        </span>
+        <span class="cp-go" aria-hidden="true">&#8250;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
       <h2 class="detail-title">Tuklasin pa ang mga app</h2>
       <div class="related-grid">
           <a class="related-card" href="/fil/apps/clipboard.html">
-            <img class="app-icon" src="/images/icons/clipboard.png?v=133" alt="Clipboard+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/clipboard.png?v=134" alt="Clipboard+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>Clipboard+</bdi></span><span class="rc-desc">I-save ang bawat kinopyang teksto at larawan. Hanapin, i-paste, i-sync sa PC.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/fil/apps/autostart.html">
-            <img class="app-icon" src="/images/icons/autostart.png?v=133" alt="AutoStart+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/autostart.png?v=134" alt="AutoStart+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>AutoStart+</bdi></span><span class="rc-desc">Awtomatikong i-launch ang mga app mo sa boot. Walang root, isang setup lang.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/fil/apps/floatcalc.html">
-            <img class="app-icon" src="/images/icons/floatcalc.png?v=133" alt="FloatCalc+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/floatcalc.png?v=134" alt="FloatCalc+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>FloatCalc+</bdi></span><span class="rc-desc">Floating calculator na may currency at unit converter sa ibabaw ng kahit anong app.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
           <a class="related-card" href="/fil/apps/floatcrypto.html">
-            <img class="app-icon" src="/images/icons/floatcrypto.png?v=133" alt="FloatCrypto+ icon" loading="lazy" width="48" height="48" />
+            <img class="app-icon" src="/images/icons/floatcrypto.png?v=134" alt="FloatCrypto+ icon" loading="lazy" width="48" height="48" />
             <span class="rc-text"><span class="rc-name"><bdi>FloatCrypto+</bdi></span><span class="rc-desc">Live na crypto ticker na lumulutang sa kahit anong app, may alerto at chart.</span></span>
             <span class="rc-plat rc-plat-android" title="Android"><svg class="pl-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.43 11.43 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span>
           </a>
@@ -365,7 +388,7 @@
   </footer>
 
   <div class="install-bar" id="installBar" inert>
-    <img class="ib-icon" src="/images/icons/floatweb.png?v=133" alt="" width="40" height="40" loading="lazy" />
+    <img class="ib-icon" src="/images/icons/floatweb.png?v=134" alt="" width="40" height="40" loading="lazy" />
     <span class="ib-name"><bdi>FloatWeb+</bdi></span>
     <a class="btn btn-primary ib-btn" href="https://play.google.com/store/apps/details?id=com.codedac.floatweb&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Ddetail-sticky%26utm_campaign%3Dfil" target="_blank" rel="noopener">Google Play</a>
   </div>
@@ -377,6 +400,6 @@
     <button class="lb-nav lb-next" id="lbNext" aria-label="next">&#8250;</button>
   </div>
   <script>window.__LANG_BANNER={"cur":"fil","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/apps/floatweb.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/apps/floatweb.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/apps/floatweb.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/apps/floatweb.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/apps/floatweb.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/apps/floatweb.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/apps/floatweb.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/apps/floatweb.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/apps/floatweb.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/apps/floatweb.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/apps/floatweb.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/apps/floatweb.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/apps/floatweb.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/apps/floatweb.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/apps/floatweb.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/apps/floatweb.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/apps/floatweb.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/apps/floatweb.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/apps/floatweb.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/apps/floatweb.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/apps/floatweb.html","r":"ltr"}}};</script>
-  <script src="/js/site.js?v=133"></script>
+  <script src="/js/site.js?v=134"></script>
 </body>
 </html>
