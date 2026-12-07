@@ -344,7 +344,7 @@ WIN_OUT_DIR = os.path.join(SITE, "housead", "win1")
 WIN_ICON_PX = 96
 # FloatWeb+ for Windows(12-07 사이트 추가)는 Microsoft Store 등록정보가 공개되기 전까지 뺀다.
 # 공개 확인 뒤 이 줄에서 지우고 WIN_WEIGHTS 의 0 을 올린 다음 이 스크립트 → gen_site.js 순서로 다시 돌린다.
-WIN_EXCLUDED = {"floatwebwin"}
+WIN_EXCLUDED = set()   # 12-08 FloatWeb+ for Windows 스토어 공개 확인(9PJXXPVMF4BW, displaycatalog PFN 일치) → 제외 해제
 # 가중치 — 안드로이드처럼 설치당 수익 기준으로 시작. MS 매출은 Clipboard+ 가 대부분이고(애드온 $14.99),
 # FloatNote·ReadFocus 가 그다음. 4주 뒤(~12/9) GA4 housead(utm_content=<보낸 앱>) 클릭으로 다시 잡는다.
 WIN_WEIGHTS = {
@@ -354,7 +354,7 @@ WIN_WEIGHTS = {
     "floattimerwin":   10,
     "photocleanerwin":  5,
     "floatcryptowin":   5,
-    "floatwebwin":      0,   # 스토어 공개 전 — 위 WIN_EXCLUDED 참고
+    "floatwebwin":     15,   # 12-08 공개 — 새 앱이라 매출 자료 없음, ReadFocus 와 같은 15 로 시작(GA4 클릭 보고 다시)
 }
 # Microsoft Store 패키지 패밀리 이름(displaycatalog API 로 확인, 2026-11-11). 퍼블리셔 해시가 같다.
 WIN_PFN = {
