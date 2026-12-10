@@ -42,6 +42,7 @@ VIDEOS = {  # slug: (ko, en)
     "rotate":          ("8yLCQd0xX8Y", "J2PLOkER9fA"),
     "floatprompter":   ("y4E9MB-VKU0", "63VauUfjmLY"),
     "floatweb":        ("7oF6ozSlH9c", "O1z1RPUvnZc"),
+    "floatwebwin":     ("qVZSSxU1GA0", "pJ6nlnng8RU"),
 }
 
 UA = {"User-Agent": "Mozilla/5.0", "Accept-Language": "en"}
