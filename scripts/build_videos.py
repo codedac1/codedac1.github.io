@@ -41,7 +41,7 @@ VIDEOS = {  # slug: (ko, en)
     "floatcryptowin":  ("VKsTULFaRjE", "md2rOxowuEw"),
     "rotate":          ("8yLCQd0xX8Y", "J2PLOkER9fA"),
     "floatprompter":   ("y4E9MB-VKU0", "63VauUfjmLY"),
-    "floatweb":        ("7oF6ozSlH9c", "O1z1RPUvnZc"),
+    "floatweb":        ("tEKf-b0LSp8", "baa-9IM3e7g"),   # 12-11 ⑤ 영상 위에 두고 메모(Play 홍보 영상과 다름)
     "floatwebwin":     ("SXNqrYMbRKs", "i0ELwpJHw30"),   # 12-11 ⑤ 창 아래에서 타이핑(조회 최다)
 }
 
