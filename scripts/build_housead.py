@@ -226,7 +226,7 @@ def page_url(loc, slug):
 #   - 링크는 앱 상세(/apps/..)가 아니라 전용 페이지(/examscan.html, /<loc>/examscan.html)로 간다.
 #   - 형제 앱 12개의 <queries> 에 com.codedac.examscan 을 11/26 커밋 — 각 앱의 다음 출시부터
 #     설치한 사용자에게는 광고가 다시 안 나온다(그 전 버전은 설치 여부를 못 봐 계속 보일 수 있다).
-EXAMSCAN_LIVE = False
+EXAMSCAN_LIVE = True   # 2026-12-23 켬 (Play 공개 확인: 1.0.6, 12-11)
 EXAMSCAN = ("examscan", "com.codedac.examscan")
 EXAMSCAN_COPY = os.path.join(SITE, "scripts", "housead_examscan.json")
 EXAMSCAN_WEIGHT = 10   # 신규 중간값. 일반 사용자 대상 앱이 아니라(구매자는 감독관·학교) 30일 뒤 클릭으로 다시 잡는다.
