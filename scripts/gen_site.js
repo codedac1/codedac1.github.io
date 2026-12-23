@@ -919,8 +919,9 @@ ${workForms(code, ui, projectMail, ideaMail)}
 // ---------- ExamScan (2026-11-25 사용자 요청: 다른 앱과 다른 섹션으로 주목) ----------
 // 개인 앱 목록(카드)과 섞지 않는다 — 고객이 학교·기관이라 읽는 사람과 목적(도입 문의)이 다르다.
 // 홈 히어로 바로 아래 어두운 띠(examscanBand) + 전용 페이지(/examscan.html, 21개 언어) + 기관 문의 폼(kind=org).
-// 문구: i18n/examscan/<lang>.json. 앱 출시(Play 공개) 전에는 스토어 링크를 걸지 않는다(비공개 테스트 — 깨진 링크).
+// 문구: i18n/examscan/<lang>.json. Play 버튼은 히어로·개인 요금 칸(2026-12-23, 12-11 공개 뒤 추가).
 // 특허는 출원번호까지만(청구항·세부 방식은 쓰지 않는다). 탐지율 숫자는 실측 보고서 전까지 넣지 않는다.
+const EXS_APP = { store: 'https://play.google.com/store/apps/details?id=com.codedac.examscan' };
 const EXS = {};
 for (const lang of ACTIVE) {
   const p = path.join(ROOT, 'i18n', 'examscan', `${lang.code}.json`);
@@ -1013,6 +1014,7 @@ function buildExamScan(lang) {
   const canonical = urlFor(code, 'examscan');
   const mail = `mailto:${EMAIL}?subject=${encodeURIComponent(`[${x.nav}] Institution inquiry`)}`;
   const cta = (cls, k) => `<a class="btn ${cls}" href="${escAttr(mail)}" data-form="wf-org" aria-haspopup="dialog">${t(k)}${icon('arrow', 'ic ic-flip')}</a>`;
+  const play = (cls, placement) => `<a class="btn ${cls}" href="${escAttr(storeUrl(EXS_APP, code, placement))}" target="_blank" rel="noopener">${escText(storeLabel(EXS_APP, ui))}</a>`;
   const card = (ic, a, b) => `          <article class="exs-card"><span class="exs-card-ic">${icon(ic)}</span><h3>${t(a)}</h3><p>${t(b)}</p></article>`;
   const step = (i) => `          <li class="exs-step"><span class="exs-step-n" dir="ltr">${i}</span><div><h3>${t(`how.s${i}.t`)}</h3><p>${t(`how.s${i}.d`)}</p></div></li>`;
   const li = (k, ic) => `<li>${icon(ic)}<span>${t(k)}</span></li>`;
@@ -1049,6 +1051,7 @@ ${header(code, 'examscan', undefined, ui, EXS_ACTIVE)}
         <p class="exs-hero-sub">${t('hero.sub')}</p>
         <div class="exs-actions">
           ${cta('exs-btn-main', 'hero.cta1')}
+          ${play('exs-btn-ghost', 'examscan-hero')}
           <a class="btn exs-btn-ghost" href="#how">${t('hero.cta2')}</a>
         </div>
         <p class="exs-hero-note">${t('hero.note')}</p>
@@ -1131,7 +1134,7 @@ ${card('spark', 'record.4.t', 'record.4.d')}
       <p class="section-label">${t('price.label')}</p>
       <h2 class="section-title">${t('price.title')}</h2>
       <div class="exs-prices">
-        <article class="exs-price"><h3>${t('price.personal.t')}</h3><p class="exs-price-v">${t('price.personal.price')}</p><p>${t('price.personal.d')}</p></article>
+        <article class="exs-price"><h3>${t('price.personal.t')}</h3><p class="exs-price-v">${t('price.personal.price')}</p><p>${t('price.personal.d')}</p>${play('exs-btn-main', 'examscan-price')}</article>
         <article class="exs-price exs-price-org"><h3>${t('price.org.t')}</h3><p class="exs-price-v">${t('price.org.price')}</p><p>${t('price.org.d')}</p>${cta('exs-btn-main', 'price.org.cta')}</article>
       </div>
 ${orgForm(code, ui, x)}
