@@ -1321,12 +1321,7 @@ const STORE_NAME = { android: 'Google Play', windows: 'Microsoft Store' };
 // 최소 OS (scan_app_reqs.js 산출물). 'Android 12+' 처럼 고유명사와 숫자뿐이라 모든 언어에서 그대로 쓴다.
 const reqLabel = (slug) => (APP_REQS[slug] && APP_REQS[slug].label) || '';
 
-// 다운로드 칩. 1,000 미만(10+ · 100+ · 500+)은 오히려 작아 보여 신뢰를 깎으므로 띄우지 않는다.
-const DETAIL_DL_MIN = 1000;
-const downloadsOf = (slug) => {
-  const s = (STATS.apps || {})[slug];
-  return s && s.minInstalls >= DETAIL_DL_MIN && s.installs ? s.installs : '';
-};
+// 앱별 다운로드 수는 상세 페이지에 표시하지 않는다(2026-12-23 사용자 결정). 홈의 전체 합계만 남긴다.
 
 // 개요(long)를 2~3 문단으로 나눈다. 원문은 문단 구분 없이 한 문자열이라 580자가 한 덩어리로 보였다.
 // 끊는 자리는 문장 끝(. ! ? । 다음 공백, 또는 。！？)이고, 전체를 고르게 나누는 위치에 가장 가까운 곳을 고른다.
@@ -1438,11 +1433,9 @@ ${Array.from({ length: heroShotCount }, (_, i) => `          ${shotImg(i, false)
         </div>` : '';
 
   const req = reqLabel(app.slug);
-  const dl = downloadsOf(app.slug);
   const facts = [
     `<li class="fact-${plat}">${PLATFORM_LOGO[plat]}<span dir="ltr">${os} · ${STORE_NAME[plat]}</span></li>`,
     req ? `<li><span dir="ltr">${escText(req)}</span></li>` : '',
-    dl ? `<li><span dir="ltr">${escText(dl)}</span><span>${escText(ui['stats.downloads'])}</span></li>` : '',
   ].filter(Boolean).map((x) => `            ${x}`).join('\n');
 
   // 미출시 앱에만 '출시 준비 중'을 붙인다.
