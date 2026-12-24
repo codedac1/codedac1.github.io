@@ -40,7 +40,7 @@ VIDEOS = {  # slug: (ko, en)
     "photocleanerwin": ("ROpTUp_fCWQ", "nT_0vUEYAHQ"),
     "floatcryptowin":  ("VKsTULFaRjE", "md2rOxowuEw"),
     "rotate":          ("8yLCQd0xX8Y", "J2PLOkER9fA"),
-    "floatprompter":   ("y4E9MB-VKU0", "63VauUfjmLY"),
+    "floatprompter":   ("qtlUreZeUlE", "Z7JrY_mZRck"),   # 12-24 새 화면(1.5.2) 재촬영
     "floatweb":        ("tEKf-b0LSp8", "baa-9IM3e7g"),   # 12-11 ⑤ 영상 위에 두고 메모(Play 홍보 영상과 다름)
     "floatwebwin":     ("SXNqrYMbRKs", "i0ELwpJHw30"),   # 12-11 ⑤ 창 아래에서 타이핑(조회 최다)
 }
