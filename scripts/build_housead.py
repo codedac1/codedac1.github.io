@@ -93,19 +93,19 @@ EXCLUDED = {
 # 그래서 신규 사용자에게는 명목 배수보다 훨씬 세게 걸린다. ReadFocus 40 은 "3.2배"가
 # 아니라 초반 한동안 거의 독점에 가깝게 나온다는 뜻이다.
 WEIGHTS = {
-    # 2026-11-20 사용자 결정: 설치당 수익(결제+광고, 비공개 Data 저장소의 unit_economics 표) 순서로 재배분.
-    # VolumeBooster·Rotate 의 50(설치 키우기)은 내렸다. 가격이 바뀌면 설치당 수익도 바뀌므로 가격 판정 때 다시 본다.
-    "readfocus":     10,   # 2026-11-27 사용자 결정: 중간값으로
-    "floatnote":     35,
-    "clipboard":     20,
-    "floatcalc":     15,   # 표본 작음
-    "autostart":     12,
-    "photocleaner":  10,   # 표본이 아주 작아 중간값으로 시험
+    # 2026-12-29 사용자 결정: 설치당 수익(최근 30일, 비공개 Data 저장소의 unit_economics 표) 순서로 재배분.
+    # 11-27 의 "FloatWeb 최고·ReadFocus 중간" 은 이 결정으로 끝났다.
+    "readfocus":      40,
+    "floatnote":      35,
+    "clipboard":      30,
+    "autostart":      20,
+    "floatcalc":      10,
     "floattimer":     8,
-    "volumebooster":  6,
     "rotate":         5,
-    "floatprompter":  5,   # 신생 앱, 표본 없음
-    "floatweb":      50,   # 2026-11-27 사용자 결정: 최고(11-26 공개, 설치 키우기)
+    "volumebooster":  4,
+    "photocleaner":   3,
+    "floatweb":       3,
+    "floatprompter":  3,
 }
 DEFAULT_WEIGHT = 10
 
@@ -348,13 +348,14 @@ WIN_EXCLUDED = set()   # 12-08 FloatWeb+ for Windows 스토어 공개 확인(9PJ
 # 가중치 — 안드로이드처럼 설치당 수익 기준으로 시작. MS 매출은 Clipboard+ 가 대부분이고(애드온 $14.99),
 # FloatNote·ReadFocus 가 그다음. 4주 뒤(~12/9) GA4 housead(utm_content=<보낸 앱>) 클릭으로 다시 잡는다.
 WIN_WEIGHTS = {
-    "clipboardwin":    30,
-    "floatnotewin":    20,
-    "readfocuswin":    15,
-    "floattimerwin":   10,
-    "photocleanerwin":  5,
-    "floatcryptowin":   5,
-    "floatwebwin":     15,   # 12-08 공개 — 새 앱이라 매출 자료 없음, ReadFocus 와 같은 15 로 시작(GA4 클릭 보고 다시)
+    # 2026-12-29 사용자 결정: 새 사용자당 수익 순서. 구매 표본이 적은 앱은 낮춰 잡았다.
+    "readfocuswin":   30,
+    "floatnotewin":   25,
+    "clipboardwin":   20,
+    "floatcryptowin": 10,
+    "photocleanerwin": 5,
+    "floattimerwin":  5,
+    "floatwebwin":    5,
 }
 # Microsoft Store 패키지 패밀리 이름(displaycatalog API 로 확인, 2026-11-11). 퍼블리셔 해시가 같다.
 WIN_PFN = {
