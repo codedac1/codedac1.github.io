@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cách xem lịch sử bộ nhớ tạm (clipboard) trên Windows",
       "desc": "Windows có sẵn lịch sử bộ nhớ tạm (Win+V), nhưng lưu được ít và bị xóa khi khởi động lại. Đây là cách dùng nó, và cách giữ một lịch sử tìm kiếm được lâu dài.",
-      "intro": "Sao chép cái mới là mục trước biến mất — trừ khi bạn giữ lịch sử. Windows 10 và 11 có sẵn tính năng này, còn ứng dụng quản lý bộ nhớ tạm có thể lưu lâu hơn.",
+      "intro": "Windows có lịch sử bộ nhớ tạm: nhấn Win+V. Nó lưu tối đa 25 mục và bị xóa mỗi lần khởi động lại, trừ các mục bạn đã ghim. Muốn giữ lại mọi thứ, hãy dùng ứng dụng quản lý bộ nhớ tạm. Ditto và CopyQ miễn phí và có mã nguồn mở, còn Clipboard+ (ứng dụng của chúng tôi) có thêm đồng bộ với điện thoại Android.",
       "sections": [
         {
           "h": "Cách 1: lịch sử bộ nhớ tạm có sẵn (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "Khi dùng cùng ứng dụng Clipboard+ trên Android, thứ bạn sao chép trên điện thoại sẽ dán được trên máy tính và ngược lại, qua chính Google Drive của bạn. Bạn còn có thể khôi phục từ bản sao lưu, tạo bao nhiêu nhóm tùy cần và xuất PDF."
           ]
+        },
+        {
+          "h": "Nên dùng ứng dụng quản lý bộ nhớ tạm nào cho Windows?",
+          "p": [
+            "Chúng tôi làm ra Clipboard+, nên dưới đây xin nói rõ khi nào các ứng dụng khác là lựa chọn tốt hơn. Thông tin lấy từ trang chính thức của từng dự án, được kiểm tra ngày 30 tháng 12 năm 2026.",
+            "Ditto: miễn phí, mã nguồn mở. Ứng dụng lưu văn bản, hình ảnh và HTML trong cơ sở dữ liệu, có tìm kiếm, và có thể đồng bộ bộ nhớ tạm giữa nhiều máy tính. Hãy chọn Ditto nếu bạn chỉ làm việc trên máy tính Windows.",
+            "CopyQ: miễn phí, cho Windows, Linux và Mac. Ứng dụng xếp các mục vào từng thẻ và điều khiển được bằng tập lệnh. Hãy chọn CopyQ nếu bạn muốn tự động hóa công việc.",
+            "Clipboard+: giữ văn bản và hình ảnh qua các lần khởi động lại, có tìm kiếm, nhóm và cửa sổ bật lên tại con trỏ. Hãy chọn Clipboard+ nếu bạn muốn có các mục này cả trên điện thoại Android. Đồng bộ và xuất PDF cần Pro."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "Lịch sử bộ nhớ tạm của Windows lưu được bao nhiêu mục?",
           "a": "Tối đa 25. Các mục cũ sẽ bị đẩy ra khi bạn sao chép mục mới."
+        },
+        {
+          "q": "Có ứng dụng nào thay thế Win+V mà vẫn giữ các mục sau khi khởi động lại không?",
+          "a": "Ditto và CopyQ miễn phí và đều giữ lịch sử sau khi khởi động lại. Clipboard+ cũng vậy, và còn có thể đồng bộ lịch sử với điện thoại Android qua chính Google Drive của bạn (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "Tôi có thể dùng ghi chú nổi khi chơi game hoặc gọi video không?",
           "a": "Có. Khi đã bật quyền hiển thị trên ứng dụng khác, ghi chú vẫn nằm trên game hoặc cuộc gọi. Trong FloatNote+, bạn có thể ẩn thanh tiêu đề hoặc thu gọn ghi chú thành biểu tượng nhỏ để nó che ít màn hình hơn."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Đồng bộ bộ nhớ tạm (clipboard) giữa Android và Windows: so sánh 6 công cụ",
+      "desc": "Đồng bộ clipboard điện thoại và máy tính: so sánh Phone Link, SwiftKey, KDE Connect, Clipboard, ClipboardFusion và Clipboard+ về lịch sử, đường truyền, chi phí.",
+      "intro": "Nếu chỉ cần thứ vừa sao chép gần nhất, hãy bắt đầu với Microsoft Phone Link trên điện thoại được hỗ trợ, hoặc Microsoft SwiftKey trên các điện thoại Android khác. Cả hai đều miễn phí. Nếu muốn có lịch sử văn bản và hình ảnh tìm kiếm được trên cả điện thoại lẫn máy tính, hãy chọn Clipboard+, đồng bộ qua chính Google Drive của bạn, hoặc Clipboard của The 1 Studio, có cả trên Mac và web. Ở cả hai ứng dụng này, đồng bộ là tính năng trả phí.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra Clipboard+, một trong các công cụ dưới đây. Thông tin về các công cụ khác lấy từ trang web, trang trợ giúp và trang cửa hàng của chính họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Công cụ",
+              "Đồng bộ những gì",
+              "Giữ lịch sử ở cả hai bên",
+              "Truyền qua đâu",
+              "Chi phí đồng bộ"
+            ],
+            "rows": [
+              [
+                "Microsoft Phone Link",
+                "Văn bản và hình ảnh (ảnh trên 1 MB bị thu nhỏ)",
+                "Không, mỗi lần sao chép sẽ thay thế mục trước",
+                "Kết nối Phone Link giữa điện thoại và máy tính",
+                "Miễn phí"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Văn bản",
+                "Không, chỉ mục cuối cùng, trong một giờ",
+                "Tài khoản Microsoft",
+                "Miễn phí"
+              ],
+              [
+                "KDE Connect",
+                "Văn bản",
+                "Không nêu",
+                "Mạng nội bộ của bạn",
+                "Miễn phí, mã nguồn mở"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Văn bản và hình ảnh",
+                "Có",
+                "Đám mây của nhà phát triển (Google Firebase)",
+                "Gói trả phí"
+              ],
+              [
+                "ClipboardFusion",
+                "Các mục trong bộ nhớ tạm và mục đã ghim",
+                "Không nêu đối với ứng dụng điện thoại",
+                "Tài khoản Binary Fortress",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (của chúng tôi)",
+                "Văn bản, hình ảnh, snippet và nhóm",
+                "Có",
+                "Chính Google Drive của bạn",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Công cụ nào hợp với bạn",
+          "p": [
+            "Dùng Samsung Galaxy hoặc điện thoại khác được hỗ trợ, và chỉ cần mục sao chép mới nhất: Phone Link. Hãy bật “Sao chép và dán giữa các thiết bị” trong phần cài đặt của nó.",
+            "Dùng điện thoại Android khác, chỉ cần văn bản: SwiftKey. Bạn phải dùng nó làm bàn phím và đăng nhập bằng tài khoản Microsoft cá nhân.",
+            "Hoàn toàn không dùng đám mây: KDE Connect. Hai thiết bị phải ở cùng một mạng, và trên Android 10 trở lên bạn cần chạm “Gửi bộ nhớ tạm” để gửi từ điện thoại.",
+            "Dùng cả Mac hoặc trình duyệt web: Clipboard của The 1 Studio.",
+            "Ưu tiên một công cụ Windows có macro, đồng bộ điện thoại là thứ yếu: ClipboardFusion.",
+            "Muốn cùng một lịch sử tìm kiếm được trên điện thoại và máy tính, không qua máy chủ của nhà phát triển: Clipboard+."
+          ]
+        },
+        {
+          "h": "Clipboard+ còn thua kém ở đâu",
+          "p": [
+            "Đồng bộ cần Pro, trong khi Phone Link, SwiftKey và KDE Connect đều miễn phí. Không có phiên bản cho Mac, iPhone hay web. Bản Android miễn phí có quảng cáo.",
+            "Trên Android, Clipboard+ không đọc được những gì bạn sao chép trong ứng dụng khác, trừ khi bạn bật tính năng tự động lưu (tùy chọn), vốn dùng dịch vụ Hỗ trợ tiếp cận. Nếu không bật, bạn lưu mục sao chép bằng bong bóng nổi, tiện ích hoặc menu chọn văn bản."
+          ]
+        },
+        {
+          "h": "Cách thiết lập Clipboard+ trên điện thoại và máy tính",
+          "p": [],
+          "steps": [
+            "Cài Clipboard+ từ Google Play trên điện thoại và Clipboard+ từ Microsoft Store trên máy tính.",
+            "Đăng nhập bằng cùng một tài khoản Google trong phần cài đặt của cả hai ứng dụng.",
+            "Bật đồng bộ tự động. Từ đó, thứ bạn sao chép trên máy tính sẽ hiện trên điện thoại, và thứ bạn lưu trên điện thoại sẽ hiện trên máy tính."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Có thể đồng bộ toàn bộ lịch sử bộ nhớ tạm giữa Android và Windows, không chỉ mục cuối cùng, được không?",
+          "a": "Được, với ứng dụng giữ lịch sử riêng ở cả hai bên. Clipboard+ và Clipboard của The 1 Studio đều làm được. Phone Link và SwiftKey chỉ chuyển mục sao chép mới nhất."
+        },
+        {
+          "q": "Có ứng dụng quản lý bộ nhớ tạm nào đồng bộ qua chính Google Drive của tôi không?",
+          "a": "Có. Clipboard+ giữ các mục đã đồng bộ trong một thư mục riêng tư trên chính Google Drive của bạn, và chỉ Clipboard+ mở được thư mục này. Chúng không bao giờ đi qua máy chủ CodeDAC."
+        },
+        {
+          "q": "Vì sao điện thoại không tự động gửi những gì tôi sao chép?",
+          "a": "Từ Android 10, ứng dụng không hiện trên màn hình không thể đọc bộ nhớ tạm. Mỗi công cụ có cách khắc phục riêng: nút gửi, bàn phím riêng, hoặc dịch vụ Hỗ trợ tiếp cận tùy chọn."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "So sánh 6 ứng dụng quản lý bộ nhớ tạm (clipboard) Android: giới hạn miễn phí, đồng bộ máy tính",
+      "desc": "So sánh Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace và ClipChain: ứng dụng clipboard nào miễn phí, có quảng cáo, trả tiền ra sao, đồng bộ với Windows.",
+      "intro": "Cả sáu ứng dụng đều giữ lịch sử những gì bạn sao chép. Hãy chọn Clipboard+ nếu muốn có cùng lịch sử đó trên máy tính Windows qua chính Google Drive của bạn. Chọn Clipboard Pro nếu muốn trả tiền một lần và không có quảng cáo, Retrace nếu các mục sao chép không được rời khỏi điện thoại, và Clipper nếu muốn ứng dụng được dùng nhiều nhất. Nếu bạn chỉ dán lại thứ vừa sao chép vài phút trước, bộ nhớ tạm của bàn phím là đủ.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra Clipboard+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, cùng với trang web của Clipboard (The 1 Studio) về các gói trả phí, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải",
+              "Quảng cáo",
+              "Dùng miễn phí",
+              "Bản trả phí",
+              "Máy tính Windows"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1 triệu+",
+                "Có",
+                "Có; tìm kiếm và lưu không giới hạn cần Plus",
+                "Clipper Plus",
+                "Không nêu"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100 nghìn+",
+                "Không",
+                "Không (có bản dùng thử riêng)",
+                "Trả một lần",
+                "Trao đổi văn bản với trình duyệt trên máy tính trong cùng mạng Wi-Fi"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100 nghìn+",
+                "Không thấy ghi trên trang ứng dụng",
+                "Có, lịch sử trên một thiết bị",
+                "Thuê bao hoặc trả một lần",
+                "Có ứng dụng Windows, đồng bộ qua đám mây của nhà phát triển (trả phí)"
+              ],
+              [
+                "Clipboard+ (của chúng tôi)",
+                "10 nghìn+",
+                "Có, ở bản miễn phí",
+                "Có; bảng nổi và tiện ích hiện 16 mục mới nhất",
+                "Thuê bao hoặc trả một lần",
+                "Có ứng dụng Windows, đồng bộ qua chính Google Drive của bạn (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "Không thấy ghi trên trang ứng dụng",
+                "Có, 300 mục mới nhất",
+                "Trả một lần",
+                "Không có; các mục chỉ nằm trên điện thoại"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "Không",
+                "Dùng thử, sau đó trả phí",
+                "Trả một lần",
+                "Không nêu"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Muốn cùng một lịch sử trên máy tính Windows: Clipboard+ hoặc Clipboard của The 1 Studio. Clipboard+ dùng chính Google Drive của bạn; ứng dụng kia có thêm bản Mac và web.",
+            "Không quảng cáo và chỉ trả một lần: Clipboard Pro hoặc ClipChain.",
+            "Không có gì rời khỏi điện thoại: Retrace, trang ứng dụng của họ ghi rằng các mục không bao giờ được tải lên.",
+            "Cần nhiều văn bản soạn sẵn: Clipboard Pro và ClipChain có sẵn các câu mẫu, và mẫu của ClipChain có thể có chỗ trống để điền. Clipboard+ lưu snippet theo nhóm.",
+            "Chuyển từ Clipper sang: Clipboard+ khôi phục được tệp sao lưu của Clipper.",
+            "Ứng dụng được dùng nhiều nhất: Clipper, với hơn một triệu lượt tải."
+          ]
+        },
+        {
+          "h": "Clipboard+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí có quảng cáo. Bảng nổi và tiện ích của bản này chỉ hiện 16 mục mới nhất; toàn bộ lịch sử nằm trong ứng dụng. Đồng bộ với máy tính, xuất PDF và sao lưu Google Drive là các tính năng Pro. Lượt tải ít hơn Clipper rất nhiều, và ứng dụng không có mẫu với chỗ trống để điền, cũng không nhận dạng chữ trong hình ảnh."
+          ]
+        },
+        {
+          "h": "Điều không ứng dụng Android nào làm được",
+          "p": [
+            "Từ Android 10, ứng dụng chạy nền không thể đọc bộ nhớ tạm. Để lưu mọi thứ bạn sao chép, một ứng dụng quản lý bộ nhớ tạm không phải là bàn phím của bạn cần đến dịch vụ Hỗ trợ tiếp cận do chính bạn bật. Trước khi cho phép, hãy đọc xem ứng dụng nói dùng quyền đó để làm gì.",
+            "Trong Clipboard+, tính năng này gọi là tự động lưu và là tùy chọn. Nó chỉ nhận biết lúc bạn sao chép, và bỏ qua các mục được đánh dấu là mật khẩu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng quản lý bộ nhớ tạm nào cho Android đồng bộ với Windows tốt nhất?",
+          "a": "Trong sáu ứng dụng này, Clipboard+ và Clipboard của The 1 Studio có ứng dụng Windows dùng chung một lịch sử. Hãy chọn Clipboard+ để giữ các mục đã đồng bộ trong chính Google Drive của bạn, hoặc Clipboard nếu bạn còn dùng Mac hay web. Đồng bộ là tính năng trả phí ở cả hai."
+        },
+        {
+          "q": "Ứng dụng quản lý bộ nhớ tạm Android nào không có quảng cáo?",
+          "a": "Clipboard Pro và ClipChain ghi trên trang Google Play của họ là không có quảng cáo. Clipboard+ bỏ quảng cáo khi có Pro."
+        },
+        {
+          "q": "Ứng dụng clipboard nào có cửa sổ nổi để dán?",
+          "a": "Clipboard+ có bảng nổi mở được trên mọi ứng dụng và thu gọn thành bong bóng. Clipboard Pro, Clipboard, Retrace và ClipChain cũng giới thiệu nút nổi hoặc cửa sổ nổi."
         }
       ]
     }

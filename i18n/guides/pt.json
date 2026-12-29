@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Como ver o histórico da área de transferência no Windows",
       "desc": "O Windows tem um histórico da área de transferência integrado (Win+V), mas ele é curto e é apagado quando você reinicia. Veja como usá-lo e como manter um histórico pesquisável que dure.",
-      "intro": "Copie algo novo e o item anterior se perde — a menos que você mantenha um histórico. O Windows 10 e 11 têm um integrado, e um gerenciador de área de transferência pode guardar um histórico mais longo.",
+      "intro": "O Windows tem um histórico da área de transferência: pressione Win+V. Ele guarda até 25 itens e é apagado toda vez que você reinicia, exceto os itens que você fixou. Para guardar tudo, use um gerenciador de área de transferência. O Ditto e o CopyQ são grátis e de código aberto, e o Clipboard+ (nosso app) acrescenta a sincronização com um celular Android.",
       "sections": [
         {
           "h": "Opção 1: o histórico integrado (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "Junto com o app Clipboard+ para Android, o que você copia no celular você cola no PC, e vice-versa, pelo seu próprio Google Drive. Você também pode restaurar um backup, criar quantos grupos precisar e exportar em PDF."
           ]
+        },
+        {
+          "h": "Qual gerenciador de área de transferência usar no Windows?",
+          "p": [
+            "Como nós fazemos o Clipboard+, veja também quando os outros são a melhor escolha. As informações vêm das páginas oficiais de cada projeto, consultadas em 30 de dezembro de 2026.",
+            "Ditto: grátis e de código aberto. Guarda textos, imagens e HTML em um banco de dados, tem busca e pode manter sincronizadas as áreas de transferência de vários computadores. Escolha-o se você só trabalha em PCs com Windows.",
+            "CopyQ: grátis, para Windows, Linux e Mac. Organiza os itens em abas e aceita scripts. Escolha-o se você quer automatizar tarefas.",
+            "Clipboard+: mantém textos e imagens depois de reiniciar, com busca, grupos e uma janela que abre junto ao cursor. Escolha-o se você também quer seus itens em um celular Android. A sincronização e a exportação em PDF exigem o Pro."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "Quantos itens o histórico da área de transferência do Windows guarda?",
           "a": "Até 25. Os itens mais antigos saem à medida que você copia novos."
+        },
+        {
+          "q": "Qual é uma boa alternativa ao Win+V que mantenha os itens depois de reiniciar?",
+          "a": "O Ditto e o CopyQ são grátis e os dois mantêm o histórico depois de reiniciar. O Clipboard+ também mantém, e pode sincronizar o histórico com um celular Android pelo seu próprio Google Drive (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "Posso usar uma nota flutuante enquanto jogo ou faço uma videochamada?",
           "a": "Sim. Com a permissão de sobreposição ativada, a nota fica por cima do jogo ou da chamada. No FloatNote+, você pode ocultar a barra de título ou recolher a nota em um ícone pequeno para cobrir menos a tela."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Sincronizar a área de transferência entre Android e Windows: 6 ferramentas comparadas",
+      "desc": "Vincular ao Celular, SwiftKey, KDE Connect, Clipboard, ClipboardFusion e Clipboard+: o que cada um sincroniza, se guarda histórico e o que é grátis.",
+      "intro": "Se você só precisa da última coisa que copiou, comece pelo Vincular ao Celular, da Microsoft, em um celular compatível, ou pelo Microsoft SwiftKey em outros celulares Android. Os dois são grátis. Se quer um histórico pesquisável de textos e imagens tanto no celular quanto no PC, escolha o Clipboard+, que sincroniza pelo seu próprio Google Drive, ou o Clipboard, da The 1 Studio, que também funciona no Mac e na web. Nos dois, a sincronização é um recurso pago.",
+      "sections": [
+        {
+          "h": "Quem escreveu isto",
+          "p": [
+            "Nós fazemos o Clipboard+, uma das ferramentas abaixo. As informações sobre as outras vêm dos sites, das páginas de ajuda e das páginas delas nas lojas, consultados em 30 de dezembro de 2026. “Não informado” significa que essas páginas não dizem."
+          ]
+        },
+        {
+          "h": "Visão geral",
+          "p": [],
+          "table": {
+            "head": [
+              "Ferramenta",
+              "O que sincroniza",
+              "Guarda histórico nos dois lados",
+              "Por onde passa",
+              "Custo da sincronização"
+            ],
+            "rows": [
+              [
+                "Microsoft Vincular ao Celular",
+                "Textos e imagens (imagens com mais de 1 MB são redimensionadas)",
+                "Não, cada cópia substitui a anterior",
+                "A conexão do Vincular ao Celular entre o celular e o PC",
+                "Grátis"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Texto",
+                "Não, só o último item, por uma hora",
+                "Conta da Microsoft",
+                "Grátis"
+              ],
+              [
+                "KDE Connect",
+                "Texto",
+                "Não informado",
+                "Sua rede local",
+                "Grátis, código aberto"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Textos e imagens",
+                "Sim",
+                "A nuvem do desenvolvedor (Google Firebase)",
+                "Plano pago"
+              ],
+              [
+                "ClipboardFusion",
+                "Itens da área de transferência e itens fixados",
+                "Não informado para o app de celular",
+                "Conta da Binary Fortress",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (nosso)",
+                "Textos, imagens, snippets e grupos",
+                "Sim",
+                "Seu próprio Google Drive",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Qual combina com você",
+          "p": [
+            "Um Samsung Galaxy ou outro celular compatível, e só a última cópia importa: Vincular ao Celular. Ative “Copiar e colar entre dispositivos” nas configurações dele.",
+            "Outro celular Android, só texto: SwiftKey. Você precisa usá-lo como teclado e entrar com uma conta pessoal da Microsoft.",
+            "Nada de nuvem: KDE Connect. Os dois aparelhos precisam estar na mesma rede e, no Android 10 ou posterior, você toca em “Enviar área de transferência” para enviar a partir do celular.",
+            "Também em um Mac ou no navegador: Clipboard, da The 1 Studio.",
+            "Uma ferramenta para Windows em que as macros vêm primeiro e a sincronização com o celular, depois: ClipboardFusion.",
+            "O mesmo histórico pesquisável no celular e no PC, sem o servidor do desenvolvedor no meio: Clipboard+."
+          ]
+        },
+        {
+          "h": "Onde o Clipboard+ fica atrás",
+          "p": [
+            "A sincronização exige o Pro, enquanto o Vincular ao Celular, o SwiftKey e o KDE Connect são grátis. Não há versão para Mac, iPhone ou web. A versão gratuita para Android mostra anúncios.",
+            "No Android, o Clipboard+ não consegue ler o que você copia em outros apps, a menos que você ative o salvamento automático opcional, que usa o serviço de Acessibilidade. Sem ele, você salva uma cópia pela bolha flutuante, pelo widget ou pelo menu de seleção de texto."
+          ]
+        },
+        {
+          "h": "Como configurar o Clipboard+ no celular e no PC",
+          "p": [],
+          "steps": [
+            "Instale o Clipboard+ pelo Google Play no celular e pela Microsoft Store no PC.",
+            "Nas configurações dos dois apps, entre com a mesma conta do Google.",
+            "Ative a sincronização automática. A partir daí, o que você copia no PC aparece no celular, e o que você salva no celular aparece no PC."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dá para sincronizar todo o histórico da área de transferência entre Android e Windows, e não só a última cópia?",
+          "a": "Sim, com um app que mantenha o próprio histórico nos dois lados. O Clipboard+ e o Clipboard, da The 1 Studio, fazem isso. O Vincular ao Celular e o SwiftKey só passam adiante a última cópia."
+        },
+        {
+          "q": "Existe um gerenciador de área de transferência que sincronize pelo meu próprio Google Drive?",
+          "a": "Sim. O Clipboard+ guarda os itens sincronizados em uma pasta privada do seu próprio Google Drive que só o Clipboard+ consegue abrir. Eles nunca passam por um servidor da CodeDAC."
+        },
+        {
+          "q": "Por que meu celular não envia automaticamente o que eu copio?",
+          "a": "Desde o Android 10, um app que não está na tela não consegue ler a área de transferência. Cada ferramenta contorna isso de um jeito: um botão de enviar, um teclado próprio ou um serviço de Acessibilidade opcional."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "Gerenciadores de área de transferência para Android: 6 apps comparados, limites grátis e sincronização com o PC",
+      "desc": "Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace e ClipChain: quais são grátis, quais têm anúncios, como se paga e quais sincronizam com o PC.",
+      "intro": "Os seis apps guardam um histórico do que você copia. Escolha o Clipboard+ se quer o mesmo histórico em um PC com Windows pelo seu próprio Google Drive. Escolha o Clipboard Pro se prefere pagar uma vez só e não ver anúncios, o Retrace se os itens nunca devem sair do celular e o Clipper se quer o app mais usado. Se você só cola coisas que copiou há poucos minutos, a área de transferência do teclado basta.",
+      "sections": [
+        {
+          "h": "Quem escreveu isto",
+          "p": [
+            "Nós fazemos o Clipboard+, um dos apps abaixo. As informações sobre os outros vêm das páginas deles no Google Play e, no caso dos planos do Clipboard, da The 1 Studio, também do site do app, consultados em 30 de dezembro de 2026. “Não informado” significa que essas páginas não dizem. A ordem é por número de downloads, não por preferência nossa."
+          ]
+        },
+        {
+          "h": "Visão geral",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Downloads",
+              "Anúncios",
+              "Uso grátis",
+              "Versão paga",
+              "PC com Windows"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1 mi+",
+                "Sim",
+                "Sim; busca e itens ilimitados exigem o Plus",
+                "Clipper Plus",
+                "Não informado"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100 mil+",
+                "Não",
+                "Não (há uma versão de teste separada)",
+                "Pagamento único",
+                "Troca textos com o navegador do PC na mesma rede Wi-Fi"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100 mil+",
+                "Não aparece na página da loja",
+                "Sim, histórico em um aparelho",
+                "Assinatura ou pagamento único",
+                "App para Windows, sincronizado pela nuvem do desenvolvedor (pago)"
+              ],
+              [
+                "Clipboard+ (nosso)",
+                "10 mil+",
+                "Sim, na versão gratuita",
+                "Sim; o painel flutuante e o widget mostram os 16 itens mais recentes",
+                "Assinatura ou pagamento único",
+                "App para Windows, sincronizado pelo seu próprio Google Drive (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "Não aparece na página da loja",
+                "Sim, os 300 itens mais recentes",
+                "Pagamento único",
+                "Nenhuma opção; os itens ficam no celular"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "Não",
+                "Teste, depois pago",
+                "Pagamento único",
+                "Não informado"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Qual combina com você",
+          "p": [
+            "O mesmo histórico em um PC com Windows: Clipboard+ ou Clipboard, da The 1 Studio. O Clipboard+ usa o seu próprio Google Drive; o outro também tem versões para Mac e web.",
+            "Sem anúncios e com um único pagamento: Clipboard Pro ou ClipChain.",
+            "Nada sai do celular: Retrace, cuja página na loja diz que nunca faz upload dos itens.",
+            "Muitos textos prontos: o Clipboard Pro e o ClipChain já vêm com frases prontas, e os modelos do ClipChain podem ter lacunas para preencher. O Clipboard+ organiza snippets em grupos.",
+            "Vindo do Clipper: o Clipboard+ consegue restaurar um arquivo de backup do Clipper.",
+            "O app mais usado: Clipper, com mais de um milhão de downloads."
+          ]
+        },
+        {
+          "h": "Onde o Clipboard+ fica atrás",
+          "p": [
+            "A versão gratuita mostra anúncios. O painel flutuante e o widget dela mostram só os 16 itens mais recentes; o histórico completo fica no app. Sincronização com o PC, exportação em PDF e backup no Google Drive são recursos Pro. Ele tem bem menos downloads que o Clipper e não oferece modelos com lacunas para preencher nem reconhecimento de texto em imagens."
+          ]
+        },
+        {
+          "h": "O que nenhum app Android consegue fazer",
+          "p": [
+            "Desde o Android 10, um app em segundo plano não consegue ler a área de transferência. Para salvar tudo o que você copia, um gerenciador que não seja o seu teclado precisa de um serviço de Acessibilidade que você mesmo ativa. Antes de permitir, leia para que o app diz usar essa permissão.",
+            "No Clipboard+, isso se chama salvamento automático e é opcional. Ele só percebe o momento em que você copia e ignora itens marcados como senha."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual é o melhor gerenciador de área de transferência para Android que sincroniza com o Windows?",
+          "a": "Entre estes seis, o Clipboard+ e o Clipboard, da The 1 Studio, têm um app para Windows que compartilha o mesmo histórico. Escolha o Clipboard+ para manter os itens sincronizados no seu próprio Google Drive, ou o Clipboard se você também usa Mac ou a web. Nos dois, a sincronização é um recurso pago."
+        },
+        {
+          "q": "Quais gerenciadores de área de transferência para Android não têm anúncios?",
+          "a": "O Clipboard Pro e o ClipChain dizem em suas páginas no Google Play que não têm anúncios. No Clipboard+, os anúncios somem com o Pro."
+        },
+        {
+          "q": "Qual app de área de transferência tem uma janela flutuante de onde posso colar?",
+          "a": "O Clipboard+ tem um painel flutuante que abre sobre qualquer app e se recolhe em uma bolha. O Clipboard Pro, o Clipboard, o Retrace e o ClipChain também descrevem um botão ou uma janela flutuante."
         }
       ]
     }

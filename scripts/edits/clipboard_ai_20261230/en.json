@@ -1,0 +1,57 @@
+{
+ "new": {
+  "clipboard-sync-android-windows": {
+   "app": "clipboardwin", "updated": "2026-12-30",
+   "title": "Clipboard sync between Android and Windows: 6 tools compared",
+   "desc": "Phone Link, SwiftKey, KDE Connect, Clipboard, ClipboardFusion and Clipboard+ compared: what each one syncs, whether it keeps a history, where your clips go and what is free.",
+   "intro": "If you only need the last thing you copied, start with Microsoft Phone Link on a supported phone, or Microsoft SwiftKey on other Android phones. Both are free. If you want a searchable history of text and images on both your phone and your PC, choose Clipboard+, which syncs through your own Google Drive, or Clipboard by The 1 Studio, which also covers Mac and the web. In both, sync is a paid feature.",
+   "sections": [
+    {"h": "Who wrote this", "p": ["We make Clipboard+, one of the tools below. The facts about the others come from their own websites, help pages and store listings, checked on December 30, 2026. \"Not stated\" means those pages do not say."]},
+    {"h": "At a glance", "p": [], "table": {"head": ["Tool", "What syncs", "Keeps a history on both sides", "How it travels", "Cost of sync"], "rows": [
+      ["Microsoft Phone Link", "Text and images (images over 1 MB are resized)", "No, each copy replaces the last one", "The Phone Link connection between phone and PC", "Free"],
+      ["Microsoft SwiftKey", "Text", "No, the last clip only, for one hour", "Microsoft account", "Free"],
+      ["KDE Connect", "Text", "Not stated", "Your local network", "Free, open source"],
+      ["Clipboard (The 1 Studio)", "Text and images", "Yes", "The developer's cloud (Google Firebase)", "Paid plan"],
+      ["ClipboardFusion", "Clipboard items and pinned items", "Not stated for the phone app", "Binary Fortress account", "Pro"],
+      ["Clipboard+ (ours)", "Text, images, snippets and groups", "Yes", "Your own Google Drive", "Pro"]]}},
+    {"h": "Which one fits you", "p": ["A Samsung Galaxy or another supported phone, and only the latest copy matters: Phone Link. Turn on \"Cross-device copy and paste\" in its settings.", "Another Android phone, text only: SwiftKey. You need to use it as your keyboard and sign in with a personal Microsoft account.", "No cloud at all: KDE Connect. Both devices must be on the same network, and on Android 10 or later you tap \"Send Clipboard\" to send from the phone.", "A Mac or a web browser as well: Clipboard by The 1 Studio.", "A Windows tool with macros first, phone sync second: ClipboardFusion.", "The same searchable history on phone and PC, without the developer's server in between: Clipboard+."]},
+    {"h": "Where Clipboard+ is weaker", "p": ["Sync needs Pro, while Phone Link, SwiftKey and KDE Connect are free. There is no Mac, iPhone or web version. The free Android version shows ads.", "On Android, Clipboard+ cannot read what you copy in other apps unless you turn on its optional Auto-save, which uses the Accessibility service. Without it, you save a copy with the floating bubble, the widget or the text selection menu."]},
+    {"h": "How to set up Clipboard+ on both", "p": [], "steps": ["Install Clipboard+ from Google Play on your phone and Clipboard+ from the Microsoft Store on your PC.", "Sign in with the same Google account in the settings of both apps.", "Turn on automatic sync. What you copy on the PC then appears on your phone, and what you save on the phone appears on the PC."]}
+   ],
+   "faq": [
+    {"q": "Can I sync my whole clipboard history between Android and Windows, not just the last copy?", "a": "Yes, with an app that keeps its own history on both sides. Clipboard+ and Clipboard by The 1 Studio both do this. Phone Link and SwiftKey only pass on the latest copy."},
+    {"q": "Is there a clipboard manager that syncs through my own Google Drive?", "a": "Yes. Clipboard+ keeps synced clips in a private folder of your own Google Drive that only Clipboard+ can open. They never pass through a CodeDAC server."},
+    {"q": "Why doesn't my phone send what I copy automatically?", "a": "Since Android 10, an app that is not on screen cannot read the clipboard. Each tool works around this differently: a send button, its own keyboard, or an optional Accessibility service."}]
+  },
+  "compare-clipboard-managers-android": {
+   "app": "clipboard", "updated": "2026-12-30",
+   "title": "Clipboard managers for Android compared: 6 apps, free limits and PC sync",
+   "desc": "Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace and ClipChain compared: which are free, which show ads, how you pay, and which sync with a Windows PC.",
+   "intro": "All six apps keep a history of what you copy. Choose Clipboard+ if you want the same history on a Windows PC through your own Google Drive. Choose Clipboard Pro if you want to pay once with no ads, Retrace if clips should never leave your phone, and Clipper if you want the most widely used app. If you only paste things you copied minutes ago, your keyboard's clipboard is enough.",
+   "sections": [
+    {"h": "Who wrote this", "p": ["We make Clipboard+, one of the apps below. The facts about the other apps come from their Google Play listings, plus the website of Clipboard by The 1 Studio for its plans, checked on December 30, 2026. \"Not stated\" means those pages do not say. The order is by downloads, not by our preference."]},
+    {"h": "At a glance", "p": [], "table": {"head": ["App", "Downloads", "Ads", "Free to use", "Paid version", "Windows PC"], "rows": [
+      ["Clipper", "1M+", "Yes", "Yes; search and unlimited clips need Plus", "Clipper Plus", "Not stated"],
+      ["Clipboard Pro: Manager & Memo", "100K+", "No", "No (a separate trial version exists)", "One-time", "Exchanges text with the PC's browser on the same Wi-Fi"],
+      ["Clipboard (The 1 Studio)", "100K+", "Not shown in the listing", "Yes, history on one device", "Subscription or one-time", "Windows app, synced through the developer's cloud (paid)"],
+      ["Clipboard+ (ours)", "10K+", "Yes, in the free version", "Yes; the floating panel and widget show the latest 16 clips", "Subscription or one-time", "Windows app, synced through your own Google Drive (Pro)"],
+      ["Retrace", "500+", "Not shown in the listing", "Yes, the latest 300 clips", "One-time", "None; clips stay on the phone"],
+      ["ClipChain", "500+", "No", "Trial, then paid", "One-time", "Not stated"]]}},
+    {"h": "Which one fits you", "p": ["The same history on a Windows PC: Clipboard+ or Clipboard by The 1 Studio. Clipboard+ uses your own Google Drive; the other also has Mac and web versions.", "No ads and one payment: Clipboard Pro or ClipChain.", "Nothing leaves the phone: Retrace, whose listing says clips are never uploaded.", "Lots of ready-made text: Clipboard Pro and ClipChain come with ready-made phrases, and ClipChain templates can have blanks to fill in. Clipboard+ keeps snippets in groups.", "Moving from Clipper: Clipboard+ can restore a Clipper backup file.", "The most widely used app: Clipper, with over a million downloads."]},
+    {"h": "Where Clipboard+ is weaker", "p": ["The free version shows ads. Its floating panel and widget show only the latest 16 clips; the full history is in the app. PC sync, PDF export and Google Drive backup are Pro features. It has far fewer downloads than Clipper, and it has no templates with blanks to fill in and no text recognition in images."]},
+    {"h": "What no Android app can do", "p": ["Since Android 10, an app in the background cannot read the clipboard. To save everything you copy, a clipboard manager that is not your keyboard needs an Accessibility service that you turn on yourself. Before you allow it, read what the app says it uses the permission for.", "In Clipboard+ this is called Auto-save and it is optional. It only notices the moment you copy, and it skips clips marked as passwords."]}
+   ],
+   "faq": [
+    {"q": "What is the best clipboard manager for Android that syncs with Windows?", "a": "Among these six, Clipboard+ and Clipboard by The 1 Studio have a Windows app that shares the same history. Choose Clipboard+ to keep the synced clips in your own Google Drive, or Clipboard if you also use a Mac or the web. Sync is a paid feature in both."},
+    {"q": "Which Android clipboard managers have no ads?", "a": "Clipboard Pro and ClipChain say in their Google Play listings that they have no ads. Clipboard+ removes ads with Pro."},
+    {"q": "Which clipboard app has a floating window I can paste from?", "a": "Clipboard+ has a floating panel that opens over any app and folds into a bubble. Clipboard Pro, Clipboard, Retrace and ClipChain also describe a floating button or window."}]
+  }
+ },
+ "edit": {
+  "clipboard-history-windows": {
+   "intro": "Windows has a clipboard history: press Win+V. It holds up to 25 items and is cleared at every restart, except for the items you pinned. To keep everything, use a clipboard manager. Ditto and CopyQ are free and open source, and Clipboard+ (our app) adds sync with an Android phone.",
+   "section": {"h": "Which clipboard manager for Windows?", "p": ["We make Clipboard+, so here is where the others are the better choice. The facts come from each project's own pages, checked on December 30, 2026.", "Ditto: free and open source. It stores text, images and HTML in a database, has search, and can keep the clipboards of several computers in sync. Choose it if you only work on Windows PCs.", "CopyQ: free, for Windows, Linux and Mac. It sorts clips into tabs and can be scripted. Choose it if you want to automate things.", "Clipboard+: keeps text and images across restarts, with search, groups and a pop-up at the cursor. Choose it if you also want your clips on an Android phone. Sync and PDF export need Pro."]},
+   "faq": {"q": "What is a good alternative to Win+V that keeps items after a restart?", "a": "Ditto and CopyQ are free and both keep their history after a restart. Clipboard+ does too, and it can sync the history with an Android phone through your own Google Drive (Pro)."}
+  }
+ }
+}

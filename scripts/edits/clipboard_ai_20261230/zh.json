@@ -1,0 +1,57 @@
+{
+ "new": {
+  "clipboard-sync-android-windows": {
+   "app": "clipboardwin", "updated": "2026-12-30",
+   "title": "安卓手机与 Windows 电脑剪贴板同步：6 款工具对比",
+   "desc": "对比手机连接、SwiftKey、KDE Connect、Clipboard、ClipboardFusion 和 Clipboard+：手机和电脑之间能同步什么、是否保留剪贴板历史、内容经过哪里、哪些免费。",
+   "intro": "如果只需要传送最后复制的那一条，受支持的手机可以先试试 Microsoft 手机连接，其他安卓手机可以用 Microsoft SwiftKey，两者都免费。如果想在手机和电脑上都能搜索文字和图片的历史，可以选择通过你自己的 Google Drive 同步的 Clipboard+，或者还支持 Mac 和网页的 Clipboard（The 1 Studio 出品）。这两款的同步都是付费功能。",
+   "sections": [
+    {"h": "本文由谁撰写", "p": ["下面的工具中，Clipboard+ 是我们开发的。其他工具的信息来自它们各自的官网、帮助页面和商店介绍，核对日期为 2026 年 12 月 30 日。“未说明”表示这些页面没有提到。"]},
+    {"h": "一览对比", "p": [], "table": {"head": ["工具", "同步内容", "两边都保留历史", "同步方式", "同步费用"], "rows": [
+      ["Microsoft 手机连接", "文字和图片（超过 1 MB 的图片会被缩小）", "否，每次复制都会替换上一条", "手机连接在手机与电脑之间建立的连接", "免费"],
+      ["Microsoft SwiftKey", "文字", "否，只保留最后一条，时长一小时", "Microsoft 账号", "免费"],
+      ["KDE Connect", "文字", "未说明", "本地网络", "免费、开源"],
+      ["Clipboard（The 1 Studio）", "文字和图片", "是", "开发者的云端（Google Firebase）", "付费方案"],
+      ["ClipboardFusion", "剪贴板项目和固定的项目", "手机应用未说明", "Binary Fortress 账号", "Pro"],
+      ["Clipboard+（我们的应用）", "文字、图片、常用短语和分组", "是", "你自己的 Google Drive", "Pro"]]}},
+    {"h": "哪一款适合你", "p": ["使用三星 Galaxy 或其他受支持的手机，并且只需要最后复制的内容：手机连接。请在它的设置中开启“跨设备复制和粘贴”。", "使用其他安卓手机，只传文字：SwiftKey。你需要把它作为键盘使用，并用个人 Microsoft 账号登录。", "完全不想用云端：KDE Connect。两台设备必须在同一网络中；在 Android 10 及以上版本中，从手机发送时需要点按“发送剪贴板”。", "还要在 Mac 或网页浏览器中使用：The 1 Studio 的 Clipboard。", "首先需要带宏功能的 Windows 工具，其次才是手机同步：ClipboardFusion。", "想在手机和电脑上搜索同一份历史，中间不经过开发者的服务器：Clipboard+。"]},
+    {"h": "Clipboard+ 的不足之处", "p": ["同步需要 Pro，而手机连接、SwiftKey 和 KDE Connect 都是免费的。它没有 Mac、iPhone 或网页版。安卓免费版会显示广告。", "在安卓上，除非开启可选的“自动保存”（使用无障碍服务），否则 Clipboard+ 无法读取你在其他应用中复制的内容。不开启时，可以用悬浮气泡、小部件或文字选择菜单来保存。"]},
+    {"h": "在手机和电脑上设置 Clipboard+", "p": [], "steps": ["在手机上从 Google Play 安装 Clipboard+，在电脑上从 Microsoft Store 安装 Clipboard+。", "在两个应用的设置中登录同一个 Google 账号。", "开启自动同步。之后，在电脑上复制的内容会出现在手机上，在手机上保存的内容也会出现在电脑上。"]}
+   ],
+   "faq": [
+    {"q": "能在安卓和 Windows 之间同步全部剪贴板历史，而不只是最后一条吗？", "a": "可以，只要使用在两边都保留历史的应用。Clipboard+ 和 The 1 Studio 的 Clipboard 都能做到。手机连接和 SwiftKey 只传送最后复制的那一条。"},
+    {"q": "有没有通过我自己的 Google Drive 同步的剪贴板管理器？", "a": "有。Clipboard+ 把同步的剪贴保存在你自己 Google Drive 中的一个私有文件夹里，只有 Clipboard+ 能打开。它们绝不经过 CodeDAC 的服务器。"},
+    {"q": "为什么手机不会自动发送我复制的内容？", "a": "从 Android 10 开始，不在屏幕上的应用无法读取剪贴板。各款工具的应对办法不同：发送按钮、自带的键盘，或可选的无障碍服务。"}]
+  },
+  "compare-clipboard-managers-android": {
+   "app": "clipboard", "updated": "2026-12-30",
+   "title": "安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步",
+   "desc": "对比 Clipper、Clipboard Pro、Clipboard、Clipboard+、Retrace 和 ClipChain 六款安卓剪贴板管理器：哪些免费、哪些有广告、如何付费、哪些能与 Windows 电脑同步。",
+   "intro": "这六款应用都会保留你复制内容的历史。想通过自己的 Google Drive 在 Windows 电脑上使用同一份历史，选 Clipboard+；想一次付费且没有广告，选 Clipboard Pro；希望剪贴绝不离开手机，选 Retrace；想用使用人数最多的应用，选 Clipper。如果只是粘贴几分钟前复制的内容，键盘自带的剪贴板就够了。",
+   "sections": [
+    {"h": "本文由谁撰写", "p": ["下面的应用中，Clipboard+ 是我们开发的。其他应用的信息来自它们的 Google Play 介绍，The 1 Studio 的 Clipboard 还参考了其官网上的付费方案，核对日期为 2026 年 12 月 30 日。“未说明”表示这些页面没有提到。排列顺序依据下载量，而不是我们的偏好。"]},
+    {"h": "一览对比", "p": [], "table": {"head": ["应用", "下载量", "广告", "能否免费使用", "付费版", "Windows 电脑"], "rows": [
+      ["Clipper", "100 万+", "有", "可以；搜索和无限条剪贴需要 Plus", "Clipper Plus", "未说明"],
+      ["Clipboard Pro: Manager & Memo", "10 万+", "无", "不可以（另有单独的试用版）", "一次性付费", "在同一 Wi-Fi 下与电脑浏览器互传文字"],
+      ["Clipboard（The 1 Studio）", "10 万+", "商店介绍中未显示", "可以，一台设备上的历史", "订阅或一次性付费", "有 Windows 应用，通过开发者的云端同步（付费）"],
+      ["Clipboard+（我们的应用）", "1 万+", "免费版有", "可以；悬浮面板和小部件显示最近 16 条剪贴", "订阅或一次性付费", "有 Windows 应用，通过你自己的 Google Drive 同步（Pro）"],
+      ["Retrace", "500+", "商店介绍中未显示", "可以，最近 300 条剪贴", "一次性付费", "无；剪贴只留在手机上"],
+      ["ClipChain", "500+", "无", "试用后需付费", "一次性付费", "未说明"]]}},
+    {"h": "哪一款适合你", "p": ["想在 Windows 电脑上使用同一份历史：Clipboard+ 或 The 1 Studio 的 Clipboard。Clipboard+ 使用你自己的 Google Drive；后者还有 Mac 版和网页版。", "没有广告、一次付清：Clipboard Pro 或 ClipChain。", "任何内容都不离开手机：Retrace，它的商店介绍写明剪贴绝不会上传。", "需要大量现成的文字：Clipboard Pro 和 ClipChain 自带现成短语，ClipChain 的模板还可以留出待填写的空白。Clipboard+ 则把常用短语保存在分组中。", "从 Clipper 迁移过来：Clipboard+ 可以恢复 Clipper 的备份文件。", "使用人数最多的应用：Clipper，下载量超过一百万。"]},
+    {"h": "Clipboard+ 的不足之处", "p": ["免费版会显示广告，悬浮面板和小部件也只显示最近 16 条剪贴，完整历史需在应用中查看。电脑同步、PDF 导出和 Google Drive 备份是 Pro 功能。它的下载量远少于 Clipper，也没有可填空的模板和图片文字识别。"]},
+    {"h": "所有安卓应用都做不到的事", "p": ["从 Android 10 开始，后台应用无法读取剪贴板。不是键盘的剪贴板管理器要想保存你复制的所有内容，就需要由你亲自开启的无障碍服务。授权之前，请先看清应用说明这项权限用来做什么。", "在 Clipboard+ 中，这项功能叫“自动保存”，是可选的。它只感知你复制的那一刻，并会跳过标记为密码的剪贴。"]}
+   ],
+   "faq": [
+    {"q": "能与 Windows 同步的安卓剪贴板管理器哪款最好？", "a": "在这六款中，Clipboard+ 和 The 1 Studio 的 Clipboard 都有共享同一份历史的 Windows 应用。想把同步的剪贴保存在自己的 Google Drive 中，选 Clipboard+；如果还使用 Mac 或网页，选 Clipboard。两款的同步都是付费功能。"},
+    {"q": "哪些安卓剪贴板管理器没有广告？", "a": "Clipboard Pro 和 ClipChain 在 Google Play 介绍中写明没有广告。Clipboard+ 升级到 Pro 后会去除广告。"},
+    {"q": "哪款剪贴板应用有可以直接粘贴的悬浮窗？", "a": "Clipboard+ 有悬浮面板，可以在任意应用之上打开，并能收起为气泡。Clipboard Pro、Clipboard、Retrace 和 ClipChain 的介绍中也提到了悬浮按钮或悬浮窗。"}]
+  }
+ },
+ "edit": {
+  "clipboard-history-windows": {
+   "intro": "Windows 自带剪贴板历史，按 Win+V 即可打开。它最多保存 25 条，每次重启都会清空，固定的项目除外。想全部保留，请使用剪贴板管理器。Ditto 和 CopyQ 免费且开源，Clipboard+（我们的应用）则还能与安卓手机同步。",
+   "section": {"h": "Windows 剪贴板管理器选哪款？", "p": ["Clipboard+ 是我们开发的，所以这里也会说明哪些情况下其他工具更合适。信息来自各项目自己的页面，核对日期为 2026 年 12 月 30 日。", "Ditto：免费且开源。它把文字、图片和 HTML 保存在数据库中，支持搜索，还能让多台电脑的剪贴板保持同步。如果你只在 Windows 电脑上工作，就选它。", "CopyQ：免费，支持 Windows、Linux 和 Mac。它用标签页整理剪贴，还可以编写脚本。如果你想实现自动化操作，就选它。", "Clipboard+：重启后文字和图片依然保留，提供搜索、分组和在光标处弹出的窗口。如果你还想在安卓手机上使用这些剪贴，就选它。同步和 PDF 导出需要 Pro。"]},
+   "faq": {"q": "有什么能替代 Win+V、重启后仍保留内容的工具？", "a": "Ditto 和 CopyQ 都免费，重启后都会保留历史。Clipboard+ 也一样，还能通过你自己的 Google Drive 与安卓手机同步历史（Pro）。"}
+  }
+ }
+}

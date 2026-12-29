@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cómo ver el historial del portapapeles en Windows",
       "desc": "Windows tiene un historial del portapapeles integrado (Win+V), pero es corto y se borra al reiniciar. Te explicamos cómo usarlo y cómo tener un historial con búsqueda que dure.",
-      "intro": "Copias algo nuevo y lo anterior desaparece, a menos que guardes un historial. Windows 10 y 11 traen uno integrado, y un gestor de portapapeles puede guardar uno más largo.",
+      "intro": "Windows tiene un historial del portapapeles: pulsa Win+V. Guarda hasta 25 elementos y se borra en cada reinicio, salvo los que hayas anclado. Para conservarlo todo, usa un gestor de portapapeles. Ditto y CopyQ son gratis y de código abierto, y Clipboard+ (nuestra app) añade la sincronización con un teléfono Android.",
       "sections": [
         {
           "h": "Opción 1: el historial del portapapeles integrado (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "Junto con la app Clipboard+ para Android, lo que copias en el teléfono lo pegas en el PC, y al revés, a través de tu propio Google Drive. También puedes restaurar copias de seguridad, crear todos los grupos que necesites y exportar a PDF."
           ]
+        },
+        {
+          "h": "¿Qué gestor de portapapeles elegir para Windows?",
+          "p": [
+            "Nosotros hacemos Clipboard+, así que aquí te decimos cuándo los demás son mejor opción. Los datos proceden de las páginas de cada proyecto, consultadas el 30 de diciembre de 2026.",
+            "Ditto: gratis y de código abierto. Guarda texto, imágenes y HTML en una base de datos, tiene búsqueda y puede mantener sincronizados los portapapeles de varios ordenadores. Elígelo si solo trabajas en PC con Windows.",
+            "CopyQ: gratis, para Windows, Linux y Mac. Organiza los elementos en pestañas y admite scripts. Elígelo si quieres automatizar tareas.",
+            "Clipboard+: conserva textos e imágenes entre reinicios, con búsqueda, grupos y una ventana emergente junto al cursor. Elígelo si también quieres tener lo copiado en un teléfono Android. La sincronización y la exportación a PDF requieren Pro."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "¿Cuántos elementos guarda el historial del portapapeles de Windows?",
           "a": "Hasta 25. Los más antiguos se van perdiendo a medida que copias otros nuevos."
+        },
+        {
+          "q": "¿Qué buena alternativa a Win+V conserva los elementos después de reiniciar?",
+          "a": "Ditto y CopyQ son gratis y los dos conservan su historial después de reiniciar. Clipboard+ también, y puede sincronizar el historial con un teléfono Android a través de tu propio Google Drive (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "¿Puedo usar una nota flotante mientras juego o hago una videollamada?",
           "a": "Sí. Con el permiso de superposición activado, la nota se queda encima del juego o de la llamada. En FloatNote+ puedes ocultar la barra de título o plegar la nota en un icono pequeño para que tape menos pantalla."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Sincronizar el portapapeles entre Android y Windows: comparamos 6 herramientas",
+      "desc": "Sincroniza el portapapeles del móvil y el PC: comparamos Enlace Móvil, SwiftKey, KDE Connect, Clipboard, ClipboardFusion y Clipboard+, y qué es gratis.",
+      "intro": "Si solo necesitas lo último que copiaste, empieza por Enlace Móvil de Microsoft (Phone Link) en un teléfono compatible, o por Microsoft SwiftKey en otros teléfonos Android. Los dos son gratis. Si quieres un historial con búsqueda de textos e imágenes tanto en el teléfono como en el PC, elige Clipboard+, que se sincroniza a través de tu propio Google Drive, o Clipboard de The 1 Studio, que también funciona en Mac y en la web. En ambos, la sincronización es de pago.",
+      "sections": [
+        {
+          "h": "Quién ha escrito esto",
+          "p": [
+            "Nosotros hacemos Clipboard+, una de las herramientas de esta página. Los datos sobre las demás proceden de sus propios sitios web, páginas de ayuda y fichas en las tiendas, consultados el 30 de diciembre de 2026. «No consta» significa que esas páginas no lo dicen."
+          ]
+        },
+        {
+          "h": "De un vistazo",
+          "p": [],
+          "table": {
+            "head": [
+              "Herramienta",
+              "Qué se sincroniza",
+              "Guarda un historial en ambos lados",
+              "Por dónde viaja",
+              "Coste de la sincronización"
+            ],
+            "rows": [
+              [
+                "Enlace Móvil de Microsoft",
+                "Texto e imágenes (las de más de 1 MB se reducen)",
+                "No, cada copia sustituye a la anterior",
+                "La conexión de Enlace Móvil entre el teléfono y el PC",
+                "Gratis"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Texto",
+                "No, solo el último elemento, durante una hora",
+                "Cuenta de Microsoft",
+                "Gratis"
+              ],
+              [
+                "KDE Connect",
+                "Texto",
+                "No consta",
+                "Tu red local",
+                "Gratis, de código abierto"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Texto e imágenes",
+                "Sí",
+                "La nube del desarrollador (Google Firebase)",
+                "Plan de pago"
+              ],
+              [
+                "ClipboardFusion",
+                "Elementos del portapapeles y elementos anclados",
+                "No consta en el caso de la app del teléfono",
+                "Cuenta de Binary Fortress",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (la nuestra)",
+                "Texto, imágenes, fragmentos y grupos",
+                "Sí",
+                "Tu propio Google Drive",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Cuál te conviene",
+          "p": [
+            "Tienes un Samsung Galaxy u otro teléfono compatible y solo te importa la última copia: Enlace Móvil. Activa «Copiar y pegar entre dispositivos» en su configuración.",
+            "Tienes otro teléfono Android y solo copias texto: SwiftKey. Tienes que usarlo como teclado e iniciar sesión con una cuenta personal de Microsoft.",
+            "No quieres ninguna nube: KDE Connect. Los dos dispositivos deben estar en la misma red y, en Android 10 o posterior, hay que tocar «Enviar portapapeles» para enviar desde el teléfono.",
+            "También usas un Mac o un navegador web: Clipboard de The 1 Studio.",
+            "Buscas ante todo una herramienta de Windows con macros, y la sincronización con el teléfono es secundaria: ClipboardFusion.",
+            "Quieres el mismo historial con búsqueda en el teléfono y el PC, sin el servidor del desarrollador de por medio: Clipboard+."
+          ]
+        },
+        {
+          "h": "Dónde se queda corta Clipboard+",
+          "p": [
+            "La sincronización requiere Pro, mientras que Enlace Móvil, SwiftKey y KDE Connect son gratis. No hay versión para Mac, iPhone ni web. La versión gratuita de Android muestra anuncios.",
+            "En Android, Clipboard+ no puede leer lo que copias en otras apps, a menos que actives su guardado automático opcional, que usa el servicio de Accesibilidad. Sin él, guardas lo copiado con la burbuja flotante, el widget o el menú de selección de texto."
+          ]
+        },
+        {
+          "h": "Cómo configurar Clipboard+ en los dos dispositivos",
+          "p": [],
+          "steps": [
+            "Instala Clipboard+ desde Google Play en el teléfono y Clipboard+ desde Microsoft Store en el PC.",
+            "Inicia sesión con la misma cuenta de Google en los ajustes de las dos apps.",
+            "Activa la sincronización automática. A partir de ahí, lo que copias en el PC aparece en el teléfono, y lo que guardas en el teléfono aparece en el PC."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Puedo sincronizar todo el historial del portapapeles entre Android y Windows, y no solo lo último que copié?",
+          "a": "Sí, con una app que guarde su propio historial en ambos lados. Clipboard+ y Clipboard de The 1 Studio lo hacen. Enlace Móvil y SwiftKey solo pasan la última copia."
+        },
+        {
+          "q": "¿Hay algún gestor de portapapeles que se sincronice a través de mi propio Google Drive?",
+          "a": "Sí. Clipboard+ guarda los elementos sincronizados en una carpeta privada de tu propio Google Drive que solo Clipboard+ puede abrir. Nunca pasan por un servidor de CodeDAC."
+        },
+        {
+          "q": "¿Por qué mi teléfono no envía automáticamente lo que copio?",
+          "a": "Desde Android 10, una app que no está en pantalla no puede leer el portapapeles. Cada herramienta lo resuelve a su manera: un botón de envío, su propio teclado o un servicio de Accesibilidad opcional."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "Gestores de portapapeles para Android: comparamos 6 apps, límites gratis y sincronización con el PC",
+      "desc": "Comparamos Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace y ClipChain: cuáles son gratis, cuáles tienen anuncios y cuáles se sincronizan con Windows.",
+      "intro": "Las seis apps guardan un historial de lo que copias. Elige Clipboard+ si quieres el mismo historial en un PC con Windows a través de tu propio Google Drive. Elige Clipboard Pro si quieres pagar una sola vez y sin anuncios, Retrace si lo que copias no debe salir nunca del teléfono, y Clipper si quieres la app más extendida. Si solo pegas cosas que copiaste hace unos minutos, te basta con el portapapeles del teclado.",
+      "sections": [
+        {
+          "h": "Quién ha escrito esto",
+          "p": [
+            "Nosotros hacemos Clipboard+, una de las apps de esta página. Los datos sobre las demás proceden de sus fichas de Google Play y, en el caso de los planes de Clipboard de The 1 Studio, también de su sitio web, consultados el 30 de diciembre de 2026. «No consta» significa que esas páginas no lo dicen. El orden es por descargas, no por preferencia nuestra."
+          ]
+        },
+        {
+          "h": "De un vistazo",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Descargas",
+              "Anuncios",
+              "Uso gratuito",
+              "Versión de pago",
+              "PC con Windows"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1 M+",
+                "Sí",
+                "Sí; la búsqueda y los elementos ilimitados requieren Plus",
+                "Clipper Plus",
+                "No consta"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100 mil+",
+                "No",
+                "No (hay una versión de prueba aparte)",
+                "Pago único",
+                "Intercambia texto con el navegador del PC en la misma red wifi"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100 mil+",
+                "No se indica en la ficha",
+                "Sí, historial en un solo dispositivo",
+                "Suscripción o pago único",
+                "App de Windows, sincronizada a través de la nube del desarrollador (de pago)"
+              ],
+              [
+                "Clipboard+ (la nuestra)",
+                "10 mil+",
+                "Sí, en la versión gratuita",
+                "Sí; el panel flotante y el widget muestran los últimos 16 elementos",
+                "Suscripción o pago único",
+                "App de Windows, sincronizada a través de tu propio Google Drive (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "No se indica en la ficha",
+                "Sí, los últimos 300 elementos",
+                "Pago único",
+                "Ninguna conexión; lo copiado se queda en el teléfono"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "No",
+                "Prueba y después de pago",
+                "Pago único",
+                "No consta"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Cuál te conviene",
+          "p": [
+            "El mismo historial en un PC con Windows: Clipboard+ o Clipboard de The 1 Studio. Clipboard+ usa tu propio Google Drive; la otra también tiene versiones para Mac y web.",
+            "Sin anuncios y con un solo pago: Clipboard Pro o ClipChain.",
+            "Que nada salga del teléfono: Retrace, cuya ficha dice que los elementos nunca se suben a internet.",
+            "Muchos textos ya preparados: Clipboard Pro y ClipChain traen frases predefinidas, y las plantillas de ClipChain pueden tener huecos para rellenar. Clipboard+ organiza los fragmentos en grupos.",
+            "Vienes de Clipper: Clipboard+ puede restaurar un archivo de copia de seguridad de Clipper.",
+            "La app más extendida: Clipper, con más de un millón de descargas."
+          ]
+        },
+        {
+          "h": "Dónde se queda corta Clipboard+",
+          "p": [
+            "La versión gratuita muestra anuncios. Su panel flotante y su widget solo enseñan los últimos 16 elementos; el historial completo está en la app. La sincronización con el PC, la exportación a PDF y la copia de seguridad en Google Drive son funciones Pro. Tiene muchas menos descargas que Clipper, y no ofrece plantillas con huecos para rellenar ni reconocimiento de texto en imágenes."
+          ]
+        },
+        {
+          "h": "Lo que ninguna app de Android puede hacer",
+          "p": [
+            "Desde Android 10, una app en segundo plano no puede leer el portapapeles. Para guardar todo lo que copias, un gestor de portapapeles que no sea tu teclado necesita un servicio de Accesibilidad que activas tú. Antes de permitirlo, lee para qué dice la app que usa ese permiso.",
+            "En Clipboard+ esta función se llama guardado automático y es opcional. Solo detecta el momento en que copias y omite los elementos marcados como contraseñas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuál es el mejor gestor de portapapeles para Android que se sincroniza con Windows?",
+          "a": "De estas seis, Clipboard+ y Clipboard de The 1 Studio tienen una app de Windows que comparte el mismo historial. Elige Clipboard+ para guardar lo sincronizado en tu propio Google Drive, o Clipboard si también usas un Mac o la web. En las dos, la sincronización es de pago."
+        },
+        {
+          "q": "¿Qué gestores de portapapeles para Android no tienen anuncios?",
+          "a": "Clipboard Pro y ClipChain dicen en sus fichas de Google Play que no tienen anuncios. Clipboard+ los quita con Pro."
+        },
+        {
+          "q": "¿Qué app de portapapeles tiene una ventana flotante desde la que pueda pegar?",
+          "a": "Clipboard+ tiene un panel flotante que se abre sobre cualquier app y se pliega en una burbuja. Clipboard Pro, Clipboard, Retrace y ClipChain también describen un botón o una ventana flotante."
         }
       ]
     }

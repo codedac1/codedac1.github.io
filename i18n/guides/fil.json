@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano makita ang clipboard history sa Windows",
       "desc": "May built-in na clipboard history ang Windows (Win+V), pero maikli ito at nabubura kapag nag-restart ka. Narito kung paano ito gamitin, at kung paano mag-ingat ng history na masasaliksik at pangmatagalan.",
-      "intro": "Kumopya ka ng bago at mawawala ang naunang clip — maliban kung nag-iingat ka ng history. May built-in nito ang Windows 10 at 11, at mas mahabang history ang kayang ingatan ng isang clipboard manager.",
+      "intro": "May clipboard history ang Windows: pindutin ang Win+V. Hanggang 25 item ang iniingatan nito at nabubura sa bawat restart, maliban sa mga item na na-pin mo. Para maingatan ang lahat, gumamit ng clipboard manager. Libre at open source ang Ditto at CopyQ, at may dagdag na sync sa Android phone ang Clipboard+ (aming app).",
       "sections": [
         {
           "h": "Opsyon 1: ang built-in na clipboard history (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "Kapag ginamit kasabay ng Clipboard+ Android app, ang kinopya mo sa telepono ay maipa-paste mo sa PC at pabaliktad, sa pamamagitan ng sarili mong Google Drive. Puwede ka ring mag-restore mula sa backup, gumawa ng kahit ilang grupo na kailangan mo, at mag-export sa PDF."
           ]
+        },
+        {
+          "h": "Aling clipboard manager para sa Windows?",
+          "p": [
+            "Kami ang gumagawa ng Clipboard+, kaya narito kung kailan mas mabuting piliin ang iba. Galing ang impormasyon sa sariling page ng bawat proyekto, na tiningnan namin noong Disyembre 30, 2026.",
+            "Ditto: libre at open source. Iniimbak nito ang teksto, larawan at HTML sa isang database, may paghahanap, at kayang panatilihing naka-sync ang clipboard ng ilang computer. Piliin ito kung sa mga Windows PC ka lang nagtatrabaho.",
+            "CopyQ: libre, para sa Windows, Linux at Mac. Inaayos nito ang mga clip sa mga tab at puwedeng gamitan ng script. Piliin ito kung gusto mong mag-automate ng mga gawain.",
+            "Clipboard+: iniingatan ang teksto at larawan kahit mag-restart, may paghahanap, mga grupo at popup sa cursor. Piliin ito kung gusto mo ring makita ang mga clip mo sa Android phone. Kailangan ng Pro para sa sync at pag-export sa PDF."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "Ilang item ang iniingatan ng clipboard history ng Windows?",
           "a": "Hanggang 25. Natatanggal ang mga lumang item habang kumokopya ka ng bago."
+        },
+        {
+          "q": "Ano ang magandang alternatibo sa Win+V na nag-iingat ng mga item pagkatapos mag-restart?",
+          "a": "Libre ang Ditto at CopyQ, at parehong nananatili ang history ng mga ito pagkatapos mag-restart. Ganoon din ang Clipboard+, at kaya nitong i-sync ang history sa Android phone sa pamamagitan ng sarili mong Google Drive (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "Puwede ba akong gumamit ng floating note habang naglalaro o nasa video call?",
           "a": "Oo. Kapag naka-on ang overlay permission, nananatili ang nota sa ibabaw ng laro o tawag. Sa FloatNote+, puwede mong itago ang title bar o tiklupin ang nota bilang maliit na icon para mas kaunting bahagi ng screen ang matakpan nito."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Clipboard sync sa Android at Windows: paghahambing ng 6 na tool",
+      "desc": "Clipboard sync ng phone at PC: Phone Link, SwiftKey, KDE Connect, Clipboard, ClipboardFusion at Clipboard+. Ano ang nasi-sync, may history ba, at alin ang libre.",
+      "intro": "Kung ang huling kinopya mo lang ang kailangan mo, magsimula sa Microsoft Phone Link kung suportado ang telepono mo, o sa Microsoft SwiftKey sa ibang Android phone. Parehong libre ang mga ito. Kung gusto mo ng history ng teksto at larawan na nahahanap sa telepono at sa PC, piliin ang Clipboard+, na nagsi-sync sa pamamagitan ng sarili mong Google Drive, o ang Clipboard ng The 1 Studio, na gumagana rin sa Mac at sa web. Sa dalawang ito, may bayad ang sync.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng Clipboard+, isa sa mga tool sa ibaba. Galing ang impormasyon tungkol sa iba sa sarili nilang website, help page at store listing, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Ano ang nasi-sync",
+              "May history sa magkabilang panig",
+              "Paano ito ipinapadala",
+              "Gastos sa pag-sync"
+            ],
+            "rows": [
+              [
+                "Microsoft Phone Link",
+                "Teksto at larawan (pinaliliit ang mga larawang lampas 1 MB)",
+                "Wala, pinapalitan ng bawat kopya ang nauna",
+                "Ang koneksyon ng Phone Link sa pagitan ng telepono at PC",
+                "Libre"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Teksto",
+                "Wala, ang huling clip lang, sa loob ng isang oras",
+                "Microsoft account",
+                "Libre"
+              ],
+              [
+                "KDE Connect",
+                "Teksto",
+                "Hindi nakasaad",
+                "Ang lokal mong network",
+                "Libre, open source"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Teksto at larawan",
+                "Oo",
+                "Cloud ng developer (Google Firebase)",
+                "Bayad na plan"
+              ],
+              [
+                "ClipboardFusion",
+                "Mga item sa clipboard at mga naka-pin na item",
+                "Hindi nakasaad para sa phone app",
+                "Binary Fortress account",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (aming app)",
+                "Teksto, larawan, snippet at grupo",
+                "Oo",
+                "Sarili mong Google Drive",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Samsung Galaxy o iba pang suportadong telepono, at ang pinakahuling kopya lang ang mahalaga: Phone Link. I-on ang “Pagkopya at pag-paste sa iba't ibang device” sa mga setting nito.",
+            "Ibang Android phone, teksto lang: SwiftKey. Kailangan mo itong gamitin bilang keyboard at mag-sign in gamit ang personal na Microsoft account.",
+            "Walang cloud: KDE Connect. Dapat nasa iisang network ang dalawang device, at sa Android 10 o mas bago, kailangan mong i-tap ang “Ipadala ang clipboard” para magpadala mula sa telepono.",
+            "Gumagamit ka rin ng Mac o web browser: Clipboard ng The 1 Studio.",
+            "Mas mahalaga ang Windows tool na may mga macro, pangalawa lang ang sync sa telepono: ClipboardFusion.",
+            "Iisang history na nahahanap sa telepono at PC, nang walang server ng developer sa gitna: Clipboard+."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang Clipboard+",
+          "p": [
+            "Kailangan ng Pro para sa sync, samantalang libre ang Phone Link, SwiftKey at KDE Connect. Walang bersyon para sa Mac, iPhone o web. May mga ad ang libreng bersyon sa Android.",
+            "Sa Android, hindi nababasa ng Clipboard+ ang kinokopya mo sa ibang app maliban kung i-on mo ang opsyonal nitong awtomatikong pag-save, na gumagamit ng Accessibility service. Kung hindi ito naka-on, ise-save mo ang kinopya gamit ang floating bubble, ang widget o ang menu ng pagpili ng text."
+          ]
+        },
+        {
+          "h": "Paano i-set up ang Clipboard+ sa telepono at PC",
+          "p": [],
+          "steps": [
+            "I-install ang Clipboard+ mula sa Google Play sa telepono at ang Clipboard+ mula sa Microsoft Store sa PC.",
+            "Mag-sign in gamit ang iisang Google account sa mga setting ng dalawang app.",
+            "I-on ang automatic sync. Pagkatapos nito, lalabas sa telepono ang kinokopya mo sa PC, at lalabas sa PC ang sine-save mo sa telepono."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puwede bang i-sync ang buong clipboard history ko sa Android at Windows, hindi lang ang huling kopya?",
+          "a": "Oo, gamit ang app na nag-iingat ng sarili nitong history sa magkabilang panig. Ginagawa ito ng Clipboard+ at ng Clipboard ng The 1 Studio. Ang pinakahuling kopya lang ang ipinapasa ng Phone Link at SwiftKey."
+        },
+        {
+          "q": "Mayroon bang clipboard manager na nagsi-sync sa sarili kong Google Drive?",
+          "a": "Oo. Iniingatan ng Clipboard+ ang mga na-sync na clip sa isang pribadong folder sa sarili mong Google Drive na Clipboard+ lang ang makakabukas. Hindi kailanman dumadaan ang mga ito sa server ng CodeDAC."
+        },
+        {
+          "q": "Bakit hindi awtomatikong ipinapadala ng telepono ko ang kinokopya ko?",
+          "a": "Mula Android 10, hindi mababasa ng app na wala sa screen ang clipboard. Iba-iba ang solusyon ng bawat tool: send button, sariling keyboard, o opsyonal na Accessibility service."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng 6 na clipboard manager para sa Android: libreng limitasyon at PC sync",
+      "desc": "Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace at ClipChain: aling clipboard manager ang libre, may mga ad, paano ang bayad, at nagsi-sync sa Windows PC.",
+      "intro": "Nag-iingat ng history ng mga kinokopya mo ang lahat ng anim na app. Piliin ang Clipboard+ kung gusto mo ng parehong history sa Windows PC sa pamamagitan ng sarili mong Google Drive. Piliin ang Clipboard Pro kung gusto mong magbayad nang isang beses at walang ad, ang Retrace kung hindi dapat lumabas sa telepono mo ang mga clip, at ang Clipper kung gusto mo ng app na pinakamaraming gumagamit. Kung ang ipine-paste mo lang ay mga kinopya mo ilang minuto ang nakaraan, sapat na ang clipboard ng keyboard mo.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng Clipboard+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, pati sa website ng Clipboard ng The 1 Studio para sa mga plan nito, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Mga ad",
+              "Libreng paggamit",
+              "Bayad na bersyon",
+              "Windows PC"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1M+",
+                "Mayroon",
+                "Oo; kailangan ng Plus para sa paghahanap at walang limitasyong clip",
+                "Clipper Plus",
+                "Hindi nakasaad"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100K+",
+                "Wala",
+                "Hindi (may hiwalay na trial na bersyon)",
+                "Isang beses na bayad",
+                "Nakikipagpalitan ng teksto sa browser ng PC sa iisang Wi-Fi"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100K+",
+                "Hindi ipinapakita sa listing",
+                "Oo, history sa isang device",
+                "Subscription o isang beses na bayad",
+                "May Windows app, nagsi-sync sa cloud ng developer (may bayad)"
+              ],
+              [
+                "Clipboard+ (aming app)",
+                "10K+",
+                "Mayroon, sa libreng bersyon",
+                "Oo; ipinapakita ng floating panel at widget ang pinakabagong 16 na clip",
+                "Subscription o isang beses na bayad",
+                "May Windows app, nagsi-sync sa sarili mong Google Drive (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "Hindi ipinapakita sa listing",
+                "Oo, ang pinakabagong 300 clip",
+                "Isang beses na bayad",
+                "Wala; nananatili sa telepono ang mga clip"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "Wala",
+                "Trial, pagkatapos ay may bayad",
+                "Isang beses na bayad",
+                "Hindi nakasaad"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Parehong history sa Windows PC: Clipboard+ o ang Clipboard ng The 1 Studio. Sarili mong Google Drive ang gamit ng Clipboard+; may bersyon din para sa Mac at web ang isa.",
+            "Walang ad at isang beses lang ang bayad: Clipboard Pro o ClipChain.",
+            "Walang lumalabas sa telepono: Retrace, na nagsasabi sa listing nito na hindi kailanman ina-upload ang mga clip.",
+            "Maraming nakahandang teksto: may kasamang mga nakahandang parirala ang Clipboard Pro at ClipChain, at puwedeng may mga patlang na pupunan ang mga template ng ClipChain. Nag-iingat ang Clipboard+ ng mga snippet sa mga grupo.",
+            "Lilipat mula sa Clipper: kaya ng Clipboard+ na i-restore ang backup file ng Clipper.",
+            "Ang app na pinakamaraming gumagamit: Clipper, na may mahigit isang milyong download."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang Clipboard+",
+          "p": [
+            "May mga ad ang libreng bersyon. Ang pinakabagong 16 na clip lang ang ipinapakita ng floating panel at widget nito; nasa app ang buong history. Mga Pro feature ang PC sync, pag-export sa PDF at backup sa Google Drive. Malayong mas kaunti ang download nito kaysa sa Clipper, at wala itong mga template na may patlang na pupunan at walang pagkilala ng teksto sa mga larawan."
+          ]
+        },
+        {
+          "h": "Ang hindi kayang gawin ng kahit anong Android app",
+          "p": [
+            "Mula Android 10, hindi mababasa ng app na nasa background ang clipboard. Para ma-save ang lahat ng kinokopya mo, kailangan ng clipboard manager na hindi mo keyboard ang isang Accessibility service na ikaw mismo ang mag-o-on. Bago mo ito payagan, basahin kung para saan daw ginagamit ng app ang pahintulot.",
+            "Sa Clipboard+, awtomatikong pag-save ang tawag dito at opsyonal ito. Ang napapansin lang nito ay ang sandaling kumopya ka, at nilalaktawan nito ang mga clip na minarkahang password."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamahusay na clipboard manager para sa Android na nagsi-sync sa Windows?",
+          "a": "Sa anim na ito, ang Clipboard+ at ang Clipboard ng The 1 Studio ang may Windows app na may parehong history. Piliin ang Clipboard+ para manatili ang mga na-sync na clip sa sarili mong Google Drive, o ang Clipboard kung gumagamit ka rin ng Mac o ng web. May bayad ang sync sa dalawang ito."
+        },
+        {
+          "q": "Aling mga clipboard manager sa Android ang walang ad?",
+          "a": "Sinasabi ng Clipboard Pro at ClipChain sa kanilang Google Play listing na wala silang ad. Inaalis ng Clipboard+ ang mga ad kapag may Pro ka."
+        },
+        {
+          "q": "Aling clipboard app ang may floating window kung saan ako makakapag-paste?",
+          "a": "May floating panel ang Clipboard+ na bumubukas sa ibabaw ng kahit anong app at natitiklop bilang bubble. May binabanggit ding floating button o window ang Clipboard Pro, Clipboard, Retrace at ClipChain."
         }
       ]
     }

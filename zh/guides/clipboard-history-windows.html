@@ -63,8 +63,8 @@
   "headline": "如何在 Windows 上查看剪贴板历史",
   "description": "Windows 自带剪贴板历史（Win+V），但条目不多，重启后就会被清空。本文介绍它的用法，以及如何保留一份长期可搜索的历史。",
   "inLanguage": "zh-Hans",
-  "datePublished": "2026-10-14",
-  "dateModified": "2026-10-14",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/zh/guides/clipboard-history-windows.html",
   "image": "https://codedac.com/images/icons/clipboardwin.png",
   "author": {
@@ -130,6 +130,14 @@
         "@type": "Answer",
         "text": "最多 25 条。复制新内容时，较早的条目会依次被挤掉。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "有什么能替代 Win+V、重启后仍保留内容的工具？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ditto 和 CopyQ 都免费，重启后都会保留历史。Clipboard+ 也一样，还能通过你自己的 Google Drive 与安卓手机同步历史（Pro）。"
+      }
     }
   ]
 }
@@ -194,14 +202,14 @@
         <a href="/zh/guides/">指南</a>
       </nav>
       <h1>如何在 Windows 上查看剪贴板历史</h1>
-      <p class="guide-meta">更新于 <time datetime="2026-10-14">2026-10-14</time></p>
+      <p class="guide-meta">更新于 <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
       <article class="guide-body">
-        <p class="guide-intro">复制新内容后，之前的剪贴就没了——除非你保留了历史。Windows 10 和 11 都内置了剪贴板历史，而剪贴板管理应用可以保存得更久。</p>
+        <p class="guide-intro">Windows 自带剪贴板历史，按 Win+V 即可打开。它最多保存 25 条，每次重启都会清空，固定的项目除外。想全部保留，请使用剪贴板管理器。Ditto 和 CopyQ 免费且开源，Clipboard+（我们的应用）则还能与安卓手机同步。</p>
 
         <h2>方法一：内置剪贴板历史（Win+V）</h2>
         <p>按 Win+V。第一次使用时，Windows 会提示你开启剪贴板历史（也可以在“设置 &gt; 系统 &gt; 剪贴板”中开启）。之后按 Win+V 就会显示最近的剪贴，点击某一条即可粘贴。</p>
@@ -218,6 +226,12 @@
 
         <h2>在手机和电脑之间</h2>
         <p>搭配 Clipboard+ Android 应用使用，通过你自己的 Google Drive，手机上复制的内容可以在电脑上粘贴，反之亦然。你还可以从备份恢复、按需创建任意多个分组，并导出为 PDF。</p>
+
+        <h2>Windows 剪贴板管理器选哪款？</h2>
+        <p>Clipboard+ 是我们开发的，所以这里也会说明哪些情况下其他工具更合适。信息来自各项目自己的页面，核对日期为 2026 年 12 月 30 日。</p>
+        <p>Ditto：免费且开源。它把文字、图片和 HTML 保存在数据库中，支持搜索，还能让多台电脑的剪贴板保持同步。如果你只在 Windows 电脑上工作，就选它。</p>
+        <p>CopyQ：免费，支持 Windows、Linux 和 Mac。它用标签页整理剪贴，还可以编写脚本。如果你想实现自动化操作，就选它。</p>
+        <p>Clipboard+：重启后文字和图片依然保留，提供搜索、分组和在光标处弹出的窗口。如果你还想在安卓手机上使用这些剪贴，就选它。同步和 PDF 导出需要 Pro。</p>
       </article>
     </div>
   </section>
@@ -245,6 +259,7 @@
       <div class="faq-list">
         <div class="faq-item"><p class="faq-q">为什么重启后 Win+V 剪贴板历史是空的？</p><p class="faq-a">Windows 会在电脑重启时清空剪贴板历史，固定的项目除外。Clipboard+ 这样的剪贴板管理应用能在重启后保留你的历史。</p></div>
         <div class="faq-item"><p class="faq-q">Windows 剪贴板历史能保存多少条？</p><p class="faq-a">最多 25 条。复制新内容时，较早的条目会依次被挤掉。</p></div>
+        <div class="faq-item"><p class="faq-q">有什么能替代 Win+V、重启后仍保留内容的工具？</p><p class="faq-a">Ditto 和 CopyQ 都免费，重启后都会保留历史。Clipboard+ 也一样，还能通过你自己的 Google Drive 与安卓手机同步历史（Pro）。</p></div>
       </div>
     </div>
   </section>
@@ -274,6 +289,8 @@
         <li><a href="/zh/guides/floating-browser-over-other-apps-android.html">如何在安卓上用悬浮窗在其他应用之上打开网站</a></li>
         <li><a href="/zh/guides/sticky-notes-sync-android-windows.html">能在安卓和 Windows 之间同步的便签：5 款应用对比</a></li>
         <li><a href="/zh/guides/compare-floating-notes-apps-android.html">安卓悬浮便签应用对比：5 款应用的免费限制与同步</a></li>
+        <li><a href="/zh/guides/clipboard-sync-android-windows.html">安卓手机与 Windows 电脑剪贴板同步：6 款工具对比</a></li>
+        <li><a href="/zh/guides/compare-clipboard-managers-android.html">安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步</a></li>
       </ul>
     </div>
   </section>

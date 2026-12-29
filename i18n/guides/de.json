@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Zwischenablageverlauf unter Windows anzeigen",
       "desc": "Windows hat einen eingebauten Zwischenablageverlauf (Win+V), doch er ist kurz und wird beim Neustart geleert. So nutzt du ihn – und so behältst du einen durchsuchbaren Verlauf, der bleibt.",
-      "intro": "Kopierst du etwas Neues, ist der vorherige Eintrag weg – es sei denn, du hast einen Verlauf. Windows 10 und 11 haben einen eingebaut, und ein Zwischenablage-Manager kann einen längeren führen.",
+      "intro": "Windows hat einen Zwischenablageverlauf: Drücke Win+V. Er fasst bis zu 25 Einträge und wird bei jedem Neustart geleert, angeheftete Einträge ausgenommen. Willst du alles behalten, nimm einen Zwischenablage-Manager. Ditto und CopyQ sind kostenlos und Open Source, und Clipboard+ (unsere App) bietet zusätzlich die Synchronisierung mit einem Android-Handy.",
       "sections": [
         {
           "h": "Möglichkeit 1: der eingebaute Zwischenablageverlauf (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "Zusammen mit der Android-App Clipboard+ lässt sich, was du auf dem Handy kopierst, am PC einfügen und umgekehrt – über dein eigenes Google Drive. Außerdem kannst du aus einem Backup wiederherstellen, so viele Gruppen anlegen, wie du brauchst, und als PDF exportieren."
           ]
+        },
+        {
+          "h": "Welcher Zwischenablage-Manager für Windows?",
+          "p": [
+            "Wir entwickeln Clipboard+, deshalb steht hier auch, wann die anderen die bessere Wahl sind. Die Angaben stammen von den Seiten der jeweiligen Projekte, geprüft am 30. Dezember 2026.",
+            "Ditto: kostenlos und Open Source. Es speichert Texte, Bilder und HTML in einer Datenbank, hat eine Suche und kann die Zwischenablagen mehrerer Computer synchron halten. Die richtige Wahl, wenn du nur an Windows-PCs arbeitest.",
+            "CopyQ: kostenlos, für Windows, Linux und Mac. Es ordnet Einträge in Tabs und lässt sich per Skript steuern. Die richtige Wahl, wenn du Abläufe automatisieren willst.",
+            "Clipboard+: behält Texte und Bilder über Neustarts hinweg, mit Suche, Gruppen und einem Pop-up am Cursor. Die richtige Wahl, wenn du deine Einträge auch auf einem Android-Handy willst. Synchronisierung und PDF-Export erfordern Pro."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "Wie viele Einträge speichert der Zwischenablageverlauf von Windows?",
           "a": "Bis zu 25. Ältere Einträge fallen weg, wenn du Neues kopierst."
+        },
+        {
+          "q": "Was ist eine gute Alternative zu Win+V, die Einträge nach einem Neustart behält?",
+          "a": "Ditto und CopyQ sind kostenlos und behalten ihren Verlauf beide nach einem Neustart. Clipboard+ ebenfalls, und es kann den Verlauf über dein eigenes Google Drive mit einem Android-Handy synchronisieren (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "Kann ich eine schwebende Notiz beim Spielen oder in einem Videoanruf nutzen?",
           "a": "Ja. Ist die Overlay-Berechtigung erteilt, bleibt die Notiz über dem Spiel oder dem Anruf. In FloatNote+ kannst du die Titelleiste ausblenden oder die Notiz zu einem kleinen Symbol einklappen, damit sie weniger vom Bildschirm verdeckt."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Zwischenablage zwischen Android und Windows synchronisieren: 6 Tools im Vergleich",
+      "desc": "Zwischenablage von Handy und PC synchronisieren: Smartphone-Link, SwiftKey, KDE Connect, Clipboard, ClipboardFusion und Clipboard+ im Vergleich, mit Kosten.",
+      "intro": "Brauchst du nur das zuletzt Kopierte, fang auf einem unterstützten Handy mit Microsoft Smartphone-Link (Phone Link) an, auf anderen Android-Handys mit Microsoft SwiftKey. Beide sind kostenlos. Willst du auf Handy und PC einen durchsuchbaren Verlauf mit Texten und Bildern, nimm Clipboard+, das sich über dein eigenes Google Drive synchronisiert, oder Clipboard von The 1 Studio, das es auch für Mac und im Web gibt. Bei beiden ist die Synchronisierung kostenpflichtig.",
+      "sections": [
+        {
+          "h": "Wer das geschrieben hat",
+          "p": [
+            "Wir entwickeln Clipboard+, eines der Tools unten. Die Angaben zu den anderen stammen von ihren eigenen Websites, Hilfeseiten und Store-Einträgen, geprüft am 30. Dezember 2026. „Keine Angabe“ heißt, dass auf diesen Seiten nichts dazu steht."
+          ]
+        },
+        {
+          "h": "Auf einen Blick",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Was synchronisiert wird",
+              "Verlauf auf beiden Seiten",
+              "Übertragungsweg",
+              "Kosten der Synchronisierung"
+            ],
+            "rows": [
+              [
+                "Microsoft Smartphone-Link",
+                "Texte und Bilder (Bilder über 1 MB werden verkleinert)",
+                "Nein, jede Kopie ersetzt die vorige",
+                "Die Verbindung von Smartphone-Link zwischen Handy und PC",
+                "Kostenlos"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Text",
+                "Nein, nur der letzte Eintrag, eine Stunde lang",
+                "Microsoft-Konto",
+                "Kostenlos"
+              ],
+              [
+                "KDE Connect",
+                "Text",
+                "Keine Angabe",
+                "Dein lokales Netzwerk",
+                "Kostenlos, Open Source"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Texte und Bilder",
+                "Ja",
+                "Die Cloud des Entwicklers (Google Firebase)",
+                "Kostenpflichtiger Tarif"
+              ],
+              [
+                "ClipboardFusion",
+                "Einträge der Zwischenablage und angeheftete Einträge",
+                "Keine Angabe zur Handy-App",
+                "Konto bei Binary Fortress",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (unsere App)",
+                "Texte, Bilder, Snippets und Gruppen",
+                "Ja",
+                "Dein eigenes Google Drive",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Welches Tool zu dir passt",
+          "p": [
+            "Ein Samsung Galaxy oder ein anderes unterstütztes Handy, und nur die letzte Kopie zählt: Smartphone-Link. Schalte in den Einstellungen „Geräteübergreifendes Kopieren und Einfügen“ ein.",
+            "Ein anderes Android-Handy, nur Text: SwiftKey. Du musst es als Tastatur verwenden und dich mit einem persönlichen Microsoft-Konto anmelden.",
+            "Ganz ohne Cloud: KDE Connect. Beide Geräte müssen im selben Netzwerk sein, und ab Android 10 tippst du auf „Zwischenablage senden“, um etwas vom Handy zu schicken.",
+            "Auch ein Mac oder ein Webbrowser: Clipboard von The 1 Studio.",
+            "In erster Linie ein Windows-Tool mit Makros, die Synchronisierung mit dem Handy erst an zweiter Stelle: ClipboardFusion.",
+            "Derselbe durchsuchbare Verlauf auf Handy und PC, ohne Server des Entwicklers dazwischen: Clipboard+."
+          ]
+        },
+        {
+          "h": "Wo Clipboard+ schwächer ist",
+          "p": [
+            "Die Synchronisierung erfordert Pro, während Smartphone-Link, SwiftKey und KDE Connect kostenlos sind. Es gibt keine Version für Mac, iPhone oder das Web. Die kostenlose Android-Version zeigt Werbung.",
+            "Unter Android kann Clipboard+ nicht lesen, was du in anderen Apps kopierst – es sei denn, du schaltest das optionale automatische Speichern ein, das die Bedienungshilfen nutzt. Ohne es speicherst du eine Kopie über die schwebende Blase, das Widget oder das Textauswahlmenü."
+          ]
+        },
+        {
+          "h": "Clipboard+ auf beiden Geräten einrichten",
+          "p": [],
+          "steps": [
+            "Installiere Clipboard+ aus Google Play auf dem Handy und Clipboard+ aus dem Microsoft Store auf dem PC.",
+            "Melde dich in den Einstellungen beider Apps mit demselben Google-Konto an.",
+            "Schalte die automatische Synchronisierung ein. Was du am PC kopierst, erscheint dann auf dem Handy, und was du auf dem Handy speicherst, erscheint am PC."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich den ganzen Zwischenablageverlauf zwischen Android und Windows synchronisieren, nicht nur die letzte Kopie?",
+          "a": "Ja, mit einer App, die auf beiden Seiten einen eigenen Verlauf führt. Clipboard+ und Clipboard von The 1 Studio können das beide. Smartphone-Link und SwiftKey geben nur die letzte Kopie weiter."
+        },
+        {
+          "q": "Gibt es einen Zwischenablage-Manager, der sich über mein eigenes Google Drive synchronisiert?",
+          "a": "Ja. Clipboard+ legt synchronisierte Einträge in einem privaten Ordner in deinem eigenen Google Drive ab, den nur Clipboard+ öffnen kann. Sie laufen nie über einen CodeDAC-Server."
+        },
+        {
+          "q": "Warum schickt mein Handy Kopiertes nicht automatisch?",
+          "a": "Seit Android 10 kann eine App, die nicht auf dem Bildschirm ist, die Zwischenablage nicht lesen. Jedes Tool löst das anders: mit einer Senden-Schaltfläche, einer eigenen Tastatur oder einem optionalen Bedienungshilfendienst."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "Zwischenablage-Manager für Android im Vergleich: 6 Apps, Gratis-Grenzen und PC-Sync",
+      "desc": "Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace und ClipChain im Vergleich: kostenlos oder nicht, Werbung, Bezahlung und Synchronisierung mit dem PC.",
+      "intro": "Alle sechs Apps führen einen Verlauf von dem, was du kopierst. Nimm Clipboard+, wenn du denselben Verlauf über dein eigenes Google Drive auch auf einem Windows-PC willst. Nimm Clipboard Pro, wenn du einmal zahlen und keine Werbung sehen willst, Retrace, wenn Einträge dein Handy nie verlassen sollen, und Clipper, wenn du die am weitesten verbreitete App willst. Fügst du nur Dinge ein, die du vor ein paar Minuten kopiert hast, reicht die Zwischenablage deiner Tastatur.",
+      "sections": [
+        {
+          "h": "Wer das geschrieben hat",
+          "p": [
+            "Wir entwickeln Clipboard+, eine der Apps unten. Die Angaben zu den anderen Apps stammen aus ihren Google-Play-Einträgen, bei Clipboard von The 1 Studio für die Tarife zusätzlich von der Website, geprüft am 30. Dezember 2026. „Keine Angabe“ heißt, dass auf diesen Seiten nichts dazu steht. Die Reihenfolge richtet sich nach den Downloads, nicht nach unserer Vorliebe."
+          ]
+        },
+        {
+          "h": "Auf einen Blick",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Downloads",
+              "Werbung",
+              "Kostenlos nutzbar",
+              "Bezahlversion",
+              "Windows-PC"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1 Mio.+",
+                "Ja",
+                "Ja; Suche und unbegrenzt viele Einträge erfordern Plus",
+                "Clipper Plus",
+                "Keine Angabe"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100.000+",
+                "Nein",
+                "Nein (es gibt eine separate Testversion)",
+                "Einmalzahlung",
+                "Tauscht im selben WLAN Text mit dem Browser des PCs aus"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100.000+",
+                "Im Store-Eintrag nicht angegeben",
+                "Ja, Verlauf auf einem Gerät",
+                "Abo oder Einmalzahlung",
+                "Windows-App, synchronisiert über die Cloud des Entwicklers (kostenpflichtig)"
+              ],
+              [
+                "Clipboard+ (unsere App)",
+                "10.000+",
+                "Ja, in der kostenlosen Version",
+                "Ja; schwebendes Panel und Widget zeigen die letzten 16 Einträge",
+                "Abo oder Einmalzahlung",
+                "Windows-App, synchronisiert über dein eigenes Google Drive (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "Im Store-Eintrag nicht angegeben",
+                "Ja, die letzten 300 Einträge",
+                "Einmalzahlung",
+                "Keine Verbindung; Einträge bleiben auf dem Handy"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "Nein",
+                "Testphase, danach kostenpflichtig",
+                "Einmalzahlung",
+                "Keine Angabe"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Welche App zu dir passt",
+          "p": [
+            "Derselbe Verlauf auf einem Windows-PC: Clipboard+ oder Clipboard von The 1 Studio. Clipboard+ nutzt dein eigenes Google Drive; die andere App gibt es auch für Mac und im Web.",
+            "Keine Werbung und nur einmal zahlen: Clipboard Pro oder ClipChain.",
+            "Nichts verlässt das Handy: Retrace. Laut Store-Eintrag werden Einträge nie hochgeladen.",
+            "Viele fertige Texte: Clipboard Pro und ClipChain bringen fertige Formulierungen mit, und Vorlagen in ClipChain können Lücken zum Ausfüllen haben. Clipboard+ ordnet Snippets in Gruppen.",
+            "Umstieg von Clipper: Clipboard+ kann eine Clipper-Sicherungsdatei wiederherstellen.",
+            "Die am weitesten verbreitete App: Clipper mit über einer Million Downloads."
+          ]
+        },
+        {
+          "h": "Wo Clipboard+ schwächer ist",
+          "p": [
+            "Die kostenlose Version zeigt Werbung. Ihr schwebendes Panel und ihr Widget zeigen nur die letzten 16 Einträge; den vollständigen Verlauf siehst du in der App. PC-Synchronisierung, PDF-Export und Google-Drive-Sicherung sind Pro-Funktionen. Clipboard+ hat deutlich weniger Downloads als Clipper, und es gibt weder Vorlagen mit Lücken zum Ausfüllen noch Texterkennung in Bildern."
+          ]
+        },
+        {
+          "h": "Was keine Android-App kann",
+          "p": [
+            "Seit Android 10 kann eine App im Hintergrund die Zwischenablage nicht lesen. Um alles zu speichern, was du kopierst, braucht ein Zwischenablage-Manager, der nicht deine Tastatur ist, einen Bedienungshilfendienst, den du selbst einschaltest. Lies vor dem Erlauben nach, wofür die App die Berechtigung nach eigenen Angaben nutzt.",
+            "In Clipboard+ heißt das automatisches Speichern und ist optional. Es bemerkt nur den Moment des Kopierens und überspringt als Passwort markierte Einträge."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welcher Zwischenablage-Manager für Android ist der beste, wenn er sich mit Windows synchronisieren soll?",
+          "a": "Von diesen sechs haben Clipboard+ und Clipboard von The 1 Studio eine Windows-App mit demselben Verlauf. Nimm Clipboard+, wenn die synchronisierten Einträge in deinem eigenen Google Drive liegen sollen, oder Clipboard, wenn du auch einen Mac oder das Web nutzt. Bei beiden ist die Synchronisierung kostenpflichtig."
+        },
+        {
+          "q": "Welche Zwischenablage-Manager für Android sind ohne Werbung?",
+          "a": "Clipboard Pro und ClipChain geben in ihren Google-Play-Einträgen an, keine Werbung zu haben. Clipboard+ entfernt die Werbung mit Pro."
+        },
+        {
+          "q": "Welche Zwischenablage-App hat ein schwebendes Fenster, aus dem ich einfügen kann?",
+          "a": "Clipboard+ hat ein schwebendes Panel, das sich über jeder App öffnet und zu einer Blase zusammenklappt. Auch Clipboard Pro, Clipboard, Retrace und ClipChain beschreiben eine schwebende Schaltfläche oder ein schwebendes Fenster."
         }
       ]
     }

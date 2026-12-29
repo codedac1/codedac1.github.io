@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Windows'ta pano geçmişi nasıl görülür",
       "desc": "Windows'ta yerleşik bir pano geçmişi (Win+V) vardır ama kısadır ve yeniden başlatınca silinir. Onu nasıl kullanacağınızı ve kalıcı, aranabilir bir geçmişi nasıl tutacağınızı anlatıyoruz.",
-      "intro": "Yeni bir şey kopyaladığınızda önceki kayıt gider; tabii bir geçmiş tutmuyorsanız. Windows 10 ve 11'de yerleşik bir geçmiş vardır, bir pano yöneticisi ise daha uzun bir geçmiş tutabilir.",
+      "intro": "Windows'ta bir pano geçmişi vardır: Win+V tuşlarına basın. En fazla 25 öğe tutar ve sabitledikleriniz dışında her yeniden başlatmada silinir. Her şeyi saklamak için bir pano yöneticisi kullanın. Ditto ve CopyQ ücretsiz ve açık kaynaklıdır; Clipboard+ (bizim uygulamamız) ise Android telefonla senkronizasyon ekler.",
       "sections": [
         {
           "h": "1. yol: yerleşik pano geçmişi (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "Clipboard+ Android uygulamasıyla birlikte kullandığınızda telefonda kopyaladığınızı bilgisayarda, bilgisayarda kopyaladığınızı telefonda yapıştırırsınız; kendi Google Drive'ınız üzerinden. Ayrıca yedekten geri yükleyebilir, istediğiniz kadar grup oluşturabilir ve PDF olarak dışa aktarabilirsiniz."
           ]
+        },
+        {
+          "h": "Windows için hangi pano yöneticisi?",
+          "p": [
+            "Clipboard+'ı biz geliştiriyoruz; bu yüzden diğerlerinin hangi durumda daha iyi bir seçim olduğunu da yazıyoruz. Bilgiler her projenin kendi sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi.",
+            "Ditto: ücretsiz ve açık kaynaklı. Metin, görsel ve HTML'yi bir veritabanında saklar, arama özelliği vardır ve birkaç bilgisayarın panosunu senkronize tutabilir. Yalnızca Windows bilgisayarlarda çalışıyorsanız bunu seçin.",
+            "CopyQ: ücretsiz; Windows, Linux ve Mac için. Kayıtları sekmelere ayırır ve betiklerle kullanılabilir. İşleri otomatikleştirmek istiyorsanız bunu seçin.",
+            "Clipboard+: metin ve görselleri yeniden başlatmadan sonra da saklar; arama, gruplar ve imlecin yanında açılan bir pencere sunar. Kayıtlarınızı Android telefonunuzda da istiyorsanız bunu seçin. Senkronizasyon ve PDF olarak dışa aktarma için Pro gerekir."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "Windows pano geçmişi kaç öğe tutar?",
           "a": "En fazla 25. Yeni öğeler kopyaladıkça eskileri listeden düşer."
+        },
+        {
+          "q": "Yeniden başlattıktan sonra öğeleri saklayan iyi bir Win+V alternatifi hangisi?",
+          "a": "Ditto ve CopyQ ücretsizdir ve ikisi de geçmişini yeniden başlatmadan sonra korur. Clipboard+ da korur; ayrıca geçmişi kendi Google Drive'ınız üzerinden bir Android telefonla senkronize edebilir (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "Oyun oynarken veya görüntülü görüşmede yüzen not kullanabilir miyim?",
           "a": "Evet. “Diğer uygulamaların üzerinde göster” izni açıkken not, oyunun veya görüşmenin üstünde kalır. FloatNote+'ta ekranı daha az kaplaması için başlık çubuğunu gizleyebilir veya notu küçük bir simgeye küçültebilirsiniz."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Android ile Windows arasında pano senkronizasyonu: 6 aracın karşılaştırması",
+      "desc": "Telefon Bağlantısı, SwiftKey, KDE Connect, Clipboard, ClipboardFusion ve Clipboard+: neyi senkronize ediyorlar, pano geçmişi tutuyorlar mı, hangisi ücretsiz?",
+      "intro": "Yalnızca son kopyaladığınız şey gerekiyorsa desteklenen bir telefonda Microsoft Telefon Bağlantısı ile, diğer Android telefonlarda Microsoft SwiftKey ile başlayın. İkisi de ücretsizdir. Hem telefonunuzda hem bilgisayarınızda metin ve görsellerden oluşan, aranabilir bir geçmiş istiyorsanız kendi Google Drive'ınız üzerinden senkronize olan Clipboard+'ı ya da Mac'te ve web'de de çalışan, The 1 Studio'nun Clipboard uygulamasını seçin. İkisinde de senkronizasyon ücretli bir özelliktir.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki araçlardan biri olan Clipboard+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler kendi web sitelerinden, yardım sayfalarından ve mağaza sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Araç",
+              "Neler senkronize olur",
+              "İki tarafta da geçmiş tutar mı",
+              "Aktarım yolu",
+              "Senkronizasyon ücreti"
+            ],
+            "rows": [
+              [
+                "Microsoft Telefon Bağlantısı",
+                "Metin ve görseller (1 MB'tan büyük görseller küçültülür)",
+                "Hayır, her kopya bir öncekinin yerini alır",
+                "Telefon Bağlantısı'nın telefon ile bilgisayar arasında kurduğu bağlantı",
+                "Ücretsiz"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Metin",
+                "Hayır, yalnızca son kayıt, bir saat boyunca",
+                "Microsoft hesabı",
+                "Ücretsiz"
+              ],
+              [
+                "KDE Connect",
+                "Metin",
+                "Belirtilmemiş",
+                "Yerel ağınız",
+                "Ücretsiz, açık kaynak"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Metin ve görseller",
+                "Evet",
+                "Geliştiricinin bulutu (Google Firebase)",
+                "Ücretli plan"
+              ],
+              [
+                "ClipboardFusion",
+                "Pano öğeleri ve sabitlenmiş öğeler",
+                "Telefon uygulaması için belirtilmemiş",
+                "Binary Fortress hesabı",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (bizim)",
+                "Metin, görseller, snippet'ler ve gruplar",
+                "Evet",
+                "Kendi Google Drive'ınız",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Samsung Galaxy ya da desteklenen başka bir telefonunuz varsa ve yalnızca son kopya önemliyse: Telefon Bağlantısı. Ayarlarından “Cihazlar arası kopyala ve yapıştır” seçeneğini açın.",
+            "Başka bir Android telefon, yalnızca metin: SwiftKey. Onu klavyeniz olarak kullanmanız ve kişisel bir Microsoft hesabıyla oturum açmanız gerekir.",
+            "Bulut hiç olmasın diyorsanız: KDE Connect. İki cihaz da aynı ağda olmalıdır; Android 10 ve sonrasında telefondan göndermek için “Panoyu gönder”e dokunursunuz.",
+            "Mac'te veya web tarayıcısında da kullanacaksanız: The 1 Studio'nun Clipboard uygulaması.",
+            "Önceliği makrolar olan, telefonla senkronizasyonun ikinci planda kaldığı bir Windows aracı: ClipboardFusion.",
+            "Arada geliştiricinin sunucusu olmadan, telefonda ve bilgisayarda aynı aranabilir geçmiş: Clipboard+."
+          ]
+        },
+        {
+          "h": "Clipboard+'ın zayıf kaldığı yerler",
+          "p": [
+            "Senkronizasyon için Pro gerekir; Telefon Bağlantısı, SwiftKey ve KDE Connect ise ücretsizdir. Mac, iPhone veya web sürümü yoktur. Ücretsiz Android sürümü reklam gösterir.",
+            "Android'de Clipboard+, Erişilebilirlik hizmetini kullanan isteğe bağlı otomatik kaydetmeyi açmadığınız sürece başka uygulamalarda kopyaladıklarınızı okuyamaz. Açık değilse kopyanızı yüzen balonla, widget'la ya da metin seçim menüsüyle kaydedersiniz."
+          ]
+        },
+        {
+          "h": "Clipboard+ iki cihazda nasıl kurulur",
+          "p": [],
+          "steps": [
+            "Clipboard+'ı telefonunuza Google Play'den, bilgisayarınıza Microsoft Store'dan yükleyin.",
+            "Her iki uygulamanın ayarlarında aynı Google hesabıyla oturum açın.",
+            "Otomatik senkronizasyonu açın. Artık bilgisayarda kopyaladıklarınız telefonunuzda, telefonda kaydettikleriniz bilgisayarınızda görünür."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Yalnızca son kopyayı değil, tüm pano geçmişimi Android ile Windows arasında senkronize edebilir miyim?",
+          "a": "Evet, iki tarafta da kendi geçmişini tutan bir uygulamayla. Clipboard+ ve The 1 Studio'nun Clipboard uygulaması bunu yapar. Telefon Bağlantısı ve SwiftKey yalnızca son kopyayı aktarır."
+        },
+        {
+          "q": "Kendi Google Drive'ım üzerinden senkronize olan bir pano yöneticisi var mı?",
+          "a": "Evet. Clipboard+ senkronize edilen kayıtları kendi Google Drive'ınızda, yalnızca Clipboard+'ın açabildiği özel bir klasörde tutar. Kayıtlar hiçbir zaman bir CodeDAC sunucusundan geçmez."
+        },
+        {
+          "q": "Telefonum kopyaladıklarımı neden otomatik göndermiyor?",
+          "a": "Android 10'dan beri ekranda olmayan bir uygulama panoyu okuyamaz. Her araç bunu farklı bir yolla aşar: bir gönder düğmesi, kendi klavyesi ya da isteğe bağlı bir Erişilebilirlik hizmeti."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "Android pano yöneticileri karşılaştırması: 6 uygulama, ücretsiz sınırlar ve bilgisayarla senkronizasyon",
+      "desc": "Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace ve ClipChain: hangisi ücretsiz, hangisi reklamlı, nasıl ödeniyor, hangisi bilgisayarla senkronize oluyor?",
+      "intro": "Altı uygulamanın hepsi kopyaladıklarınızın geçmişini tutar. Aynı geçmişi kendi Google Drive'ınız üzerinden Windows bilgisayarınızda da istiyorsanız Clipboard+'ı seçin. Bir kez ödeyip reklam görmemek istiyorsanız Clipboard Pro'yu, kayıtlarınız telefonunuzdan hiç çıkmasın diyorsanız Retrace'i, en çok kullanılan uygulamayı istiyorsanız Clipper'ı seçin. Yalnızca birkaç dakika önce kopyaladıklarınızı yapıştırıyorsanız klavyenizin panosu yeterlidir.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan Clipboard+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından, The 1 Studio'nun Clipboard uygulamasının planları için ayrıca uygulamanın web sitesinden alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Reklam",
+              "Ücretsiz kullanım",
+              "Ücretli sürüm",
+              "Windows bilgisayar"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1 Mn+",
+                "Var",
+                "Evet; arama ve sınırsız kayıt için Plus gerekir",
+                "Clipper Plus",
+                "Belirtilmemiş"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100 B+",
+                "Yok",
+                "Hayır (ayrı bir deneme sürümü var)",
+                "Tek seferlik",
+                "Aynı Wi-Fi ağında bilgisayardaki tarayıcıyla metin alışverişi yapar"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100 B+",
+                "Mağaza sayfasında görünmüyor",
+                "Evet, tek cihazda geçmiş",
+                "Abonelik veya tek seferlik",
+                "Windows uygulaması, geliştiricinin bulutu üzerinden senkronize olur (ücretli)"
+              ],
+              [
+                "Clipboard+ (bizim)",
+                "10 B+",
+                "Ücretsiz sürümde var",
+                "Evet; yüzen panel ve widget son 16 kaydı gösterir",
+                "Abonelik veya tek seferlik",
+                "Windows uygulaması, kendi Google Drive'ınız üzerinden senkronize olur (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "Mağaza sayfasında görünmüyor",
+                "Evet, son 300 kayıt",
+                "Tek seferlik",
+                "Yok; kayıtlar telefonda kalır"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "Yok",
+                "Deneme, sonra ücretli",
+                "Tek seferlik",
+                "Belirtilmemiş"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Windows bilgisayarda da aynı geçmiş: Clipboard+ ya da The 1 Studio'nun Clipboard uygulaması. Clipboard+ kendi Google Drive'ınızı kullanır; diğerinin Mac ve web sürümleri de vardır.",
+            "Reklamsız ve tek ödemeyle: Clipboard Pro ya da ClipChain.",
+            "Telefondan hiçbir şey çıkmasın diyorsanız: Retrace. Mağaza sayfasında kayıtların hiçbir zaman yüklenmediği yazıyor.",
+            "Çok sayıda hazır metin: Clipboard Pro ve ClipChain hazır ifadelerle gelir, ClipChain şablonlarında doldurulacak boşluklar da olabilir. Clipboard+ snippet'leri gruplar halinde saklar.",
+            "Clipper'dan geçiyorsanız: Clipboard+, Clipper yedek dosyasını geri yükleyebilir.",
+            "En çok kullanılan uygulama: bir milyonu aşkın indirmesiyle Clipper."
+          ]
+        },
+        {
+          "h": "Clipboard+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürüm reklam gösterir. Bu sürümde yüzen panel ve widget yalnızca son 16 kaydı gösterir; geçmişin tamamı uygulamadadır. Bilgisayarla senkronizasyon, PDF olarak dışa aktarma ve Google Drive yedeklemesi Pro özellikleridir. İndirme sayısı Clipper'ınkinden çok daha azdır; doldurulacak boşlukları olan şablonlar ve görsellerde metin tanıma yoktur."
+          ]
+        },
+        {
+          "h": "Hiçbir Android uygulamasının yapamadığı şey",
+          "p": [
+            "Android 10'dan beri arka plandaki bir uygulama panoyu okuyamaz. Klavyeniz olmayan bir pano yöneticisinin kopyaladığınız her şeyi kaydedebilmesi için kendinizin açacağı bir Erişilebilirlik hizmeti gerekir. İzin vermeden önce uygulamanın bu izni ne için kullandığına dair açıklamasını okuyun.",
+            "Clipboard+'ta bunun adı otomatik kaydetmedir ve isteğe bağlıdır. Yalnızca kopyaladığınız anı fark eder ve parola olarak işaretlenmiş kayıtları atlar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Windows ile senkronize olan en iyi Android pano yöneticisi hangisi?",
+          "a": "Bu altı uygulama arasında Clipboard+ ve The 1 Studio'nun Clipboard uygulaması, aynı geçmişi paylaşan bir Windows uygulamasına sahiptir. Senkronize edilen kayıtları kendi Google Drive'ınızda tutmak için Clipboard+'ı, Mac veya web de kullanıyorsanız Clipboard'ı seçin. İkisinde de senkronizasyon ücretli bir özelliktir."
+        },
+        {
+          "q": "Hangi Android pano yöneticilerinde reklam yok?",
+          "a": "Clipboard Pro ve ClipChain, Google Play sayfalarında reklam içermediklerini belirtiyor. Clipboard+'ta reklamlar Pro ile kalkar."
+        },
+        {
+          "q": "Hangi pano uygulamasında içinden yapıştırabileceğim yüzen bir pencere var?",
+          "a": "Clipboard+'ta her uygulamanın üstünde açılan ve küçülüp balona dönüşen yüzen bir panel vardır. Clipboard Pro, Clipboard, Retrace ve ClipChain de yüzen bir düğme veya pencereden söz ediyor."
         }
       ]
     }

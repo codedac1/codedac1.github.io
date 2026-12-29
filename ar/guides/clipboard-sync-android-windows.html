@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>مزامنة الحافظة بين Android وWindows: مقارنة بين 6 أدوات | CodeDAC</title>
+  <meta name="description" content="مقارنة بين Phone Link وSwiftKey وKDE Connect وClipboard وClipboardFusion وClipboard+‎: ما الذي يتزامن، وهل يبقى سجل الحافظة، وأين تذهب بياناتك، وما المجاني." />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/ar/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/clipboard-sync-android-windows.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/clipboard-sync-android-windows.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:title" content="مزامنة الحافظة بين Android وWindows: مقارنة بين 6 أدوات | CodeDAC" />
+  <meta property="og:description" content="مقارنة بين Phone Link وSwiftKey وKDE Connect وClipboard وClipboardFusion وClipboard+‎: ما الذي يتزامن، وهل يبقى سجل الحافظة، وأين تذهب بياناتك، وما المجاني." />
+  <meta property="og:url" content="https://codedac.com/ar/guides/clipboard-sync-android-windows.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/clipboardwin.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="مزامنة الحافظة بين Android وWindows: مقارنة بين 6 أدوات | CodeDAC" />
+  <meta name="twitter:description" content="مقارنة بين Phone Link وSwiftKey وKDE Connect وClipboard وClipboardFusion وClipboard+‎: ما الذي يتزامن، وهل يبقى سجل الحافظة، وأين تذهب بياناتك، وما المجاني." />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/clipboardwin.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&amp;family=Noto+Sans+Arabic:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=149" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "مزامنة الحافظة بين Android وWindows: مقارنة بين 6 أدوات",
+  "description": "مقارنة بين Phone Link وSwiftKey وKDE Connect وClipboard وClipboardFusion وClipboard+‎: ما الذي يتزامن، وهل يبقى سجل الحافظة، وأين تذهب بياناتك، وما المجاني.",
+  "inLanguage": "ar",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/ar/guides/clipboard-sync-android-windows.html",
+  "image": "https://codedac.com/images/icons/clipboardwin.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Clipboard+ for Windows",
+    "url": "https://codedac.com/ar/apps/clipboardwin.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/ar/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Clipboard+ for Windows",
+      "item": "https://codedac.com/ar/apps/clipboardwin.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "مزامنة الحافظة بين Android وWindows: مقارنة بين 6 أدوات",
+      "item": "https://codedac.com/ar/guides/clipboard-sync-android-windows.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "هل يمكنني مزامنة سجل الحافظة كاملًا بين Android وWindows، لا آخر نسخة فقط؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم، بتطبيق يحتفظ بسجله الخاص على الجهازين. وهذا ما يفعله Clipboard+‎ وكذلك Clipboard من The 1 Studio. أما Phone Link وSwiftKey فلا ينقلان إلا آخر ما نسخته."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يوجد مدير حافظة يتزامن عبر Google Drive الخاص بي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم. يحتفظ Clipboard+‎ بالعناصر المتزامنة في مجلد خاص داخل Google Drive الخاص بك، ولا يستطيع فتحه إلا Clipboard+‎ نفسه. ولا تمر هذه العناصر بخادم CodeDAC أبدًا."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "لماذا لا يرسل هاتفي ما أنسخه تلقائيًا؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "منذ Android 10 لا يستطيع التطبيق غير الظاهر على الشاشة قراءة الحافظة. وتتعامل كل أداة مع ذلك بطريقة مختلفة: زر إرسال، أو لوحة مفاتيح خاصة بها، أو خدمة إمكانية وصول اختيارية."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/ar/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/ar/examscan.html">كاشف الغش</a>
+        <a href="/ar/#apps">التطبيقات</a>
+        <a href="/ar/#reviews">التقييمات</a>
+        <a href="/ar/guides/">أدلة</a>
+        <a href="/ar/#about">من نحن</a>
+        <a href="/ar/#contact">تعاون معنا</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن" title="تبديل الوضع الداكن">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="العربية"><span class="lang-name">العربية</span><span class="lang-code" aria-hidden="true">AR</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/clipboard-sync-android-windows.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/clipboard-sync-android-windows.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/clipboard-sync-android-windows.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/clipboard-sync-android-windows.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/clipboard-sync-android-windows.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/clipboard-sync-android-windows.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/clipboard-sync-android-windows.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/clipboard-sync-android-windows.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/clipboard-sync-android-windows.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/clipboard-sync-android-windows.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item" data-lang="zh" href="/zh/guides/clipboard-sync-android-windows.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/clipboard-sync-android-windows.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/clipboard-sync-android-windows.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/clipboard-sync-android-windows.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/clipboard-sync-android-windows.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/clipboard-sync-android-windows.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/clipboard-sync-android-windows.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item is-active" data-lang="ar" href="/ar/guides/clipboard-sync-android-windows.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/clipboard-sync-android-windows.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/clipboard-sync-android-windows.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/clipboard-sync-android-windows.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-windows guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/ar/">الرئيسية</a>
+        <span class="sep">/</span>
+        <a href="/ar/apps/clipboardwin.html"><bdi>Clipboard+ for Windows</bdi></a>
+        <span class="sep">/</span>
+        <a href="/ar/guides/">أدلة</a>
+      </nav>
+      <h1>مزامنة الحافظة بين Android وWindows: مقارنة بين 6 أدوات</h1>
+      <p class="guide-meta">آخر تحديث <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">إن كان كل ما تحتاج إليه هو آخر شيء نسخته، فابدأ بـ Microsoft Phone Link إن كان هاتفك مدعومًا، أو بـ Microsoft SwiftKey على هواتف Android الأخرى. وكلاهما مجاني. أما إن أردت سجلًا قابلًا للبحث للنصوص والصور على الهاتف والحاسوب معًا، فاختر Clipboard+‎ الذي يتزامن عبر Google Drive الخاص بك، أو Clipboard من The 1 Studio الذي يعمل أيضًا على Mac والويب. والمزامنة في هذين التطبيقين ميزة مدفوعة.</p>
+
+        <h2>من كتب هذه المقارنة</h2>
+        <p>نحن مطوّرو Clipboard+‎، إحدى الأدوات أدناه. أما المعلومات عن الأدوات الأخرى فمصدرها مواقعها الرسمية وصفحات المساعدة وصفحاتها في المتاجر، وقد راجعناها في 30 ديسمبر 2026. وعبارة «غير مذكور» تعني أن تلك الصفحات لا تذكر المعلومة.</p>
+
+        <h2>نظرة سريعة</h2>
+
+        <div class="guide-table"><table>
+          <thead><tr><th scope="col">الأداة</th><th scope="col">ما الذي يتزامن</th><th scope="col">سجل محفوظ على الجهازين</th><th scope="col">وسيلة النقل</th><th scope="col">تكلفة المزامنة</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Microsoft Phone Link</th><td>النصوص والصور (يُصغَّر حجم الصور التي تتجاوز 1 ميغابايت)</td><td>لا، كل نسخة جديدة تحل محل السابقة</td><td>اتصال Phone Link بين الهاتف والحاسوب</td><td>مجانية</td></tr>
+            <tr><th scope="row">Microsoft SwiftKey</th><td>النصوص</td><td>لا، آخر عنصر فقط ولمدة ساعة واحدة</td><td>حساب Microsoft</td><td>مجانية</td></tr>
+            <tr><th scope="row">KDE Connect</th><td>النصوص</td><td>غير مذكور</td><td>شبكتك المحلية</td><td>مجانية ومفتوحة المصدر</td></tr>
+            <tr><th scope="row">Clipboard (The 1 Studio)</th><td>النصوص والصور</td><td>نعم</td><td>سحابة المطوّر (Google Firebase)</td><td>خطة مدفوعة</td></tr>
+            <tr><th scope="row">ClipboardFusion</th><td>عناصر الحافظة والعناصر المثبّتة</td><td>غير مذكور بالنسبة إلى تطبيق الهاتف</td><td>حساب Binary Fortress</td><td>Pro</td></tr>
+            <tr><th scope="row">Clipboard+‎ (تطبيقنا)</th><td>النصوص والصور والمقاطع النصية والمجموعات</td><td>نعم</td><td>Google Drive الخاص بك</td><td>Pro</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2>أيها يناسبك</h2>
+        <p>لديك هاتف Samsung Galaxy أو هاتف مدعوم آخر، ولا يهمك إلا آخر ما نسخته: Phone Link. فعّل «النسخ واللصق عبر الأجهزة» في إعداداته.</p>
+        <p>لديك هاتف Android آخر وتكفيك النصوص: SwiftKey. يجب أن تستخدمه لوحةَ مفاتيح وأن تسجّل الدخول بحساب Microsoft شخصي.</p>
+        <p>لا تريد أي سحابة: KDE Connect. يجب أن يكون الجهازان على الشبكة نفسها، وعلى Android 10 والإصدارات الأحدث تضغط على «إرسال الحافظة» لترسل من الهاتف.</p>
+        <p>تستخدم أيضًا جهاز Mac أو متصفح الويب: Clipboard من The 1 Studio.</p>
+        <p>تريد أولًا أداة Windows فيها وحدات ماكرو، ثم المزامنة مع الهاتف: ClipboardFusion.</p>
+        <p>تريد السجل نفسه القابل للبحث على الهاتف والحاسوب، دون المرور بخادم المطوّر: Clipboard+‎.</p>
+
+        <h2>نقاط ضعف Clipboard+‎</h2>
+        <p>تتطلب المزامنة Pro، بينما Phone Link وSwiftKey وKDE Connect مجانية. ولا توجد نسخة لأجهزة Mac أو iPhone ولا نسخة ويب. وتعرض نسخة Android المجانية إعلانات.</p>
+        <p>على Android، لا يستطيع Clipboard+‎ قراءة ما تنسخه في التطبيقات الأخرى إلا إذا شغّلت الحفظ التلقائي الاختياري الذي يستخدم خدمة إمكانية الوصول. وبدونه تحفظ ما نسخته بالفقاعة العائمة أو الأداة أو قائمة تحديد النص.</p>
+
+        <h2>كيف تُعِدّ Clipboard+‎ على الجهازين</h2>
+
+        <ol class="guide-steps">
+          <li>ثبّت Clipboard+‎ من Google Play على هاتفك ومن Microsoft Store على حاسوبك.</li>
+          <li>سجّل الدخول بحساب Google نفسه من إعدادات التطبيقين.</li>
+          <li>فعّل المزامنة التلقائية. بعدها يظهر ما تنسخه على الحاسوب في هاتفك، ويظهر ما تحفظه على الهاتف في حاسوبك.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">التطبيق في هذا الدليل</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/clipboardwin.png?v=149" alt="Clipboard+ for Windows icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>Clipboard+ for Windows</bdi></p>
+          <p class="rc-desc">مدير حافظة في شريط مهام Windows يتزامن مع تطبيق Clipboard+‎ على Android.</p>
+          <div class="guide-app-actions">
+            <a href="https://apps.microsoft.com/detail/9N9SRKQV1R6D?cid=site-guide-ar" class="btn btn-primary" target="_blank" rel="noopener">عرض في Microsoft Store ←</a>
+            <a href="/ar/apps/clipboardwin.html" class="btn btn-ghost">تفاصيل التطبيق</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">أسئلة</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">هل يمكنني مزامنة سجل الحافظة كاملًا بين Android وWindows، لا آخر نسخة فقط؟</p><p class="faq-a">نعم، بتطبيق يحتفظ بسجله الخاص على الجهازين. وهذا ما يفعله Clipboard+‎ وكذلك Clipboard من The 1 Studio. أما Phone Link وSwiftKey فلا ينقلان إلا آخر ما نسخته.</p></div>
+        <div class="faq-item"><p class="faq-q">هل يوجد مدير حافظة يتزامن عبر Google Drive الخاص بي؟</p><p class="faq-a">نعم. يحتفظ Clipboard+‎ بالعناصر المتزامنة في مجلد خاص داخل Google Drive الخاص بك، ولا يستطيع فتحه إلا Clipboard+‎ نفسه. ولا تمر هذه العناصر بخادم CodeDAC أبدًا.</p></div>
+        <div class="faq-item"><p class="faq-q">لماذا لا يرسل هاتفي ما أنسخه تلقائيًا؟</p><p class="faq-a">منذ Android 10 لا يستطيع التطبيق غير الظاهر على الشاشة قراءة الحافظة. وتتعامل كل أداة مع ذلك بطريقة مختلفة: زر إرسال، أو لوحة مفاتيح خاصة بها، أو خدمة إمكانية وصول اختيارية.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">أدلة أخرى</h2>
+      <ul class="guide-links">
+        <li><a href="/ar/guides/android-clipboard-history.html">كيف ترى سجل الحافظة على Android</a></li>
+        <li><a href="/ar/guides/open-app-automatically-after-reboot-android.html">كيف تفتح تطبيقًا تلقائيًا بعد إعادة تشغيل Android (بدون روت)</a></li>
+        <li><a href="/ar/guides/floating-notes-over-other-apps-android.html">كيف تُبقي ملاحظة فوق التطبيقات الأخرى على Android</a></li>
+        <li><a href="/ar/guides/floating-timer-over-other-apps-android.html">كيف تُبقي مؤقتًا على الشاشة أثناء استخدام تطبيقات أخرى على Android</a></li>
+        <li><a href="/ar/guides/hide-personal-info-in-screenshots.html">كيف تخفي المعلومات الشخصية في لقطة الشاشة قبل مشاركتها</a></li>
+        <li><a href="/ar/guides/sticky-notes-always-on-top-windows.html">كيف تُبقي ملاحظة لاصقة دائمًا في الأعلى على Windows</a></li>
+        <li><a href="/ar/guides/clipboard-history-windows.html">كيف ترى سجل الحافظة على Windows</a></li>
+        <li><a href="/ar/guides/timer-always-on-top-windows.html">كيف تُبقي مؤقتًا فوق النوافذ الأخرى على Windows</a></li>
+        <li><a href="/ar/guides/reading-ruler-dyslexia-adhd-android.html">مسطرة قراءة لعسر القراءة وفرط الحركة على Android: لا تفقد مكانك أثناء القراءة</a></li>
+        <li><a href="/ar/guides/reading-ruler-windows.html">كيف تستخدم مسطرة قراءة على Windows (لعسر القراءة وفرط الحركة)</a></li>
+        <li><a href="/ar/guides/floating-calculator-over-other-apps-android.html">كيف تستخدم آلة حاسبة فوق التطبيقات الأخرى على Android</a></li>
+        <li><a href="/ar/guides/crypto-price-ticker-over-other-apps-android.html">كيف ترى أسعار العملات المشفّرة أثناء استخدام تطبيقات أخرى على Android</a></li>
+        <li><a href="/ar/guides/make-android-phone-louder.html">كيف تجعل صوت هاتف Android أعلى</a></li>
+        <li><a href="/ar/guides/hide-personal-info-in-screenshots-windows.html">كيف تخفي المعلومات الشخصية في لقطات الشاشة وملفات PDF على Windows</a></li>
+        <li><a href="/ar/guides/crypto-price-ticker-on-top-windows.html">كيف تُبقي شريط أسعار العملات المشفّرة فوق النوافذ الأخرى على Windows</a></li>
+        <li><a href="/ar/guides/floating-stopwatch-windows.html">كيف تُبقي ساعة إيقاف ظاهرة فوق النوافذ على Windows</a></li>
+        <li><a href="/ar/guides/choose-clipboard-manager-android.html">كيف تختار مدير حافظة لـ Android</a></li>
+        <li><a href="/ar/guides/force-screen-rotation-per-app-android.html">كيف تفرض تدوير الشاشة لكل تطبيق على Android (بدون روت)</a></li>
+        <li><a href="/ar/guides/teleprompter-over-camera-app-android.html">كيف تعرض الملقّن فوق تطبيق الكاميرا على أندرويد</a></li>
+        <li><a href="/ar/guides/floating-browser-over-other-apps-android.html">كيف تفتح موقعًا في نافذة عائمة فوق التطبيقات الأخرى على Android</a></li>
+        <li><a href="/ar/guides/sticky-notes-sync-android-windows.html">ملاحظات لاصقة تتزامن بين Android وWindows: مقارنة بين 5 تطبيقات</a></li>
+        <li><a href="/ar/guides/compare-floating-notes-apps-android.html">مقارنة تطبيقات الملاحظات العائمة على Android: 5 تطبيقات وحدودها المجانية والمزامنة</a></li>
+        <li><a href="/ar/guides/compare-clipboard-managers-android.html">مقارنة تطبيقات إدارة الحافظة على Android: 6 تطبيقات وحدودها المجانية والمزامنة مع الحاسوب</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">كوريا الجنوبية</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/ar/guides/">أدلة</a>
+        <a class="footer-email" href="/ar/privacy.html">سياسة الخصوصية</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"ar","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/clipboard-sync-android-windows.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/clipboard-sync-android-windows.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/clipboard-sync-android-windows.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/clipboard-sync-android-windows.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/clipboard-sync-android-windows.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/clipboard-sync-android-windows.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/clipboard-sync-android-windows.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/clipboard-sync-android-windows.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/clipboard-sync-android-windows.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/clipboard-sync-android-windows.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/clipboard-sync-android-windows.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/clipboard-sync-android-windows.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/clipboard-sync-android-windows.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/clipboard-sync-android-windows.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/clipboard-sync-android-windows.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/clipboard-sync-android-windows.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/clipboard-sync-android-windows.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/clipboard-sync-android-windows.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/clipboard-sync-android-windows.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/clipboard-sync-android-windows.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/clipboard-sync-android-windows.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=149"></script>
+</body>
+</html>

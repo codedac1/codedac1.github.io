@@ -326,10 +326,10 @@
     },
     "clipboard-history-windows": {
       "app": "clipboardwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Jak zobaczyć historię schowka w Windows",
       "desc": "Windows ma wbudowaną historię schowka (Win+V), ale jest krótka i znika po restarcie. Zobacz, jak z niej korzystać i jak mieć przeszukiwalną historię, która przetrwa.",
-      "intro": "Skopiujesz coś nowego i poprzedni wpis przepada — chyba że prowadzisz historię. Windows 10 i 11 mają wbudowaną historię, a menedżer schowka może przechowywać dłuższą.",
+      "intro": "Windows ma historię schowka: naciśnij Win+V. Mieści do 25 elementów i jest czyszczona przy każdym restarcie, z wyjątkiem przypiętych elementów. Aby zachować wszystko, użyj menedżera schowka. Ditto i CopyQ są bezpłatne i mają otwarty kod źródłowy, a Clipboard+ (nasza aplikacja) dodaje synchronizację z telefonem z Androidem.",
       "sections": [
         {
           "h": "Sposób 1: wbudowana historia schowka (Win+V)",
@@ -355,6 +355,15 @@
           "p": [
             "W parze z aplikacją Clipboard+ na Androida to, co skopiujesz na telefonie, wkleisz na komputerze, i odwrotnie — przez Twój własny Dysk Google. Możesz też przywracać kopie zapasowe, tworzyć tyle grup, ile potrzebujesz, i eksportować do PDF."
           ]
+        },
+        {
+          "h": "Jaki menedżer schowka do Windows wybrać?",
+          "p": [
+            "Tworzymy Clipboard+, dlatego piszemy też, kiedy lepiej wybrać inny program. Informacje pochodzą z własnych stron każdego projektu i zostały sprawdzone 30 grudnia 2026 r.",
+            "Ditto: bezpłatny, open source. Przechowuje teksty, obrazy i HTML w bazie danych, ma wyszukiwanie i może synchronizować schowki kilku komputerów. Wybierz go, jeśli pracujesz tylko na komputerach z Windows.",
+            "CopyQ: bezpłatny, do Windows, Linuksa i na Maca. Porządkuje wpisy w kartach i obsługuje skrypty. Wybierz go, jeśli chcesz coś zautomatyzować.",
+            "Clipboard+: zachowuje teksty i obrazy po restarcie, ma wyszukiwanie, grupy i okienko otwierane przy kursorze. Wybierz go, jeśli chcesz mieć swoje wpisy także na telefonie z Androidem. Synchronizacja i eksport do PDF wymagają Pro."
+          ]
         }
       ],
       "faq": [
@@ -365,6 +374,10 @@
         {
           "q": "Ile elementów przechowuje historia schowka w Windows?",
           "a": "Do 25. Starsze elementy znikają, gdy kopiujesz nowe."
+        },
+        {
+          "q": "Jaka jest dobra alternatywa dla Win+V, która zachowuje elementy po restarcie?",
+          "a": "Ditto i CopyQ są bezpłatne i oba zachowują historię po restarcie. Clipboard+ też ją zachowuje, a do tego może synchronizować historię z telefonem z Androidem przez Twój własny Google Drive (Pro)."
         }
       ]
     },
@@ -1241,6 +1254,236 @@
         {
           "q": "Czy mogę używać pływającej notatki podczas gry lub rozmowy wideo?",
           "a": "Tak. Gdy uprawnienie „Wyświetlanie nad innymi aplikacjami” jest włączone, notatka zostaje nad grą lub rozmową. W FloatNote+ możesz ukryć pasek tytułu albo zwinąć notatkę do małej ikony, żeby zasłaniała mniej ekranu."
+        }
+      ]
+    },
+    "clipboard-sync-android-windows": {
+      "app": "clipboardwin",
+      "updated": "2026-12-30",
+      "title": "Synchronizacja schowka między Androidem a Windows: porównanie 6 narzędzi",
+      "desc": "Łącze z telefonem, SwiftKey, KDE Connect, Clipboard, ClipboardFusion i Clipboard+: co synchronizują, czy zachowują historię schowka i co jest za darmo.",
+      "intro": "Jeśli potrzebujesz tylko ostatnio skopiowanej rzeczy, zacznij od aplikacji Microsoft Łącze z telefonem na obsługiwanym telefonie albo od Microsoft SwiftKey na innych telefonach z Androidem. Obie są bezpłatne. Jeśli chcesz mieć przeszukiwalną historię tekstów i obrazów i na telefonie, i na komputerze, wybierz Clipboard+, który synchronizuje się przez Twój własny Google Drive, albo Clipboard od The 1 Studio, który działa też na Macu i w przeglądarce. W obu synchronizacja jest płatna.",
+      "sections": [
+        {
+          "h": "Kto to napisał",
+          "p": [
+            "Tworzymy Clipboard+, jedno z opisanych niżej narzędzi. Informacje o pozostałych pochodzą z ich własnych stron, stron pomocy i opisów w sklepach z aplikacjami i zostały sprawdzone 30 grudnia 2026 r. „Nie podano” oznacza, że na tych stronach nie ma takiej informacji."
+          ]
+        },
+        {
+          "h": "W skrócie",
+          "p": [],
+          "table": {
+            "head": [
+              "Narzędzie",
+              "Co synchronizuje",
+              "Historia na obu urządzeniach",
+              "Którędy przechodzą dane",
+              "Koszt synchronizacji"
+            ],
+            "rows": [
+              [
+                "Microsoft Łącze z telefonem",
+                "Teksty i obrazy (obrazy powyżej 1 MB są zmniejszane)",
+                "Nie, każda kopia zastępuje poprzednią",
+                "Połączenie Łącza z telefonem między telefonem a komputerem",
+                "Bezpłatnie"
+              ],
+              [
+                "Microsoft SwiftKey",
+                "Tekst",
+                "Nie, tylko ostatni wpis, przez godzinę",
+                "Konto Microsoft",
+                "Bezpłatnie"
+              ],
+              [
+                "KDE Connect",
+                "Tekst",
+                "Nie podano",
+                "Twoja sieć lokalna",
+                "Bezpłatnie, open source"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "Teksty i obrazy",
+                "Tak",
+                "Chmura twórcy (Google Firebase)",
+                "Płatny plan"
+              ],
+              [
+                "ClipboardFusion",
+                "Elementy schowka i elementy przypięte",
+                "Nie podano dla aplikacji na telefon",
+                "Konto Binary Fortress",
+                "Pro"
+              ],
+              [
+                "Clipboard+ (nasza aplikacja)",
+                "Teksty, obrazy, fragmenty i grupy",
+                "Tak",
+                "Twój własny Google Drive",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Które będzie dla Ciebie",
+          "p": [
+            "Samsung Galaxy lub inny obsługiwany telefon, a liczy się tylko ostatnia kopia: Łącze z telefonem. Włącz w ustawieniach „Kopiowanie i wklejanie między urządzeniami”.",
+            "Inny telefon z Androidem, sam tekst: SwiftKey. Trzeba używać go jako klawiatury i zalogować się na osobiste konto Microsoft.",
+            "Zupełnie bez chmury: KDE Connect. Oba urządzenia muszą być w tej samej sieci, a na Androidzie 10 lub nowszym, aby wysłać coś z telefonu, dotykasz „Wyślij schowek”.",
+            "Także Mac lub przeglądarka: Clipboard od The 1 Studio.",
+            "Narzędzie do Windows, w którym najważniejsze są makra, a synchronizacja z telefonem jest na drugim miejscu: ClipboardFusion.",
+            "Ta sama przeszukiwalna historia na telefonie i komputerze, bez serwera twórcy po drodze: Clipboard+."
+          ]
+        },
+        {
+          "h": "W czym Clipboard+ wypada słabiej",
+          "p": [
+            "Synchronizacja wymaga Pro, a Łącze z telefonem, SwiftKey i KDE Connect są bezpłatne. Nie ma wersji na Maca, iPhone'a ani wersji internetowej. Bezpłatna wersja na Androida wyświetla reklamy.",
+            "Na Androidzie Clipboard+ nie może odczytać tego, co kopiujesz w innych aplikacjach, chyba że włączysz opcjonalny automatyczny zapis, który korzysta z usługi ułatwień dostępu. Bez niego zapisujesz kopię pływającym dymkiem, widżetem albo z menu zaznaczania tekstu."
+          ]
+        },
+        {
+          "h": "Jak skonfigurować Clipboard+ na telefonie i komputerze",
+          "p": [],
+          "steps": [
+            "Zainstaluj Clipboard+ z Google Play na telefonie i z Microsoft Store na komputerze.",
+            "W ustawieniach obu aplikacji zaloguj się na to samo konto Google.",
+            "Włącz automatyczną synchronizację. Odtąd to, co skopiujesz na komputerze, pojawi się na telefonie, a to, co zapiszesz na telefonie, pojawi się na komputerze."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy można synchronizować całą historię schowka między Androidem a Windows, a nie tylko ostatnią kopię?",
+          "a": "Tak, w aplikacji, która prowadzi własną historię na obu urządzeniach. Potrafią to Clipboard+ i Clipboard od The 1 Studio. Łącze z telefonem i SwiftKey przekazują tylko ostatnią kopię."
+        },
+        {
+          "q": "Czy jest menedżer schowka, który synchronizuje się przez mój własny Google Drive?",
+          "a": "Tak. Clipboard+ trzyma zsynchronizowane wpisy w prywatnym folderze na Twoim własnym Google Drive, który może otworzyć tylko Clipboard+. Nigdy nie przechodzą przez serwer CodeDAC."
+        },
+        {
+          "q": "Dlaczego telefon nie wysyła automatycznie tego, co kopiuję?",
+          "a": "Od Androida 10 aplikacja, której nie ma na ekranie, nie może czytać schowka. Każde narzędzie radzi sobie z tym inaczej: przyciskiem wysyłania, własną klawiaturą albo opcjonalną usługą ułatwień dostępu."
+        }
+      ]
+    },
+    "compare-clipboard-managers-android": {
+      "app": "clipboard",
+      "updated": "2026-12-30",
+      "title": "Menedżery schowka na Androida: porównanie 6 aplikacji, darmowe limity i synchronizacja z komputerem",
+      "desc": "Porównanie Clipper, Clipboard Pro, Clipboard, Clipboard+, Retrace i ClipChain: co jest za darmo, gdzie są reklamy i co synchronizuje się z komputerem.",
+      "intro": "Wszystkie sześć aplikacji przechowuje historię tego, co kopiujesz. Wybierz Clipboard+, jeśli chcesz mieć tę samą historię na komputerze z Windows przez własny Google Drive. Wybierz Clipboard Pro, jeśli wolisz zapłacić raz i nie widzieć reklam, Retrace, jeśli wpisy nigdy nie mają opuszczać telefonu, a Clipper, jeśli chcesz najpopularniejszej aplikacji. Jeśli wklejasz tylko rzeczy skopiowane kilka minut temu, wystarczy schowek klawiatury.",
+      "sections": [
+        {
+          "h": "Kto to napisał",
+          "p": [
+            "Tworzymy Clipboard+, jedną z opisanych niżej aplikacji. Informacje o pozostałych pochodzą z ich stron w Google Play, a w przypadku planów Clipboard od The 1 Studio także z witryny tej aplikacji, i zostały sprawdzone 30 grudnia 2026 r. „Nie podano” oznacza, że na tych stronach nie ma takiej informacji. Kolejność wynika z liczby pobrań, a nie z naszych preferencji."
+          ]
+        },
+        {
+          "h": "W skrócie",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikacja",
+              "Pobrania",
+              "Reklamy",
+              "Bezpłatne używanie",
+              "Wersja płatna",
+              "Komputer z Windows"
+            ],
+            "rows": [
+              [
+                "Clipper",
+                "1 mln+",
+                "Tak",
+                "Tak; wyszukiwanie i wpisy bez limitu wymagają Plus",
+                "Clipper Plus",
+                "Nie podano"
+              ],
+              [
+                "Clipboard Pro: Manager & Memo",
+                "100 tys.+",
+                "Nie",
+                "Nie (istnieje osobna wersja próbna)",
+                "Jednorazowa płatność",
+                "Wymienia tekst z przeglądarką na komputerze w tej samej sieci Wi-Fi"
+              ],
+              [
+                "Clipboard (The 1 Studio)",
+                "100 tys.+",
+                "Nie widać na stronie w sklepie",
+                "Tak, historia na jednym urządzeniu",
+                "Subskrypcja lub jednorazowa płatność",
+                "Aplikacja na Windows, synchronizacja przez chmurę twórcy (płatna)"
+              ],
+              [
+                "Clipboard+ (nasza)",
+                "10 tys.+",
+                "Tak, w wersji bezpłatnej",
+                "Tak; pływający panel i widżet pokazują 16 najnowszych wpisów",
+                "Subskrypcja lub jednorazowa płatność",
+                "Aplikacja na Windows, synchronizacja przez Twój własny Google Drive (Pro)"
+              ],
+              [
+                "Retrace",
+                "500+",
+                "Nie widać na stronie w sklepie",
+                "Tak, 300 najnowszych wpisów",
+                "Jednorazowa płatność",
+                "Brak; wpisy zostają na telefonie"
+              ],
+              [
+                "ClipChain",
+                "500+",
+                "Nie",
+                "Okres próbny, potem płatna",
+                "Jednorazowa płatność",
+                "Nie podano"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Która będzie dla Ciebie",
+          "p": [
+            "Ta sama historia na komputerze z Windows: Clipboard+ albo Clipboard od The 1 Studio. Clipboard+ korzysta z Twojego własnego Google Drive; druga aplikacja ma też wersję na Maca i wersję internetową.",
+            "Bez reklam i z jedną płatnością: Clipboard Pro albo ClipChain.",
+            "Nic nie opuszcza telefonu: Retrace. Według strony w sklepie wpisy nigdy nie są nigdzie przesyłane.",
+            "Dużo gotowych tekstów: Clipboard Pro i ClipChain mają wbudowane gotowe zwroty, a szablony w ClipChain mogą zawierać puste pola do wypełnienia. Clipboard+ przechowuje fragmenty w grupach.",
+            "Przesiadka z Clippera: Clipboard+ potrafi przywrócić plik kopii zapasowej z aplikacji Clipper.",
+            "Najpopularniejsza aplikacja: Clipper, z ponad milionem pobrań."
+          ]
+        },
+        {
+          "h": "W czym Clipboard+ wypada słabiej",
+          "p": [
+            "Wersja bezpłatna wyświetla reklamy. Jej pływający panel i widżet pokazują tylko 16 najnowszych wpisów; pełna historia jest w aplikacji. Synchronizacja z komputerem, eksport do PDF i kopia zapasowa na Google Drive to funkcje Pro. Clipboard+ ma znacznie mniej pobrań niż Clipper, nie ma też szablonów z polami do wypełnienia ani rozpoznawania tekstu na obrazach."
+          ]
+        },
+        {
+          "h": "Czego nie potrafi żadna aplikacja na Androida",
+          "p": [
+            "Od Androida 10 aplikacja działająca w tle nie może czytać schowka. Aby zapisywać wszystko, co kopiujesz, menedżer schowka, który nie jest Twoją klawiaturą, potrzebuje usługi ułatwień dostępu, którą włączasz samodzielnie. Zanim się zgodzisz, przeczytaj, do czego według aplikacji służy to uprawnienie.",
+            "W Clipboard+ ta funkcja nazywa się automatyczny zapis i jest opcjonalna. Wychwytuje tylko moment kopiowania i pomija wpisy oznaczone jako hasła."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Jaki menedżer schowka na Androida z synchronizacją z Windows jest najlepszy?",
+          "a": "Spośród tych sześciu Clipboard+ i Clipboard od The 1 Studio mają aplikację na Windows ze wspólną historią. Wybierz Clipboard+, jeśli chcesz trzymać zsynchronizowane wpisy na własnym Google Drive, albo Clipboard, jeśli używasz też Maca lub wersji internetowej. W obu synchronizacja jest płatna."
+        },
+        {
+          "q": "Które menedżery schowka na Androida nie mają reklam?",
+          "a": "Clipboard Pro i ClipChain podają na swoich stronach w Google Play, że nie mają reklam. W Clipboard+ reklamy znikają po przejściu na Pro."
+        },
+        {
+          "q": "Która aplikacja schowka ma pływające okno, z którego można wklejać?",
+          "a": "Clipboard+ ma pływający panel, który otwiera się nad dowolną aplikacją i zwija się do dymka. Clipboard Pro, Clipboard, Retrace i ClipChain też opisują pływający przycisk lub okno."
         }
       ]
     }
