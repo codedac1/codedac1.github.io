@@ -118,10 +118,10 @@
     },
     "floating-notes-over-other-apps-android": {
       "app": "floatnote",
-      "updated": "2026-11-11",
+      "updated": "2026-12-29",
       "title": "Cách giữ ghi chú nổi trên các ứng dụng khác trên Android",
       "desc": "Giữ ghi chú luôn hiện khi dùng ứng dụng khác: ghi chú nổi nằm trên mọi ứng dụng, thu gọn thành chip nhỏ và có thể hiện lên vào giờ bạn chọn.",
-      "intro": "Chép một danh sách vào biểu mẫu, xem công thức nấu ăn khi đang phát video, giữ mã đơn hàng trong tầm mắt khi trò chuyện — chuyển qua lại với ứng dụng ghi chú làm đứt mạch. Ghi chú nổi luôn ở trên màn hình, trên bất kỳ ứng dụng nào bạn đang dùng.",
+      "intro": "Để ghi chú luôn hiện khi bạn dùng một ứng dụng Android khác, hãy dùng ứng dụng ghi chú nổi như FloatNote+, hoặc mở Samsung Notes ở chế độ xem pop-up trên điện thoại Galaxy. Ghi chú vẫn ở trên màn hình khi bạn chép danh sách vào biểu mẫu, làm theo video nấu ăn, chơi game hay gọi video.",
       "sections": [
         {
           "h": "Ghi chú nổi hoạt động thế nào",
@@ -275,10 +275,10 @@
     },
     "sticky-notes-always-on-top-windows": {
       "app": "floatnotewin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-29",
       "title": "Cách giữ ghi chú dán luôn ở trên cùng trên Windows",
-      "desc": "Ghi chú trên màn hình nền cứ bị cửa sổ đang làm việc che mất. Đây là cách ghim ghi chú lên trên mọi cửa sổ — bằng PowerToys, hoặc bằng ghi chú vốn được thiết kế để nổi.",
-      "intro": "Ghi chú dán chỉ hữu ích khi bạn nhìn thấy nó. Trên Windows, ghi chú trên màn hình nền thường bị trình duyệt, tài liệu hay bảng tính đang mở che mất, nên bạn phải đi tìm. Có hai cách để giữ ghi chú ở trên cùng.",
+      "desc": "Ghi chú trên màn hình nền cứ bị cửa sổ đang làm việc che mất. Đây là cách giữ ghi chú ở trên mọi cửa sổ: nút ghim trong Sticky Notes mới hơn của Microsoft, PowerToys, hoặc ghi chú vốn được thiết kế để nổi và đồng bộ với điện thoại.",
+      "intro": "Để giữ ghi chú dán ở trên các cửa sổ khác, hãy ghim nó trong Sticky Notes mới hơn nằm trong Microsoft OneNote, ghim bất kỳ cửa sổ nào bằng PowerToys (Win+Ctrl+T), hoặc dùng một ứng dụng như FloatNote+, có ghi chú luôn nổi và còn đồng bộ với điện thoại Android của bạn.",
       "sections": [
         {
           "h": "Cách 1: ghim cửa sổ bằng PowerToys",
@@ -304,12 +304,19 @@
           "p": [
             "FloatNote+ for Windows đồng bộ với ứng dụng FloatNote+ trên Android qua chính Google Drive của bạn, nên ghi chú viết trên máy tính cũng có trên điện thoại. Ghi chú còn có thể chứa ảnh và lời nhắc, và bạn có thể chỉnh độ trong suốt cũng như xuất ghi chú."
           ]
+        },
+        {
+          "h": "Ghim ghi chú trong Sticky Notes mới hơn của Microsoft",
+          "p": [
+            "Sticky Notes mới hơn đi kèm ứng dụng OneNote trên Windows. Tách ghi chú ra thành cửa sổ riêng rồi nhấp vào biểu tượng ghim ở thanh trên cùng, ghi chú sẽ nằm trên các ứng dụng khác.",
+            "Ứng dụng Sticky Notes cũ, tách riêng, không có tính năng này. Trang hỗ trợ của Microsoft nói rằng ghi chú của nó không thể nằm trên các ứng dụng khác, vì vậy hãy dùng kèm PowerToys."
+          ]
         }
       ],
       "faq": [
         {
-          "q": "Sticky Notes của Windows có tự nằm trên các cửa sổ khác được không?",
-          "a": "Với hầu hết cấu hình thì tự nó không làm được. Bạn có thể ghim bất kỳ cửa sổ nào, kể cả cửa sổ ghi chú, bằng “Always On Top” của PowerToys (Win+Ctrl+T), hoặc dùng một ứng dụng có ghi chú vốn nổi trên các cửa sổ khác."
+          "q": "Sticky Notes của Windows có thể nằm trên các cửa sổ khác không?",
+          "a": "Có, với Sticky Notes mới hơn đi kèm OneNote: tách ghi chú ra cửa sổ riêng rồi nhấp vào biểu tượng ghim. Ứng dụng Sticky Notes cũ tự nó không làm được, nhưng bạn có thể ghim cửa sổ của nó bằng “Always On Top” của PowerToys (Win+Ctrl+T)."
         },
         {
           "q": "Ghi chú nổi có cướp tiêu điểm khi tôi đang gõ không?",
@@ -1021,6 +1028,219 @@
         {
           "q": "FloatWeb+ có thấy các trang tôi truy cập không?",
           "a": "Không. Không có tài khoản và không có máy chủ. Các trang đã lưu, cookie và thông tin đăng nhập của bạn nằm trên điện thoại của bạn."
+        }
+      ]
+    },
+    "sticky-notes-sync-android-windows": {
+      "app": "floatnotewin",
+      "updated": "2026-12-29",
+      "title": "Ghi chú dán đồng bộ giữa Android và Windows: so sánh 5 ứng dụng",
+      "desc": "Ghi chú dán nào vừa luôn nằm trên các cửa sổ khác trên máy tính, vừa có trên điện thoại Android? So sánh Microsoft Sticky Notes, Notezilla, Ferry, Memoit và FloatNote+.",
+      "intro": "Nếu bạn muốn ghi chú dán nổi trên cả máy tính Windows lẫn điện thoại Android, FloatNote+ làm được điều đó qua chính Google Drive của bạn. Nếu chỉ cần đọc ghi chú của máy tính trên điện thoại, Microsoft Sticky Notes cùng OneNote có thể là đủ. Notezilla hợp với người muốn gắn ghi chú vào tài liệu và trang web, còn Ferry có cả trên Mac, Linux và iPhone.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatNote+, một trong năm ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang web, trang hỗ trợ hoặc trang cửa hàng của chính họ, được kiểm tra ngày 29 tháng 12 năm 2026. “Không nêu” nghĩa là chúng tôi không tìm thấy thông tin ở đó, không có nghĩa là ứng dụng thiếu tính năng ấy."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Luôn ở trên cùng trên máy tính",
+              "Trên Android",
+              "Đồng bộ qua",
+              "Chi phí đồng bộ"
+            ],
+            "rows": [
+              [
+                "Microsoft Sticky Notes",
+                "Có, ở phiên bản mới hơn trong OneNote (biểu tượng ghim)",
+                "Bên trong ứng dụng OneNote",
+                "Tài khoản Microsoft",
+                "Không nêu trên các trang chúng tôi đã xem"
+              ],
+              [
+                "Notezilla",
+                "Có, tùy chọn “Stay on top”",
+                "Ứng dụng và tiện ích màn hình chính",
+                "Đám mây Notezilla.Net",
+                "Trả phí"
+              ],
+              [
+                "Ferry",
+                "Có, với mọi ghi chú",
+                "Ứng dụng, tiện ích màn hình chính và màn hình khóa",
+                "Tài khoản Ferry",
+                "Trả phí (Ferry Pro) sau 30 ngày dùng thử"
+              ],
+              [
+                "Memoit",
+                "Không nêu",
+                "Ứng dụng",
+                "Google Drive của bạn, có mã hóa",
+                "Miễn phí, có quảng cáo"
+              ],
+              [
+                "FloatNote+ (của chúng tôi)",
+                "Có, với mọi ghi chú nổi",
+                "Ghi chú nổi trên các ứng dụng khác",
+                "Chính Google Drive của bạn",
+                "Cần Pro; mua trên một trong hai thiết bị là dùng được trên cả hai"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Muốn ghi chú nổi trên cả hai màn hình: FloatNote+. Ghi chú nằm trên các cửa sổ ở máy tính và trên các ứng dụng ở điện thoại, và ghi chú mới bạn để nổi trên một thiết bị có thể nổi trên thiết bị kia sau khi đồng bộ.",
+            "Bạn đã dùng Microsoft 365 hoặc OneNote: Microsoft Sticky Notes. Ghi chú của bạn hiện trong ứng dụng OneNote trên Android, nhưng ở đó chúng không nổi trên các ứng dụng khác.",
+            "Muốn đồng bộ miễn phí và có lịch trên màn hình nền: Memoit. Ứng dụng này miễn phí, có quảng cáo, và lịch của nó hỗ trợ sự kiện lặp lại.",
+            "Muốn gắn ghi chú vào tài liệu, trang web hoặc chương trình: Notezilla. Ghi chú hiện ra khi bạn mở tài liệu hoặc trang web đó, điều mà FloatNote+ không làm được.",
+            "Bạn còn dùng Mac, Linux hoặc iPhone: Ferry. FloatNote+ chỉ chạy trên Android và Windows."
+          ]
+        },
+        {
+          "h": "FloatNote+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí chỉ cho nổi một ghi chú mỗi lần, và ứng dụng Android có quảng cáo. Đồng bộ trên điện thoại là tính năng Pro. Không có phiên bản cho iPhone, Mac hay web, và đây là ứng dụng mới hơn, có ít đánh giá hơn Notezilla hay ứng dụng của Microsoft."
+          ]
+        },
+        {
+          "h": "Thiết lập FloatNote+ trên điện thoại và máy tính",
+          "p": [],
+          "steps": [
+            "Cài FloatNote+ từ Google Play trên điện thoại và từ Microsoft Store trên máy tính.",
+            "Trong cả hai ứng dụng, mở phần cài đặt và đăng nhập Google Drive bằng cùng một tài khoản Google.",
+            "Bật đồng bộ tự động. Viết ghi chú trên một thiết bị và nó sẽ hiện trên thiết bị kia sau khi đồng bộ.",
+            "Để ghi chú mới cũng nổi lên trên thiết bị kia, hãy bật “Hiện ghi chú mới từ thiết bị khác”."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Microsoft Sticky Notes có đồng bộ với Android không?",
+          "a": "Có. Đăng nhập bằng cùng một tài khoản Microsoft và ghi chú của bạn sẽ hiện trong ứng dụng OneNote trên Android, ở mục Sticky Notes. Chúng mở bên trong OneNote và không nổi trên các ứng dụng khác."
+        },
+        {
+          "q": "Ghi chú dán nào luôn ở trên cùng trên Windows và cũng nổi trên Android?",
+          "a": "FloatNote+ làm được cả hai: ghi chú nằm trên các cửa sổ khác ở máy tính và trên các ứng dụng khác ở điện thoại, và đồng bộ qua chính Google Drive của bạn."
+        },
+        {
+          "q": "Ghi chú của tôi có đi qua máy chủ của nhà phát triển không?",
+          "a": "Với FloatNote+ thì không. Ghi chú đồng bộ qua một thư mục riêng tư của ứng dụng trong chính Google Drive của bạn. Các ứng dụng khác thì khác nhau: Notezilla dùng đám mây riêng, còn Ferry dùng tài khoản Ferry."
+        }
+      ]
+    },
+    "compare-floating-notes-apps-android": {
+      "app": "floatnote",
+      "updated": "2026-12-29",
+      "title": "So sánh 5 ứng dụng ghi chú nổi cho Android: giới hạn miễn phí và đồng bộ",
+      "desc": "So sánh Floating Notes, StickyHover, Side Notes, Nivo và FloatNote+: bản miễn phí cho nổi bao nhiêu ghi chú, ứng dụng nào có quảng cáo, trả tiền ra sao và ứng dụng nào đồng bộ với máy tính Windows.",
+      "intro": "Cả năm ứng dụng ở đây đều giữ ghi chú nằm trên các ứng dụng Android khác. Chọn FloatNote+ nếu bạn muốn chính những ghi chú đó nổi cả trên máy tính Windows. Chọn StickyHover, Side Notes hoặc Nivo nếu bạn không muốn quảng cáo, và chọn Floating Notes nếu bạn muốn ứng dụng được dùng nhiều nhất.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatNote+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, riêng giới hạn miễn phí của StickyHover lấy từ trang web của ứng dụng này, được kiểm tra ngày 29 tháng 12 năm 2026. “Không nêu” nghĩa là trang đó không nói đến. Thứ tự xếp theo lượt tải xuống, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Quảng cáo",
+              "Số ghi chú nổi cùng lúc, miễn phí",
+              "Bản trả phí",
+              "Đồng bộ hoặc sao lưu"
+            ],
+            "rows": [
+              [
+                "Floating Notes - Sticky Notes (424 APPS)",
+                "Hơn 1 triệu",
+                "Có",
+                "Không nêu",
+                "Mua trong ứng dụng",
+                "Đồng bộ giữa các thiết bị Android"
+              ],
+              [
+                "StickyHover",
+                "Hơn 5.000",
+                "Không",
+                "1",
+                "Đăng ký hoặc mua một lần",
+                "Sao lưu lên Google Drive (Pro)"
+              ],
+              [
+                "Side Notes",
+                "Hơn 5.000",
+                "Không",
+                "1",
+                "Mua một lần",
+                "Sao lưu ra tệp hoặc thư mục"
+              ],
+              [
+                "FloatNote+ (của chúng tôi)",
+                "Hơn 1.000",
+                "Có, ở bản miễn phí",
+                "1",
+                "Đăng ký hoặc mua một lần",
+                "Đồng bộ hai chiều với điện thoại và máy tính Windows qua Google Drive của bạn (Pro)"
+              ],
+              [
+                "Nivo",
+                "Hơn 100",
+                "Không",
+                "2 (tối đa 10 ghi chú)",
+                "Mua một lần",
+                "Tệp sao lưu"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Muốn có cùng những ghi chú đó trên máy tính Windows: FloatNote+. Trong năm ứng dụng này, chỉ có trang cửa hàng của FloatNote+ nói đến ứng dụng Windows.",
+            "Không quảng cáo và không cần tài khoản: StickyHover, Side Notes hoặc Nivo.",
+            "Muốn nổi nhiều hơn một ghi chú mà không trả tiền: Nivo, cho phép hai ghi chú.",
+            "Muốn ghi chú chỉ hiện trên ứng dụng đã chọn hoặc trong lúc gọi điện: StickyHover (Pro).",
+            "Muốn ứng dụng được dùng nhiều nhất: Floating Notes, với hơn một triệu lượt tải xuống."
+          ]
+        },
+        {
+          "h": "FloatNote+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí có quảng cáo, chỉ cho nổi một ghi chú mỗi lần và giữ một lời nhắc. Đính kèm hình ảnh và đồng bộ là tính năng Pro. Ứng dụng có ít lượt tải xuống và đánh giá hơn Floating Notes rất nhiều, và không có ghi âm giọng nói hay vẽ."
+          ]
+        },
+        {
+          "h": "Trước khi cài bất kỳ ứng dụng nào",
+          "p": [
+            "Mọi ứng dụng ghi chú nổi đều cần quyền “Hiển thị trên các ứng dụng khác” của Android. Nếu ghi chú biến mất sau một lúc, hãy kiểm tra xem trình tiết kiệm pin của điện thoại có đang đóng ứng dụng không.",
+            "Trên điện thoại Samsung Galaxy, bạn có thể thử mở Samsung Notes ở chế độ xem pop-up trước. Nếu một cửa sổ phải mở lại mỗi lần là đủ, bạn không cần cài thêm ứng dụng."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng ghi chú nổi nào cho Android đồng bộ với máy tính Windows?",
+          "a": "FloatNote+. Ứng dụng này có phiên bản Windows, và ghi chú đồng bộ hai chiều qua chính Google Drive của bạn. Đồng bộ trên điện thoại cần Pro."
+        },
+        {
+          "q": "Ứng dụng ghi chú nổi nào không có quảng cáo?",
+          "a": "StickyHover, Side Notes và Nivo ghi trên trang Google Play của họ là không có quảng cáo. FloatNote+ bỏ quảng cáo khi bạn dùng Pro."
+        },
+        {
+          "q": "Tôi có thể dùng ghi chú nổi khi chơi game hoặc gọi video không?",
+          "a": "Có. Khi đã bật quyền hiển thị trên ứng dụng khác, ghi chú vẫn nằm trên game hoặc cuộc gọi. Trong FloatNote+, bạn có thể ẩn thanh tiêu đề hoặc thu gọn ghi chú thành biểu tượng nhỏ để nó che ít màn hình hơn."
         }
       ]
     }

@@ -234,6 +234,8 @@ FAQ:
   A: Yes, if your head unit has Google Play and runs Android 8.0 or later. Notes float on top of navigation or music. The setup screens are laid out for wide, short landscape displays. The head unit must allow “Display over other apps”.
 - Q: Can a note pop up at a set time?
   A: Yes. Set a time and your note pops up on screen with a notification — once, every day, on weekdays, or only on the days you pick.
+- Q: Can I use it during games and video calls?
+  A: Yes. The note stays above the game or call. Hide the title bar so only the note shows, or fold it into a small icon and open it when you need it.
 
 Page: https://codedac.com/apps/floatnote.html
 Store: https://play.google.com/store/apps/details?id=com.codedac.floatnote
@@ -568,7 +570,7 @@ Page: https://codedac.com/guides/open-app-automatically-after-reboot-android.htm
 
 ## How to keep a note on top of other apps on Android
 
-Copying a list into a form, checking a recipe while a video plays, keeping an order number in view in a chat — switching back and forth to your notes app breaks the flow. A floating note stays on screen over whatever app you are using.
+To keep a note visible while you use another Android app, use a floating notes app such as FloatNote+, or open Samsung Notes in pop-up view on a Galaxy phone. The note stays on screen while you copy a list into a form, follow a recipe video, play a game or take a video call.
 
 ### How floating notes work
 
@@ -674,7 +676,7 @@ Page: https://codedac.com/guides/hide-personal-info-in-screenshots.html
 
 ## How to keep a sticky note always on top on Windows
 
-A sticky note is only useful if you can see it. On Windows, notes on the desktop usually end up behind the browser, document or spreadsheet you are working in, so you have to dig for them. There are two ways to keep a note on top.
+To keep a sticky note on top of other windows, pin it in the newer Sticky Notes inside Microsoft OneNote, pin any window with PowerToys (Win+Ctrl+T), or use an app such as FloatNote+ whose notes always float and also sync with your Android phone.
 
 ### Option 1: pin a window with PowerToys
 
@@ -695,8 +697,14 @@ FloatNote+ for Windows (our app) keeps each note as a small chip above every win
 
 FloatNote+ for Windows syncs with the FloatNote+ Android app through your own Google Drive, so a note you write on your PC is on your phone. Notes can also hold images and reminders, and you can adjust their opacity and export them.
 
+### Pin a note in Microsoft's newer Sticky Notes
+
+The newer Sticky Notes comes with the OneNote app on Windows. Pop a note out into its own window and click the pin icon in its top bar, and the note stays above other apps.
+
+The older, separate Sticky Notes app does not have this. Microsoft's support page says its notes cannot stay on top of other applications, so use PowerToys with it.
+
 - Q: Can Windows Sticky Notes stay on top of other windows?
-  A: Not by themselves in most setups. You can pin any window, including a notes window, with PowerToys Always On Top (Win+Ctrl+T), or use an app whose notes float above other windows by design.
+  A: Yes, in the newer Sticky Notes that comes with OneNote: pop the note out and click the pin icon. The older Sticky Notes app cannot do it by itself, but you can pin its window with PowerToys Always On Top (Win+Ctrl+T).
 - Q: Does a floating note steal focus from what I'm typing?
   A: FloatNote+ chips don't. Clicking or dragging a chip leaves your cursor in the app you were using; only an opened card takes focus, because you type into it.
 
@@ -1177,3 +1185,104 @@ In another app, share a link and choose "Floating window" (FloatWeb+). It opens 
   A: No. There is no account and no server. Your saved sites, cookies and logins stay on your phone.
 
 Page: https://codedac.com/guides/floating-browser-over-other-apps-android.html
+
+## Sticky notes that sync between Android and Windows: 5 apps compared
+
+If you want sticky notes that float on both your Windows PC and your Android phone, FloatNote+ does that through your own Google Drive. If you only need to read your PC notes on the phone, Microsoft Sticky Notes with OneNote may be enough. Notezilla suits people who attach notes to documents and websites, and Ferry covers Mac, Linux and iPhone too.
+
+### Who wrote this
+
+We make FloatNote+, one of the five apps below. The facts about the other apps come from their own websites, support pages or store listings, checked on December 29, 2026. "Not stated" means we did not find it there, not that the app lacks it.
+
+### At a glance
+
+| App | Stays on top on the PC | On Android | Syncs through | Cost of syncing |
+| --- | --- | --- | --- | --- |
+| Microsoft Sticky Notes | Yes, in the newer version inside OneNote (pin icon) | Inside the OneNote app | Microsoft account | Not stated on the pages we checked |
+| Notezilla | Yes, "Stay on top" option | App and home screen widgets | Notezilla.Net cloud | Paid |
+| Ferry | Yes, any note | App, home and lock screen widgets | Ferry account | Paid (Ferry Pro) after a 30-day trial |
+| Memoit | Not stated | App | Your Google Drive, encrypted | Free, with ads |
+| FloatNote+ (ours) | Yes, every floating note | Notes float over other apps | Your own Google Drive | Needs Pro; bought on either device, it works on both |
+
+### Which one fits you
+
+Notes that float on both screens: FloatNote+. A note stays above your windows on the PC and above your apps on the phone, and a new note left floating on one device can float on the other after sync.
+
+You already use Microsoft 365 or OneNote: Microsoft Sticky Notes. Your notes appear in the OneNote app on Android, but they do not float over other apps there.
+
+Free sync and a calendar on the desktop: Memoit. It is free with ads, and its calendar handles repeating events.
+
+Notes attached to a document, website or program: Notezilla. The note comes up when you open that document or site, which FloatNote+ cannot do.
+
+You also use a Mac, Linux or an iPhone: Ferry. FloatNote+ runs only on Android and Windows.
+
+### Where FloatNote+ is weaker
+
+The free version floats one note at a time, and the Android app shows ads. Sync on the phone is a Pro feature. There is no iPhone, Mac or web version, and it is a newer app with fewer reviews than Notezilla or Microsoft's.
+
+### Set up FloatNote+ on your phone and PC
+
+
+
+1. Install FloatNote+ from Google Play on the phone and from the Microsoft Store on the PC.
+2. In both apps, open Settings and sign in to Google Drive with the same Google account.
+3. Turn on automatic sync. Write a note on one device and it appears on the other after sync.
+4. To have new notes pop up on the other device as well, turn on "Show new notes from other devices".
+
+- Q: Does Microsoft Sticky Notes sync with Android?
+  A: Yes. Sign in with the same Microsoft account and your notes appear in the OneNote app on Android under Sticky Notes. They open inside OneNote and do not float over other apps.
+- Q: Which sticky notes stay on top on Windows and float on Android too?
+  A: FloatNote+ does both: notes stay above other windows on the PC and above other apps on the phone, and they sync through your own Google Drive.
+- Q: Do my notes go through the developer's server?
+  A: With FloatNote+, no. They sync through a private app folder in your own Google Drive. Other apps differ: Notezilla uses its own cloud and Ferry uses a Ferry account.
+
+Page: https://codedac.com/guides/sticky-notes-sync-android-windows.html
+
+## Floating notes apps for Android compared: 5 apps, free limits and sync
+
+All five apps here keep a note on top of other Android apps. Choose FloatNote+ if you want the same notes floating on a Windows PC. Choose StickyHover, Side Notes or Nivo if you want no ads, and Floating Notes if you want the most widely used app.
+
+### Who wrote this
+
+We make FloatNote+, one of the apps below. The facts about the other apps come from their Google Play listings, plus StickyHover's website for its free limit, checked on December 29, 2026. "Not stated" means the listing does not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | Ads | Notes floating at once, free | Paid version | Sync or backup |
+| --- | --- | --- | --- | --- | --- |
+| Floating Notes - Sticky Notes (424 APPS) | 1M+ | Yes | Not stated | In-app purchases | Sync across Android devices |
+| StickyHover | 5K+ | No | 1 | Subscription or one-time | Google Drive backup (Pro) |
+| Side Notes | 5K+ | No | 1 | One-time | Backup to a file or folder |
+| FloatNote+ (ours) | 1K+ | Yes, in the free version | 1 | Subscription or one-time | Two-way sync with phones and Windows PCs through your Google Drive (Pro) |
+| Nivo | 100+ | No | 2 (up to 10 notes) | One-time | Backup file |
+
+### Which one fits you
+
+The same notes on a Windows PC: FloatNote+. It is the only one of these five whose listing describes a Windows app.
+
+No ads and no account: StickyHover, Side Notes or Nivo.
+
+More than one note floating without paying: Nivo, which allows two.
+
+A note that appears only over a chosen app, or during a phone call: StickyHover (Pro).
+
+The most widely used app: Floating Notes, with over a million downloads.
+
+### Where FloatNote+ is weaker
+
+The free version shows ads, floats one note at a time and keeps one reminder. Attaching images and syncing are Pro features. It has far fewer downloads and reviews than Floating Notes, and it does not offer voice memos or drawing.
+
+### Before you install any of them
+
+Every floating notes app needs Android's "Display over other apps" permission. If a note disappears after a while, check whether your phone's battery saver is closing the app.
+
+On a Samsung Galaxy phone, you can open Samsung Notes in pop-up view first. If one window that you reopen each time is enough, you do not need an extra app.
+
+- Q: Which floating notes app for Android syncs with a Windows PC?
+  A: FloatNote+. It has a Windows app, and notes sync both ways through your own Google Drive. Sync on the phone needs Pro.
+- Q: Which floating notes apps have no ads?
+  A: StickyHover, Side Notes and Nivo say in their Google Play listings that they have no ads. FloatNote+ removes ads with Pro.
+- Q: Can I use a floating note while playing a game or on a video call?
+  A: Yes. With the overlay permission on, the note stays above the game or call. In FloatNote+, you can hide the title bar or fold the note into a small icon so it covers less of the screen.
+
+Page: https://codedac.com/guides/compare-floating-notes-apps-android.html

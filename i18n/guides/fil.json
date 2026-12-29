@@ -118,10 +118,10 @@
     },
     "floating-notes-over-other-apps-android": {
       "app": "floatnote",
-      "updated": "2026-11-11",
+      "updated": "2026-12-29",
       "title": "Paano panatilihin ang nota sa ibabaw ng ibang app sa Android",
       "desc": "Panatilihing nakikita ang nota habang gumagamit ka ng ibang app: isang floating note na nananatili sa ibabaw ng kahit anong app, natitiklop bilang maliit na chip, at puwedeng lumabas sa oras na pinili mo.",
-      "intro": "Pagkopya ng listahan sa isang form, pagtingin sa recipe habang may video, pagpapanatiling nakikita ang order number sa chat — naaantala ka sa paulit-ulit na paglipat sa notes app. Nananatili sa screen ang floating note sa ibabaw ng kahit anong app na ginagamit mo.",
+      "intro": "Para manatiling nakikita ang nota habang gumagamit ka ng ibang Android app, gumamit ng floating notes app tulad ng FloatNote+, o buksan ang Samsung Notes sa pop-up view sa Galaxy phone. Nananatili sa screen ang nota habang kumokopya ka ng listahan sa isang form, sumusunod sa recipe video, naglalaro o nasa video call.",
       "sections": [
         {
           "h": "Paano gumagana ang floating notes",
@@ -275,10 +275,10 @@
     },
     "sticky-notes-always-on-top-windows": {
       "app": "floatnotewin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-29",
       "title": "Paano panatilihing laging nasa ibabaw ang sticky note sa Windows",
-      "desc": "Natatakpan ang mga nota sa desktop ng window na pinagtatrabahuhan mo. Narito kung paano i-pin ang nota sa ibabaw ng bawat window — gamit ang PowerToys, o gamit ang mga notang ginawa talagang lumutang.",
-      "intro": "May silbi lang ang sticky note kung nakikita mo ito. Sa Windows, kadalasang natatakpan ang mga nota sa desktop ng browser, dokumento o spreadsheet na pinagtatrabahuhan mo, kaya kailangan mo pang hanapin ang mga ito. May dalawang paraan para manatili sa ibabaw ang nota.",
+      "desc": "Natatakpan ang mga nota sa desktop ng window na pinagtatrabahuhan mo. Narito kung paano panatilihin ang nota sa ibabaw ng bawat window: ang pin sa mas bagong Sticky Notes ng Microsoft, ang PowerToys, o mga notang ginawa talagang lumutang at nagsi-sync sa telepono mo.",
+      "intro": "Para manatili ang sticky note sa ibabaw ng ibang window, i-pin ito sa mas bagong Sticky Notes sa loob ng Microsoft OneNote, mag-pin ng kahit anong window gamit ang PowerToys (Win+Ctrl+T), o gumamit ng app tulad ng FloatNote+ na laging lumulutang ang mga nota at nagsi-sync din sa Android phone mo.",
       "sections": [
         {
           "h": "Opsyon 1: mag-pin ng window gamit ang PowerToys",
@@ -304,12 +304,19 @@
           "p": [
             "Nagsi-sync ang FloatNote+ for Windows sa FloatNote+ Android app sa pamamagitan ng sarili mong Google Drive, kaya ang notang sinulat mo sa PC ay nasa telepono mo rin. Puwede ring maglaman ang mga nota ng larawan at paalala, at maaari mong i-adjust ang opacity ng mga ito at i-export ang mga ito."
           ]
+        },
+        {
+          "h": "Mag-pin ng nota sa mas bagong Sticky Notes ng Microsoft",
+          "p": [
+            "Kasama ng OneNote app sa Windows ang mas bagong Sticky Notes. Ilabas ang nota sa sarili nitong window at i-click ang pin icon sa bar sa itaas nito, at mananatili ang nota sa ibabaw ng ibang app.",
+            "Wala nito ang mas luma at hiwalay na Sticky Notes app. Ayon sa support page ng Microsoft, hindi puwedeng manatili ang mga nota nito sa ibabaw ng ibang application, kaya gamitan ito ng PowerToys."
+          ]
         }
       ],
       "faq": [
         {
           "q": "Puwede bang manatili ang Windows Sticky Notes sa ibabaw ng ibang window?",
-          "a": "Sa karamihan ng setup, hindi nang kusa. Mapi-pin mo ang kahit anong window, kasama ang notes window, gamit ang “Always On Top” ng PowerToys (Win+Ctrl+T), o gumamit ng app na ang mga nota ay ginawa talagang lumutang sa ibabaw ng ibang window."
+          "a": "Oo, sa mas bagong Sticky Notes na kasama ng OneNote: ilabas ang nota sa sarili nitong window at i-click ang pin icon. Hindi ito kaya ng mas lumang Sticky Notes app nang mag-isa, pero mapi-pin mo ang window nito gamit ang “Always On Top” ng PowerToys (Win+Ctrl+T)."
         },
         {
           "q": "Inaagaw ba ng floating note ang focus mula sa tinatype ko?",
@@ -1021,6 +1028,219 @@
         {
           "q": "Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?",
           "a": "Hindi. Walang account at walang server. Nasa telepono mo lang ang mga naka-save mong site, cookies at login."
+        }
+      ]
+    },
+    "sticky-notes-sync-android-windows": {
+      "app": "floatnotewin",
+      "updated": "2026-12-29",
+      "title": "Sticky notes na nagsi-sync sa Android at Windows: paghahambing ng 5 app",
+      "desc": "Aling sticky notes ang nananatili sa ibabaw ng ibang window sa PC at nakakarating din sa Android phone mo? Pinaghambing ang Microsoft Sticky Notes, Notezilla, Ferry, Memoit at FloatNote+.",
+      "intro": "Kung gusto mo ng sticky notes na lumulutang sa Windows PC at sa Android phone mo, ginagawa iyon ng FloatNote+ sa pamamagitan ng sarili mong Google Drive. Kung kailangan mo lang basahin sa telepono ang mga nota mo sa PC, maaaring sapat na ang Microsoft Sticky Notes kasama ang OneNote. Bagay ang Notezilla sa mga nagkakabit ng nota sa mga dokumento at website, at gumagana rin ang Ferry sa Mac, Linux at iPhone.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatNote+, isa sa limang app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa sarili nilang website, support page o store listing, na tiningnan namin noong Disyembre 29, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay hindi namin ito nakita roon, hindi na wala nito ang app."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Nananatili sa ibabaw sa PC",
+              "Sa Android",
+              "Paraan ng pag-sync",
+              "Gastos sa pag-sync"
+            ],
+            "rows": [
+              [
+                "Microsoft Sticky Notes",
+                "Oo, sa mas bagong bersyon sa loob ng OneNote (pin icon)",
+                "Sa loob ng OneNote app",
+                "Microsoft account",
+                "Hindi nakasaad sa mga page na tiningnan namin"
+              ],
+              [
+                "Notezilla",
+                "Oo, “Stay on top” na opsyon",
+                "App at mga widget sa home screen",
+                "Notezilla.Net cloud",
+                "May bayad"
+              ],
+              [
+                "Ferry",
+                "Oo, kahit anong nota",
+                "App, mga widget sa home screen at lock screen",
+                "Ferry account",
+                "May bayad (Ferry Pro) pagkatapos ng 30 araw na trial"
+              ],
+              [
+                "Memoit",
+                "Hindi nakasaad",
+                "App",
+                "Google Drive mo, naka-encrypt",
+                "Libre, may mga ad"
+              ],
+              [
+                "FloatNote+ (aming app)",
+                "Oo, bawat floating note",
+                "Lumulutang ang mga nota sa ibabaw ng ibang app",
+                "Sarili mong Google Drive",
+                "Kailangan ng Pro; bilhin sa alinmang device, gagana sa dalawa"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Mga notang lumulutang sa dalawang screen: FloatNote+. Nananatili ang nota sa ibabaw ng mga window mo sa PC at sa ibabaw ng mga app mo sa telepono, at ang bagong notang iniwan mong nakalutang sa isang device ay puwedeng lumutang din sa isa pa pagkatapos ng sync.",
+            "Gumagamit ka na ng Microsoft 365 o OneNote: Microsoft Sticky Notes. Lumalabas ang mga nota mo sa OneNote app sa Android, pero hindi lumulutang ang mga ito roon sa ibabaw ng ibang app.",
+            "Libreng sync at kalendaryo sa desktop: Memoit. Libre ito na may mga ad, at kaya ng kalendaryo nito ang mga umuulit na event.",
+            "Mga notang nakakabit sa dokumento, website o program: Notezilla. Lumalabas ang nota kapag binuksan mo ang dokumento o site na iyon, na hindi kayang gawin ng FloatNote+.",
+            "Gumagamit ka rin ng Mac, Linux o iPhone: Ferry. Sa Android at Windows lang gumagana ang FloatNote+."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatNote+",
+          "p": [
+            "Isang nota lang sa bawat pagkakataon ang napapalutang ng libreng bersyon, at may mga ad ang Android app. Pro feature ang sync sa telepono. Walang bersyon para sa iPhone, Mac o web, at mas bagong app ito na mas kaunti ang review kaysa sa Notezilla o sa app ng Microsoft."
+          ]
+        },
+        {
+          "h": "I-set up ang FloatNote+ sa telepono at PC mo",
+          "p": [],
+          "steps": [
+            "I-install ang FloatNote+ mula sa Google Play sa telepono at mula sa Microsoft Store sa PC.",
+            "Sa dalawang app, buksan ang Settings at mag-sign in sa Google Drive gamit ang iisang Google account.",
+            "I-on ang automatic sync. Magsulat ng nota sa isang device at lalabas ito sa isa pa pagkatapos ng sync.",
+            "Para kusang lumitaw din sa screen ng isa pang device ang mga bagong nota, i-on ang “Ipakita ang mga bagong note mula sa ibang device”."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Nagsi-sync ba ang Microsoft Sticky Notes sa Android?",
+          "a": "Oo. Mag-sign in gamit ang parehong Microsoft account at lalabas ang mga nota mo sa OneNote app sa Android, sa ilalim ng Sticky Notes. Bumubukas ang mga ito sa loob ng OneNote at hindi lumulutang sa ibabaw ng ibang app."
+        },
+        {
+          "q": "Aling sticky notes ang nananatili sa ibabaw sa Windows at lumulutang din sa Android?",
+          "a": "Parehong ginagawa ito ng FloatNote+: nananatili ang mga nota sa ibabaw ng ibang window sa PC at sa ibabaw ng ibang app sa telepono, at nagsi-sync ang mga ito sa pamamagitan ng sarili mong Google Drive."
+        },
+        {
+          "q": "Dumadaan ba ang mga nota ko sa server ng developer?",
+          "a": "Sa FloatNote+, hindi. Nagsi-sync ang mga ito sa pamamagitan ng pribadong folder ng app sa sarili mong Google Drive. Iba ang paraan ng ibang app: sariling cloud ang gamit ng Notezilla at Ferry account ang gamit ng Ferry."
+        }
+      ]
+    },
+    "compare-floating-notes-apps-android": {
+      "app": "floatnote",
+      "updated": "2026-12-29",
+      "title": "Paghahambing ng floating notes apps para sa Android: 5 app, limitasyon ng libre at sync",
+      "desc": "Pinaghambing ang Floating Notes, StickyHover, Side Notes, Nivo at FloatNote+: ilang nota ang lumulutang nang libre, alin ang may mga ad, paano ang bayad, at alin ang nagsi-sync sa Windows PC.",
+      "intro": "Pinananatili ng lahat ng limang app dito ang nota sa ibabaw ng ibang Android app. Piliin ang FloatNote+ kung gusto mong lumutang din sa Windows PC ang parehong mga nota. Piliin ang StickyHover, Side Notes o Nivo kung ayaw mo ng mga ad, at ang Floating Notes kung gusto mo ang app na pinakamaraming gumagamit.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatNote+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, pati sa website ng StickyHover para sa limitasyon ng libreng bersyon nito, na tiningnan namin noong Disyembre 29, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay hindi ito binabanggit sa listing. Ayon sa dami ng download ang pagkakasunod-sunod, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Mga ad",
+              "Sabay-sabay na lumulutang na nota, libre",
+              "Bayad na bersyon",
+              "Sync o backup"
+            ],
+            "rows": [
+              [
+                "Floating Notes - Sticky Notes (424 APPS)",
+                "1M+",
+                "Oo",
+                "Hindi nakasaad",
+                "Mga in-app purchase",
+                "Sync sa pagitan ng mga Android device"
+              ],
+              [
+                "StickyHover",
+                "5K+",
+                "Wala",
+                "1",
+                "Subscription o isang beses na bayad",
+                "Backup sa Google Drive (Pro)"
+              ],
+              [
+                "Side Notes",
+                "5K+",
+                "Wala",
+                "1",
+                "Isang beses na bayad",
+                "Backup sa file o folder"
+              ],
+              [
+                "FloatNote+ (aming app)",
+                "1K+",
+                "Oo, sa libreng bersyon",
+                "1",
+                "Subscription o isang beses na bayad",
+                "Two-way sync sa mga telepono at Windows PC sa pamamagitan ng Google Drive mo (Pro)"
+              ],
+              [
+                "Nivo",
+                "100+",
+                "Wala",
+                "2 (hanggang 10 nota)",
+                "Isang beses na bayad",
+                "Backup file"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Parehong mga nota sa Windows PC: FloatNote+. Sa limang ito, ito lang ang may listing na naglalarawan ng Windows app.",
+            "Walang ad at walang account: StickyHover, Side Notes o Nivo.",
+            "Higit sa isang lumulutang na nota nang hindi nagbabayad: Nivo, na pumapayag ng dalawa.",
+            "Notang lumalabas lang sa ibabaw ng piniling app, o habang may tawag sa telepono: StickyHover (Pro).",
+            "Ang app na pinakamaraming gumagamit: Floating Notes, na may mahigit isang milyong download."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatNote+",
+          "p": [
+            "May mga ad ang libreng bersyon, isang nota lang sa bawat pagkakataon ang napapalutang nito, at isang paalala lang ang naitatabi. Pro feature ang paglalagay ng larawan at ang sync. Mas kaunti nang malayo ang mga download at review nito kaysa sa Floating Notes, at wala itong voice memo o drawing."
+          ]
+        },
+        {
+          "h": "Bago mo i-install ang alinman sa mga ito",
+          "p": [
+            "Kailangan ng bawat floating notes app ang pahintulot ng Android na “Ipakita sa ibabaw ng ibang app”. Kung nawawala ang nota pagkaraan ng ilang sandali, tingnan kung isinasara ng battery saver ng telepono mo ang app.",
+            "Sa Samsung Galaxy phone, puwede mo munang subukang buksan ang Samsung Notes sa pop-up view. Kung sapat na ang isang window na bubuksan mo ulit sa bawat pagkakataon, hindi mo na kailangan ng dagdag na app."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aling floating notes app para sa Android ang nagsi-sync sa Windows PC?",
+          "a": "FloatNote+. May Windows app ito, at two-way ang sync ng mga nota sa pamamagitan ng sarili mong Google Drive. Kailangan ng Pro para sa sync sa telepono."
+        },
+        {
+          "q": "Aling floating notes apps ang walang ad?",
+          "a": "Sinasabi ng StickyHover, Side Notes at Nivo sa kanilang Google Play listing na wala silang mga ad. Inaalis ng FloatNote+ ang mga ad kapag may Pro."
+        },
+        {
+          "q": "Puwede ba akong gumamit ng floating note habang naglalaro o nasa video call?",
+          "a": "Oo. Kapag naka-on ang overlay permission, nananatili ang nota sa ibabaw ng laro o tawag. Sa FloatNote+, puwede mong itago ang title bar o tiklupin ang nota bilang maliit na icon para mas kaunting bahagi ng screen ang matakpan nito."
         }
       ]
     }

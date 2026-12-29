@@ -118,10 +118,10 @@
     },
     "floating-notes-over-other-apps-android": {
       "app": "floatnote",
-      "updated": "2026-11-11",
+      "updated": "2026-12-29",
       "title": "Android: Notiz über anderen Apps im Vordergrund halten",
       "desc": "Behalte eine Notiz im Blick, während du eine andere App nutzt: eine schwebende Notiz über jeder App, die sich zu einem kleinen Chip einklappt und zu einer Zeit deiner Wahl auftauchen kann.",
-      "intro": "Eine Liste in ein Formular übertragen, ein Rezept lesen, während ein Video läuft, eine Bestellnummer im Chat im Blick behalten – ständig zur Notizen-App zu wechseln, reißt dich raus. Eine schwebende Notiz bleibt auf dem Bildschirm, egal welche App du gerade nutzt.",
+      "intro": "Um eine Notiz im Blick zu behalten, während du eine andere Android-App nutzt, verwende eine App für schwebende Notizen wie FloatNote+ oder öffne auf einem Galaxy-Handy Samsung Notes in der Pop-up-Ansicht. Die Notiz bleibt auf dem Bildschirm, während du eine Liste in ein Formular überträgst, einem Rezeptvideo folgst, spielst oder einen Videoanruf führst.",
       "sections": [
         {
           "h": "So funktionieren schwebende Notizen",
@@ -275,10 +275,10 @@
     },
     "sticky-notes-always-on-top-windows": {
       "app": "floatnotewin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-29",
       "title": "Windows: Haftnotiz immer im Vordergrund halten",
-      "desc": "Notizen auf dem Desktop landen hinter dem Fenster, in dem du arbeitest. So heftest du eine Notiz über jedes Fenster – mit PowerToys oder mit Notizen, die von Haus aus schweben.",
-      "intro": "Eine Haftnotiz nützt nur, wenn du sie siehst. Unter Windows landen Notizen auf dem Desktop meist hinter dem Browser, dem Dokument oder der Tabelle, in der du arbeitest, und du musst sie erst suchen. Es gibt zwei Wege, eine Notiz im Vordergrund zu halten.",
+      "desc": "Notizen auf dem Desktop landen hinter dem Fenster, in dem du arbeitest. So hältst du eine Notiz über jedem Fenster: mit dem Pin in Microsofts neueren Kurznotizen, mit PowerToys oder mit Notizen, die von Haus aus schweben und sich mit deinem Handy synchronisieren.",
+      "intro": "Um eine Haftnotiz über anderen Fenstern zu halten, hefte sie in den neueren Kurznotizen (Sticky Notes) in Microsoft OneNote an, hefte ein beliebiges Fenster mit PowerToys an (Win+Ctrl+T) oder nutze eine App wie FloatNote+, deren Notizen immer schweben und sich auch mit deinem Android-Handy synchronisieren.",
       "sections": [
         {
           "h": "Möglichkeit 1: ein Fenster mit PowerToys anheften",
@@ -304,12 +304,19 @@
           "p": [
             "FloatNote+ for Windows synchronisiert sich über dein eigenes Google Drive mit der Android-App FloatNote+ – eine Notiz, die du am PC schreibst, ist also auch auf deinem Handy. Notizen können außerdem Bilder und Erinnerungen enthalten, und du kannst ihre Transparenz einstellen und sie exportieren."
           ]
+        },
+        {
+          "h": "Eine Notiz in Microsofts neueren Kurznotizen anheften",
+          "p": [
+            "Die neueren Kurznotizen (Sticky Notes) gehören zur OneNote-App unter Windows. Löse eine Notiz in ein eigenes Fenster heraus und klicke in der oberen Leiste auf das Pin-Symbol, dann bleibt die Notiz über anderen Apps.",
+            "Die ältere, separate Kurznotizen-App kann das nicht. Laut Microsofts Support-Seite können ihre Notizen nicht über anderen Anwendungen bleiben, nutze dafür also PowerToys."
+          ]
         }
       ],
       "faq": [
         {
           "q": "Können Windows-Kurznotizen über anderen Fenstern bleiben?",
-          "a": "In den meisten Fällen nicht von selbst. Du kannst jedes Fenster, auch ein Notizfenster, mit „Always On Top“ von PowerToys (Win+Ctrl+T) anheften oder eine App nutzen, deren Notizen von Haus aus über anderen Fenstern schweben."
+          "a": "Ja, in den neueren Kurznotizen (Sticky Notes), die zu OneNote gehören: Löse die Notiz in ein eigenes Fenster heraus und klicke auf das Pin-Symbol. Die ältere Kurznotizen-App kann es nicht von selbst, aber du kannst ihr Fenster mit „Always On Top“ von PowerToys (Win+Ctrl+T) anheften."
         },
         {
           "q": "Nimmt eine schwebende Notiz dem, was ich gerade tippe, den Fokus?",
@@ -1021,6 +1028,219 @@
         {
           "q": "Sieht FloatWeb+ die Websites, die ich besuche?",
           "a": "Nein. Es gibt kein Konto und keinen Server. Deine gespeicherten Websites, Cookies und Anmeldungen bleiben auf deinem Handy."
+        }
+      ]
+    },
+    "sticky-notes-sync-android-windows": {
+      "app": "floatnotewin",
+      "updated": "2026-12-29",
+      "title": "Haftnotizen zwischen Android und Windows synchronisieren: 5 Apps im Vergleich",
+      "desc": "Welche Haftnotizen bleiben am PC über anderen Fenstern und kommen auch auf dein Android-Handy? Microsoft Sticky Notes, Notezilla, Ferry, Memoit und FloatNote+ im direkten Vergleich.",
+      "intro": "Wenn du Haftnotizen willst, die sowohl auf deinem Windows-PC als auch auf deinem Android-Handy schweben, erledigt FloatNote+ das über dein eigenes Google Drive. Willst du deine PC-Notizen am Handy nur lesen, reicht vielleicht Microsoft Sticky Notes mit OneNote. Notezilla passt zu allen, die Notizen an Dokumente und Websites heften, und Ferry läuft auch auf Mac, Linux und iPhone.",
+      "sections": [
+        {
+          "h": "Wer das geschrieben hat",
+          "p": [
+            "Wir entwickeln FloatNote+, eine der fünf Apps unten. Die Angaben zu den anderen Apps stammen von ihren eigenen Websites, Support-Seiten oder Store-Einträgen, geprüft am 29. Dezember 2026. „Keine Angabe“ heißt, dass wir dort nichts dazu gefunden haben, nicht, dass die App es nicht kann."
+          ]
+        },
+        {
+          "h": "Auf einen Blick",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Bleibt am PC im Vordergrund",
+              "Auf Android",
+              "Synchronisiert über",
+              "Kosten der Synchronisierung"
+            ],
+            "rows": [
+              [
+                "Microsoft Sticky Notes",
+                "Ja, in der neueren Version in OneNote (Pin-Symbol)",
+                "In der OneNote-App",
+                "Microsoft-Konto",
+                "Keine Angabe auf den geprüften Seiten"
+              ],
+              [
+                "Notezilla",
+                "Ja, Option „Stay on top“",
+                "App und Startbildschirm-Widgets",
+                "Notezilla.Net-Cloud",
+                "Kostenpflichtig"
+              ],
+              [
+                "Ferry",
+                "Ja, jede Notiz",
+                "App, Widgets für Start- und Sperrbildschirm",
+                "Ferry-Konto",
+                "Kostenpflichtig (Ferry Pro) nach 30 Tagen Testphase"
+              ],
+              [
+                "Memoit",
+                "Keine Angabe",
+                "App",
+                "Dein Google Drive, verschlüsselt",
+                "Kostenlos, mit Werbung"
+              ],
+              [
+                "FloatNote+ (unsere App)",
+                "Ja, jede schwebende Notiz",
+                "Notizen schweben über anderen Apps",
+                "Dein eigenes Google Drive",
+                "Erfordert Pro; auf einem der beiden Geräte gekauft, gilt es auf beiden"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Welche App zu dir passt",
+          "p": [
+            "Notizen, die auf beiden Bildschirmen schweben: FloatNote+. Eine Notiz bleibt am PC über deinen Fenstern und am Handy über deinen Apps, und eine neue Notiz, die du auf einem Gerät schweben lässt, kann nach der Synchronisierung auch auf dem anderen schweben.",
+            "Du nutzt schon Microsoft 365 oder OneNote: Microsoft Sticky Notes. Deine Notizen erscheinen unter Android in der OneNote-App, schweben dort aber nicht über anderen Apps.",
+            "Kostenlose Synchronisierung und ein Kalender auf dem Desktop: Memoit. Die App ist kostenlos mit Werbung, und ihr Kalender kann wiederkehrende Termine.",
+            "Notizen, die an einem Dokument, einer Website oder einem Programm hängen: Notezilla. Die Notiz erscheint, wenn du das Dokument oder die Website öffnest – das kann FloatNote+ nicht.",
+            "Du nutzt auch einen Mac, Linux oder ein iPhone: Ferry. FloatNote+ läuft nur unter Android und Windows."
+          ]
+        },
+        {
+          "h": "Wo FloatNote+ schwächer ist",
+          "p": [
+            "Die kostenlose Version lässt immer nur eine Notiz schweben, und die Android-App zeigt Werbung. Am Handy ist die Synchronisierung eine Pro-Funktion. Es gibt keine Version für iPhone, Mac oder das Web, und die App ist neuer und hat weniger Bewertungen als Notezilla oder die App von Microsoft."
+          ]
+        },
+        {
+          "h": "FloatNote+ auf Handy und PC einrichten",
+          "p": [],
+          "steps": [
+            "Installiere FloatNote+ auf dem Handy aus Google Play und auf dem PC aus dem Microsoft Store.",
+            "Öffne in beiden Apps die Einstellungen und melde dich mit demselben Google-Konto bei Google Drive an.",
+            "Schalte die automatische Synchronisierung ein. Schreibe eine Notiz auf einem Gerät, und nach der Synchronisierung erscheint sie auf dem anderen.",
+            "Damit neue Notizen auch auf dem anderen Gerät auftauchen, schalte „Neue Notizen von anderen Geräten anzeigen“ ein."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Synchronisiert sich Microsoft Sticky Notes mit Android?",
+          "a": "Ja. Melde dich mit demselben Microsoft-Konto an, dann erscheinen deine Notizen unter Android in der OneNote-App unter Kurznotizen (Sticky Notes). Sie öffnen sich in OneNote und schweben nicht über anderen Apps."
+        },
+        {
+          "q": "Welche Haftnotizen bleiben unter Windows im Vordergrund und schweben auch unter Android?",
+          "a": "FloatNote+ kann beides: Notizen bleiben am PC über anderen Fenstern und am Handy über anderen Apps, und sie synchronisieren sich über dein eigenes Google Drive."
+        },
+        {
+          "q": "Laufen meine Notizen über den Server des Entwicklers?",
+          "a": "Bei FloatNote+ nicht. Sie werden über einen app-privaten Ordner in deinem eigenen Google Drive synchronisiert. Andere Apps machen es anders: Notezilla nutzt eine eigene Cloud, und Ferry nutzt ein Ferry-Konto."
+        }
+      ]
+    },
+    "compare-floating-notes-apps-android": {
+      "app": "floatnote",
+      "updated": "2026-12-29",
+      "title": "Schwebende Notizen für Android: 5 Apps im Vergleich, Gratis-Limits und Synchronisierung",
+      "desc": "Floating Notes, StickyHover, Side Notes, Nivo und FloatNote+ im Vergleich: wie viele Notizen kostenlos schweben, welche Apps Werbung zeigen, wie du bezahlst und welche sich mit einem Windows-PC synchronisieren.",
+      "intro": "Alle fünf Apps hier halten eine Notiz über anderen Android-Apps. Nimm FloatNote+, wenn dieselben Notizen auch auf einem Windows-PC schweben sollen. Nimm StickyHover, Side Notes oder Nivo, wenn du keine Werbung willst, und Floating Notes, wenn du die meistgenutzte App willst.",
+      "sections": [
+        {
+          "h": "Wer das geschrieben hat",
+          "p": [
+            "Wir entwickeln FloatNote+, eine der Apps unten. Die Angaben zu den anderen Apps stammen aus ihren Google-Play-Einträgen und beim Gratis-Limit von StickyHover von dessen Website, geprüft am 29. Dezember 2026. „Keine Angabe“ heißt, dass der Eintrag nichts dazu sagt. Die Reihenfolge richtet sich nach den Downloads, nicht nach unserer Vorliebe."
+          ]
+        },
+        {
+          "h": "Auf einen Blick",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Downloads",
+              "Werbung",
+              "Gleichzeitig schwebende Notizen, kostenlos",
+              "Bezahlversion",
+              "Synchronisierung oder Sicherung"
+            ],
+            "rows": [
+              [
+                "Floating Notes - Sticky Notes (424 APPS)",
+                "1 Mio.+",
+                "Ja",
+                "Keine Angabe",
+                "In-App-Käufe",
+                "Synchronisierung zwischen Android-Geräten"
+              ],
+              [
+                "StickyHover",
+                "5.000+",
+                "Nein",
+                "1",
+                "Abo oder Einmalkauf",
+                "Sicherung in Google Drive (Pro)"
+              ],
+              [
+                "Side Notes",
+                "5.000+",
+                "Nein",
+                "1",
+                "Einmalkauf",
+                "Sicherung in eine Datei oder einen Ordner"
+              ],
+              [
+                "FloatNote+ (unsere App)",
+                "1.000+",
+                "Ja, in der kostenlosen Version",
+                "1",
+                "Abo oder Einmalkauf",
+                "Bidirektionale Synchronisierung mit Handys und Windows-PCs über dein Google Drive (Pro)"
+              ],
+              [
+                "Nivo",
+                "100+",
+                "Nein",
+                "2 (bis zu 10 Notizen)",
+                "Einmalkauf",
+                "Sicherungsdatei"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Welche App zu dir passt",
+          "p": [
+            "Dieselben Notizen auf einem Windows-PC: FloatNote+. Es ist die einzige der fünf Apps, deren Eintrag eine Windows-App beschreibt.",
+            "Keine Werbung und kein Konto: StickyHover, Side Notes oder Nivo.",
+            "Mehr als eine schwebende Notiz, ohne zu bezahlen: Nivo erlaubt zwei.",
+            "Eine Notiz, die nur über einer ausgewählten App oder während eines Anrufs erscheint: StickyHover (Pro).",
+            "Die meistgenutzte App: Floating Notes mit über einer Million Downloads."
+          ]
+        },
+        {
+          "h": "Wo FloatNote+ schwächer ist",
+          "p": [
+            "Die kostenlose Version zeigt Werbung, lässt immer nur eine Notiz schweben und behält eine Erinnerung. Bilder anhängen und Synchronisieren sind Pro-Funktionen. Die App hat deutlich weniger Downloads und Bewertungen als Floating Notes und bietet weder Sprachnotizen noch Zeichnen."
+          ]
+        },
+        {
+          "h": "Bevor du eine davon installierst",
+          "p": [
+            "Jede App für schwebende Notizen braucht die Android-Berechtigung „Über anderen Apps einblenden“. Verschwindet eine Notiz nach einer Weile, prüfe, ob der Energiesparmodus deines Handys die App beendet.",
+            "Auf einem Samsung Galaxy kannst du zuerst Samsung Notes in der Pop-up-Ansicht öffnen. Reicht dir ein einzelnes Fenster, das du jedes Mal neu öffnest, brauchst du keine zusätzliche App."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche App für schwebende Notizen auf Android synchronisiert sich mit einem Windows-PC?",
+          "a": "FloatNote+. Es gibt eine Windows-App, und Notizen werden in beide Richtungen über dein eigenes Google Drive synchronisiert. Am Handy erfordert die Synchronisierung Pro."
+        },
+        {
+          "q": "Welche Apps für schwebende Notizen haben keine Werbung?",
+          "a": "StickyHover, Side Notes und Nivo geben in ihren Google-Play-Einträgen an, keine Werbung zu haben. Bei FloatNote+ entfernt Pro die Werbung."
+        },
+        {
+          "q": "Kann ich eine schwebende Notiz beim Spielen oder in einem Videoanruf nutzen?",
+          "a": "Ja. Ist die Overlay-Berechtigung erteilt, bleibt die Notiz über dem Spiel oder dem Anruf. In FloatNote+ kannst du die Titelleiste ausblenden oder die Notiz zu einem kleinen Symbol einklappen, damit sie weniger vom Bildschirm verdeckt."
         }
       ]
     }

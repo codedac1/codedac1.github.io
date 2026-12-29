@@ -1220,6 +1220,11 @@ img { max-width: 100%; }
 .guide-intro { font-size: 18px; color: var(--ink); }
 .guide-steps { margin: 1em 0 0; padding-inline-start: 1.5em; }
 .guide-steps li { margin: .55em 0; padding-inline-start: .25em; }
+.guide-table { overflow-x: auto; margin: 1em 0 0; border: 1px solid var(--line); border-radius: 14px; }
+.guide-table table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 15px; line-height: 1.55; }
+.guide-table th, .guide-table td { padding: 11px 14px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
+.guide-table tbody tr:last-child > * { border-bottom: 0; }
+.guide-table th { color: var(--ink); font-weight: 700; }
 .guide-app { display: flex; gap: 18px; align-items: flex-start; max-width: 780px; }
 .guide-app .app-icon { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 16px; }
 .guide-app .rc-name { font-size: 18px; font-weight: 900; color: var(--ink); }

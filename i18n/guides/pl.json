@@ -118,10 +118,10 @@
     },
     "floating-notes-over-other-apps-android": {
       "app": "floatnote",
-      "updated": "2026-11-11",
+      "updated": "2026-12-29",
       "title": "Jak utrzymać notatkę nad innymi aplikacjami na Androidzie",
       "desc": "Miej notatkę na widoku, gdy korzystasz z innej aplikacji: pływająca notatka zostaje nad każdą aplikacją, zwija się do małego kafelka i może pojawić się o wybranej godzinie.",
-      "intro": "Przepisywanie listy do formularza, zerkanie na przepis podczas oglądania filmu, numer zamówienia na widoku w czacie — ciągłe przełączanie się do aplikacji z notatkami wybija z rytmu. Pływająca notatka zostaje na ekranie nad aplikacją, z której właśnie korzystasz.",
+      "intro": "Aby mieć notatkę na widoku podczas korzystania z innej aplikacji na Androidzie, użyj aplikacji do pływających notatek, takiej jak FloatNote+, albo otwórz Samsung Notes w oknie pop-up na telefonie Galaxy. Notatka zostaje na ekranie, gdy przepisujesz listę do formularza, gotujesz według filmu z przepisem, grasz lub prowadzisz rozmowę wideo.",
       "sections": [
         {
           "h": "Jak działają pływające notatki",
@@ -275,10 +275,10 @@
     },
     "sticky-notes-always-on-top-windows": {
       "app": "floatnotewin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-29",
       "title": "Jak utrzymać karteczkę zawsze na wierzchu w Windows",
-      "desc": "Notatki na pulpicie lądują za oknem, w którym pracujesz. Zobacz, jak przypiąć notatkę nad wszystkimi oknami — za pomocą PowerToys albo notatek, które z założenia pływają na wierzchu.",
-      "intro": "Karteczka przydaje się tylko wtedy, gdy ją widać. W Windows notatki na pulpicie zwykle chowają się za przeglądarką, dokumentem czy arkuszem, nad którym pracujesz, więc trzeba ich szukać. Są dwa sposoby, by utrzymać notatkę na wierzchu.",
+      "desc": "Notatki na pulpicie lądują za oknem, w którym pracujesz. Zobacz, jak utrzymać notatkę nad wszystkimi oknami: pinezka w nowszych Sticky Notes Microsoftu, PowerToys albo notatki, które z założenia pływają na wierzchu i synchronizują się z telefonem.",
+      "intro": "Aby karteczka zostawała nad innymi oknami, przypnij ją w nowszych Sticky Notes wewnątrz Microsoft OneNote, przypnij dowolne okno za pomocą PowerToys (Win+Ctrl+T) albo użyj aplikacji takiej jak FloatNote+, której notatki zawsze pływają na wierzchu, a do tego synchronizują się z telefonem z Androidem.",
       "sections": [
         {
           "h": "Sposób 1: przypnij okno za pomocą PowerToys",
@@ -304,12 +304,19 @@
           "p": [
             "FloatNote+ for Windows synchronizuje się z aplikacją FloatNote+ na Androida przez Twój własny Dysk Google, więc notatka napisana na komputerze jest też na telefonie. Notatki mogą też zawierać obrazy i przypomnienia, a Ty możesz regulować ich przezroczystość i je eksportować."
           ]
+        },
+        {
+          "h": "Przypnij notatkę w nowszych Sticky Notes Microsoftu",
+          "p": [
+            "Nowsze Sticky Notes są częścią aplikacji OneNote w Windows. Otwórz notatkę w osobnym oknie i kliknij ikonę pinezki na jej górnym pasku, a notatka zostanie nad innymi aplikacjami.",
+            "Starsza, osobna aplikacja Sticky Notes tego nie ma. Strona pomocy Microsoftu podaje, że jej notatki nie mogą zostawać nad innymi aplikacjami, więc użyj z nią PowerToys."
+          ]
         }
       ],
       "faq": [
         {
           "q": "Czy Sticky Notes w Windows mogą zostawać nad innymi oknami?",
-          "a": "W większości konfiguracji nie same z siebie. Możesz przypiąć dowolne okno, także okno z notatkami, funkcją „Always On Top” w PowerToys (Win+Ctrl+T) albo użyć aplikacji, której notatki z założenia pływają nad innymi oknami."
+          "a": "Tak, w nowszych Sticky Notes, które są częścią OneNote: otwórz notatkę w osobnym oknie i kliknij ikonę pinezki. Starsza aplikacja Sticky Notes sama tego nie potrafi, ale jej okno możesz przypiąć funkcją „Always On Top” w PowerToys (Win+Ctrl+T)."
         },
         {
           "q": "Czy pływająca notatka zabiera fokus temu, co piszę?",
@@ -1021,6 +1028,219 @@
         {
           "q": "Czy FloatWeb+ widzi, jakie strony odwiedzam?",
           "a": "Nie. Nie ma konta ani serwera. Zapisane strony, pliki cookie i dane logowania zostają w twoim telefonie."
+        }
+      ]
+    },
+    "sticky-notes-sync-android-windows": {
+      "app": "floatnotewin",
+      "updated": "2026-12-29",
+      "title": "Karteczki synchronizowane między Androidem a Windows: porównanie 5 aplikacji",
+      "desc": "Które karteczki zostają nad innymi oknami na komputerze, a zarazem trafiają na telefon z Androidem? Porównujemy Microsoft Sticky Notes, Notezilla, Ferry, Memoit i FloatNote+.",
+      "intro": "Jeśli chcesz mieć karteczki pływające na wierzchu i na komputerze z Windows, i na telefonie z Androidem, FloatNote+ robi to przez Twój własny Google Drive. Jeśli notatki z komputera chcesz na telefonie tylko czytać, może wystarczyć Microsoft Sticky Notes z OneNote. Notezilla sprawdzi się u osób, które przypinają notatki do dokumentów i stron internetowych, a Ferry działa też na Macu, Linuksie i iPhonie.",
+      "sections": [
+        {
+          "h": "Kto to napisał",
+          "p": [
+            "Tworzymy FloatNote+, jedną z pięciu opisanych niżej aplikacji. Informacje o pozostałych pochodzą z ich własnych stron, stron pomocy lub opisów w sklepach z aplikacjami i zostały sprawdzone 29 grudnia 2026 r. „Nie podano” oznacza, że nie znaleźliśmy tam tej informacji, a nie że aplikacja nie ma danej funkcji."
+          ]
+        },
+        {
+          "h": "W skrócie",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikacja",
+              "Na wierzchu na komputerze",
+              "Na Androidzie",
+              "Synchronizacja przez",
+              "Koszt synchronizacji"
+            ],
+            "rows": [
+              [
+                "Microsoft Sticky Notes",
+                "Tak, w nowszej wersji wewnątrz OneNote (ikona pinezki)",
+                "W aplikacji OneNote",
+                "Konto Microsoft",
+                "Nie podano na sprawdzonych stronach"
+              ],
+              [
+                "Notezilla",
+                "Tak, opcja „Stay on top”",
+                "Aplikacja i widżety na ekranie głównym",
+                "Chmura Notezilla.Net",
+                "Płatna"
+              ],
+              [
+                "Ferry",
+                "Tak, dowolna notatka",
+                "Aplikacja, widżety na ekranie głównym i ekranie blokady",
+                "Konto Ferry",
+                "Płatna (Ferry Pro) po 30-dniowym okresie próbnym"
+              ],
+              [
+                "Memoit",
+                "Nie podano",
+                "Aplikacja",
+                "Twój Google Drive, z szyfrowaniem",
+                "Bezpłatna, z reklamami"
+              ],
+              [
+                "FloatNote+ (nasza)",
+                "Tak, każda pływająca notatka",
+                "Notatki pływają nad innymi aplikacjami",
+                "Twój własny Google Drive",
+                "Wymaga Pro; zakup na jednym urządzeniu działa na obu"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Która będzie dla Ciebie",
+          "p": [
+            "Notatki pływające na obu ekranach: FloatNote+. Na komputerze notatka zostaje nad oknami, a na telefonie nad aplikacjami; nowa notatka pozostawiona na wierzchu na jednym urządzeniu może po synchronizacji pojawić się na wierzchu także na drugim.",
+            "Korzystasz już z Microsoft 365 lub OneNote: Microsoft Sticky Notes. Notatki widać w aplikacji OneNote na Androidzie, ale nie pływają tam nad innymi aplikacjami.",
+            "Bezpłatna synchronizacja i kalendarz na pulpicie: Memoit. Jest bezpłatna, z reklamami, a jej kalendarz obsługuje wydarzenia cykliczne.",
+            "Notatki przypięte do dokumentu, strony internetowej lub programu: Notezilla. Notatka pojawia się, gdy otwierasz ten dokument lub stronę — tego FloatNote+ nie potrafi.",
+            "Używasz też Maca, Linuksa lub iPhone'a: Ferry. FloatNote+ działa tylko na Androidzie i w Windows."
+          ]
+        },
+        {
+          "h": "W czym FloatNote+ wypada słabiej",
+          "p": [
+            "W wersji bezpłatnej na wierzchu może być tylko jedna notatka naraz, a aplikacja na Androida wyświetla reklamy. Synchronizacja na telefonie to funkcja Pro. Nie ma wersji na iPhone'a, Maca ani wersji internetowej, a do tego to nowsza aplikacja, która ma mniej opinii niż Notezilla czy aplikacja Microsoftu."
+          ]
+        },
+        {
+          "h": "Konfiguracja FloatNote+ na telefonie i komputerze",
+          "p": [],
+          "steps": [
+            "Zainstaluj FloatNote+ z Google Play na telefonie i z Microsoft Store na komputerze.",
+            "W obu aplikacjach otwórz ustawienia i zaloguj się do Google Drive na to samo konto Google.",
+            "Włącz automatyczną synchronizację. Napisz notatkę na jednym urządzeniu, a po synchronizacji pojawi się na drugim.",
+            "Jeśli nowe notatki mają też pojawiać się na wierzchu na drugim urządzeniu, włącz „Pokazuj nowe notatki z innych urządzeń”."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy Microsoft Sticky Notes synchronizuje się z Androidem?",
+          "a": "Tak. Zaloguj się na to samo konto Microsoft, a notatki pojawią się w aplikacji OneNote na Androidzie w sekcji Sticky Notes. Otwierają się wewnątrz OneNote i nie pływają nad innymi aplikacjami."
+        },
+        {
+          "q": "Które karteczki zostają na wierzchu w Windows i pływają też na Androidzie?",
+          "a": "FloatNote+ robi jedno i drugie: na komputerze notatki zostają nad innymi oknami, a na telefonie nad innymi aplikacjami, i synchronizują się przez Twój własny Google Drive."
+        },
+        {
+          "q": "Czy moje notatki przechodzą przez serwer twórcy aplikacji?",
+          "a": "W FloatNote+ nie. Synchronizują się przez prywatny folder aplikacji na Twoim własnym Google Drive. W innych aplikacjach jest inaczej: Notezilla używa własnej chmury, a Ferry konta Ferry."
+        }
+      ]
+    },
+    "compare-floating-notes-apps-android": {
+      "app": "floatnote",
+      "updated": "2026-12-29",
+      "title": "Pływające notatki na Androida: porównanie 5 aplikacji, limity bezpłatne i synchronizacja",
+      "desc": "Porównanie Floating Notes, StickyHover, Side Notes, Nivo i FloatNote+: ile notatek może pływać za darmo, gdzie są reklamy, jak się płaci i co synchronizuje się z komputerem z Windows.",
+      "intro": "Wszystkie pięć aplikacji utrzymuje notatkę nad innymi aplikacjami na Androidzie. Wybierz FloatNote+, jeśli chcesz mieć te same notatki na wierzchu na komputerze z Windows. Wybierz StickyHover, Side Notes lub Nivo, jeśli nie chcesz reklam, a Floating Notes, jeśli szukasz najpopularniejszej aplikacji.",
+      "sections": [
+        {
+          "h": "Kto to napisał",
+          "p": [
+            "Tworzymy FloatNote+, jedną z opisanych niżej aplikacji. Informacje o pozostałych pochodzą z ich opisów w Google Play, a limit bezpłatnej wersji StickyHover także ze strony tej aplikacji; wszystko sprawdziliśmy 29 grudnia 2026 r. „Nie podano” oznacza, że opis o tym nie wspomina. Kolejność wynika z liczby pobrań, a nie z naszych preferencji."
+          ]
+        },
+        {
+          "h": "W skrócie",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikacja",
+              "Pobrania",
+              "Reklamy",
+              "Pływające notatki naraz, za darmo",
+              "Wersja płatna",
+              "Synchronizacja lub kopia zapasowa"
+            ],
+            "rows": [
+              [
+                "Floating Notes - Sticky Notes (424 APPS)",
+                "1 mln+",
+                "Tak",
+                "Nie podano",
+                "Zakupy w aplikacji",
+                "Synchronizacja między urządzeniami z Androidem"
+              ],
+              [
+                "StickyHover",
+                "5 tys.+",
+                "Nie",
+                "1",
+                "Subskrypcja lub zakup jednorazowy",
+                "Kopia zapasowa na Google Drive (Pro)"
+              ],
+              [
+                "Side Notes",
+                "5 tys.+",
+                "Nie",
+                "1",
+                "Zakup jednorazowy",
+                "Kopia zapasowa do pliku lub folderu"
+              ],
+              [
+                "FloatNote+ (nasza)",
+                "1 tys.+",
+                "Tak, w wersji bezpłatnej",
+                "1",
+                "Subskrypcja lub zakup jednorazowy",
+                "Dwukierunkowa synchronizacja z telefonami i komputerami z Windows przez Twój Google Drive (Pro)"
+              ],
+              [
+                "Nivo",
+                "100+",
+                "Nie",
+                "2 (łącznie do 10 notatek)",
+                "Zakup jednorazowy",
+                "Plik kopii zapasowej"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Która będzie dla Ciebie",
+          "p": [
+            "Te same notatki na komputerze z Windows: FloatNote+. To jedyna z tych pięciu aplikacji, której opis w sklepie wspomina o aplikacji na Windows.",
+            "Bez reklam i bez konta: StickyHover, Side Notes lub Nivo.",
+            "Więcej niż jedna pływająca notatka bez płacenia: Nivo, która pozwala na dwie.",
+            "Notatka widoczna tylko nad wybraną aplikacją albo podczas rozmowy telefonicznej: StickyHover (Pro).",
+            "Najpopularniejsza aplikacja: Floating Notes, która ma ponad milion pobrań."
+          ]
+        },
+        {
+          "h": "W czym FloatNote+ wypada słabiej",
+          "p": [
+            "Wersja bezpłatna wyświetla reklamy, pozwala na jedną pływającą notatkę naraz i jedno przypomnienie. Dołączanie obrazów i synchronizacja to funkcje Pro. Ma znacznie mniej pobrań i opinii niż Floating Notes i nie oferuje notatek głosowych ani rysowania."
+          ]
+        },
+        {
+          "h": "Zanim cokolwiek zainstalujesz",
+          "p": [
+            "Każda aplikacja do pływających notatek wymaga na Androidzie uprawnienia „Wyświetlanie nad innymi aplikacjami”. Jeśli notatka po jakimś czasie znika, sprawdź, czy aplikacji nie zamyka oszczędzanie baterii w telefonie.",
+            "Na telefonie Samsung Galaxy możesz najpierw otworzyć Samsung Notes w oknie pop-up. Jeśli wystarczy Ci jedno okno, które za każdym razem otwierasz od nowa, dodatkowa aplikacja nie jest potrzebna."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Która aplikacja do pływających notatek na Androida synchronizuje się z komputerem z Windows?",
+          "a": "FloatNote+. Ma aplikację na Windows, a notatki synchronizują się w obie strony przez Twój własny Google Drive. Synchronizacja na telefonie wymaga Pro."
+        },
+        {
+          "q": "Które aplikacje do pływających notatek nie mają reklam?",
+          "a": "StickyHover, Side Notes i Nivo podają w opisach w Google Play, że nie mają reklam. W FloatNote+ reklamy znikają po przejściu na Pro."
+        },
+        {
+          "q": "Czy mogę używać pływającej notatki podczas gry lub rozmowy wideo?",
+          "a": "Tak. Gdy uprawnienie „Wyświetlanie nad innymi aplikacjami” jest włączone, notatka zostaje nad grą lub rozmową. W FloatNote+ możesz ukryć pasek tytułu albo zwinąć notatkę do małej ikony, żeby zasłaniała mniej ekranu."
         }
       ]
     }

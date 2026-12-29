@@ -20,7 +20,7 @@ const ROOT = path.join(__dirname, '..');
 const BASE = 'https://codedac.com';
 // 공개 연락처. 개인정보처리방침(i18n/privacy/*.json)에도 같은 주소가 있으니 바꿀 땐 함께.
 const EMAIL = 'contact@codedac.com';
-const V = '148'; // 자산 캐시 버전 (css/js/아이콘). 자산 변경 시 올릴 것.
+const V = '149'; // 자산 캐시 버전 (css/js/아이콘). 자산 변경 시 올릴 것.
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // ---------------------------------------------------------------------
@@ -1661,7 +1661,13 @@ function buildGuide(lang, slug) {
 ${(sec.p || []).map((p) => `        <p>${escText(p)}</p>`).join('\n')}${sec.steps ? `
         <ol class="guide-steps">
 ${sec.steps.map((st) => `          <li>${escText(st)}</li>`).join('\n')}
-        </ol>` : ''}`).join('\n');
+        </ol>` : ''}${sec.table ? `
+        <div class="guide-table"><table>
+          <thead><tr>${sec.table.head.map((c) => `<th scope="col">${escText(c)}</th>`).join('')}</tr></thead>
+          <tbody>
+${sec.table.rows.map((r) => `            <tr>${r.map((c, i) => (i ? `<td>${escText(c)}</td>` : `<th scope="row">${escText(c)}</th>`)).join('')}</tr>`).join('\n')}
+          </tbody>
+        </table></div>` : ''}`).join('\n');
 
   const storeBtn = app.store
     ? `<a href="${escAttr(storeUrl(app, code, 'guide'))}" class="btn btn-primary" target="_blank" rel="noopener">${escText(storeLabel(app, ui))}</a>`
@@ -2125,7 +2131,7 @@ ${Object.entries(GUIDES.en.guides).map(([gs, g]) => `## ${g.title}
 
 ${plain(g.intro)}
 
-${g.sections.map((sec) => `### ${sec.h}\n\n${(sec.p || []).map(plain).join('\n\n')}${sec.steps ? '\n\n' + sec.steps.map((st, i) => `${i + 1}. ${plain(st)}`).join('\n') : ''}`).join('\n\n')}
+${g.sections.map((sec) => `### ${sec.h}\n\n${(sec.p || []).map(plain).join('\n\n')}${sec.steps ? '\n\n' + sec.steps.map((st, i) => `${i + 1}. ${plain(st)}`).join('\n') : ''}${sec.table ? [sec.table.head, sec.table.head.map(() => '---'), ...sec.table.rows].map((r) => `| ${r.map(plain).join(' | ')} |`).join('\n') : ''}`).join('\n\n')}
 
 ${(g.faq || []).map((q) => `- Q: ${plain(q.q)}\n  A: ${plain(q.a)}`).join('\n')}
 
