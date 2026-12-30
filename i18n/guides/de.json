@@ -3552,6 +3552,437 @@
           "a": "FloatPrompter+ hat in der kostenlosen Version keine Längenbegrenzung und zeigt Werbung nur außerhalb des Prompters. Auch Elegant Teleprompter ist kostenlos mit Werbung, und der Eintrag erwähnt keine Längenbegrenzung. Teleprompter for Video und Floaty begrenzen die Länge kostenloser Skripte."
         }
       ]
+    },
+    "open-app-when-car-head-unit-wakes-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Android-Autoradio: Waze oder Google Maps beim Aufwachen automatisch öffnen",
+      "desc": "Autostart-Apps, die nur auf einen Neustart reagieren, tun im Auto oft nichts, weil das Autoradio schläft, statt neu zu starten. So öffnen sich Navigation und Musik bei jedem Start des Autos.",
+      "intro": "Die meisten Android-Autoradios starten nicht neu, wenn du das Auto startest. Sie wachen aus dem Ruhezustand auf, und eine App, die nur nach einem Neustart arbeitet, kommt nie zum Zug. Du brauchst eine App, die reagiert, wenn der Bildschirm aufwacht. AutoStart+ (unsere App) hat genau dafür den „Automodus“. Eine Automatisierungs-App wie MacroDroid kann das auch, wenn du die Regel selbst anlegst.",
+      "sections": [
+        {
+          "h": "Schläft dein Autoradio oder startet es neu?",
+          "p": [
+            "Schalte das Auto zehn Minuten aus und starte es dann wieder. Ist der Bildschirm nach ein, zwei Sekunden da und deine letzte App noch offen, hat das Gerät geschlafen. Siehst du das Logo des Herstellers und musst warten, bis Android geladen ist, hat es neu gestartet.",
+            "Viele Geräte machen beides: Bei kurzen Stopps schlafen sie, nach längerer Zeit schalten sie ganz ab. Am besten deckst du beide Fälle ab."
+          ]
+        },
+        {
+          "h": "Schau zuerst in die Einstellungen des Autoradios",
+          "p": [
+            "Manche Autoradios haben eine Einstellung, die beim Start des Autos die Navi-App oder die zuletzt genutzte App öffnet. Name und Ort sind je nach Hersteller verschieden, sieh also in den Fahrzeug- oder Werkseinstellungen nach. Hat dein Gerät sie und reicht dir eine App, brauchst du nichts weiter."
+          ]
+        },
+        {
+          "h": "Einrichten mit AutoStart+",
+          "p": [
+            "Der Automodus öffnet deine Apps, wenn der Bildschirm angeht, nachdem er 3 Minuten oder länger aus war. Nach einem echten Neustart öffnet AutoStart+ sie ebenfalls, damit sind beide Fälle abgedeckt. Root ist nicht nötig."
+          ],
+          "steps": [
+            "Installiere AutoStart+ aus Google Play auf dem Autoradio und öffne die App.",
+            "Füge Waze, Google Maps, Spotify oder andere Apps hinzu, die du nutzt. Zieh die Zeilen so, dass die App oben steht, die zuerst öffnen soll.",
+            "Erlaube „Über anderen Apps einblenden“, wenn du gefragt wirst. Ohne diese Berechtigung blockiert Android den Start.",
+            "Öffne die Einstellungen und schalte den „Automodus“ ein.",
+            "Lass den Bildschirm länger als 3 Minuten aus oder schalte das Auto aus und starte es dann wieder. Deine Apps öffnen sich."
+          ]
+        },
+        {
+          "h": "Wenn die Apps zu früh oder gar nicht öffnen",
+          "p": [
+            "Direkt nach dem Aufwachen verbindet sich ein Autoradio manchmal noch mit GPS, Bluetooth oder dem Internet. Mit Pro kannst du eine Wartezeit vor der ersten App und einen Abstand zwischen den Apps einstellen.",
+            "Manche Autoradios schließen Hintergrund-Apps, wenn sie in den Ruhezustand gehen. Dann merkt der Automodus nicht, dass der Bildschirm wieder an ist. Such in den Einstellungen des Autoradios nach einer Liste für Akku, Ruhezustand oder Hintergrund-Apps und erlaube AutoStart+ dort."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche App öffnet Waze automatisch, wenn mein Autoradio angeht?",
+          "a": "AutoStart+ kann das, wenn der Automodus eingeschaltet ist. Die App öffnet die Apps deiner Wahl, wenn der Bildschirm nach 3 Minuten oder länger aufwacht, und auch nach einem vollständigen Neustart. MacroDroid kann dasselbe, wenn du selbst eine Regel für das Einschalten des Bildschirms anlegst."
+        },
+        {
+          "q": "Warum funktioniert meine Autostart-App im Auto nur manchmal?",
+          "a": "Wahrscheinlich reagiert sie nur auf einen Neustart. Autoradios schlafen meistens, wenn das Auto aus ist, und starten nur ab und zu neu. Nur an diesen Tagen läuft die App."
+        },
+        {
+          "q": "Soll ich den Automodus auf meinem Handy einschalten?",
+          "a": "Nein. Auf einem Handy, das du bei dir trägst, würden sich deine Apps jedes Mal öffnen, wenn der Bildschirm ein paar Minuten aus war. Der Automodus ist für fest im Auto eingebaute Bildschirme gedacht."
+        },
+        {
+          "q": "Können Navigation und Musik zusammen öffnen?",
+          "a": "Ja. Füge beide hinzu und bring sie in die richtige Reihenfolge. Die zuletzt geöffnete App bleibt vorn, setz also die App ans Ende, die du sehen willst."
+        }
+      ]
+    },
+    "keep-car-head-unit-landscape-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Android-Autoradio: alle Apps im Querformat halten",
+      "desc": "Manche Apps erscheinen auf dem Bildschirm im Auto seitlich oder als schmaler Streifen im Hochformat. So erzwingst du das Querformat auf einem Android-Autoradio ohne Root, und das hilft bei Apps, die sich wehren.",
+      "intro": "Handy-Apps, die nur das Hochformat kennen, können den Bildschirm im Auto auf die Seite drehen. Dagegen hilft es, mit einer Dreh-App das Querformat für das ganze Autoradio zu erzwingen. Root ist nicht nötig. Rotate+ (unsere App) macht das mit einem Tipp, und Rotation Control ist eine weitere, seit Langem bewährte Wahl.",
+      "sections": [
+        {
+          "h": "Prüfe zuerst die Einstellung des Autoradios",
+          "p": [
+            "Öffne Einstellungen > Display und such nach automatischem Drehen oder Bildschirmausrichtung. Bei manchen Geräten steht das in den Werkseinstellungen. Bleiben alle Apps im Querformat, wenn du das automatische Drehen ausschaltest, bist du fertig. Bei Apps, die selbst das Hochformat verlangen, hilft das meistens nicht."
+          ]
+        },
+        {
+          "h": "Querformat mit Rotate+ erzwingen",
+          "p": [
+            "Rotate+ läuft auf Autoradios mit Google Play und Android 8.0 oder neuer. Die Einrichtung ist auf breite, niedrige Bildschirme abgestimmt."
+          ],
+          "steps": [
+            "Installiere Rotate+ auf dem Autoradio und öffne die App.",
+            "Erlaube „Über anderen Apps einblenden“, wenn du gefragt wirst.",
+            "Tippe auf „Querformat“. Steht das Bild auf dem Kopf, tippe auf „Quer umgedreht“.",
+            "Schalte in den Einstellungen „Beim Start ausführen“ ein, damit es nach einem Neustart des Autoradios weitergeht.",
+            "Öffne die App, die sich bisher seitlich gedreht hat, und prüfe das Ergebnis."
+          ]
+        },
+        {
+          "h": "Wenn eine App den Bildschirm zurückdreht",
+          "p": [
+            "Schalte „Ausrichtung halten“ ein. Rotate+ stellt dann das Querformat wieder her, wenn eine App es ändert, und hört auf, wenn sich die App dauerhaft wehrt. So springt der Bildschirm nicht hin und her.",
+            "Machen nur ein oder zwei Apps Probleme, kannst du den Rest in Ruhe lassen und eine Regel für diese Apps anlegen. Die Regel gilt, sobald die App öffnet, und endet, wenn du sie verlässt."
+          ]
+        },
+        {
+          "h": "Was sich nicht erzwingen lässt",
+          "p": [
+            "Eine App, die nur fürs Hochformat gestaltet ist, kann im erzwungenen Querformat gestreckt aussehen, oder Tasten sind abgeschnitten. Das hängt von der App ab. Ist sie unbrauchbar, such nach einer Auto- oder Tablet-Version desselben Dienstes.",
+            "Manche Autoradios nutzen ein verändertes Android, das Dreh-Apps ignoriert. Dreht sich der Bildschirm nicht, sagt Rotate+ dir das, und die Taste „Wechseln“ probiert eine andere Methode. Klappt auch das nicht, lässt das Gerät es nicht zu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche App hält ein Android-Autoradio im Querformat?",
+          "a": "Rotate+ und Rotation Control können beide ohne Root das Querformat für alle Apps erzwingen. Tippe in Rotate+ auf „Querformat“ und schalte „Beim Start ausführen“ ein."
+        },
+        {
+          "q": "Warum dreht sich mein Autoradio zur Seite, wenn ich manche Apps öffne?",
+          "a": "Diese Apps verlangen von Android das Hochformat. Ein Handy hältst du dann einfach aufrecht, aber ein fest eingebauter Bildschirm zeigt sie seitlich oder als schmalen Streifen."
+        },
+        {
+          "q": "Brauche ich Root?",
+          "a": "Nein. Rotate+ nutzt die Berechtigung „Über anderen Apps einblenden“. Regeln für einzelne Apps brauchen zusätzlich die Bedienungshilfen oder den Nutzungszugriff, damit Rotate+ weiß, welche App offen ist."
+        },
+        {
+          "q": "Funktioniert es noch, nachdem ich das Auto neu gestartet habe?",
+          "a": "Ja, wenn „Beim Start ausführen“ eingeschaltet ist. Hat das Autoradio nur geschlafen, macht Rotate+ einfach weiter."
+        }
+      ]
+    },
+    "teleprompter-bluetooth-remote-mirror-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Teleprompter-App auf Android mit Bluetooth-Fernbedienung und Spiegelmodus nutzen",
+      "desc": "Teleprompter-Glas braucht gespiegelten Text, und mit einer Fernbedienung musst du das Handy nicht anfassen. So richtest du beides auf Android ein, diese Fernbedienungen funktionieren, und das prüfst du vor dem Kauf.",
+      "intro": "Für Teleprompter-Glas brauchst du von der App zwei Dinge: gespiegelten Text und Steuerung aus der Entfernung. FloatPrompter+ (unsere App) kann beides, im Vollbild und bei der Aufnahme in der App. Auch Elegant Teleprompter bietet gespiegelten Text und unterstützt Bluetooth-Fernbedienungen.",
+      "sections": [
+        {
+          "h": "Wofür der Spiegelmodus da ist",
+          "p": [
+            "Teleprompter-Glas spiegelt den Bildschirm des Handys, deshalb erscheint normaler Text seitenverkehrt. „Links–rechts spiegeln“ dreht ihn richtig herum. „Auf den Kopf stellen“ ist für Halterungen, in denen das Handy andersherum liegt. Liest du direkt vom Handy ab, lass beides aus."
+          ]
+        },
+        {
+          "h": "Welche Fernbedienungen funktionieren",
+          "p": [
+            "Für Android sehen die meisten kleinen Fernbedienungen wie eine Tastatur aus: Kamera-Fernauslöser, Presenter, Blattwender und Fußpedale. FloatPrompter+ reagiert auf die Tasten, die sie üblicherweise senden.",
+            "Abspielen oder pausieren: Leertaste, Enter, die Wiedergabetaste oder eine Headset-Taste. Im Skript vor oder zurück: Lautstärke leiser und lauter, Bild ab und Bild auf, Pfeil nach unten und oben oder nächster und vorheriger Titel. Schneller oder langsamer: Pfeil nach rechts und links.",
+            "Eine Fernbedienung, die nur mit der App ihres Herstellers arbeitet, funktioniert nicht. Achte vor dem Kauf auf den Hinweis, dass sie als Bluetooth-Tastatur, Presenter oder Medienfernbedienung arbeitet."
+          ]
+        },
+        {
+          "h": "Einrichten mit FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Schalte die Fernbedienung ein und kopple sie auf dem Handy unter Einstellungen > Bluetooth.",
+            "Öffne dein Skript in FloatPrompter+ und tippe auf „Vollbild“.",
+            "Nutzt du Teleprompter-Glas, schalte den „Spiegelmodus“ ein und wähle „Links–rechts spiegeln“.",
+            "Drück die Tasten der Fernbedienung und schau, was jede bewirkt.",
+            "Stell das Tempo so ein, dass die Restzeit zur gewünschten Länge passt, geh zurück an den Anfang und bring das Handy in Position."
+          ]
+        },
+        {
+          "h": "Fernbedienung und schwebendes Fenster",
+          "p": [
+            "Die Fernbedienung funktioniert im Vollbild und während du in FloatPrompter+ aufnimmst. Das schwebende Fenster über einer anderen Kamera-App steuert sie nicht, weil Android Tastendrücke an die App im Vordergrund schickt. Bei einem Fernauslöser landet der Druck also bei der Kamera.",
+            "Willst du Fernbedienung und Video zugleich, nimm in FloatPrompter+ auf. Der erste Druck startet den Countdown und die Aufnahme, danach pausiert er den Text und setzt ihn fort."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Teleprompter-App für Android funktioniert mit Bluetooth-Fernbedienung und Spiegelmodus?",
+          "a": "FloatPrompter+ kann im Vollbild beides, und die Fernbedienung funktioniert auch bei der Aufnahme in der App. Elegant Teleprompter ist eine weitere App mit gespiegeltem Text und Unterstützung für Bluetooth-Fernbedienungen."
+        },
+        {
+          "q": "Kann ich einen billigen Kamera-Fernauslöser nehmen?",
+          "a": "Meistens ja. Die meisten senden eine Lautstärketaste, und FloatPrompter+ bewegt dann das Skript. Zum Pausieren und Fortsetzen brauchst du eine Fernbedienung, die auch eine Wiedergabe- oder Enter-Taste hat."
+        },
+        {
+          "q": "Warum steuert meine Fernbedienung das schwebende Fenster nicht?",
+          "a": "Android schickt Tastendrücke nur an die App im Vordergrund, und das ist deine Kamera-App. Nutze das Vollbild oder nimm in FloatPrompter+ auf."
+        },
+        {
+          "q": "Sieht man den gespiegelten Text in meinem Video?",
+          "a": "Nein. Die Kamera filmt durch das Glas hindurch und nimmt dich auf, nicht den Bildschirm des Handys."
+        }
+      ]
+    },
+    "hide-id-number-on-id-card-photo-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Ausweisnummer auf einem Ausweisfoto schwärzen, bevor du es verschickst (Android)",
+      "desc": "Vermieter, Hotels und Onlineshops fragen nach einem Foto deines Ausweises. So deckst du die Nummer mit Google Fotos oder einer Offline-App so ab, dass sie nicht wiederherstellbar ist, und das prüfst du vor dem Senden.",
+      "intro": "Deck die Nummer mit einem deckenden Kasten ab, speichere eine Kopie und verschick die Kopie. Das geht mit „Unkenntlich machen“ in Google Fotos oder mit PhotoCleaner+ (unsere App). Es findet wahrscheinliche Ausweisnummern, Gesichter und Telefonnummern für dich und arbeitet, ohne das Foto hochzuladen. Nimm keine Unschärfe, keinen Textmarker und keinen dünnen Stift.",
+      "sections": [
+        {
+          "h": "Frag nach, was wirklich gebraucht wird",
+          "p": [
+            "Oft braucht die andere Seite nur deinen Namen und dein Foto oder nur einen Altersnachweis. Frag nach, bevor du etwas verschickst, und deck den Rest ab. Manche Stellen brauchen wirklich die vollständige Nummer und lehnen eine geschwärzte Kopie vielleicht ab. Frag dann nach einem sichereren Weg als Chat oder E-Mail."
+          ]
+        },
+        {
+          "h": "Was du abdecken solltest",
+          "p": [
+            "Die Ausweis- oder Reisepassnummer, dazu Geburtsdatum und Adresse, wenn sie nicht gebraucht werden. Denk auch an die Unterschrift und an Barcodes oder QR-Codes: Sie können dieselben Angaben in einer Form enthalten, die ein Handy lesen kann. Deck beim Reisepass auch die zwei Zeilen aus Buchstaben und Ziffern unten auf der Fotoseite ab, denn sie wiederholen die Nummer und das Geburtsdatum."
+          ]
+        },
+        {
+          "h": "Mit Google Fotos",
+          "p": [
+            "Öffne das Foto und tippe auf Bearbeiten > Markieren & Zeichnen > Unkenntlich machen (auf manchen Handys Bearbeiten > Tools > Markieren & Zeichnen) und zeichne dann über die Nummer. In einer anderen Galerie-App nimm eine gefüllte Form oder einen vollständig deckenden Stift."
+          ]
+        },
+        {
+          "h": "Mit PhotoCleaner+",
+          "p": [
+            "Die App läuft auf deinem Handy, verlangt keinen Zugriff auf die Galerie und lädt nichts hoch."
+          ],
+          "steps": [
+            "Öffne das Foto deines Ausweises in PhotoCleaner+.",
+            "Prüfe die vorgeschlagenen Kästen. Was fehlt, etwa Adresse, Unterschrift oder Barcode, fügst du mit „Rahmen“ hinzu.",
+            "Wähle „Vollfarbe“ als Abdeckung.",
+            "Tippe auf „Exportieren“ und speichere oder teile die Kopie. Dein Original bleibt unverändert, und die Kopie enthält keine Standortdaten."
+          ]
+        },
+        {
+          "h": "Bevor du auf Senden tippst",
+          "p": [
+            "Öffne die Kopie, zoome hinein und sieh dir die Ränder jedes Kastens an. Achte darauf, dass du die Kopie anhängst und nicht das Original daneben in der Galerie. Du kannst auch auf die Kopie schreiben, für wen sie ist, und das Datum dazusetzen. Dann lässt sie sich schwerer anderswo verwenden."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gibt es eine App, die die Ausweisnummer auf meinem Ausweisfoto verdeckt?",
+          "a": "PhotoCleaner+ für Android schlägt Kästen für wahrscheinliche Ausweisnummern vor und deckt sie direkt auf deinem Handy mit einer deckenden Maske ab. Google Fotos hat das Tool „Unkenntlich machen“, mit dem du die Nummer von Hand übermalst."
+        },
+        {
+          "q": "Kann jemand den schwarzen Kasten entfernen?",
+          "a": "Bei einem exportierten Bild nicht. Ein deckender Kasten ersetzt die Pixel darunter. Anders ist es bei Unschärfe und durchscheinenden Stiften: Sie können genug übrig lassen, um die Nummer zu erschließen."
+        },
+        {
+          "q": "Ist ein Online-Tool dafür sicher?",
+          "a": "Bei einem Online-Tool lädst du deinen Ausweis meist zuerst auf einen fremden Server hoch. Eine App, die offline arbeitet, vermeidet das."
+        },
+        {
+          "q": "Geht das auch mit einem PDF?",
+          "a": "Ja. PhotoCleaner+ öffnet PDFs mit mehreren Seiten. Prüfe jede Seite, bevor du exportierst."
+        }
+      ]
+    },
+    "make-quiet-video-louder-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Zu leises Video auf Android lauter machen",
+      "desc": "Eine Vorlesung, ein alter Clip oder eine Stimme in einem Chat-Video ist selbst bei voller Lautstärke zu leise. Wann du den Ton beim Ansehen verstärkst, wann du eine lautere Kopie speicherst und wie beides geht.",
+      "intro": "Es kommt darauf an, ob du das Video nur hören oder eine lautere Kopie behalten willst. Zum Hören verstärkst du den Ton des Handys mit einem Lautstärke-Booster wie VolumeBooster+ (unsere App), der in den meisten Video-, Chat- und Streaming-Apps funktioniert. Willst du eine lautere Version verschicken oder hochladen, nimm einen Video-Editor und erhöhe dort die Lautstärke des Clips.",
+      "sections": [
+        {
+          "h": "Probier zuerst das",
+          "p": [
+            "Dreh die Medienlautstärke auf, während das Video läuft, und prüfe auch den Lautstärkeregler in der Video-App selbst. Probier Kopfhörer: Einer leisen Stimme kannst du viel leichter folgen, wenn die Geräusche im Raum wegfallen. Sind andere Videos laut genug, ist die Aufnahme selbst leise, und die nächsten Schritte helfen."
+          ]
+        },
+        {
+          "h": "Nur zum Hören: den Ton des Handys verstärken",
+          "p": [
+            "Liegt das Video als Datei auf deinem Handy, kann der kostenlose Player VLC von sich aus über 100 % gehen. Für Videos in YouTube, im Browser, in einem Chat oder einer Kurs-App brauchst du etwas, das App-übergreifend funktioniert."
+          ],
+          "steps": [
+            "Installiere VolumeBooster+ und tippe auf „Loslegen“. Zuerst wird die Gerätelautstärke erhöht, dann kommt der Boost dazu.",
+            "Spiel das Video ab.",
+            "Tippe bei Bedarf auf eine höhere Stufe: 125 %, 150 % oder 225 %. Der höchste Bereich gehört zu Pro.",
+            "Probier bei Sprache die Equalizer-Presets aus und nimm das, bei dem die Stimme am klarsten ist.",
+            "Geh zurück auf 100 %, bevor du Musik oder ein anderes Video abspielst."
+          ]
+        },
+        {
+          "h": "Dauerhaft lauter: den Clip bearbeiten",
+          "p": [
+            "Öffne das Video in einem Editor wie CapCut, InShot oder VN, tippe auf den Clip, erhöhe seine Lautstärke und exportiere eine Kopie. Erhöhe in kleinen Schritten und hör dir die lauteste Stelle an, denn was schon laut war, kann anfangen zu knistern.",
+            "VolumeBooster+ verändert die Datei nicht. Verschickst du das Video, ist es für die andere Person so leise wie vorher."
+          ]
+        },
+        {
+          "h": "Was Verstärken kann und was nicht",
+          "p": [
+            "Leise Aufnahmen profitieren am meisten, weil bei ihnen nach oben noch Platz ist. Ein Boost hebt auch das Rauschen und die Störgeräusche der Aufnahme an, und Wörter, die das Mikrofon nie erfasst hat, kann er nicht zurückholen.",
+            "Sei mit Kopfhörern vorsichtig. Endet ein leises Video und beginnt ein lautes, kann der Sprung wehtun. Achte auf die Farben Sicher, Vorsicht und Gefahr und senk den Boost, wenn du fertig bist."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche App macht ein leises Video auf Android lauter?",
+          "a": "Um es in jeder App lauter zu hören, nimm einen Lautstärke-Booster wie VolumeBooster+. Bei einer Datei auf dem Handy kann auch der Player VLC über 100 % gehen. Um eine lautere Kopie zu speichern, nimm einen Editor wie CapCut."
+        },
+        {
+          "q": "Warum ist ein Video so leise, wenn andere in Ordnung sind?",
+          "a": "Es wurde mit niedrigem Pegel aufgenommen oder hochgeladen, zum Beispiel weil die sprechende Person weit vom Mikrofon entfernt war. Dein Handy gibt es so wieder, wie es ist."
+        },
+        {
+          "q": "Kann ich den Ton von YouTube oder einer Vorlesungs-App verstärken?",
+          "a": "In den meisten Fällen ja. VolumeBooster+ verstärkt die Ausgabe des Handys und nicht eine einzelne App. Manche Handys und Apps verarbeiten Ton auf eigene Weise, probier es also erst mit einem kurzen Video."
+        },
+        {
+          "q": "Schadet ein Boost dem Lautsprecher meines Handys?",
+          "a": "Langes Abspielen auf sehr hoher Stufe kann einen kleinen Lautsprecher belasten. Knistert der Ton, geh eine Stufe herunter."
+        }
+      ]
+    },
+    "keep-dashboard-ai-chat-on-screen-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Windows: KI-Chat oder Dashboard beim Arbeiten im Blick behalten",
+      "desc": "ChatGPT, Claude, eine Börsenseite oder ein Monitoring-Dashboard verschwindet hinter deiner Arbeit, sobald du klickst. Vier Wege, die Seite in Windows sichtbar zu halten, und welcher zu welchem Bildschirm passt.",
+      "intro": "Auf einem breiten Monitor legst du die beiden Fenster mit Win+Z nebeneinander. Auf einem Laptop fehlt dafür der Platz, halte die Seite dort in einem kleinen Fenster im Vordergrund. PowerToys kann das Browserfenster anheften, das du schon nutzt. FloatWeb+ (unsere App) öffnet die Seite in einem eigenen kleinen Fenster, das durchsichtig sein kann und beim nächsten Mal an derselben Stelle wieder erscheint.",
+      "sections": [
+        {
+          "h": "Nebeneinander mit Andocklayouts",
+          "p": [
+            "Drück Win+Z und wähle ein Layout, oder drück Win+Pfeil nach links für das eine und Win+Pfeil nach rechts für das andere Fenster. Nichts überlappt, und du musst nichts installieren. Die Seite belegt ständig einen Teil des Bildschirms, deshalb passt das zu großen Monitoren."
+          ]
+        },
+        {
+          "h": "Den Browser mit PowerToys anheften",
+          "p": [
+            "Installiere Microsoft PowerToys, klicke auf das Browserfenster mit dem Chat oder Dashboard und drück Win+Ctrl+T. Es bleibt im Vordergrund, bis du die Tasten noch einmal drückst. Deine Anmeldungen und Erweiterungen bleiben erhalten. Auch Tabs und Adressleiste bleiben, deshalb lässt sich das Fenster nicht sehr klein machen, und nach jedem Neustart heftest du es neu an.",
+            "Bild-im-Bild in Chrome oder Edge ist für Videos gedacht. Bei einem Chat oder Dashboard hilft es nicht."
+          ]
+        },
+        {
+          "h": "Ein kleines Fenster für eine Seite: FloatWeb+",
+          "p": [
+            "Das passt zu Seiten, auf die du den ganzen Tag schaust."
+          ],
+          "steps": [
+            "Installiere FloatWeb+ aus dem Microsoft Store, gib die Adresse des Chats oder Dashboards ein und klicke auf „Hinzufügen“.",
+            "Klicke auf die Website. Sie öffnet sich in einem eigenen Fenster. Melde dich einmal an, wenn die Website danach fragt.",
+            "Klicke auf ⋮ und wähle „Immer im Vordergrund“.",
+            "Zieh das Fenster in eine Ecke und mach es so klein, wie du willst. Verringere die „Deckkraft“, wenn du den Text dahinter sehen möchtest.",
+            "Brauchst du den Platz, klicke auf ⌄ und klapp es zu einem Titel-Chip oder kleinen Symbol ein."
+          ]
+        },
+        {
+          "h": "Über einem Dokument, in dem du tippst",
+          "p": [
+            "Bei einem Dashboard, das du nur liest, schalte „Durchklicken“ ein. Deine Klicks gehen dann an das Programm dahinter, als wäre die Seite auf Glas gedruckt. Mit Ctrl+Alt+T schaltest du es wieder aus. Bei einem Chat, in den du schreibst, lass es aus."
+          ]
+        },
+        {
+          "h": "Wenn du den Bildschirm teilst",
+          "p": [
+            "Teilst du den ganzen Bildschirm, sehen alle auch das Fenster im Vordergrund. Teile in einer Besprechung nur das Fenster, das du zeigst, oder klapp den Chat vorher ein."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie halte ich ChatGPT in Windows immer im Vordergrund?",
+          "a": "Hefte das Browserfenster mit PowerToys an (Win+Ctrl+T), oder öffne die ChatGPT-Website in FloatWeb+ und schalte „Immer im Vordergrund“ ein. Beim zweiten Weg bekommst du ein kleines Fenster ohne Tabs, das sich an derselben Stelle wieder öffnet."
+        },
+        {
+          "q": "Kann ich zwei Dashboards gleichzeitig im Blick behalten?",
+          "a": "Ja. Mit PowerToys kannst du mehrere Fenster anheften. In FloatWeb+ gehört es zu Pro, mehr als eine Website gleichzeitig offen zu haben."
+        },
+        {
+          "q": "Aktualisiert sich das Dashboard in einem kleinen Fenster weiter?",
+          "a": "Ja, wenn sich die Seite von selbst aktualisiert, genau wie in einem normalen Browserfenster."
+        },
+        {
+          "q": "Muss ich mich neu anmelden?",
+          "a": "In FloatWeb+ einmal pro Website, weil es ein eigener Browser ist. Danach bleibst du angemeldet, solange die Website es zulässt."
+        }
+      ]
+    },
+    "countdown-timer-presentation-exam-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Countdown-Timer am PC bei Präsentation oder Prüfung anzeigen",
+      "desc": "Behalte die Restzeit über PowerPoint, dem Browser oder einer Vollbildseite im Blick. Kostenlose Wege in Windows, schwebende Timer-Karten und was du prüfen solltest, wenn der Bildschirm projiziert oder geteilt wird.",
+      "intro": "Entscheide zuerst, wer die Zeit sehen soll. Brauchst nur du sie, lass einen kleinen Timer auf deinem eigenen Bildschirm. Soll der ganze Raum sie sehen, etwa bei einer Prüfung oder einem Workshop, leg einen großen Timer auf die Projektion. Die Uhr-App in Windows kann einen Timer im Vordergrund halten, und FloatTimer+ (unsere App) lässt Timer als kleine Karten schweben, die du platzieren und in der Größe ändern kannst.",
+      "sections": [
+        {
+          "h": "Kostenlos in Windows: die Uhr-App",
+          "p": [
+            "Öffne die Uhr, starte einen Timer, vergrößere ihn und wähle „Im Vordergrund halten“. Ein kleines Fenster mit der Zeit bleibt über anderen Fenstern. Für einen Timer in einem normalen Fenster reicht das."
+          ]
+        },
+        {
+          "h": "Nur für dich: die Referentenansicht von PowerPoint",
+          "p": [
+            "Ist ein zweiter Bildschirm angeschlossen, zeigt die Referentenansicht auf deinem Bildschirm die verstrichene Zeit, und das Publikum sieht nur die Folien. Sie zählt vorwärts, nicht rückwärts. Bei fester Redezeit musst du die Restzeit also ausrechnen oder einen Countdown auf deinen eigenen Bildschirm legen."
+          ]
+        },
+        {
+          "h": "Ein Countdown über allem: FloatTimer+ für Windows",
+          "p": [
+            "Jeder Timer ist eine Karte, die über anderen Fenstern bleibt und dem Programm, das du gerade nutzt, nie die Tastatur wegnimmt. Du kannst mit den Pfeiltasten zur nächsten Folie gehen, ohne erst zurückzuklicken."
+          ],
+          "steps": [
+            "Installiere FloatTimer+ aus dem Microsoft Store.",
+            "Erstelle einen Timer mit der Länge deines Vortrags oder deiner Prüfung und lass ihn schweben.",
+            "Zieh die Karte in eine Ecke und ändere ihre Größe: klein für dich, groß für einen Raum.",
+            "Klicke zu Beginn auf ▶. Ein Balken zeigt die Restzeit."
+          ]
+        },
+        {
+          "h": "Prüfungen und Unterricht",
+          "p": [
+            "Zieh die Karte für einen Raum auf die Projektion und mach sie so groß, dass man sie aus der letzten Reihe lesen kann. Werden Gruppen zu verschiedenen Zeiten fertig, nimm für jede einen eigenen Timer. Mehrere gleichzeitig schweben zu lassen gehört zu Pro.",
+            "Manche Prüfungsprogramme sperren den Computer und schließen oder verdecken alle anderen Fenster. Ein Timer auf demselben PC funktioniert dort nicht. Nutze die Uhr im Prüfungsprogramm oder ein zweites Gerät."
+          ]
+        },
+        {
+          "h": "Vorher testen",
+          "p": [
+            "Starte die Bildschirmpräsentation, prüfe, ob der Timer sichtbar bleibt, und geh zur nächsten Folie. Teilst du in einem Videoanruf nur ein Fenster, ist der Timer meist nicht dabei. Teilst du den ganzen Bildschirm, ist er zu sehen. Schalte den Alarmton aus oder leiser, wenn ihn niemand hören soll."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie zeige ich einen Countdown-Timer über PowerPoint an?",
+          "a": "Lass einen Timer über anderen Fenstern schweben, mit „Im Vordergrund halten“ in der Windows-Uhr oder mit einer Karte von FloatTimer+. Starte dann die Bildschirmpräsentation und prüfe, ob er sichtbar bleibt."
+        },
+        {
+          "q": "Kann nur ich den Timer sehen und das Publikum nicht?",
+          "a": "Ja, mit zwei Bildschirmen. Lass den Timer auf deinem eigenen Bildschirm und projiziere den anderen. Mit einem Bildschirm sehen alle, was du siehst."
+        },
+        {
+          "q": "Gibt es einen Timer, der meinen Folien nicht den Fokus nimmt?",
+          "a": "Karten von FloatTimer+ nehmen nie den Fokus, deshalb funktionieren die Pfeiltasten in PowerPoint weiter, auch nachdem du auf die Karte geklickt hast."
+        },
+        {
+          "q": "Kann ich zwei Countdowns zeigen, zum Beispiel für die Prüfung und für die Zusatzzeit?",
+          "a": "Ja. In FloatTimer+ kannst du für beides einen Timer erstellen. Sie gleichzeitig anzuzeigen gehört zu Pro."
+        }
+      ]
     }
   }
 }

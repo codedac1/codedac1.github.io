@@ -3552,6 +3552,437 @@
           "a": "O FloatPrompter+ não tem limite de tamanho na versão gratuita, que mostra anúncios fora do teleprompter. O Elegant Teleprompter também é grátis com anúncios, e a página dele não menciona limite de tamanho. O Teleprompter for Video e o Floaty limitam o tamanho dos roteiros gratuitos."
         }
       ]
+    },
+    "open-app-when-car-head-unit-wakes-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Como abrir o Waze ou o Google Maps quando a central multimídia Android sai do repouso",
+      "desc": "Apps que só agem na inicialização costumam não fazer nada no carro, porque a central entra em repouso em vez de reiniciar. Veja como abrir a navegação e a música toda vez que você liga o carro.",
+      "intro": "A maioria das centrais multimídia Android não reinicia quando você liga o carro. Elas saem do repouso, então um app que só funciona depois de um reinício nunca tem a sua vez. Você precisa de um que reaja quando a tela acende. O AutoStart+ (nosso app) tem um “Modo carro” exatamente para isso, e um app de automação como o MacroDroid também consegue, se você mesmo criar a regra.",
+      "sections": [
+        {
+          "h": "Sua central entra em repouso ou reinicia?",
+          "p": [
+            "Desligue o carro por dez minutos e ligue de novo. Se a tela voltar em um ou dois segundos e o último app ainda estiver lá, a central estava em repouso. Se aparecer o logotipo do fabricante e você tiver que esperar o Android carregar, ela reiniciou.",
+            "Muitas centrais fazem as duas coisas: entram em repouso nas paradas curtas e desligam por completo depois de mais tempo. O melhor é cobrir os dois casos."
+          ]
+        },
+        {
+          "h": "Olhe primeiro as configurações da própria central",
+          "p": [
+            "Algumas centrais têm uma opção que abre o app de navegação ou o último app usado quando o carro liga. O nome e o lugar mudam conforme o fabricante, então procure nas configurações do carro ou de fábrica. Se a sua tem essa opção e um app basta, você não precisa de mais nada."
+          ]
+        },
+        {
+          "h": "Configure com o AutoStart+",
+          "p": [
+            "O “Modo carro” abre seus apps quando a tela acende depois de ficar apagada por 3 minutos ou mais. Depois de um reinício de verdade, o AutoStart+ também abre os apps, então os dois casos ficam cobertos. Não precisa de root."
+          ],
+          "steps": [
+            "Instale o AutoStart+ pelo Google Play na central multimídia e abra o app.",
+            "Adicione Waze, Google Maps, Spotify ou qualquer outro app que você use. Arraste as linhas para deixar no topo o app que deve abrir primeiro.",
+            "Permita “Sobrepor a outros apps” quando for solicitado. Sem isso, o Android bloqueia a abertura.",
+            "Abra “Configurações” e ative o “Modo carro”.",
+            "Deixe a tela apagada por mais de 3 minutos, ou desligue o carro, e ligue de novo. Seus apps abrem."
+          ]
+        },
+        {
+          "h": "Se os apps abrem cedo demais ou não abrem",
+          "p": [
+            "Logo depois de sair do repouso, a central ainda pode estar se conectando ao GPS, ao Bluetooth ou à internet. No Pro, você pode definir uma espera antes do primeiro app e um intervalo entre os apps.",
+            "Algumas centrais fecham os apps em segundo plano quando entram em repouso. Nesse caso, o “Modo carro” não consegue perceber que a tela voltou. Procure nas configurações da central uma lista de bateria, repouso ou apps em segundo plano e permita o AutoStart+ ali."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual app abre o Waze automaticamente quando a central multimídia liga?",
+          "a": "O AutoStart+ consegue, com o “Modo carro” ativado. Ele abre os apps que você escolheu quando a tela acende depois de 3 minutos ou mais, e também depois de um reinício completo. O MacroDroid pode fazer o mesmo se você criar uma regra para quando a tela liga."
+        },
+        {
+          "q": "Por que meu app de início automático só funciona às vezes no carro?",
+          "a": "Provavelmente ele só reage a um reinício. As centrais costumam ficar em repouso com o carro desligado e só reiniciam de vez em quando, então o app só funciona nesses dias."
+        },
+        {
+          "q": "Devo ativar o “Modo carro” no celular?",
+          "a": "Não. Em um celular que você leva com você, seus apps abririam toda vez que a tela ficasse apagada por alguns minutos. O “Modo carro” é feito para telas instaladas no carro."
+        },
+        {
+          "q": "Ele consegue abrir a navegação e a música juntas?",
+          "a": "Sim. Adicione os dois e coloque em ordem. O último a abrir fica na frente, então deixe no final o app que você quer ver."
+        }
+      ]
+    },
+    "keep-car-head-unit-landscape-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Como manter todos os apps na horizontal na central multimídia Android",
+      "desc": "Alguns apps abrem de lado ou como uma faixa estreita em pé na tela do carro. Como forçar o modo paisagem em uma central multimídia Android sem root e o que fazer com os apps que insistem.",
+      "intro": "Apps de celular que só funcionam em retrato podem virar a tela do carro de lado. Para evitar isso, force o modo paisagem na central inteira com um app de rotação. Não precisa de root. O Rotate+ (nosso app) faz isso com um toque, e o Rotation Control é outra opção que existe há muito tempo.",
+      "sections": [
+        {
+          "h": "Confira primeiro a configuração da própria central",
+          "p": [
+            "Abra Configurações > Tela e procure a rotação automática ou a orientação da tela. Em algumas centrais, isso fica nas configurações de fábrica. Se desligar a rotação automática mantiver todos os apps em paisagem, está resolvido. Em geral, isso não adianta para os apps que pedem o modo retrato por conta própria."
+          ]
+        },
+        {
+          "h": "Force o modo paisagem com o Rotate+",
+          "p": [
+            "O Rotate+ funciona em centrais multimídia com Google Play e Android 8.0 ou posterior. As telas de configuração dele são adaptadas a telas largas e baixas."
+          ],
+          "steps": [
+            "Instale o Rotate+ na central multimídia e abra o app.",
+            "Permita “Sobrepor a outros apps” quando for solicitado.",
+            "Toque em “Paisagem”. Se a imagem ficar de cabeça para baixo, toque em “Paisagem invertida”.",
+            "Nas configurações do app, ative “Iniciar com o sistema”, para que ele continue depois que a central reiniciar.",
+            "Abra o app que antes virava de lado e confira."
+          ]
+        },
+        {
+          "h": "Quando um app gira a tela de volta",
+          "p": [
+            "Ative “Manter orientação”. Assim o Rotate+ volta para paisagem quando um app muda a tela, e para de tentar se o app insistir, para a tela não ficar virando de um lado para o outro.",
+            "Se só um ou dois apps dão problema, você pode deixar os outros como estão e criar uma regra para esses. A regra vale quando o app abre e termina quando você sai dele."
+          ]
+        },
+        {
+          "h": "O que forçar a orientação não resolve",
+          "p": [
+            "Um app desenhado só para retrato pode ficar esticado ou com botões cortados quando é forçado para paisagem. Isso depende do app. Se não der para usar, procure uma versão para carro ou tablet do mesmo serviço.",
+            "Algumas centrais usam uma versão modificada do Android que ignora apps de rotação. Se a tela não girar, o Rotate+ avisa, e o botão “Trocar” tenta outro método. Se isso também não funcionar, a central não permite."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual app mantém a central multimídia Android na horizontal?",
+          "a": "O Rotate+ e o Rotation Control conseguem forçar o modo paisagem em todos os apps sem root. No Rotate+, toque em “Paisagem” e ative “Iniciar com o sistema”."
+        },
+        {
+          "q": "Por que a tela da central vira de lado quando abro alguns apps?",
+          "a": "Esses apps pedem o modo retrato ao Android. Um celular simplesmente ficaria em pé, mas a tela fixa do carro mostra o app de lado ou como uma faixa estreita."
+        },
+        {
+          "q": "Preciso de root?",
+          "a": "Não. O Rotate+ usa a permissão “Sobrepor a outros apps”. As regras para apps específicos também precisam da acessibilidade ou do acesso ao uso, para saber qual app está aberto."
+        },
+        {
+          "q": "Vai continuar funcionando depois que eu desligar e ligar o carro?",
+          "a": "Sim, com “Iniciar com o sistema” ativado. Se a central só entrou em repouso, o Rotate+ continua como antes."
+        }
+      ]
+    },
+    "teleprompter-bluetooth-remote-mirror-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Como usar controle Bluetooth e modo espelho em um app de teleprompter no Android",
+      "desc": "O vidro de teleprompter precisa do texto espelhado, e um controle evita que você toque no celular. Como configurar os dois no Android, quais controles funcionam e o que conferir antes de comprar um.",
+      "intro": "Para usar um vidro de teleprompter, o app precisa oferecer duas coisas: texto espelhado e controle a distância. O FloatPrompter+ (nosso app) tem as duas, em tela cheia e durante a gravação no app. O Elegant Teleprompter também oferece texto espelhado e suporte a controle Bluetooth.",
+      "sections": [
+        {
+          "h": "Para que serve o modo espelho",
+          "p": [
+            "O vidro de teleprompter reflete a tela do celular, então o texto normal aparece ao contrário. “Espelhar esquerda–direita” deixa o texto do lado certo. “Virar de cabeça para baixo” é para suportes em que o celular fica na posição inversa. Se você lê direto no celular, deixe os dois desligados."
+          ]
+        },
+        {
+          "h": "Quais controles funcionam",
+          "p": [
+            "Para o Android, a maioria dos controles pequenos parece um teclado: botões de disparo de câmera, passadores de slides, viradores de página e pedais. O FloatPrompter+ responde às teclas que eles costumam enviar.",
+            "Reproduzir ou pausar: Espaço, Enter, a tecla de mídia de reprodução ou o botão do fone de ouvido. Avançar ou voltar no roteiro: diminuir e aumentar volume, page down e page up, seta para baixo e para cima, ou próxima faixa e faixa anterior. Mais rápido ou mais devagar: seta para a direita e para a esquerda.",
+            "Um controle que só funciona com o app do próprio fabricante não vai servir. Antes de comprar, confira se ele diz funcionar como teclado Bluetooth, passador de slides ou controle de mídia."
+          ]
+        },
+        {
+          "h": "Configure com o FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Ligue o controle e pareie em Configurações > Bluetooth no celular.",
+            "Abra seu roteiro no FloatPrompter+ e toque em “Tela cheia”.",
+            "Se você usa um vidro de teleprompter, ative o “Modo espelho” e escolha “Espelhar esquerda–direita”.",
+            "Aperte os botões do controle e veja o que cada um faz.",
+            "Ajuste a velocidade para que o tempo restante bata com a duração que você quer, volte ao início e coloque o celular no lugar."
+          ]
+        },
+        {
+          "h": "O controle e a janela flutuante",
+          "p": [
+            "O controle funciona em tela cheia e enquanto você grava no FloatPrompter+. Ele não controla a janela flutuante sobre outro app de câmera, porque o Android envia as teclas para o app que está na frente. Com um botão de disparo, isso significa que quem recebe o toque é a câmera.",
+            "Se você quer usar o controle e gravar vídeo ao mesmo tempo, grave dentro do FloatPrompter+. O primeiro toque inicia a contagem regressiva e a gravação, e depois disso ele pausa e retoma o texto."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual app de teleprompter para Android funciona com controle Bluetooth e modo espelho?",
+          "a": "O FloatPrompter+ faz os dois em tela cheia, e o controle também funciona enquanto você grava no app. O Elegant Teleprompter é outro app com texto espelhado e suporte a controle Bluetooth."
+        },
+        {
+          "q": "Posso usar um controle de disparo de câmera barato?",
+          "a": "Geralmente, sim. A maioria envia uma tecla de volume, e o FloatPrompter+ move o roteiro quando recebe uma. Para pausar e retomar, você precisa de um controle que também tenha um botão de reprodução ou Enter."
+        },
+        {
+          "q": "Por que meu controle não comanda a janela flutuante?",
+          "a": "O Android só envia as teclas para o app que está na frente, que é o seu app de câmera. Use a tela cheia ou grave dentro do FloatPrompter+."
+        },
+        {
+          "q": "O texto espelhado aparece no meu vídeo?",
+          "a": "Não. A câmera filma através do vidro e grava você, não a tela do celular."
+        }
+      ]
+    },
+    "hide-id-number-on-id-card-photo-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Como esconder o número do documento de identidade em uma foto antes de enviar (Android)",
+      "desc": "Proprietários de imóveis, hotéis e lojas online pedem foto do seu documento. Como cobrir o número para que ele não possa ser recuperado, com o Google Fotos ou um app offline, e o que conferir antes de enviar.",
+      "intro": "Cubra o número com uma caixa sólida, salve uma cópia e envie a cópia. Você pode fazer isso com o Redact (ocultar) no Google Fotos ou com o PhotoCleaner+ (nosso app), que encontra para você prováveis números de documento, rostos e números de telefone e funciona sem enviar a foto para a internet. Não use desfoque, marca-texto nem caneta fina.",
+      "sections": [
+        {
+          "h": "Pergunte o que eles realmente precisam",
+          "p": [
+            "Muitas vezes, a outra parte só precisa do seu nome e da sua foto, ou só de uma prova de idade. Pergunte antes de enviar qualquer coisa e cubra o resto. Alguns órgãos precisam mesmo do número completo e podem recusar uma cópia coberta. Nesse caso, peça uma forma de entrega mais segura do que chat ou e-mail."
+          ]
+        },
+        {
+          "h": "O que cobrir",
+          "p": [
+            "O número do documento ou do passaporte, e a data de nascimento e o endereço, se não forem necessários. Lembre-se da assinatura e de qualquer código de barras ou QR code: eles podem guardar os mesmos dados em um formato que um celular consegue ler. No passaporte, cubra também as duas linhas de letras e números na parte de baixo da página da foto, porque elas repetem o número e a data de nascimento."
+          ]
+        },
+        {
+          "h": "Com o Google Fotos",
+          "p": [
+            "Abra a foto e toque em Editar > Marcação > Redact (ocultar); em alguns celulares, Editar > Ferramentas > Marcação. Depois, desenhe sobre o número. Em outro app de galeria, use uma forma preenchida ou uma caneta totalmente opaca."
+          ]
+        },
+        {
+          "h": "Com o PhotoCleaner+",
+          "p": [
+            "Ele funciona no seu celular, não pede permissão para acessar a galeria e não envia nada para a internet."
+          ],
+          "steps": [
+            "Abra a foto do seu documento no PhotoCleaner+.",
+            "Confira as caixas sugeridas. Use “Caixa” para adicionar o que ele deixou passar, como o endereço, a assinatura ou um código de barras.",
+            "Escolha “Sólido” como cobertura.",
+            "Toque em “Exportar” e salve ou compartilhe a cópia. O original não muda, e a cópia não leva dados de localização."
+          ]
+        },
+        {
+          "h": "Antes de tocar em enviar",
+          "p": [
+            "Abra a cópia, dê zoom e olhe as bordas de cada caixa. Confira se você está anexando a cópia, e não o original que fica ao lado dela na galeria. Você também pode escrever na cópia para quem ela é e a data, o que dificulta o uso em outro lugar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Existe um app que esconde o número do documento na foto?",
+          "a": "O PhotoCleaner+ para Android sugere caixas para prováveis números de documento e cobre tudo com uma máscara sólida no próprio celular. O Google Fotos tem a ferramenta Redact para desenhar sobre o número à mão."
+        },
+        {
+          "q": "Alguém consegue remover a caixa preta?",
+          "a": "Não de uma imagem exportada. Uma caixa sólida substitui os pixels que estavam embaixo. Desfoque e canetas semitransparentes são diferentes: podem deixar o suficiente para descobrir o número."
+        },
+        {
+          "q": "É seguro usar uma ferramenta online para isso?",
+          "a": "Uma ferramenta online geralmente exige enviar primeiro o seu documento para o servidor de outra pessoa. Um app que funciona offline evita isso."
+        },
+        {
+          "q": "Posso fazer o mesmo com um PDF?",
+          "a": "Sim. O PhotoCleaner+ abre PDFs com várias páginas. Confira todas as páginas antes de exportar."
+        }
+      ]
+    },
+    "make-quiet-video-louder-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Como aumentar o som de um vídeo muito baixo no Android",
+      "desc": "Uma aula, um vídeo antigo ou uma voz em um vídeo do chat está baixa demais mesmo no volume máximo. Quando reforçar o som enquanto assiste, quando salvar uma cópia mais alta e como fazer as duas coisas.",
+      "intro": "Depende se você só quer ouvir o vídeo ou quer guardar uma cópia mais alta. Para ouvir, aumente o som do celular com um amplificador de volume como o VolumeBooster+ (nosso app), que funciona na maioria dos apps de vídeo, chat e streaming. Para enviar ou publicar uma versão mais alta, use um editor de vídeo e aumente o volume do clipe nele.",
+      "sections": [
+        {
+          "h": "Tente isto primeiro",
+          "p": [
+            "Aumente o volume de mídia enquanto o vídeo toca e confira também o controle de volume dentro do app de vídeo. Experimente fones de ouvido: é muito mais fácil acompanhar uma voz baixa sem o barulho em volta. Se outros vídeos têm som alto o bastante, é a gravação que está baixa, e os próximos passos ajudam."
+          ]
+        },
+        {
+          "h": "Só quer ouvir: reforce o som do celular",
+          "p": [
+            "Se o vídeo é um arquivo no seu celular, o player gratuito VLC passa de 100% sozinho. Para vídeos no YouTube, em um navegador, em um chat ou em um app de cursos, você precisa de algo que funcione em todos os apps."
+          ],
+          "steps": [
+            "Instale o VolumeBooster+ e toque em “Começar”. Primeiro o volume do aparelho sobe, e depois o reforço é adicionado.",
+            "Reproduza o vídeo.",
+            "Toque em um nível mais alto se precisar: 125%, 150% ou 225%. A faixa mais alta faz parte do Pro.",
+            "Para fala, experimente os presets do equalizador e escolha aquele em que a voz fica mais clara.",
+            "Volte para 100% antes de tocar música ou outro vídeo."
+          ]
+        },
+        {
+          "h": "Quer guardar mais alto: edite o clipe",
+          "p": [
+            "Abra o vídeo em um editor como CapCut, InShot ou VN, toque no clipe, aumente o volume e exporte uma cópia. Aumente aos poucos e ouça a parte mais alta, porque sons que já eram altos podem começar a estalar.",
+            "O VolumeBooster+ não altera o arquivo. Se você enviar o vídeo para alguém, ele continuará tão baixo quanto antes para essa pessoa."
+          ]
+        },
+        {
+          "h": "O que o reforço pode e não pode fazer",
+          "p": [
+            "Gravações baixas são as que mais ganham, porque ainda há espaço acima delas. O reforço também aumenta o chiado e o ruído da gravação, e não traz de volta palavras que o microfone não captou.",
+            "Tome cuidado com fones de ouvido. Quando um vídeo baixo termina e um alto começa, o salto pode doer. Fique de olho nas cores Seguro, Atenção e Perigo e abaixe o reforço quando terminar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual app aumenta o som de um vídeo baixo no Android?",
+          "a": "Para ouvir mais alto em qualquer app, use um amplificador de volume como o VolumeBooster+. Para um arquivo no celular, o player VLC também passa de 100%. Para salvar uma cópia mais alta, use um editor como o CapCut."
+        },
+        {
+          "q": "Por que um vídeo está tão baixo se os outros estão normais?",
+          "a": "Ele foi gravado ou publicado com nível baixo, por exemplo porque quem falava estava longe do microfone. O celular reproduz do jeito que está."
+        },
+        {
+          "q": "Posso aumentar o som do YouTube ou de um app de aulas?",
+          "a": "Na maioria dos casos, sim. O VolumeBooster+ aumenta a saída de som do celular, e não a de um único app. Alguns celulares e apps tratam o som de um jeito próprio, então teste antes com um vídeo curto."
+        },
+        {
+          "q": "O reforço pode estragar o alto-falante do celular?",
+          "a": "Tocar por muito tempo em um nível muito alto pode forçar um alto-falante pequeno. Se o som estalar, desça um nível."
+        }
+      ]
+    },
+    "keep-dashboard-ai-chat-on-screen-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Como manter o ChatGPT, um chat de IA ou um painel sempre visível no Windows",
+      "desc": "ChatGPT, Claude, uma página de ações ou um painel de monitoramento some atrás do seu trabalho assim que você clica. Quatro formas de manter tudo visível no Windows e qual combina com cada tela.",
+      "intro": "Em um monitor largo, coloque as duas janelas lado a lado com Win+Z. Em um notebook, onde não há espaço para isso, deixe a página em uma janela pequena por cima. O PowerToys pode fixar a janela do navegador que você já usa. O FloatWeb+ (nosso app) abre a página em uma janelinha própria, que pode ser transparente e volta no mesmo lugar da próxima vez.",
+      "sections": [
+        {
+          "h": "Lado a lado com o Ajustar",
+          "p": [
+            "Pressione Win+Z e escolha um layout, ou pressione Win+Seta para a esquerda em uma janela e Win+Seta para a direita na outra. Nada fica sobreposto e não é preciso instalar nada. A página ocupa uma parte da tela o tempo todo, então isso combina com monitores grandes."
+          ]
+        },
+        {
+          "h": "Fixe o navegador com o PowerToys",
+          "p": [
+            "Instale o Microsoft PowerToys, clique na janela do navegador com o chat ou o painel e pressione Win+Ctrl+T. Ela fica por cima até você pressionar as teclas de novo. Seus logins e extensões continuam lá. A janela também mantém as abas e a barra de endereço, então não dá para deixá-la muito pequena, e é preciso fixar de novo a cada reinício.",
+            "O picture-in-picture do Chrome ou do Edge é feito para vídeos. Ele não ajuda com um chat ou um painel."
+          ]
+        },
+        {
+          "h": "Uma janelinha para uma página: FloatWeb+",
+          "p": [
+            "Combina com páginas que você olha o dia todo."
+          ],
+          "steps": [
+            "Instale o FloatWeb+ pela Microsoft Store, digite o endereço do chat ou do painel e clique em “Adicionar”.",
+            "Clique no site. Ele abre em sua própria janela. Faça login uma vez se o site pedir.",
+            "Clique em ⋮ e escolha “Sempre visível”.",
+            "Arraste a janela para um canto e deixe-a do tamanho que quiser. Diminua a “Opacidade” se quiser ver o texto atrás dela.",
+            "Quando precisar do espaço, clique em ⌄ e recolha a janela em um chip de título ou em um ícone pequeno."
+          ]
+        },
+        {
+          "h": "Sobre um documento em que você está digitando",
+          "p": [
+            "Para um painel que você só lê, ative o “Clique através”. Seus cliques passam para o programa de trás, como se a página estivesse impressa em um vidro. Pressione Ctrl+Alt+T para desativar. Para um chat em que você digita, deixe desativado."
+          ]
+        },
+        {
+          "h": "Ao compartilhar a tela",
+          "p": [
+            "Uma janela por cima fica visível para todos quando você compartilha a tela inteira. Em uma reunião, compartilhe só a janela que está apresentando ou recolha o chat antes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como deixo o ChatGPT sempre por cima no Windows?",
+          "a": "Fixe a janela do navegador com o PowerToys (Win+Ctrl+T), ou abra o site do ChatGPT no FloatWeb+ e ative “Sempre visível”. A segunda opção dá uma janelinha sem abas que reabre no mesmo lugar."
+        },
+        {
+          "q": "Posso deixar dois painéis na tela ao mesmo tempo?",
+          "a": "Sim. Com o PowerToys você pode fixar várias janelas. No FloatWeb+, ter mais de um site aberto ao mesmo tempo faz parte do Pro."
+        },
+        {
+          "q": "O painel continua atualizando em uma janela pequena?",
+          "a": "Sim, se a página se atualiza sozinha, como faria em uma janela normal do navegador."
+        },
+        {
+          "q": "Preciso fazer login de novo?",
+          "a": "No FloatWeb+, uma vez em cada site, porque ele é um navegador separado. Depois disso, você continua conectado enquanto o site permitir."
+        }
+      ]
+    },
+    "countdown-timer-presentation-exam-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Como mostrar uma contagem regressiva no PC durante uma apresentação ou prova",
+      "desc": "Deixe o tempo restante à vista sobre o PowerPoint, um navegador ou uma página em tela cheia. Opções grátis no Windows, timers flutuantes e o que conferir quando a tela é projetada ou compartilhada.",
+      "intro": "Primeiro, decida quem precisa ver o tempo. Se só você precisa, deixe um timer pequeno na sua própria tela. Se a sala inteira precisa ver, como em uma prova ou oficina, coloque um timer grande na tela projetada. O app Relógio do Windows consegue manter um timer por cima, e o FloatTimer+ (nosso app) deixa timers flutuando como cartões pequenos que você posiciona e redimensiona.",
+      "sections": [
+        {
+          "h": "Grátis, no Windows: o app Relógio",
+          "p": [
+            "Abra o Relógio, inicie um timer, expanda-o e escolha “Keep on top”. Uma janelinha com o tempo fica acima das outras janelas. Isso basta para um timer sobre uma janela normal."
+          ]
+        },
+        {
+          "h": "Só para você: o Modo de Exibição do Apresentador do PowerPoint",
+          "p": [
+            "Com uma segunda tela conectada, o Modo de Exibição do Apresentador mostra na sua tela o tempo que já passou, e o público vê só os slides. Ele conta para a frente, não para trás, então, se o seu tempo é fixo, você precisa calcular quanto falta ou colocar uma contagem regressiva na sua própria tela."
+          ]
+        },
+        {
+          "h": "Uma contagem regressiva sobre tudo: FloatTimer+ para Windows",
+          "p": [
+            "Cada timer é um cartão que fica acima das outras janelas e nunca tira o teclado do programa que você está usando. Você pode apertar as setas para passar o slide sem precisar clicar nele de novo antes."
+          ],
+          "steps": [
+            "Instale o FloatTimer+ pela Microsoft Store.",
+            "Crie um timer com a duração da sua palestra ou prova e deixe-o flutuando.",
+            "Arraste o cartão para um canto e ajuste o tamanho: pequeno para você, grande para uma sala.",
+            "Clique em ▶ quando começar. Uma barra mostra o tempo restante."
+          ]
+        },
+        {
+          "h": "Provas e aulas",
+          "p": [
+            "Para uma sala, arraste o cartão para a tela projetada e deixe-o grande o bastante para ser lido da última fileira. Se os grupos terminam em horários diferentes, use um timer para cada um. Deixar vários flutuando ao mesmo tempo faz parte do Pro.",
+            "Alguns programas de prova travam o computador e fecham ou cobrem todas as outras janelas. Um timer no mesmo PC não vai funcionar nesse caso. Use o relógio do programa de prova ou um segundo aparelho."
+          ]
+        },
+        {
+          "h": "Teste antes do dia",
+          "p": [
+            "Inicie a apresentação de slides, veja se o timer continua visível e passe para o próximo slide. Ao compartilhar a tela em uma chamada de vídeo, compartilhar uma janela só geralmente deixa o timer de fora, enquanto compartilhar a tela inteira mostra o timer. Desative ou abaixe o som do alarme se ele não deve ser ouvido."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como coloco uma contagem regressiva sobre o PowerPoint?",
+          "a": "Deixe um timer flutuando acima das outras janelas, com “Keep on top” no app Relógio do Windows ou com um cartão do FloatTimer+. Depois, inicie a apresentação e veja se ele continua visível."
+        },
+        {
+          "q": "Dá para só eu ver o timer, e não o público?",
+          "a": "Sim, com duas telas. Deixe o timer na sua própria tela e projete a outra. Com uma tela só, todos veem o que você vê."
+        },
+        {
+          "q": "Existe um timer que não tira o foco dos meus slides?",
+          "a": "Os cartões do FloatTimer+ nunca tomam o foco, então as setas continuam funcionando no PowerPoint depois que você clica no cartão."
+        },
+        {
+          "q": "Posso mostrar duas contagens regressivas, por exemplo para a prova e para o tempo extra?",
+          "a": "Sim. No FloatTimer+, você pode criar um timer para cada uma. Mostrar os dois ao mesmo tempo faz parte do Pro."
+        }
+      ]
     }
   }
 }

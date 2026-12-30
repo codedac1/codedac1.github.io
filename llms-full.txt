@@ -2416,3 +2416,294 @@ It has the fewest downloads of the apps here. Voice follow is part of Pro and wo
   A: FloatPrompter+ has no length limit in its free version, which shows ads outside the prompter. Elegant Teleprompter is also free with ads, and its listing mentions no length limit. Teleprompter for Video and Floaty limit the length of free scripts.
 
 Page: https://codedac.com/guides/compare-teleprompter-apps-android.html
+
+## How to open Waze or Google Maps when your Android head unit wakes from sleep
+
+Most Android head units do not restart when you start the car. They wake from sleep, so an app that only works after a reboot never gets its turn. You need one that reacts when the screen wakes. AutoStart+ (our app) has a Car mode for exactly this, and an automation app such as MacroDroid can do it too if you build the rule yourself.
+
+### Is your head unit sleeping or restarting?
+
+Turn the car off for ten minutes and start it again. If the screen comes back within a second or two and your last app is still there, the unit was asleep. If you see the maker's logo and wait for Android to load, it restarted.
+
+Many units do both: they sleep on short stops and shut down fully after a longer time. It is best to cover both cases.
+
+### Look in the head unit's own settings first
+
+Some head units have a setting that opens the navigation app or the last used app when the car starts. The name and place differ by maker, so look under the car or factory settings. If yours has it and one app is enough, you don't need anything else.
+
+### Set it up with AutoStart+
+
+Car mode opens your apps when the screen turns on after being off for 3 minutes or more. After a real restart, AutoStart+ opens them as well, so both cases are covered. It needs no root.
+
+1. Install AutoStart+ from Google Play on the head unit and open it.
+2. Add Waze, Google Maps, Spotify or any other app you use. Drag the rows so the app that should open first is on top.
+3. Allow "Display over other apps" when asked. Without it, Android blocks the launch.
+4. Open Settings and turn on Car mode.
+5. Turn the screen off for more than 3 minutes, or switch the car off, then start it again. Your apps open.
+
+### If the apps open too early or not at all
+
+Right after waking, a head unit may still be connecting to GPS, Bluetooth or the internet. In Pro you can set a wait before the first app and time between apps.
+
+Some head units close background apps when they sleep. Car mode then cannot notice that the screen came back. Look for a battery, sleep or background app list in the head unit's settings and allow AutoStart+ there.
+
+- Q: What app opens Waze automatically when my car head unit turns on?
+  A: AutoStart+ can, with Car mode turned on. It opens the apps you chose when the screen wakes after 3 minutes or more, and also after a full restart. MacroDroid can do the same if you set up a screen-on rule yourself.
+- Q: Why does my auto start app only work sometimes in the car?
+  A: It probably reacts only to a restart. Head units usually sleep when the car is off and restart only now and then, so the app runs only on those days.
+- Q: Should I turn on Car mode on my phone?
+  A: No. On a phone you carry, your apps would open every time the screen had been off for a few minutes. Car mode is meant for screens built into a car.
+- Q: Can it open navigation and music together?
+  A: Yes. Add both and put them in order. The last one to open stays in front, so place the app you want to see at the end.
+
+Page: https://codedac.com/guides/open-app-when-car-head-unit-wakes-android.html
+
+## How to keep every app in landscape on an Android car head unit
+
+Phone apps that only support portrait can turn a car screen sideways. To stop that, force landscape for the whole head unit with a rotation app. No root is needed. Rotate+ (our app) does this with one tap, and Rotation Control is another long-standing choice.
+
+### Check the head unit's own setting first
+
+Open Settings > Display and look for auto-rotate or screen orientation. On some units it is in the factory settings. If turning auto-rotate off keeps every app in landscape, you are done. Usually it does not help with apps that ask for portrait themselves.
+
+### Force landscape with Rotate+
+
+Rotate+ works on head units with Google Play and Android 8.0 or later. Its setup screens are laid out for wide, short displays.
+
+1. Install Rotate+ on the head unit and open it.
+2. Allow "Display over other apps" when asked.
+3. Tap Landscape. If the picture is upside down, tap Reverse landscape.
+4. In Settings, turn on Start at boot, so it carries on after the head unit restarts.
+5. Open the app that used to turn sideways and check it.
+
+### When one app turns the screen back
+
+Turn on Keep orientation. Rotate+ then puts landscape back when an app changes it, and stops trying if the app keeps fighting, so the screen does not flip back and forth.
+
+If only one or two apps are the problem, you can leave the rest alone and make a rule for those apps. The rule applies when the app opens and ends when you leave it.
+
+### What forcing cannot fix
+
+An app drawn only for portrait may look stretched, or have buttons cut off, when it is forced into landscape. That depends on the app. If it is unusable, look for a car or tablet version of the same service.
+
+Some head units use a changed version of Android that ignores rotation apps. If the screen does not turn, Rotate+ tells you and a Switch button tries another method. If that does not work either, the unit does not allow it.
+
+- Q: Which app keeps an Android head unit in landscape?
+  A: Rotate+ and Rotation Control can both force landscape for every app without root. In Rotate+, tap Landscape and turn on Start at boot.
+- Q: Why does my head unit turn sideways when I open some apps?
+  A: Those apps ask Android for portrait. A phone would simply stay upright, but a fixed car screen shows them sideways or as a narrow strip.
+- Q: Do I need root?
+  A: No. Rotate+ uses the "Display over other apps" permission. Rules for single apps also need Accessibility or Usage access, so it knows which app is open.
+- Q: Will it still work after I restart the car?
+  A: Yes, when Start at boot is on. If the head unit only slept, Rotate+ carries on as before.
+
+Page: https://codedac.com/guides/keep-car-head-unit-landscape-android.html
+
+## How to use a Bluetooth remote and mirror mode with a teleprompter app on Android
+
+For teleprompter glass you need two things from the app: mirrored text and control from a distance. FloatPrompter+ (our app) has both, in full screen and while recording in the app. Elegant Teleprompter also offers mirrored text and Bluetooth remote support.
+
+### What the mirror mode is for
+
+Teleprompter glass reflects the phone's screen, so normal text reads backwards. Mirror left–right turns it the right way round. Flip upside down is for rigs where the phone lies the other way. If you read straight from the phone, leave both off.
+
+### Which remotes work
+
+To Android, most small remotes look like a keyboard: camera shutter buttons, presentation clickers, page turners and foot pedals. FloatPrompter+ reacts to the keys these usually send.
+
+Play or pause: Space, Enter, the media play button or a headset button. Move forward or back in the script: volume down and up, page down and up, arrow down and up, or next and previous track. Faster or slower: arrow right and left.
+
+A remote that works only with its maker's own app will not work. Before you buy one, check that it says it works as a Bluetooth keyboard, a clicker or a media remote.
+
+### Set it up with FloatPrompter+
+
+
+
+1. Turn on the remote and pair it in the phone's Settings > Bluetooth.
+2. Open your script in FloatPrompter+ and tap Full screen.
+3. If you use teleprompter glass, turn on Mirror mode and choose Mirror left–right.
+4. Press the buttons on the remote and see what each one does.
+5. Set the speed so that the time left matches the length you want, go back to the start and put the phone in place.
+
+### Remote and floating window
+
+The remote works in full screen and while you record in FloatPrompter+. It does not control the floating window over another camera app, because Android sends key presses to the app in front. With a shutter remote, that means the camera takes the press.
+
+If you want a remote and a video at the same time, record inside FloatPrompter+. The first press starts the countdown and the recording, and after that it pauses and resumes the text.
+
+- Q: Which Android teleprompter app works with a Bluetooth remote and mirror mode?
+  A: FloatPrompter+ does both in full screen, and the remote also works while you record in the app. Elegant Teleprompter is another app with mirrored text and Bluetooth remote support.
+- Q: Can I use a cheap camera shutter remote?
+  A: Usually. Most of them send a volume key, and FloatPrompter+ moves the script when it gets one. To pause and resume you need a remote that also has a play or enter button.
+- Q: Why does my remote not control the floating window?
+  A: Android sends key presses only to the app in front, which is your camera app. Use full screen or record inside FloatPrompter+.
+- Q: Is the mirrored text visible in my video?
+  A: No. The camera films through the glass and records you, not the phone's screen.
+
+Page: https://codedac.com/guides/teleprompter-bluetooth-remote-mirror-android.html
+
+## How to hide the ID number on a photo of your ID card before you send it (Android)
+
+Cover the number with a solid box, save a copy and send the copy. You can do it with Redact in Google Photos, or with PhotoCleaner+ (our app), which finds likely ID numbers, faces and phone numbers for you and works without uploading the photo. Do not use blur, a highlighter or a thin pen.
+
+### Ask what they really need
+
+Often the other side needs only your name and photo, or only proof of age. Ask before you send anything, and cover the rest. Some offices do need the full number, and a covered copy may be refused there. In that case ask for a safer way to hand it over than chat or email.
+
+### What to cover
+
+The ID or passport number, and the date of birth and address if they are not needed. Remember the signature and any barcode or QR code: these can hold the same details in a form a phone can read. On a passport, also cover the two lines of letters and numbers at the bottom of the photo page, because they repeat the number and the date of birth.
+
+### With Google Photos
+
+Open the photo and tap Edit > Markup > Redact (on some phones, Edit > Tools > Markup), then draw over the number. In another gallery app, use a filled shape or a fully opaque pen.
+
+### With PhotoCleaner+
+
+It runs on your phone, asks for no gallery permission and uploads nothing.
+
+1. Open the photo of your ID card in PhotoCleaner+.
+2. Check the boxes it suggests. Add any it missed with Box, such as the address, the signature or a barcode.
+3. Choose Solid for the cover.
+4. Tap Export and save or share the copy. Your original is not changed, and the copy carries no location data.
+
+### Before you press send
+
+Open the copy, zoom in and look at the edges of each box. Make sure you attach the copy, not the original next to it in the gallery. You can also write on the copy who it is for and the date, so it is harder to use elsewhere.
+
+- Q: Is there an app that hides the ID number on my ID card photo?
+  A: PhotoCleaner+ for Android suggests boxes for likely ID numbers and covers them with a solid mask on your phone. Google Photos has a Redact tool for drawing over the number by hand.
+- Q: Can someone remove the black box?
+  A: Not from an exported picture. A solid box replaces the pixels under it. Blur and see-through pens are different: they can leave enough to work the number out.
+- Q: Is it safe to use an online tool for this?
+  A: An online tool usually means uploading your ID to someone else's server first. An app that works offline avoids that.
+- Q: Can I do the same with a PDF?
+  A: Yes. PhotoCleaner+ opens PDFs with several pages. Check every page before you export.
+
+Page: https://codedac.com/guides/hide-id-number-on-id-card-photo-android.html
+
+## How to make a video with very quiet sound louder on Android
+
+It depends on whether you only want to hear the video or want to keep a louder copy. To hear it, raise the sound of the phone with a volume booster such as VolumeBooster+ (our app), which works in most video, chat and streaming apps. To send or upload a louder version, use a video editor and raise the clip's volume there.
+
+### Try these first
+
+Turn up the media volume while the video is playing, and check the volume slider inside the video app too. Try headphones: a quiet voice is much easier to follow without the room around it. If other videos are loud enough, the recording itself is quiet, and the next steps help.
+
+### Only want to hear it: boost the phone's sound
+
+If the video is a file on your phone, the free player VLC can go above 100% on its own. For videos in YouTube, a browser, a chat or a course app, you need something that works across apps.
+
+1. Install VolumeBooster+ and tap Get started. Your device volume goes up first, and then the boost is added.
+2. Play the video.
+3. Tap a higher level if you need it: 125%, 150% or 225%. The highest range is part of Pro.
+4. For speech, try the equalizer presets and pick the one where the voice is clearest.
+5. Go back to 100% before you play music or another video.
+
+### Want to keep it louder: edit the clip
+
+Open the video in an editor such as CapCut, InShot or VN, tap the clip, raise its volume and export a copy. Raise it in small steps and listen to the loudest part, because sounds that were already loud can start to crackle.
+
+VolumeBooster+ does not change the file. If you send the video to someone, it is as quiet for them as before.
+
+### What boosting can and cannot do
+
+Quiet recordings gain the most, because there is room left above them. A boost also raises the hiss and noise in the recording, and it cannot bring back words the microphone never caught.
+
+Take care with headphones. When a quiet video ends and a loud one starts, the jump can be painful. Watch the Safe, Caution and Danger colors, and lower the boost when you are done.
+
+- Q: What app makes a quiet video louder on Android?
+  A: To hear it louder in any app, use a volume booster such as VolumeBooster+. For a file on your phone, the player VLC can also go above 100%. To save a louder copy, use an editor such as CapCut.
+- Q: Why is one video so quiet when others are fine?
+  A: It was recorded or uploaded at a low level, for example because the speaker was far from the microphone. Your phone plays it as it is.
+- Q: Can I boost the sound of YouTube or a lecture app?
+  A: In most cases, yes. VolumeBooster+ raises the phone's output rather than one app. Some phones and apps handle sound in their own way, so try it with a short video first.
+- Q: Will a boost damage my phone's speaker?
+  A: Long playing at a very high level can strain a small speaker. If the sound crackles, go down a level.
+
+Page: https://codedac.com/guides/make-quiet-video-louder-android.html
+
+## How to keep an AI chat or a dashboard on screen while you work in Windows
+
+On a wide monitor, put the two windows side by side with Win+Z. On a laptop, where there is no room for that, keep the page in a small window on top. PowerToys can pin the browser window you already use. FloatWeb+ (our app) opens the page in a small window of its own, which can be see-through and comes back in the same place next time.
+
+### Side by side with Snap
+
+Press Win+Z and pick a layout, or press Win+Left arrow for one window and Win+Right arrow for the other. Nothing overlaps, and there is nothing to install. The page takes up a part of the screen all the time, so this suits large monitors.
+
+### Pin your browser with PowerToys
+
+Install Microsoft PowerToys, click the browser window with the chat or dashboard and press Win+Ctrl+T. It stays on top until you press the keys again. You keep your sign-ins and extensions. The window also keeps its tabs and address bar, so it cannot get very small, and you pin it again after each restart.
+
+Picture-in-picture in Chrome or Edge is meant for videos. It does not help with a chat or a dashboard.
+
+### A small window for one page: FloatWeb+
+
+This suits pages you look at all day.
+
+1. Install FloatWeb+ from the Microsoft Store, type the address of the chat or dashboard and click Add.
+2. Click the site. It opens in its own window. Sign in once if the site asks.
+3. Click ⋮ and choose "Always on top".
+4. Drag the window to a corner and make it as small as you like. Lower the opacity if you want to see the text behind it.
+5. When you need the space, click ⌄ and fold it into a title chip or a small icon.
+
+### Over a document you are typing in
+
+For a dashboard you only read, turn on Click-through. Your clicks then go to the program behind, as if the page were printed on glass. Press Ctrl+Alt+T to turn it off. For a chat you type into, leave it off.
+
+### On a shared screen
+
+A window on top is visible to everyone when you share your whole screen. In a meeting, share only the window you are presenting, or fold the chat first.
+
+- Q: How do I keep ChatGPT always on top in Windows?
+  A: Pin the browser window with PowerToys (Win+Ctrl+T), or open the ChatGPT site in FloatWeb+ and turn on Always on top. The second way gives you a small window without tabs that reopens in the same place.
+- Q: Can I keep two dashboards on screen at once?
+  A: Yes. With PowerToys you can pin several windows. In FloatWeb+, having more than one site open at once is part of Pro.
+- Q: Does the dashboard keep updating in a small window?
+  A: Yes, if the page updates by itself, as it would in a normal browser window.
+- Q: Do I have to sign in again?
+  A: In FloatWeb+, once for each site, because it is a separate browser. After that you stay signed in as long as the site allows.
+
+Page: https://codedac.com/guides/keep-dashboard-ai-chat-on-screen-windows.html
+
+## How to show a countdown timer on your PC during a presentation or exam
+
+First decide who should see the time. If only you need it, keep a small timer on your own screen. If the whole room should see it, as in an exam or a workshop, put a large timer on the projected screen. The Clock app in Windows can keep one timer on top, and FloatTimer+ (our app) floats timers as small cards that you can place and resize.
+
+### Free, in Windows: the Clock app
+
+Open Clock, start a timer, expand it and choose Keep on top. A small window with the time stays above other windows. It is enough for one timer in a normal window.
+
+### Only for you: PowerPoint's Presenter View
+
+With a second screen connected, Presenter View shows the time that has passed on your screen, and the audience sees only the slides. It counts up, not down, so for a fixed slot you need to work out the time left, or place a countdown on your own screen.
+
+### A countdown over anything: FloatTimer+ for Windows
+
+Each timer is a card that stays above other windows and never takes the keyboard from the program you are using. You can press the arrow keys for the next slide without clicking back first.
+
+1. Install FloatTimer+ from the Microsoft Store.
+2. Create a timer with the length of your talk or exam and float it.
+3. Drag the card to a corner and resize it: small for yourself, large for a room.
+4. Click ▶ when you begin. A bar shows the time left.
+
+### Exams and classes
+
+For a room, drag the card to the projected screen and make it large enough to read from the back row. If groups finish at different times, use one timer for each. Floating several at once is part of Pro.
+
+Some exam programs lock the computer and close or cover every other window. A timer on the same PC will not work there. Use the clock in the exam program, or a second device.
+
+### Test it before the day
+
+Start the slide show, check that the timer stays visible, and move to the next slide. When you share your screen in a video call, sharing one window usually leaves the timer out, while sharing the whole screen shows it. Turn off or lower the alarm sound if it should not be heard.
+
+- Q: How do I show a countdown timer on top of PowerPoint?
+  A: Float a timer above other windows, with Keep on top in the Windows Clock app or with a FloatTimer+ card, then start the slide show and check that it stays visible.
+- Q: Can only I see the timer, not the audience?
+  A: Yes, with two screens. Leave the timer on your own screen and project the other one. With one screen, everyone sees what you see.
+- Q: Is there a timer that does not take the focus from my slides?
+  A: FloatTimer+ cards never take the focus, so the arrow keys keep working in PowerPoint after you click the card.
+- Q: Can I show two countdowns, for example for the exam and for extra time?
+  A: Yes. In FloatTimer+ you can create a timer for each. Showing them at the same time is part of Pro.
+
+Page: https://codedac.com/guides/countdown-timer-presentation-exam-windows.html

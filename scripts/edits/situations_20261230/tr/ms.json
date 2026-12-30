@@ -1,0 +1,433 @@
+{
+ "open-app-when-car-head-unit-wakes-android": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Cara membuka Waze atau Google Maps secara automatik apabila unit kepala Android bangun daripada tidur",
+  "desc": "Aplikasi auto mula yang hanya berfungsi selepas but sering tidak berkesan dalam kereta, kerana unit kepala tidur dan bukannya but semula. Ini cara membuka navigasi dan muzik setiap kali anda menghidupkan kereta.",
+  "intro": "Kebanyakan unit kepala Android tidak but semula apabila anda menghidupkan kereta. Ia bangun daripada tidur, jadi aplikasi yang hanya berfungsi selepas but semula tidak pernah mendapat giliran. Anda memerlukan aplikasi yang bertindak apabila skrin menyala semula. AutoStart+ (aplikasi kami) mempunyai Mod kereta khusus untuk tujuan ini, dan aplikasi automasi seperti MacroDroid juga boleh melakukannya jika anda membina peraturannya sendiri.",
+  "sections": [
+   {
+    "h": "Unit kepala anda tidur atau but semula?",
+    "p": [
+     "Matikan kereta selama sepuluh minit, kemudian hidupkan semula. Jika skrin kembali dalam satu atau dua saat dan aplikasi terakhir anda masih ada, unit itu tadi tidur. Jika anda melihat logo pengeluar dan perlu menunggu Android dimuatkan, unit itu but semula.",
+     "Banyak unit melakukan kedua-duanya: tidur semasa berhenti sekejap, dan mati sepenuhnya selepas tempoh yang lebih lama. Sebaiknya sediakan untuk kedua-dua keadaan."
+    ]
+   },
+   {
+    "h": "Semak tetapan unit kepala itu sendiri dahulu",
+    "p": [
+     "Sesetengah unit kepala mempunyai tetapan yang membuka aplikasi navigasi atau aplikasi terakhir apabila kereta dihidupkan. Nama dan tempatnya berbeza mengikut pengeluar, jadi cari di bahagian tetapan kereta atau tetapan kilang. Jika unit anda mempunyainya dan satu aplikasi sudah memadai, anda tidak memerlukan apa-apa lagi."
+    ]
+   },
+   {
+    "h": "Tetapkan dengan AutoStart+",
+    "p": [
+     "Mod kereta membuka aplikasi anda apabila skrin menyala selepas dimatikan selama 3 minit atau lebih. Selepas but semula yang sebenar, AutoStart+ juga membukanya, jadi kedua-dua keadaan diliputi. Ia tidak memerlukan root."
+    ],
+    "steps": [
+     "Pasang AutoStart+ dari Google Play pada unit kepala dan bukanya.",
+     "Tambah Waze, Google Maps, Spotify atau aplikasi lain yang anda gunakan. Seret baris supaya aplikasi yang perlu dibuka dahulu berada di atas sekali.",
+     "Benarkan “Papar di atas apl lain” apabila diminta. Tanpanya, Android menyekat pembukaan aplikasi.",
+     "Buka Tetapan dan hidupkan Mod kereta.",
+     "Matikan skrin selama lebih daripada 3 minit, atau matikan kereta, kemudian hidupkan semula. Aplikasi anda akan dibuka."
+    ]
+   },
+   {
+    "h": "Jika aplikasi dibuka terlalu awal atau tidak dibuka langsung",
+    "p": [
+     "Sebaik sahaja bangun, unit kepala mungkin masih menyambung ke GPS, Bluetooth atau internet. Dalam Pro, anda boleh menetapkan masa menunggu sebelum aplikasi pertama dan jarak masa antara aplikasi.",
+     "Sesetengah unit kepala menutup aplikasi latar belakang apabila tidur. Mod kereta kemudiannya tidak dapat mengesan bahawa skrin sudah menyala semula. Cari senarai bateri, tidur atau aplikasi latar belakang dalam tetapan unit kepala dan benarkan AutoStart+ di situ."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Aplikasi apakah yang membuka Waze secara automatik apabila unit kepala kereta dihidupkan?",
+    "a": "AutoStart+ boleh, dengan Mod kereta dihidupkan. Ia membuka aplikasi pilihan anda apabila skrin menyala semula selepas 3 minit atau lebih, dan juga selepas but semula penuh. MacroDroid boleh melakukan perkara yang sama jika anda menyediakan sendiri peraturan apabila skrin menyala."
+   },
+   {
+    "q": "Kenapa aplikasi auto mula saya hanya kadangkala berfungsi dalam kereta?",
+    "a": "Mungkin ia hanya bertindak apabila peranti but semula. Unit kepala biasanya tidur apabila kereta dimatikan dan hanya but semula sekali-sekala, jadi aplikasi itu hanya berjalan pada hari-hari tersebut."
+   },
+   {
+    "q": "Perlukah saya menghidupkan Mod kereta pada telefon?",
+    "a": "Tidak. Pada telefon yang anda bawa ke mana-mana, aplikasi anda akan dibuka setiap kali skrin telah dimatikan beberapa minit. Mod kereta dibuat untuk skrin yang dipasang dalam kereta."
+   },
+   {
+    "q": "Bolehkah ia membuka navigasi dan muzik bersama-sama?",
+    "a": "Boleh. Tambah kedua-duanya dan susun mengikut turutan. Aplikasi yang dibuka terakhir kekal di hadapan, jadi letakkan aplikasi yang anda mahu lihat di hujung senarai."
+   }
+  ]
+ },
+ "keep-car-head-unit-landscape-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Cara mengekalkan semua aplikasi dalam landskap pada unit kepala kereta Android",
+  "desc": "Sesetengah aplikasi dibuka secara mengiring atau sebagai jalur potret yang sempit pada skrin kereta. Cara memaksa landskap pada unit kepala Android tanpa root, dan apa yang boleh dibuat dengan aplikasi yang melawan.",
+  "intro": "Aplikasi telefon yang hanya menyokong potret boleh menjadikan skrin kereta mengiring. Untuk menghalangnya, paksa landskap bagi seluruh unit kepala dengan aplikasi putaran. Root tidak diperlukan. Rotate+ (aplikasi kami) melakukannya dengan satu ketikan, dan Rotation Control ialah satu lagi pilihan yang sudah lama ada.",
+  "sections": [
+   {
+    "h": "Semak tetapan unit kepala itu sendiri dahulu",
+    "p": [
+     "Buka Tetapan > Paparan dan cari putaran automatik atau orientasi skrin. Pada sesetengah unit, ia berada dalam tetapan kilang. Jika mematikan putaran automatik sudah mengekalkan semua aplikasi dalam landskap, anda sudah selesai. Biasanya ia tidak membantu bagi aplikasi yang meminta potret sendiri."
+    ]
+   },
+   {
+    "h": "Paksa landskap dengan Rotate+",
+    "p": [
+     "Rotate+ berfungsi pada unit kepala yang mempunyai Google Play dan Android 8.0 atau lebih baharu. Skrin persediaannya disusun untuk paparan yang lebar dan rendah."
+    ],
+    "steps": [
+     "Pasang Rotate+ pada unit kepala dan bukanya.",
+     "Benarkan “Papar di atas apl lain” apabila diminta.",
+     "Ketik Landskap. Jika gambar terbalik, ketik Landskap terbalik.",
+     "Dalam Tetapan, hidupkan Mula semasa but supaya ia terus berfungsi selepas unit kepala but semula.",
+     "Buka aplikasi yang sebelum ini menjadikan skrin mengiring dan semak hasilnya."
+    ]
+   },
+   {
+    "h": "Apabila satu aplikasi memutar skrin kembali",
+    "p": [
+     "Hidupkan Kekalkan orientasi. Rotate+ kemudian mengembalikan landskap apabila sesuatu aplikasi mengubahnya, dan berhenti mencuba jika aplikasi itu terus melawan, supaya skrin tidak berpusing berulang-alik.",
+     "Jika hanya satu atau dua aplikasi yang bermasalah, anda boleh membiarkan yang lain dan membuat peraturan untuk aplikasi itu sahaja. Peraturan itu terpakai apabila aplikasi dibuka dan tamat apabila anda keluar daripadanya."
+    ]
+   },
+   {
+    "h": "Apa yang tidak dapat dibetulkan dengan paksaan",
+    "p": [
+     "Aplikasi yang direka untuk potret sahaja mungkin kelihatan teregang, atau butangnya terpotong, apabila dipaksa ke landskap. Ini bergantung pada aplikasi itu. Jika ia tidak boleh digunakan, cari versi kereta atau tablet bagi perkhidmatan yang sama.",
+     "Sesetengah unit kepala menggunakan versi Android yang diubah suai yang mengabaikan aplikasi putaran. Jika skrin tidak berputar, Rotate+ memberitahu anda dan butang Tukar mencuba kaedah lain. Jika itu juga tidak berjaya, unit itu memang tidak membenarkannya."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Aplikasi manakah yang mengekalkan unit kepala Android dalam landskap?",
+    "a": "Rotate+ dan Rotation Control kedua-duanya boleh memaksa landskap bagi setiap aplikasi tanpa root. Dalam Rotate+, ketik Landskap dan hidupkan Mula semasa but."
+   },
+   {
+    "q": "Kenapa skrin unit kepala saya menjadi mengiring apabila saya membuka sesetengah aplikasi?",
+    "a": "Aplikasi itu meminta potret daripada Android. Telefon boleh dipegang tegak sahaja, tetapi skrin kereta yang tetap memaparkannya secara mengiring atau sebagai jalur yang sempit."
+   },
+   {
+    "q": "Adakah saya memerlukan root?",
+    "a": "Tidak. Rotate+ menggunakan kebenaran “Papar di atas apl lain”. Peraturan untuk aplikasi tertentu juga memerlukan Kebolehaksesan atau Akses penggunaan, supaya ia tahu aplikasi mana yang sedang dibuka."
+   },
+   {
+    "q": "Adakah ia masih berfungsi selepas saya menghidupkan semula kereta?",
+    "a": "Ya, apabila Mula semasa but dihidupkan. Jika unit kepala hanya tidur, Rotate+ terus berfungsi seperti sebelumnya."
+   }
+  ]
+ },
+ "teleprompter-bluetooth-remote-mirror-android": {
+  "app": "floatprompter",
+  "updated": "2026-12-30",
+  "title": "Cara menggunakan alat kawalan jauh Bluetooth dan mod cermin dengan aplikasi teleprompter pada Android",
+  "desc": "Kaca teleprompter memerlukan teks yang dicerminkan, dan alat kawalan jauh menjimatkan anda daripada menyentuh telefon. Cara menyediakan kedua-duanya pada Android, alat kawalan yang berfungsi, dan apa yang perlu disemak sebelum membeli.",
+  "intro": "Untuk kaca teleprompter, anda memerlukan dua perkara daripada aplikasi: teks yang dicerminkan dan kawalan dari jauh. FloatPrompter+ (aplikasi kami) mempunyai kedua-duanya, dalam skrin penuh dan semasa merakam dalam aplikasi. Elegant Teleprompter juga menawarkan teks bercermin dan sokongan alat kawalan jauh Bluetooth.",
+  "sections": [
+   {
+    "h": "Kegunaan mod cermin",
+    "p": [
+     "Kaca teleprompter memantulkan skrin telefon, jadi teks biasa kelihatan songsang. Cermin kiri–kanan membetulkannya. Terbalikkan atas–bawah pula untuk peralatan yang meletakkan telefon pada arah sebaliknya. Jika anda membaca terus daripada telefon, biarkan kedua-duanya dimatikan."
+    ]
+   },
+   {
+    "h": "Alat kawalan jauh yang berfungsi",
+    "p": [
+     "Bagi Android, kebanyakan alat kawalan jauh kecil kelihatan seperti papan kekunci: butang pengatup kamera, alat klik pembentangan, alat penyelak halaman dan pedal kaki. FloatPrompter+ bertindak balas terhadap kekunci yang biasanya dihantar oleh alat ini.",
+     "Main atau jeda: Space, Enter, butang main media atau butang set kepala. Ke hadapan atau ke belakang dalam skrip: volum turun dan naik, Page Down dan Page Up, anak panah bawah dan atas, atau lagu seterusnya dan sebelumnya. Lebih laju atau lebih perlahan: anak panah kanan dan kiri.",
+     "Alat kawalan yang hanya berfungsi dengan aplikasi pengeluarnya sendiri tidak akan berfungsi. Sebelum membeli, pastikan ia dinyatakan berfungsi sebagai papan kekunci Bluetooth, alat klik atau alat kawalan media."
+    ]
+   },
+   {
+    "h": "Sediakan dengan FloatPrompter+",
+    "p": [],
+    "steps": [
+     "Hidupkan alat kawalan jauh dan gandingkannya dalam Tetapan > Bluetooth pada telefon.",
+     "Buka skrip anda dalam FloatPrompter+ dan ketik Skrin penuh.",
+     "Jika anda menggunakan kaca teleprompter, hidupkan Mod cermin dan pilih Cermin kiri–kanan.",
+     "Tekan butang pada alat kawalan dan lihat fungsi setiap satu.",
+     "Tetapkan kelajuan supaya baki masa sepadan dengan tempoh yang anda mahu, kembali ke permulaan dan letakkan telefon di tempatnya."
+    ]
+   },
+   {
+    "h": "Alat kawalan jauh dan tetingkap terapung",
+    "p": [
+     "Alat kawalan berfungsi dalam skrin penuh dan semasa anda merakam dalam FloatPrompter+. Ia tidak mengawal tetingkap terapung di atas aplikasi kamera lain, kerana Android menghantar tekanan kekunci kepada aplikasi di hadapan. Dengan alat pengatup, ini bermakna kamera yang menerima tekanan itu.",
+     "Jika anda mahu menggunakan alat kawalan sambil merakam video, rakam dalam FloatPrompter+. Tekanan pertama memulakan kiraan detik dan rakaman, dan selepas itu ia menjeda dan menyambung teks."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Aplikasi teleprompter Android manakah yang menyokong alat kawalan jauh Bluetooth dan mod cermin?",
+    "a": "FloatPrompter+ mempunyai kedua-duanya dalam skrin penuh, dan alat kawalan juga berfungsi semasa anda merakam dalam aplikasi. Elegant Teleprompter ialah satu lagi aplikasi dengan teks bercermin dan sokongan alat kawalan jauh Bluetooth."
+   },
+   {
+    "q": "Bolehkah saya menggunakan alat pengatup kamera yang murah?",
+    "a": "Biasanya boleh. Kebanyakannya menghantar kekunci volum, dan FloatPrompter+ menggerakkan skrip apabila menerimanya. Untuk menjeda dan menyambung, anda memerlukan alat kawalan yang juga mempunyai butang main atau Enter."
+   },
+   {
+    "q": "Kenapa alat kawalan saya tidak mengawal tetingkap terapung?",
+    "a": "Android menghantar tekanan kekunci hanya kepada aplikasi di hadapan, iaitu aplikasi kamera anda. Gunakan skrin penuh atau rakam dalam FloatPrompter+."
+   },
+   {
+    "q": "Adakah teks bercermin kelihatan dalam video saya?",
+    "a": "Tidak. Kamera merakam menembusi kaca dan merakam anda, bukan skrin telefon."
+   }
+  ]
+ },
+ "hide-id-number-on-id-card-photo-android": {
+  "app": "photocleaner",
+  "updated": "2026-12-30",
+  "title": "Cara menyembunyikan nombor IC pada foto kad pengenalan sebelum menghantarnya (Android)",
+  "desc": "Tuan rumah, hotel dan kedai dalam talian meminta foto kad pengenalan anda. Cara menutup nombor supaya tidak boleh dipulihkan, dengan Google Photos atau aplikasi luar talian, dan apa yang perlu disemak sebelum menghantarnya.",
+  "intro": "Tutup nombor dengan kotak warna penuh, simpan salinan dan hantar salinan itu. Anda boleh melakukannya dengan Redact dalam Google Photos, atau dengan PhotoCleaner+ (aplikasi kami), yang mencari bahagian yang mungkin nombor pengenalan, wajah dan nombor telefon untuk anda serta berfungsi tanpa memuat naik foto. Jangan gunakan kabur, penyerlah atau pen nipis.",
+  "sections": [
+   {
+    "h": "Tanya apa yang benar-benar diperlukan",
+    "p": [
+     "Selalunya pihak satu lagi hanya memerlukan nama dan foto anda, atau bukti umur sahaja. Tanya dahulu sebelum menghantar apa-apa, dan tutup yang selebihnya. Sesetengah pejabat memang memerlukan nombor penuh, dan salinan yang ditutup mungkin ditolak di sana. Dalam keadaan itu, minta cara penyerahan yang lebih selamat daripada sembang atau e-mel."
+    ]
+   },
+   {
+    "h": "Apa yang perlu ditutup",
+    "p": [
+     "Nombor kad pengenalan atau pasport, serta tarikh lahir dan alamat jika tidak diperlukan. Jangan lupa tandatangan dan sebarang kod bar atau kod QR: kod ini mungkin menyimpan butiran yang sama dalam bentuk yang boleh dibaca oleh telefon. Pada pasport, tutup juga dua baris huruf dan nombor di bahagian bawah halaman foto, kerana ia mengulangi nombor pasport dan tarikh lahir."
+    ]
+   },
+   {
+    "h": "Dengan Google Photos",
+    "p": [
+     "Buka foto dan ketik Edit > Markup > Redact (pada sesetengah telefon, Edit > Tools > Markup), kemudian lukis di atas nombor. Dalam aplikasi galeri lain, gunakan bentuk yang berisi atau pen yang legap sepenuhnya."
+    ]
+   },
+   {
+    "h": "Dengan PhotoCleaner+",
+    "p": [
+     "Ia berjalan pada telefon anda, tidak meminta kebenaran galeri dan tidak memuat naik apa-apa."
+    ],
+    "steps": [
+     "Buka foto kad pengenalan anda dalam PhotoCleaner+.",
+     "Semak kotak yang dicadangkan. Tambah yang terlepas dengan Kotak, seperti alamat, tandatangan atau kod bar.",
+     "Pilih Warna penuh sebagai penutup.",
+     "Ketik Eksport, kemudian simpan atau kongsi salinan itu. Foto asal anda tidak berubah, dan salinan itu tidak membawa data lokasi."
+    ]
+   },
+   {
+    "h": "Sebelum anda menekan hantar",
+    "p": [
+     "Buka salinan itu, zum masuk dan lihat tepi setiap kotak. Pastikan anda melampirkan salinan, bukan foto asal di sebelahnya dalam galeri. Anda juga boleh menulis pada salinan itu untuk siapa ia dibuat dan tarikhnya, supaya lebih sukar digunakan di tempat lain."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Adakah aplikasi yang menyembunyikan nombor pada foto kad pengenalan saya?",
+    "a": "PhotoCleaner+ untuk Android mencadangkan kotak bagi bahagian yang mungkin nombor pengenalan dan menutupnya dengan warna penuh pada telefon anda. Google Photos mempunyai alat Redact untuk menutup nombor itu secara manual."
+   },
+   {
+    "q": "Bolehkah seseorang membuang kotak hitam itu?",
+    "a": "Tidak, jika gambar itu sudah dieksport. Kotak warna penuh menggantikan piksel di bawahnya. Kabur dan pen lut sinar berbeza: kesan yang tinggal mungkin cukup untuk meneka nombor itu."
+   },
+   {
+    "q": "Adakah selamat menggunakan alat dalam talian untuk ini?",
+    "a": "Alat dalam talian biasanya bermakna anda memuat naik kad pengenalan ke pelayan orang lain dahulu. Aplikasi yang berfungsi di luar talian mengelakkan perkara itu."
+   },
+   {
+    "q": "Bolehkah saya melakukan perkara yang sama dengan PDF?",
+    "a": "Boleh. PhotoCleaner+ membuka PDF yang mempunyai beberapa halaman. Semak setiap halaman sebelum anda mengeksport."
+   }
+  ]
+ },
+ "make-quiet-video-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Cara menguatkan bunyi video yang terlalu perlahan pada Android",
+  "desc": "Rakaman kuliah, klip lama atau suara dalam video sembang terlalu perlahan walaupun volum sudah penuh. Bila perlu menguatkan bunyi semasa menonton, bila perlu menyimpan salinan yang lebih kuat, dan cara melakukan kedua-duanya.",
+  "intro": "Ia bergantung pada sama ada anda hanya mahu mendengar video itu atau mahu menyimpan salinan yang lebih kuat. Untuk mendengarnya, naikkan bunyi telefon dengan penguat volum seperti VolumeBooster+ (aplikasi kami), yang berfungsi dalam kebanyakan aplikasi video, sembang dan penstriman. Untuk menghantar atau memuat naik versi yang lebih kuat, gunakan penyunting video dan naikkan volum klip di situ.",
+  "sections": [
+   {
+    "h": "Cuba ini dahulu",
+    "p": [
+     "Naikkan volum media semasa video dimainkan, dan semak juga peluncur volum dalam aplikasi video itu. Cuba guna fon kepala: suara yang perlahan jauh lebih mudah diikuti tanpa bunyi persekitaran. Jika video lain cukup kuat, rakaman itu sendiri yang perlahan, dan langkah seterusnya dapat membantu."
+    ]
+   },
+   {
+    "h": "Hanya mahu mendengar: kuatkan bunyi telefon",
+    "p": [
+     "Jika video itu fail pada telefon anda, pemain percuma VLC boleh melebihi 100% dengan sendirinya. Untuk video dalam YouTube, pelayar, sembang atau aplikasi kursus, anda memerlukan sesuatu yang berfungsi merentas aplikasi."
+    ],
+    "steps": [
+     "Pasang VolumeBooster+ dan ketik Mula. Kelantangan peranti naik dahulu, kemudian penguatan ditambah.",
+     "Mainkan video itu.",
+     "Ketik tahap yang lebih tinggi jika perlu: 125%, 150% atau 225%. Julat tertinggi adalah sebahagian daripada Pro.",
+     "Untuk pertuturan, cuba prasetel penyama dan pilih yang menjadikan suara paling jelas.",
+     "Kembali ke 100% sebelum anda memainkan muzik atau video lain."
+    ]
+   },
+   {
+    "h": "Mahu menyimpan versi yang lebih kuat: sunting klip",
+    "p": [
+     "Buka video dalam penyunting seperti CapCut, InShot atau VN, ketik klip, naikkan volumnya dan eksport salinan. Naikkannya sedikit demi sedikit dan dengar bahagian yang paling kuat, kerana bunyi yang memang sudah kuat mungkin mula pecah.",
+     "VolumeBooster+ tidak mengubah fail itu. Jika anda menghantar video itu kepada seseorang, bunyinya tetap seperlahan dahulu bagi mereka."
+    ]
+   },
+   {
+    "h": "Apa yang boleh dan tidak boleh dilakukan oleh penguatan",
+    "p": [
+     "Rakaman yang perlahan mendapat manfaat paling banyak, kerana masih ada ruang untuk dinaikkan. Penguatan juga menaikkan desis dan hingar dalam rakaman, dan tidak boleh mengembalikan perkataan yang tidak pernah ditangkap oleh mikrofon.",
+     "Berhati-hati dengan fon kepala. Apabila video yang perlahan tamat dan video yang kuat bermula, lonjakan bunyi boleh menyakitkan. Perhatikan warna Selamat, Berhati-hati dan Bahaya, dan rendahkan penguatan apabila anda selesai."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Aplikasi apakah yang menguatkan bunyi video yang perlahan pada Android?",
+    "a": "Untuk mendengarnya lebih kuat dalam mana-mana aplikasi, gunakan penguat volum seperti VolumeBooster+. Untuk fail pada telefon, pemain VLC juga boleh melebihi 100%. Untuk menyimpan salinan yang lebih kuat, gunakan penyunting seperti CapCut."
+   },
+   {
+    "q": "Kenapa satu video sangat perlahan sedangkan yang lain elok?",
+    "a": "Ia dirakam atau dimuat naik pada tahap bunyi yang rendah, contohnya kerana penceramah jauh dari mikrofon. Telefon anda memainkannya seperti sedia ada."
+   },
+   {
+    "q": "Bolehkah saya menguatkan bunyi YouTube atau aplikasi kuliah?",
+    "a": "Dalam kebanyakan keadaan, boleh. VolumeBooster+ menaikkan output telefon, bukan satu aplikasi sahaja. Sesetengah telefon dan aplikasi mengendalikan bunyi dengan cara sendiri, jadi cuba dahulu dengan video pendek."
+   },
+   {
+    "q": "Adakah penguatan akan merosakkan pembesar suara telefon saya?",
+    "a": "Memainkan bunyi terlalu lama pada tahap yang sangat tinggi boleh membebankan pembesar suara kecil. Jika bunyi pecah, turunkan satu tahap."
+   }
+  ]
+ },
+ "keep-dashboard-ai-chat-on-screen-windows": {
+  "app": "floatwebwin",
+  "updated": "2026-12-30",
+  "title": "Cara mengekalkan sembang AI atau papan pemuka di skrin semasa bekerja dalam Windows",
+  "desc": "ChatGPT, Claude, halaman saham atau papan pemuka pemantauan hilang di belakang kerja anda sebaik sahaja anda mengklik. Empat cara untuk memastikannya kekal kelihatan dalam Windows, dan yang mana sesuai untuk skrin anda.",
+  "intro": "Pada monitor lebar, letakkan kedua-dua tetingkap bersebelahan dengan Win+Z. Pada komputer riba yang tiada ruang untuk itu, simpan halaman dalam tetingkap kecil di atas. PowerToys boleh menyemat tetingkap pelayar yang sudah anda gunakan. FloatWeb+ (aplikasi kami) membuka halaman itu dalam tetingkap kecilnya sendiri, yang boleh dijadikan lutsinar dan muncul semula di tempat yang sama pada kali seterusnya.",
+  "sections": [
+   {
+    "h": "Bersebelahan dengan Snap",
+    "p": [
+     "Tekan Win+Z dan pilih reka letak, atau tekan Win+Anak panah kiri untuk satu tetingkap dan Win+Anak panah kanan untuk yang satu lagi. Tiada yang bertindih, dan tiada apa-apa yang perlu dipasang. Halaman itu mengambil sebahagian skrin sepanjang masa, jadi cara ini sesuai untuk monitor besar."
+    ]
+   },
+   {
+    "h": "Semat pelayar anda dengan PowerToys",
+    "p": [
+     "Pasang Microsoft PowerToys, klik tetingkap pelayar yang memaparkan sembang atau papan pemuka dan tekan Win+Ctrl+T. Ia kekal di atas sehingga anda menekan kekunci itu sekali lagi. Log masuk dan sambungan anda kekal. Tab dan bar alamatnya juga kekal, jadi tetingkap itu tidak boleh menjadi sangat kecil, dan anda perlu menyematnya semula selepas setiap kali but semula.",
+     "Gambar dalam gambar dalam Chrome atau Edge dibuat untuk video. Ia tidak membantu bagi sembang atau papan pemuka."
+    ]
+   },
+   {
+    "h": "Tetingkap kecil untuk satu halaman: FloatWeb+",
+    "p": [
+     "Cara ini sesuai untuk halaman yang anda lihat sepanjang hari."
+    ],
+    "steps": [
+     "Pasang FloatWeb+ dari Microsoft Store, taip alamat sembang atau papan pemuka dan klik Tambah.",
+     "Klik laman itu. Ia dibuka dalam tetingkapnya sendiri. Log masuk sekali jika laman itu memintanya.",
+     "Klik ⋮ dan pilih “Sentiasa di atas”.",
+     "Seret tetingkap ke penjuru dan kecilkannya sesuka hati anda. Rendahkan Kelegapan jika anda mahu melihat teks di belakangnya.",
+     "Apabila anda memerlukan ruang, klik ⌄ dan lipatkannya menjadi cip tajuk atau ikon kecil."
+    ]
+   },
+   {
+    "h": "Di atas dokumen yang sedang anda taip",
+    "p": [
+     "Untuk papan pemuka yang hanya anda baca, hidupkan Klik tembus. Klik anda kemudian pergi ke program di belakangnya, seolah-olah halaman itu dicetak pada kaca. Tekan Ctrl+Alt+T untuk mematikannya. Untuk sembang yang anda taip di dalamnya, biarkan ia dimatikan."
+    ]
+   },
+   {
+    "h": "Semasa berkongsi skrin",
+    "p": [
+     "Tetingkap di atas boleh dilihat oleh semua orang apabila anda berkongsi seluruh skrin. Dalam mesyuarat, kongsi hanya tetingkap yang anda bentangkan, atau lipatkan sembang itu dahulu."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bagaimanakah saya boleh mengekalkan ChatGPT sentiasa di atas dalam Windows?",
+    "a": "Semat tetingkap pelayar dengan PowerToys (Win+Ctrl+T), atau buka laman ChatGPT dalam FloatWeb+ dan hidupkan “Sentiasa di atas”. Cara kedua memberi anda tetingkap kecil tanpa tab yang dibuka semula di tempat yang sama."
+   },
+   {
+    "q": "Bolehkah saya mengekalkan dua papan pemuka di skrin serentak?",
+    "a": "Boleh. Dengan PowerToys, anda boleh menyemat beberapa tetingkap. Dalam FloatWeb+, membuka lebih daripada satu laman serentak adalah sebahagian daripada Pro."
+   },
+   {
+    "q": "Adakah papan pemuka terus dikemas kini dalam tetingkap kecil?",
+    "a": "Ya, jika halaman itu dikemas kini dengan sendirinya, sama seperti dalam tetingkap pelayar biasa."
+   },
+   {
+    "q": "Perlukah saya log masuk semula?",
+    "a": "Dalam FloatWeb+, sekali untuk setiap laman, kerana ia pelayar yang berasingan. Selepas itu anda kekal log masuk selagi laman itu membenarkannya."
+   }
+  ]
+ },
+ "countdown-timer-presentation-exam-windows": {
+  "app": "floattimerwin",
+  "updated": "2026-12-30",
+  "title": "Cara memaparkan pemasa undur pada PC semasa pembentangan atau peperiksaan",
+  "desc": "Pastikan baki masa kekal kelihatan di atas PowerPoint, pelayar atau halaman skrin penuh. Cara percuma dalam Windows, kad pemasa terapung, dan apa yang perlu disemak apabila skrin ditayangkan atau dikongsi.",
+  "intro": "Mula-mula, tentukan siapa yang perlu melihat masa itu. Jika anda seorang sahaja yang memerlukannya, letakkan pemasa kecil pada skrin anda sendiri. Jika seluruh bilik perlu melihatnya, seperti dalam peperiksaan atau bengkel, letakkan pemasa besar pada skrin yang ditayangkan. Aplikasi Jam dalam Windows boleh mengekalkan satu pemasa di atas, dan FloatTimer+ (aplikasi kami) mengapungkan pemasa sebagai kad kecil yang boleh anda letakkan dan ubah saiznya.",
+  "sections": [
+   {
+    "h": "Percuma dalam Windows: aplikasi Jam",
+    "p": [
+     "Buka Jam, mulakan pemasa, kembangkannya dan pilih “Keep on top”. Tetingkap kecil yang memaparkan masa kekal di atas tetingkap lain. Ini memadai untuk satu pemasa dalam tetingkap biasa."
+    ]
+   },
+   {
+    "h": "Untuk anda sahaja: Pandangan Penyampai dalam PowerPoint",
+    "p": [
+     "Apabila skrin kedua disambungkan, Pandangan Penyampai (Presenter View) memaparkan masa yang telah berlalu pada skrin anda, manakala penonton hanya melihat slaid. Ia mengira naik, bukan mengundur, jadi untuk slot masa yang tetap anda perlu mengira sendiri baki masa, atau meletakkan pemasa undur pada skrin anda sendiri."
+    ]
+   },
+   {
+    "h": "Pemasa undur di atas apa-apa sahaja: FloatTimer+ untuk Windows",
+    "p": [
+     "Setiap pemasa ialah kad yang kekal di atas tetingkap lain dan tidak pernah mengambil alih papan kekunci daripada program yang anda gunakan. Anda boleh menekan kekunci anak panah untuk slaid seterusnya tanpa perlu mengklik slaid semula dahulu."
+    ],
+    "steps": [
+     "Pasang FloatTimer+ dari Microsoft Store.",
+     "Cipta pemasa mengikut tempoh pembentangan atau peperiksaan anda dan apungkannya.",
+     "Seret kad ke penjuru dan ubah saiznya: kecil untuk diri sendiri, besar untuk satu bilik.",
+     "Klik ▶ apabila anda bermula. Satu bar menunjukkan baki masa."
+    ]
+   },
+   {
+    "h": "Peperiksaan dan kelas",
+    "p": [
+     "Untuk satu bilik, seret kad ke skrin yang ditayangkan dan besarkannya supaya boleh dibaca dari barisan belakang. Jika kumpulan tamat pada masa yang berbeza, gunakan satu pemasa bagi setiap kumpulan. Mengapungkan beberapa pemasa serentak adalah sebahagian daripada Pro.",
+     "Sesetengah program peperiksaan mengunci komputer dan menutup atau melindungi semua tetingkap lain. Pemasa pada PC yang sama tidak akan berfungsi di situ. Gunakan jam dalam program peperiksaan itu, atau peranti kedua."
+    ]
+   },
+   {
+    "h": "Uji sebelum hari sebenar",
+    "p": [
+     "Mulakan tayangan slaid, pastikan pemasa kekal kelihatan, dan beralih ke slaid seterusnya. Apabila anda berkongsi skrin dalam panggilan video, berkongsi satu tetingkap biasanya tidak menyertakan pemasa, manakala berkongsi seluruh skrin memaparkannya. Matikan atau perlahankan bunyi penggera jika ia tidak sepatutnya didengari."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bagaimanakah saya boleh memaparkan pemasa undur di atas PowerPoint?",
+    "a": "Apungkan pemasa di atas tetingkap lain, dengan “Keep on top” dalam aplikasi Jam Windows atau dengan kad FloatTimer+, kemudian mulakan tayangan slaid dan pastikan ia kekal kelihatan."
+   },
+   {
+    "q": "Bolehkah hanya saya melihat pemasa, bukan penonton?",
+    "a": "Boleh, dengan dua skrin. Biarkan pemasa pada skrin anda sendiri dan tayangkan skrin yang satu lagi. Dengan satu skrin, semua orang melihat apa yang anda lihat."
+   },
+   {
+    "q": "Adakah pemasa yang tidak mengambil fokus daripada slaid saya?",
+    "a": "Kad FloatTimer+ tidak pernah mengambil fokus, jadi kekunci anak panah terus berfungsi dalam PowerPoint selepas anda mengklik kad."
+   },
+   {
+    "q": "Bolehkah saya memaparkan dua kiraan undur, contohnya untuk peperiksaan dan untuk masa tambahan?",
+    "a": "Boleh. Dalam FloatTimer+, anda boleh mencipta pemasa untuk setiap satu. Memaparkannya serentak adalah sebahagian daripada Pro."
+   }
+  ]
+ }
+}

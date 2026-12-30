@@ -3552,6 +3552,437 @@
           "a": "FloatPrompter+ no tiene límite de longitud en su versión gratuita, que muestra anuncios fuera del teleprompter. Elegant Teleprompter también es gratis con anuncios, y su ficha no menciona ningún límite de longitud. Teleprompter for Video y Floaty limitan la longitud de los guiones gratuitos."
         }
       ]
+    },
+    "open-app-when-car-head-unit-wakes-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Cómo abrir Waze o Google Maps cuando la radio Android del coche sale del reposo",
+      "desc": "Las apps que solo actúan al encender el sistema no suelen hacer nada en el coche, porque la radio entra en reposo en vez de reiniciarse. Te explicamos cómo abrir la navegación y la música cada vez que arrancas.",
+      "intro": "La mayoría de las radios de coche con Android no se reinician al arrancar el coche. Salen del reposo, así que una app que solo funciona tras un reinicio nunca llega a actuar. Necesitas una que reaccione cuando se enciende la pantalla. AutoStart+ (nuestra app) tiene un «Modo coche» justo para eso, y una app de automatización como MacroDroid también puede hacerlo si creas tú la regla.",
+      "sections": [
+        {
+          "h": "¿Tu radio entra en reposo o se reinicia?",
+          "p": [
+            "Apaga el coche durante diez minutos y vuelve a arrancarlo. Si la pantalla vuelve en uno o dos segundos y sigue ahí la última app que usabas, la radio estaba en reposo. Si ves el logotipo del fabricante y tienes que esperar a que cargue Android, se ha reiniciado.",
+            "Muchos equipos hacen las dos cosas: entran en reposo en las paradas cortas y se apagan del todo al cabo de más tiempo. Lo mejor es cubrir ambos casos."
+          ]
+        },
+        {
+          "h": "Mira primero en los ajustes de la propia radio",
+          "p": [
+            "Algunas radios tienen un ajuste que abre la app de navegación o la última app usada al arrancar el coche. El nombre y el sitio cambian según el fabricante, así que busca en los ajustes del coche o de fábrica. Si la tuya lo tiene y te basta con una app, no necesitas nada más."
+          ]
+        },
+        {
+          "h": "Configúralo con AutoStart+",
+          "p": [
+            "«Modo coche» abre tus apps cuando la pantalla se enciende después de estar apagada 3 minutos o más. Tras un reinicio de verdad, AutoStart+ también las abre, así que los dos casos quedan cubiertos. No necesita root."
+          ],
+          "steps": [
+            "Instala AutoStart+ desde Google Play en la radio del coche y ábrela.",
+            "Añade Waze, Google Maps, Spotify o cualquier otra app que uses. Arrastra las filas para que la app que debe abrirse primero quede arriba.",
+            "Permite «Mostrar sobre otras apps» cuando se te pida. Sin ese permiso, Android bloquea la apertura.",
+            "Abre «Configuración» y activa «Modo coche».",
+            "Apaga la pantalla durante más de 3 minutos, o apaga el coche, y vuelve a encender. Tus apps se abren."
+          ]
+        },
+        {
+          "h": "Si las apps se abren demasiado pronto o no se abren",
+          "p": [
+            "Justo después de salir del reposo, la radio puede estar todavía conectándose al GPS, al Bluetooth o a internet. Con Pro puedes fijar una espera antes de la primera app y un tiempo entre una app y otra.",
+            "Algunas radios cierran las apps en segundo plano al entrar en reposo. En ese caso, «Modo coche» no puede detectar que la pantalla se ha vuelto a encender. Busca en los ajustes de la radio una lista de batería, reposo o apps en segundo plano y permite ahí AutoStart+."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué app abre Waze automáticamente al encenderse la radio del coche?",
+          "a": "AutoStart+ puede hacerlo con «Modo coche» activado. Abre las apps que hayas elegido cuando la pantalla se enciende después de 3 minutos o más, y también tras un reinicio completo. MacroDroid puede hacer lo mismo si creas tú una regla para cuando se enciende la pantalla."
+        },
+        {
+          "q": "¿Por qué mi app de inicio automático solo funciona a veces en el coche?",
+          "a": "Seguramente solo reacciona a un reinicio. Las radios de coche suelen quedarse en reposo con el coche apagado y solo se reinician de vez en cuando, así que la app solo actúa esos días."
+        },
+        {
+          "q": "¿Conviene activar «Modo coche» en el móvil?",
+          "a": "No. En un móvil que llevas encima, tus apps se abrirían cada vez que la pantalla hubiera estado apagada unos minutos. «Modo coche» está pensado para pantallas integradas en un coche."
+        },
+        {
+          "q": "¿Puede abrir la navegación y la música a la vez?",
+          "a": "Sí. Añade las dos y ponlas en orden. La última que se abre se queda delante, así que coloca al final la app que quieras ver."
+        }
+      ]
+    },
+    "keep-car-head-unit-landscape-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Cómo mantener todas las apps en horizontal en una radio Android de coche",
+      "desc": "Algunas apps se abren giradas o como una franja vertical estrecha en la pantalla del coche. Cómo forzar el modo horizontal en una radio Android sin root y qué hacer con las apps que se resisten.",
+      "intro": "Las apps de móvil que solo admiten la vertical pueden girar la pantalla del coche. Para evitarlo, fuerza la orientación horizontal en toda la radio con una app de rotación. No hace falta root. Rotate+ (nuestra app) lo hace con un toque, y Rotation Control es otra opción con muchos años de recorrido.",
+      "sections": [
+        {
+          "h": "Comprueba primero el ajuste de la propia radio",
+          "p": [
+            "Abre Ajustes > Pantalla y busca la rotación automática o la orientación de la pantalla. En algunos equipos está en los ajustes de fábrica. Si al desactivar la rotación automática todas las apps se quedan en horizontal, ya está. Normalmente no sirve con las apps que piden ellas mismas la vertical."
+          ]
+        },
+        {
+          "h": "Fuerza la orientación horizontal con Rotate+",
+          "p": [
+            "Rotate+ funciona en radios de coche con Google Play y Android 8.0 o posterior. Sus pantallas de configuración están adaptadas a pantallas anchas y bajas."
+          ],
+          "steps": [
+            "Instala Rotate+ en la radio del coche y ábrelo.",
+            "Permite «Mostrar sobre otras apps» cuando se te pida.",
+            "Toca «Horizontal». Si la imagen sale al revés, toca «Horizontal invertido».",
+            "En los ajustes de la app, activa «Iniciar al encender» para que siga funcionando después de reiniciar la radio.",
+            "Abre la app que antes giraba la pantalla y compruébalo."
+          ]
+        },
+        {
+          "h": "Cuando una app vuelve a girar la pantalla",
+          "p": [
+            "Activa «Mantener orientación». Así Rotate+ vuelve a poner la pantalla en horizontal cuando una app la cambia, y deja de intentarlo si la app insiste, para que la pantalla no esté girando de un lado a otro.",
+            "Si el problema son solo una o dos apps, puedes dejar las demás como están y crear una regla para esas. La regla se aplica al abrir la app y termina al salir."
+          ]
+        },
+        {
+          "h": "Lo que no se puede arreglar forzando la orientación",
+          "p": [
+            "Una app diseñada solo para vertical puede verse estirada o con botones cortados al forzarla en horizontal. Eso depende de la app. Si no se puede usar, busca una versión para coche o tablet del mismo servicio.",
+            "Algunas radios llevan una versión modificada de Android que ignora las apps de rotación. Si la pantalla no gira, Rotate+ te avisa y el botón «Cambiar» prueba otro método. Si tampoco funciona, el equipo no lo permite."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué app mantiene una radio Android en horizontal?",
+          "a": "Rotate+ y Rotation Control pueden forzar la orientación horizontal en todas las apps sin root. En Rotate+, toca «Horizontal» y activa «Iniciar al encender»."
+        },
+        {
+          "q": "¿Por qué se gira la pantalla del coche al abrir algunas apps?",
+          "a": "Esas apps le piden a Android la orientación vertical. Un móvil simplemente se quedaría en vertical, pero una pantalla fija de coche las muestra giradas o como una franja estrecha."
+        },
+        {
+          "q": "¿Necesito root?",
+          "a": "No. Rotate+ usa el permiso «Mostrar sobre otras apps». Las reglas para apps concretas también necesitan la accesibilidad o el acceso a datos de uso, para saber qué app está abierta."
+        },
+        {
+          "q": "¿Seguirá funcionando después de reiniciar el coche?",
+          "a": "Sí, si «Iniciar al encender» está activado. Si la radio solo estaba en reposo, Rotate+ sigue como antes."
+        }
+      ]
+    },
+    "teleprompter-bluetooth-remote-mirror-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Cómo usar un mando Bluetooth y el modo espejo en una app de teleprompter en Android",
+      "desc": "El cristal de teleprompter necesita el texto en espejo, y un mando te evita tocar el móvil. Cómo configurar ambos en Android, qué mandos funcionan y qué comprobar antes de comprar uno.",
+      "intro": "Para usar un cristal de teleprompter, la app tiene que darte dos cosas: texto en espejo y control a distancia. FloatPrompter+ (nuestra app) tiene las dos, en pantalla completa y mientras grabas en la app. Elegant Teleprompter también ofrece texto en espejo y es compatible con mandos Bluetooth.",
+      "sections": [
+        {
+          "h": "Para qué sirve el modo espejo",
+          "p": [
+            "El cristal de teleprompter refleja la pantalla del móvil, así que el texto normal se lee al revés. «Espejo izquierda–derecha» lo pone del derecho. «Invertir arriba–abajo» es para soportes en los que el móvil va colocado al revés. Si lees directamente del móvil, deja los dos desactivados."
+          ]
+        },
+        {
+          "h": "Qué mandos funcionan",
+          "p": [
+            "Para Android, la mayoría de los mandos pequeños son como un teclado: disparadores de cámara, mandos de presentación, pasapáginas y pedales. FloatPrompter+ responde a las teclas que suelen enviar.",
+            "Reproducir o pausar: Espacio, Intro, la tecla multimedia de reproducción o el botón de unos auriculares. Avanzar o retroceder en el guion: bajar y subir volumen, página abajo y arriba, flecha abajo y arriba, o pista siguiente y anterior. Más rápido o más lento: flecha derecha e izquierda.",
+            "Un mando que solo funciona con la app de su fabricante no servirá. Antes de comprar uno, comprueba que indique que funciona como teclado Bluetooth, mando de presentación o mando multimedia."
+          ]
+        },
+        {
+          "h": "Configúralo con FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Enciende el mando y vincúlalo en Ajustes > Bluetooth del móvil.",
+            "Abre tu guion en FloatPrompter+ y toca «Pantalla completa».",
+            "Si usas un cristal de teleprompter, activa «Modo espejo» y elige «Espejo izquierda–derecha».",
+            "Pulsa los botones del mando y mira qué hace cada uno.",
+            "Ajusta la velocidad para que el tiempo restante coincida con la duración que quieres, vuelve al principio y coloca el móvil en su sitio."
+          ]
+        },
+        {
+          "h": "El mando y la ventana flotante",
+          "p": [
+            "El mando funciona en pantalla completa y mientras grabas en FloatPrompter+. No controla la ventana flotante sobre otra app de cámara, porque Android envía las pulsaciones a la app que está delante. Con un disparador, eso significa que la pulsación la recibe la cámara.",
+            "Si quieres usar el mando y grabar vídeo a la vez, graba dentro de FloatPrompter+. La primera pulsación inicia la cuenta atrás y la grabación, y a partir de ahí pausa y reanuda el texto."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué app de teleprompter para Android funciona con mando Bluetooth y modo espejo?",
+          "a": "FloatPrompter+ hace las dos cosas en pantalla completa, y el mando también funciona mientras grabas en la app. Elegant Teleprompter es otra app con texto en espejo y compatible con mandos Bluetooth."
+        },
+        {
+          "q": "¿Puedo usar un disparador Bluetooth barato?",
+          "a": "Normalmente sí. La mayoría envía una tecla de volumen, y FloatPrompter+ mueve el guion cuando la recibe. Para pausar y reanudar necesitas un mando que tenga además un botón de reproducción o Intro."
+        },
+        {
+          "q": "¿Por qué el mando no controla la ventana flotante?",
+          "a": "Android solo envía las pulsaciones a la app que está delante, que es tu app de cámara. Usa la pantalla completa o graba dentro de FloatPrompter+."
+        },
+        {
+          "q": "¿Se ve el texto en espejo en mi vídeo?",
+          "a": "No. La cámara graba a través del cristal y te capta a ti, no la pantalla del móvil."
+        }
+      ]
+    },
+    "hide-id-number-on-id-card-photo-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Cómo tapar el número del DNI o documento de identidad en una foto antes de enviarla (Android)",
+      "desc": "Caseros, hoteles y tiendas online piden una foto de tu documento. Cómo tapar el número para que no se pueda recuperar, con Google Fotos o una app sin conexión, y qué revisar antes de enviarla.",
+      "intro": "Tapa el número con un recuadro sólido, guarda una copia y envía la copia. Puedes hacerlo con Ocultar en Google Fotos o con PhotoCleaner+ (nuestra app), que encuentra por ti los posibles números de identificación, caras y números de teléfono, y funciona sin subir la foto. No uses desenfoque, un resaltador ni un lápiz fino.",
+      "sections": [
+        {
+          "h": "Pregunta qué necesitan de verdad",
+          "p": [
+            "Muchas veces la otra parte solo necesita tu nombre y tu foto, o solo comprobar tu edad. Pregunta antes de enviar nada y tapa el resto. Algunas oficinas sí necesitan el número completo y pueden rechazar una copia tapada. En ese caso, pide una forma de entregarlo más segura que un chat o un correo."
+          ]
+        },
+        {
+          "h": "Qué hay que tapar",
+          "p": [
+            "El número del documento o del pasaporte, y la fecha de nacimiento y la dirección si no hacen falta. No olvides la firma ni los códigos de barras o QR: pueden contener los mismos datos en un formato que un móvil puede leer. En un pasaporte, tapa también las dos líneas de letras y números que hay al pie de la página de la foto, porque repiten el número y la fecha de nacimiento."
+          ]
+        },
+        {
+          "h": "Con Google Fotos",
+          "p": [
+            "Abre la foto y toca Editar > Anotaciones > Ocultar (en algunos teléfonos, Editar > Herramientas > Anotaciones), y dibuja sobre el número. En otra app de galería, usa una forma rellena o un lápiz totalmente opaco."
+          ]
+        },
+        {
+          "h": "Con PhotoCleaner+",
+          "p": [
+            "Funciona en tu teléfono, no pide permiso para acceder a la galería y no sube nada."
+          ],
+          "steps": [
+            "Abre la foto de tu documento en PhotoCleaner+.",
+            "Revisa los recuadros que sugiere. Añade con «Recuadro» lo que se haya escapado, como la dirección, la firma o un código de barras.",
+            "Elige «Sólido» como tipo de máscara.",
+            "Toca «Exportar» y guarda o comparte la copia. El original no cambia, y la copia no incluye datos de ubicación."
+          ]
+        },
+        {
+          "h": "Antes de pulsar Enviar",
+          "p": [
+            "Abre la copia, amplía y mira los bordes de cada recuadro. Asegúrate de adjuntar la copia y no el original, que está al lado en la galería. También puedes escribir en la copia para quién es y la fecha, así es más difícil usarla en otro sitio."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Hay alguna app que tape el número de mi DNI en una foto?",
+          "a": "PhotoCleaner+ para Android sugiere recuadros para los posibles números de identificación y los tapa con una máscara sólida en tu teléfono. Google Fotos tiene la herramienta Ocultar para dibujar a mano sobre el número."
+        },
+        {
+          "q": "¿Alguien puede quitar el recuadro negro?",
+          "a": "No de una imagen exportada. Un recuadro sólido sustituye los píxeles que hay debajo. El desenfoque y los lápices transparentes son otra cosa: pueden dejar lo suficiente para deducir el número."
+        },
+        {
+          "q": "¿Es seguro usar una herramienta online para esto?",
+          "a": "Una herramienta online suele implicar subir primero tu documento al servidor de otra persona. Con una app que funciona sin conexión lo evitas."
+        },
+        {
+          "q": "¿Puedo hacer lo mismo con un PDF?",
+          "a": "Sí. PhotoCleaner+ abre PDF de varias páginas. Revisa todas las páginas antes de exportar."
+        }
+      ]
+    },
+    "make-quiet-video-louder-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Cómo subir el volumen de un vídeo que se oye muy bajo en Android",
+      "desc": "Una clase, un vídeo antiguo o una voz en un vídeo del chat se oye demasiado bajo incluso al máximo. Cuándo aumentar el sonido mientras lo ves, cuándo guardar una copia más alta y cómo hacer ambas cosas.",
+      "intro": "Depende de si solo quieres oír el vídeo o quieres guardar una copia con más volumen. Para oírlo, sube el sonido del teléfono con un amplificador de volumen como VolumeBooster+ (nuestra app), que funciona en la mayoría de las apps de vídeo, chat y streaming. Para enviar o publicar una versión más alta, usa un editor de vídeo y sube ahí el volumen del clip.",
+      "sections": [
+        {
+          "h": "Prueba esto primero",
+          "p": [
+            "Sube el volumen multimedia mientras se reproduce el vídeo y mira también el control de volumen de la propia app de vídeo. Prueba con auriculares: una voz baja se sigue mucho mejor sin el ruido de alrededor. Si otros vídeos se oyen bien, lo que está bajo es la grabación, y los pasos siguientes te ayudarán."
+          ]
+        },
+        {
+          "h": "Si solo quieres oírlo: aumenta el sonido del teléfono",
+          "p": [
+            "Si el vídeo es un archivo de tu teléfono, el reproductor gratuito VLC puede pasar del 100% por sí solo. Para vídeos en YouTube, un navegador, un chat o una app de cursos, necesitas algo que funcione en todas las apps."
+          ],
+          "steps": [
+            "Instala VolumeBooster+ y toca «Comenzar». Primero sube el volumen del dispositivo y después se añade el aumento.",
+            "Reproduce el vídeo.",
+            "Toca un nivel más alto si lo necesitas: 125%, 150% o 225%. El rango más alto es de Pro.",
+            "Para voces, prueba los presets del ecualizador y quédate con el que haga la voz más clara.",
+            "Vuelve al 100% antes de poner música u otro vídeo."
+          ]
+        },
+        {
+          "h": "Si quieres guardarlo con más volumen: edita el clip",
+          "p": [
+            "Abre el vídeo en un editor como CapCut, InShot o VN, toca el clip, sube su volumen y exporta una copia. Súbelo poco a poco y escucha la parte más fuerte, porque los sonidos que ya eran altos pueden empezar a crepitar.",
+            "VolumeBooster+ no modifica el archivo. Si le envías el vídeo a alguien, lo oirá igual de bajo que antes."
+          ]
+        },
+        {
+          "h": "Qué puede y qué no puede hacer un aumento",
+          "p": [
+            "Las grabaciones bajas son las que más ganan, porque aún les queda margen por encima. El aumento también sube el siseo y el ruido de la grabación, y no puede recuperar palabras que el micrófono no captó.",
+            "Ten cuidado con los auriculares. Cuando termina un vídeo bajo y empieza uno alto, el salto puede hacer daño. Vigila los colores Segura, Precaución y Peligro, y baja el aumento cuando termines."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué app sube el volumen de un vídeo que se oye bajo en Android?",
+          "a": "Para oírlo más alto en cualquier app, usa un amplificador de volumen como VolumeBooster+. Si es un archivo de tu teléfono, el reproductor VLC también puede pasar del 100%. Para guardar una copia más alta, usa un editor como CapCut."
+        },
+        {
+          "q": "¿Por qué un vídeo se oye tan bajo si los demás se oyen bien?",
+          "a": "Se grabó o se subió con un nivel bajo, por ejemplo porque quien hablaba estaba lejos del micrófono. Tu teléfono lo reproduce tal cual."
+        },
+        {
+          "q": "¿Puedo aumentar el sonido de YouTube o de una app de clases?",
+          "a": "En la mayoría de los casos, sí. VolumeBooster+ sube la salida de sonido del teléfono y no la de una sola app. Algunos teléfonos y apps gestionan el sonido a su manera, así que pruébalo primero con un vídeo corto."
+        },
+        {
+          "q": "¿El aumento puede dañar el altavoz del teléfono?",
+          "a": "Reproducir durante mucho tiempo a un nivel muy alto puede forzar un altavoz pequeño. Si el sonido crepita, baja un nivel."
+        }
+      ]
+    },
+    "keep-dashboard-ai-chat-on-screen-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Cómo mantener ChatGPT, un chat de IA o un panel siempre a la vista en Windows",
+      "desc": "ChatGPT, Claude, una página de bolsa o un panel de control desaparece detrás de tu trabajo en cuanto haces clic. Cuatro formas de mantenerlo visible en Windows y cuál va mejor con cada pantalla.",
+      "intro": "En un monitor ancho, pon las dos ventanas una al lado de la otra con Win+Z. En un portátil, donde no hay sitio para eso, deja la página en una ventana pequeña encima de las demás. PowerToys puede fijar la ventana del navegador que ya usas. FloatWeb+ (nuestra app) abre la página en su propia ventana pequeña, que puede ser transparente y vuelve al mismo sitio la próxima vez.",
+      "sections": [
+        {
+          "h": "Una al lado de la otra con Acoplar",
+          "p": [
+            "Pulsa Win+Z y elige un diseño, o pulsa Win+Flecha izquierda para una ventana y Win+Flecha derecha para la otra. Nada se superpone y no hay que instalar nada. La página ocupa una parte de la pantalla todo el tiempo, así que va mejor en monitores grandes."
+          ]
+        },
+        {
+          "h": "Fija tu navegador con PowerToys",
+          "p": [
+            "Instala Microsoft PowerToys, haz clic en la ventana del navegador con el chat o el panel y pulsa Win+Ctrl+T. Se queda encima hasta que vuelvas a pulsar esas teclas. Conservas tus sesiones iniciadas y tus extensiones. La ventana también conserva las pestañas y la barra de direcciones, así que no puede hacerse muy pequeña, y tienes que volver a fijarla después de cada reinicio.",
+            "La imagen en imagen de Chrome o Edge está pensada para vídeos. No sirve para un chat ni para un panel."
+          ]
+        },
+        {
+          "h": "Una ventana pequeña para una sola página: FloatWeb+",
+          "p": [
+            "Va bien para páginas que miras durante todo el día."
+          ],
+          "steps": [
+            "Instala FloatWeb+ desde Microsoft Store, escribe la dirección del chat o del panel y haz clic en «Añadir».",
+            "Haz clic en el sitio. Se abre en su propia ventana. Inicia sesión una vez si el sitio lo pide.",
+            "Haz clic en ⋮ y elige «Siempre visible».",
+            "Arrastra la ventana a una esquina y hazla tan pequeña como quieras. Baja la «Opacidad» si quieres ver el texto de detrás.",
+            "Cuando necesites el espacio, haz clic en ⌄ y pliégala en un chip con título o en un icono pequeño."
+          ]
+        },
+        {
+          "h": "Encima de un documento en el que escribes",
+          "p": [
+            "Si es un panel que solo lees, activa «Clic a través». Tus clics pasan entonces al programa de detrás, como si la página estuviera impresa en un cristal. Pulsa Ctrl+Alt+T para desactivarlo. En un chat en el que escribes, déjalo desactivado."
+          ]
+        },
+        {
+          "h": "Al compartir pantalla",
+          "p": [
+            "Si compartes toda la pantalla, todos ven la ventana que está encima. En una reunión, comparte solo la ventana que presentas o pliega antes el chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cómo mantengo ChatGPT siempre encima en Windows?",
+          "a": "Fija la ventana del navegador con PowerToys (Win+Ctrl+T), o abre la web de ChatGPT en FloatWeb+ y activa «Siempre visible». La segunda opción te da una ventana pequeña sin pestañas que se vuelve a abrir en el mismo sitio."
+        },
+        {
+          "q": "¿Puedo tener dos paneles en pantalla a la vez?",
+          "a": "Sí. Con PowerToys puedes fijar varias ventanas. En FloatWeb+, tener más de un sitio abierto a la vez es de Pro."
+        },
+        {
+          "q": "¿El panel se sigue actualizando en una ventana pequeña?",
+          "a": "Sí, si la página se actualiza sola, igual que lo haría en una ventana normal del navegador."
+        },
+        {
+          "q": "¿Tengo que volver a iniciar sesión?",
+          "a": "En FloatWeb+, una vez por cada sitio, porque es un navegador aparte. Después la sesión sigue abierta mientras el sitio lo permita."
+        }
+      ]
+    },
+    "countdown-timer-presentation-exam-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Cómo mostrar una cuenta atrás en el PC durante una presentación o un examen",
+      "desc": "Ten a la vista el tiempo restante sobre PowerPoint, un navegador o una página a pantalla completa. Opciones gratis en Windows, temporizadores flotantes y qué revisar cuando proyectas o compartes la pantalla.",
+      "intro": "Decide primero quién tiene que ver el tiempo. Si solo lo necesitas tú, deja un temporizador pequeño en tu propia pantalla. Si debe verlo toda la sala, como en un examen o un taller, pon un temporizador grande en la pantalla proyectada. La app Reloj de Windows puede mantener un temporizador encima, y FloatTimer+ (nuestra app) hace flotar los temporizadores como tarjetas pequeñas que puedes colocar y cambiar de tamaño.",
+      "sections": [
+        {
+          "h": "Gratis, en Windows: la app Reloj",
+          "p": [
+            "Abre Reloj, inicia un temporizador, amplíalo y elige «Mantener en la parte superior». Una ventana pequeña con el tiempo se queda encima de las demás. Es suficiente para un temporizador sobre una ventana normal."
+          ]
+        },
+        {
+          "h": "Solo para ti: la vista Moderador de PowerPoint",
+          "p": [
+            "Con una segunda pantalla conectada, la vista Moderador muestra en tu pantalla el tiempo transcurrido, y el público solo ve las diapositivas. Cuenta hacia delante, no hacia atrás, así que si tienes un tiempo fijo tendrás que calcular lo que queda o poner una cuenta atrás en tu propia pantalla."
+          ]
+        },
+        {
+          "h": "Una cuenta atrás encima de todo: FloatTimer+ para Windows",
+          "p": [
+            "Cada temporizador es una tarjeta que se queda encima de las demás ventanas y nunca le quita el teclado al programa que estás usando. Puedes pulsar las flechas para pasar de diapositiva sin tener que volver a hacer clic en ella."
+          ],
+          "steps": [
+            "Instala FloatTimer+ desde Microsoft Store.",
+            "Crea un temporizador con la duración de tu charla o examen y hazlo flotar.",
+            "Arrastra la tarjeta a una esquina y cambia su tamaño: pequeña para ti, grande para una sala.",
+            "Haz clic en ▶ cuando empieces. Una barra muestra el tiempo que queda."
+          ]
+        },
+        {
+          "h": "Exámenes y clases",
+          "p": [
+            "Para una sala, arrastra la tarjeta a la pantalla proyectada y hazla lo bastante grande para que se lea desde la última fila. Si los grupos terminan a horas distintas, usa un temporizador para cada uno. Tener varios flotando a la vez es de Pro.",
+            "Algunos programas de examen bloquean el ordenador y cierran o tapan todas las demás ventanas. Ahí no funcionará un temporizador en el mismo PC. Usa el reloj del programa de examen o un segundo dispositivo."
+          ]
+        },
+        {
+          "h": "Pruébalo antes del día",
+          "p": [
+            "Inicia la presentación, comprueba que el temporizador sigue visible y pasa a la siguiente diapositiva. Al compartir pantalla en una videollamada, si compartes una sola ventana el temporizador no suele verse, y si compartes toda la pantalla sí se ve. Desactiva o baja el sonido de la alarma si no debe oírse."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cómo pongo una cuenta atrás encima de PowerPoint?",
+          "a": "Haz flotar un temporizador sobre las demás ventanas, con «Mantener en la parte superior» en la app Reloj de Windows o con una tarjeta de FloatTimer+. Después inicia la presentación y comprueba que sigue visible."
+        },
+        {
+          "q": "¿Puedo ver el temporizador solo yo y no el público?",
+          "a": "Sí, con dos pantallas. Deja el temporizador en tu propia pantalla y proyecta la otra. Con una sola pantalla, todos ven lo mismo que tú."
+        },
+        {
+          "q": "¿Hay algún temporizador que no quite el foco a mis diapositivas?",
+          "a": "Las tarjetas de FloatTimer+ nunca toman el foco, así que las flechas siguen funcionando en PowerPoint después de hacer clic en la tarjeta."
+        },
+        {
+          "q": "¿Puedo mostrar dos cuentas atrás, por ejemplo para el examen y para el tiempo extra?",
+          "a": "Sí. En FloatTimer+ puedes crear un temporizador para cada una. Mostrarlas al mismo tiempo es de Pro."
+        }
+      ]
     }
   }
 }

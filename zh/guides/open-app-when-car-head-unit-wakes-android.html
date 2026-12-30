@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图 | CodeDAC</title>
+  <meta name="description" content="只在开机时起作用的自启动应用，在车上往往毫无反应，因为车机是休眠而不是重启。本文介绍如何在每次发动汽车时自动打开导航和音乐。" />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/zh/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/open-app-when-car-head-unit-wakes-android.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图 | CodeDAC" />
+  <meta property="og:description" content="只在开机时起作用的自启动应用，在车上往往毫无反应，因为车机是休眠而不是重启。本文介绍如何在每次发动汽车时自动打开导航和音乐。" />
+  <meta property="og:url" content="https://codedac.com/zh/guides/open-app-when-car-head-unit-wakes-android.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/autostart.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图 | CodeDAC" />
+  <meta name="twitter:description" content="只在开机时起作用的自启动应用，在车上往往毫无反应，因为车机是休眠而不是重启。本文介绍如何在每次发动汽车时自动打开导航和音乐。" />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/autostart.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=150" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图",
+  "description": "只在开机时起作用的自启动应用，在车上往往毫无反应，因为车机是休眠而不是重启。本文介绍如何在每次发动汽车时自动打开导航和音乐。",
+  "inLanguage": "zh-Hans",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/zh/guides/open-app-when-car-head-unit-wakes-android.html",
+  "image": "https://codedac.com/images/icons/autostart.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "AutoStart+",
+    "url": "https://codedac.com/zh/apps/autostart.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/zh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "AutoStart+",
+      "item": "https://codedac.com/zh/apps/autostart.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图",
+      "item": "https://codedac.com/zh/guides/open-app-when-car-head-unit-wakes-android.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "什么应用能在车机开启时自动打开 Waze？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AutoStart+ 可以，只要开启“车载模式”。屏幕关闭 3 分钟或更久后唤醒时，以及完全重启后，它都会打开你选定的应用。MacroDroid 也能做到，但需要自己设置一条屏幕亮起时触发的规则。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么我的自启动应用在车上时灵时不灵？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "它很可能只对重启有反应。车机在熄火后通常只是休眠，偶尔才会重启，所以应用只在重启的那几天运行。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "手机上也要开启“车载模式”吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不要。在随身携带的手机上，屏幕每次关闭几分钟后再亮起，应用都会打开。“车载模式”是为固定在车里的屏幕准备的。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能同时打开导航和音乐吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。把两个都添加进去并排好顺序。最后打开的应用会留在最前面，所以把你想看到的那个放在最后。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/zh/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/zh/examscan.html">作弊探测器</a>
+        <a href="/zh/#apps">应用</a>
+        <a href="/zh/#reviews">评价</a>
+        <a href="/zh/guides/">指南</a>
+        <a href="/zh/#about">关于我们</a>
+        <a href="/zh/#contact">合作</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换深色模式" title="切换深色模式">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="简体中文"><span class="lang-name">简体中文</span><span class="lang-code" aria-hidden="true">ZH</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item is-active" data-lang="zh" href="/zh/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/open-app-when-car-head-unit-wakes-android.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-android guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/zh/">首页</a>
+        <span class="sep">/</span>
+        <a href="/zh/apps/autostart.html"><bdi>AutoStart+</bdi></a>
+        <span class="sep">/</span>
+        <a href="/zh/guides/">指南</a>
+      </nav>
+      <h1>安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图</h1>
+      <p class="guide-meta">更新于 <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">大多数安卓车机在你发动汽车时并不会重启，只是从休眠中唤醒，所以只在重启后才工作的应用根本没有机会运行。你需要的是能在屏幕亮起时做出反应的应用。AutoStart+（我们的应用）有专为这种情况设计的“车载模式”；如果愿意自己创建规则，MacroDroid 这类自动化应用也能做到。</p>
+
+        <h2>你的车机是休眠还是重启？</h2>
+        <p>熄火十分钟，再重新发动。如果屏幕一两秒内就亮起，而且上次的应用还在，说明车机刚才在休眠。如果先看到厂商标志，还要等安卓加载，说明它重启了。</p>
+        <p>很多车机两种情况都有：短暂停车时休眠，停得久了就完全关机。最好两种情况都照顾到。</p>
+
+        <h2>先看看车机自带的设置</h2>
+        <p>有些车机自带设置，可以在汽车发动时打开导航应用或上次使用的应用。名称和位置因厂商而异，可以在车辆设置或工厂设置里找找。如果你的车机有这项设置，而你只需要打开一个应用，就不用再装别的了。</p>
+
+        <h2>用 AutoStart+ 设置</h2>
+        <p>屏幕关闭 3 分钟或更久后再亮起时，“车载模式”会打开你的应用。真正重启之后，AutoStart+ 也会打开它们，所以两种情况都能应对。无需 root。</p>
+        <ol class="guide-steps">
+          <li>在车机上从 Google Play 安装 AutoStart+ 并打开。</li>
+          <li>添加 Waze、Google 地图、Spotify 或你常用的其他应用。拖动各行，把要最先打开的应用放在最上面。</li>
+          <li>出现提示时允许“显示在其他应用的上层”。否则安卓会阻止启动。</li>
+          <li>打开“设置”，开启“车载模式”。</li>
+          <li>让屏幕关闭 3 分钟以上，或者将汽车熄火，然后重新启动。你的应用就会打开。</li>
+        </ol>
+
+        <h2>应用打开得太早或根本没打开怎么办</h2>
+        <p>刚唤醒时，车机可能还在连接 GPS、蓝牙或网络。使用 Pro，可以设置打开第一个应用前的等待时间，以及应用之间的间隔。</p>
+        <p>有些车机休眠时会关闭后台应用，这样“车载模式”就无法察觉屏幕重新亮起。请在车机设置中找到电池、休眠或后台应用列表，并在那里允许 AutoStart+。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">本指南使用的应用</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/autostart.png?v=150" alt="AutoStart+ icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>AutoStart+</bdi></p>
+          <p class="rc-desc">开机自动启动你的应用。无需 root，一次设置。</p>
+          <div class="guide-app-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.codedac.autostart&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Dguide%26utm_campaign%3Dzh" class="btn btn-primary" target="_blank" rel="noopener">在 Google Play 查看 →</a>
+            <a href="/zh/apps/autostart.html" class="btn btn-ghost">应用详情</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">常见问题</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">什么应用能在车机开启时自动打开 Waze？</p><p class="faq-a">AutoStart+ 可以，只要开启“车载模式”。屏幕关闭 3 分钟或更久后唤醒时，以及完全重启后，它都会打开你选定的应用。MacroDroid 也能做到，但需要自己设置一条屏幕亮起时触发的规则。</p></div>
+        <div class="faq-item"><p class="faq-q">为什么我的自启动应用在车上时灵时不灵？</p><p class="faq-a">它很可能只对重启有反应。车机在熄火后通常只是休眠，偶尔才会重启，所以应用只在重启的那几天运行。</p></div>
+        <div class="faq-item"><p class="faq-q">手机上也要开启“车载模式”吗？</p><p class="faq-a">不要。在随身携带的手机上，屏幕每次关闭几分钟后再亮起，应用都会打开。“车载模式”是为固定在车里的屏幕准备的。</p></div>
+        <div class="faq-item"><p class="faq-q">能同时打开导航和音乐吗？</p><p class="faq-a">可以。把两个都添加进去并排好顺序。最后打开的应用会留在最前面，所以把你想看到的那个放在最后。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">更多指南</h2>
+      <ul class="guide-links">
+        <li><a href="/zh/guides/android-clipboard-history.html">如何在安卓手机上查看剪贴板历史</a></li>
+        <li><a href="/zh/guides/open-app-automatically-after-reboot-android.html">安卓如何设置重启后自动打开应用（无需 root）</a></li>
+        <li><a href="/zh/guides/floating-notes-over-other-apps-android.html">安卓如何让便签悬浮在其他应用之上</a></li>
+        <li><a href="/zh/guides/floating-timer-over-other-apps-android.html">安卓如何在使用其他应用时让计时器一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/hide-personal-info-in-screenshots.html">分享截图前如何遮住个人信息</a></li>
+        <li><a href="/zh/guides/sticky-notes-always-on-top-windows.html">Windows 如何让便签始终置顶</a></li>
+        <li><a href="/zh/guides/clipboard-history-windows.html">如何在 Windows 上查看剪贴板历史</a></li>
+        <li><a href="/zh/guides/timer-always-on-top-windows.html">Windows 如何让计时器保持在其他窗口之上</a></li>
+        <li><a href="/zh/guides/reading-ruler-dyslexia-adhd-android.html">安卓阅读标尺：帮助阅读障碍和多动症人士读书不串行</a></li>
+        <li><a href="/zh/guides/reading-ruler-windows.html">如何在 Windows 上使用阅读标尺（适合阅读障碍和多动症人士）</a></li>
+        <li><a href="/zh/guides/floating-calculator-over-other-apps-android.html">安卓如何在其他应用上方使用计算器</a></li>
+        <li><a href="/zh/guides/crypto-price-ticker-over-other-apps-android.html">安卓如何在使用其他应用时查看加密货币价格</a></li>
+        <li><a href="/zh/guides/make-android-phone-louder.html">如何让安卓手机声音更大</a></li>
+        <li><a href="/zh/guides/hide-personal-info-in-screenshots-windows.html">Windows 如何遮住截图和 PDF 中的个人信息</a></li>
+        <li><a href="/zh/guides/crypto-price-ticker-on-top-windows.html">Windows 如何让实时加密货币行情条置顶在其他窗口之上</a></li>
+        <li><a href="/zh/guides/floating-stopwatch-windows.html">Windows 电脑如何让秒表一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/choose-clipboard-manager-android.html">如何挑选安卓剪贴板管理器</a></li>
+        <li><a href="/zh/guides/force-screen-rotation-per-app-android.html">安卓如何按应用强制旋转屏幕（无需 root）</a></li>
+        <li><a href="/zh/guides/teleprompter-over-camera-app-android.html">如何在安卓相机应用上方显示提词器</a></li>
+        <li><a href="/zh/guides/floating-browser-over-other-apps-android.html">如何在安卓上用悬浮窗在其他应用之上打开网站</a></li>
+        <li><a href="/zh/guides/sticky-notes-sync-android-windows.html">能在安卓和 Windows 之间同步的便签：5 款应用对比</a></li>
+        <li><a href="/zh/guides/compare-floating-notes-apps-android.html">安卓悬浮便签应用对比：5 款应用的免费限制与同步</a></li>
+        <li><a href="/zh/guides/clipboard-sync-android-windows.html">安卓手机与 Windows 电脑剪贴板同步：6 款工具对比</a></li>
+        <li><a href="/zh/guides/compare-clipboard-managers-android.html">安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步</a></li>
+        <li><a href="/zh/guides/compare-reading-ruler-apps-android.html">安卓阅读标尺应用对比：5 款应用的悬浮显示、广告与付费版</a></li>
+        <li><a href="/zh/guides/compare-reading-rulers-windows.html">Windows 阅读标尺对比：7 款可在任意程序上使用的工具</a></li>
+        <li><a href="/zh/guides/compare-floating-timer-apps-android.html">安卓悬浮计时器应用对比：7 款应用的同时悬浮数量与广告</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-timers-windows.html">Windows 置顶计时器对比：7 款工具，从时钟应用到悬浮卡片</a></li>
+        <li><a href="/zh/guides/compare-crypto-ticker-apps-android.html">安卓悬浮加密货币行情应用对比：7 款应用的悬浮窗、小组件与价格提醒</a></li>
+        <li><a href="/zh/guides/compare-crypto-tickers-windows.html">Windows 加密货币行情工具对比：让价格一直显示在屏幕上的 6 种方法</a></li>
+        <li><a href="/zh/guides/compare-photo-redaction-apps-android.html">安卓照片打码、遮住个人信息的应用对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-redaction-tools-windows.html">Windows 截图和 PDF 打码工具对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-floating-browsers-android.html">安卓悬浮浏览器对比：7 款应用，以及手机自带的功能</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-browsers-windows.html">Windows 如何让网页始终置顶：7 种方法对比</a></li>
+        <li><a href="/zh/guides/compare-autostart-apps-android.html">安卓开机自动打开应用的工具对比：适合手机、车机和展示终端的 7 款应用</a></li>
+        <li><a href="/zh/guides/compare-screen-rotation-apps-android.html">安卓屏幕旋转应用对比：6 款应用的按应用规则与 Android 16 平板支持</a></li>
+        <li><a href="/zh/guides/compare-volume-booster-apps-android.html">安卓音量增强应用对比：8 款应用，以及它们真正能做到什么</a></li>
+        <li><a href="/zh/guides/compare-floating-calculator-apps-android.html">安卓悬浮计算器应用对比：8 款应用的换算、广告与系统自带功能</a></li>
+        <li><a href="/zh/guides/compare-teleprompter-apps-android.html">安卓提词器应用对比：8 款应用的悬浮窗、录制与语音滚动</a></li>
+        <li><a href="/zh/guides/keep-car-head-unit-landscape-android.html">安卓车机如何让所有应用保持横屏</a></li>
+        <li><a href="/zh/guides/teleprompter-bluetooth-remote-mirror-android.html">安卓提词器应用如何使用蓝牙遥控器和镜像模式</a></li>
+        <li><a href="/zh/guides/hide-id-number-on-id-card-photo-android.html">发送身份证照片前如何遮住证件号码（安卓）</a></li>
+        <li><a href="/zh/guides/make-quiet-video-louder-android.html">安卓手机视频声音太小怎么放大</a></li>
+        <li><a href="/zh/guides/keep-dashboard-ai-chat-on-screen-windows.html">Windows 办公时如何让 AI 聊天窗口或数据看板一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/countdown-timer-presentation-exam-windows.html">演讲或考试时如何在电脑屏幕上显示倒计时</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">韩国</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/zh/guides/">指南</a>
+        <a class="footer-email" href="/zh/privacy.html">隐私政策</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"zh","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/open-app-when-car-head-unit-wakes-android.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/open-app-when-car-head-unit-wakes-android.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=150"></script>
+</body>
+</html>

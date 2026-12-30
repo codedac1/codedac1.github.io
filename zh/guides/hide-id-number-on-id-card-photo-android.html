@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>发送身份证照片前如何遮住证件号码（安卓） | CodeDAC</title>
+  <meta name="description" content="房东、酒店和网店有时会要你提供证件照片。本文介绍如何用 Google 相册或离线应用遮住号码，使其无法被还原，以及发送前要检查什么。" />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/zh/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/hide-id-number-on-id-card-photo-android.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/hide-id-number-on-id-card-photo-android.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="发送身份证照片前如何遮住证件号码（安卓） | CodeDAC" />
+  <meta property="og:description" content="房东、酒店和网店有时会要你提供证件照片。本文介绍如何用 Google 相册或离线应用遮住号码，使其无法被还原，以及发送前要检查什么。" />
+  <meta property="og:url" content="https://codedac.com/zh/guides/hide-id-number-on-id-card-photo-android.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/photocleaner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="发送身份证照片前如何遮住证件号码（安卓） | CodeDAC" />
+  <meta name="twitter:description" content="房东、酒店和网店有时会要你提供证件照片。本文介绍如何用 Google 相册或离线应用遮住号码，使其无法被还原，以及发送前要检查什么。" />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/photocleaner.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=150" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "发送身份证照片前如何遮住证件号码（安卓）",
+  "description": "房东、酒店和网店有时会要你提供证件照片。本文介绍如何用 Google 相册或离线应用遮住号码，使其无法被还原，以及发送前要检查什么。",
+  "inLanguage": "zh-Hans",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/zh/guides/hide-id-number-on-id-card-photo-android.html",
+  "image": "https://codedac.com/images/icons/photocleaner.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "PhotoCleaner+",
+    "url": "https://codedac.com/zh/apps/photocleaner.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/zh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "PhotoCleaner+",
+      "item": "https://codedac.com/zh/apps/photocleaner.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "发送身份证照片前如何遮住证件号码（安卓）",
+      "item": "https://codedac.com/zh/guides/hide-id-number-on-id-card-photo-android.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "有没有应用可以遮住身份证照片上的号码？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "安卓版 PhotoCleaner+ 会为可能的证件号码建议遮罩框，并在你的手机上用实色遮罩盖住。Google 相册有 Redact（遮盖）工具，可以手动涂抹号码。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "别人能去掉黑色方块吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "导出后的图片不能。实色方块会替换掉它下面的像素。模糊和半透明画笔则不同：它们可能留下足够的痕迹，让人推算出号码。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "用在线工具处理安全吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在线工具通常意味着要先把你的证件上传到别人的服务器。使用离线工作的应用就能避免这一点。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PDF 也能这样处理吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。PhotoCleaner+ 能打开多页 PDF。导出前请检查每一页。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/zh/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/zh/examscan.html">作弊探测器</a>
+        <a href="/zh/#apps">应用</a>
+        <a href="/zh/#reviews">评价</a>
+        <a href="/zh/guides/">指南</a>
+        <a href="/zh/#about">关于我们</a>
+        <a href="/zh/#contact">合作</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换深色模式" title="切换深色模式">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="简体中文"><span class="lang-name">简体中文</span><span class="lang-code" aria-hidden="true">ZH</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/hide-id-number-on-id-card-photo-android.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/hide-id-number-on-id-card-photo-android.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/hide-id-number-on-id-card-photo-android.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/hide-id-number-on-id-card-photo-android.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/hide-id-number-on-id-card-photo-android.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/hide-id-number-on-id-card-photo-android.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/hide-id-number-on-id-card-photo-android.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/hide-id-number-on-id-card-photo-android.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/hide-id-number-on-id-card-photo-android.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/hide-id-number-on-id-card-photo-android.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item is-active" data-lang="zh" href="/zh/guides/hide-id-number-on-id-card-photo-android.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/hide-id-number-on-id-card-photo-android.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/hide-id-number-on-id-card-photo-android.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/hide-id-number-on-id-card-photo-android.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/hide-id-number-on-id-card-photo-android.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/hide-id-number-on-id-card-photo-android.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/hide-id-number-on-id-card-photo-android.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/hide-id-number-on-id-card-photo-android.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/hide-id-number-on-id-card-photo-android.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/hide-id-number-on-id-card-photo-android.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/hide-id-number-on-id-card-photo-android.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-android guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/zh/">首页</a>
+        <span class="sep">/</span>
+        <a href="/zh/apps/photocleaner.html"><bdi>PhotoCleaner+</bdi></a>
+        <span class="sep">/</span>
+        <a href="/zh/guides/">指南</a>
+      </nav>
+      <h1>发送身份证照片前如何遮住证件号码（安卓）</h1>
+      <p class="guide-meta">更新于 <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">用实色方块盖住号码，保存一份副本，然后发送副本。你可以用 Google 相册的 Redact（遮盖）工具，也可以用 PhotoCleaner+（我们的应用）：它会替你找出可能的证件号码、人脸和电话号码，而且无需上传照片。不要用模糊、荧光笔或细画笔。</p>
+
+        <h2>先问清楚对方到底需要什么</h2>
+        <p>很多时候，对方只需要你的姓名和照片，或者只需要年龄证明。发送之前先问清楚，其余的都遮住。有些机构确实需要完整号码，遮盖过的副本可能会被拒收。遇到这种情况，请问问有没有比聊天软件或邮件更安全的提交方式。</p>
+
+        <h2>需要遮住哪些内容</h2>
+        <p>证件号码或护照号码；如果用不到，出生日期和地址也要遮住。别忘了签名以及任何条形码或二维码：这些码里可能存有同样的信息，手机一扫就能读出来。如果是护照，还要遮住照片页底部的两行字母和数字，因为那里会再次出现护照号码和出生日期。</p>
+
+        <h2>用 Google 相册</h2>
+        <p>打开照片，点按 修改 &gt; 标记 &gt; Redact（遮盖）（部分手机为 修改 &gt; 工具 &gt; 标记），然后在号码上涂抹。如果用其他相册应用，请使用实心形状或完全不透明的画笔。</p>
+
+        <h2>用 PhotoCleaner+</h2>
+        <p>它在你的手机上运行，不索取相册权限，也不上传任何内容。</p>
+        <ol class="guide-steps">
+          <li>在 PhotoCleaner+ 中打开证件照片。</li>
+          <li>检查它建议的遮罩框。如有遗漏，例如地址、签名或条形码，用“方框”补上。</li>
+          <li>遮盖方式选择“纯色”。</li>
+          <li>点按“导出”，保存或分享副本。原图不会被修改，副本也不含位置信息。</li>
+        </ol>
+
+        <h2>按下发送之前</h2>
+        <p>打开副本，放大后检查每个遮罩框的边缘。确认附上的是副本，而不是相册里紧挨着它的原图。你还可以在副本上写明提供给谁以及日期，这样它就更难被挪作他用。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">本指南使用的应用</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/photocleaner.png?v=150" alt="PhotoCleaner+ icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>PhotoCleaner+</bdi></p>
+          <p class="rc-desc">在设备本地完全隐藏照片和 PDF 中的个人信息。</p>
+          <div class="guide-app-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.codedac.photocleaner&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Dguide%26utm_campaign%3Dzh" class="btn btn-primary" target="_blank" rel="noopener">在 Google Play 查看 →</a>
+            <a href="/zh/apps/photocleaner.html" class="btn btn-ghost">应用详情</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">常见问题</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">有没有应用可以遮住身份证照片上的号码？</p><p class="faq-a">安卓版 PhotoCleaner+ 会为可能的证件号码建议遮罩框，并在你的手机上用实色遮罩盖住。Google 相册有 Redact（遮盖）工具，可以手动涂抹号码。</p></div>
+        <div class="faq-item"><p class="faq-q">别人能去掉黑色方块吗？</p><p class="faq-a">导出后的图片不能。实色方块会替换掉它下面的像素。模糊和半透明画笔则不同：它们可能留下足够的痕迹，让人推算出号码。</p></div>
+        <div class="faq-item"><p class="faq-q">用在线工具处理安全吗？</p><p class="faq-a">在线工具通常意味着要先把你的证件上传到别人的服务器。使用离线工作的应用就能避免这一点。</p></div>
+        <div class="faq-item"><p class="faq-q">PDF 也能这样处理吗？</p><p class="faq-a">可以。PhotoCleaner+ 能打开多页 PDF。导出前请检查每一页。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">更多指南</h2>
+      <ul class="guide-links">
+        <li><a href="/zh/guides/android-clipboard-history.html">如何在安卓手机上查看剪贴板历史</a></li>
+        <li><a href="/zh/guides/open-app-automatically-after-reboot-android.html">安卓如何设置重启后自动打开应用（无需 root）</a></li>
+        <li><a href="/zh/guides/floating-notes-over-other-apps-android.html">安卓如何让便签悬浮在其他应用之上</a></li>
+        <li><a href="/zh/guides/floating-timer-over-other-apps-android.html">安卓如何在使用其他应用时让计时器一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/hide-personal-info-in-screenshots.html">分享截图前如何遮住个人信息</a></li>
+        <li><a href="/zh/guides/sticky-notes-always-on-top-windows.html">Windows 如何让便签始终置顶</a></li>
+        <li><a href="/zh/guides/clipboard-history-windows.html">如何在 Windows 上查看剪贴板历史</a></li>
+        <li><a href="/zh/guides/timer-always-on-top-windows.html">Windows 如何让计时器保持在其他窗口之上</a></li>
+        <li><a href="/zh/guides/reading-ruler-dyslexia-adhd-android.html">安卓阅读标尺：帮助阅读障碍和多动症人士读书不串行</a></li>
+        <li><a href="/zh/guides/reading-ruler-windows.html">如何在 Windows 上使用阅读标尺（适合阅读障碍和多动症人士）</a></li>
+        <li><a href="/zh/guides/floating-calculator-over-other-apps-android.html">安卓如何在其他应用上方使用计算器</a></li>
+        <li><a href="/zh/guides/crypto-price-ticker-over-other-apps-android.html">安卓如何在使用其他应用时查看加密货币价格</a></li>
+        <li><a href="/zh/guides/make-android-phone-louder.html">如何让安卓手机声音更大</a></li>
+        <li><a href="/zh/guides/hide-personal-info-in-screenshots-windows.html">Windows 如何遮住截图和 PDF 中的个人信息</a></li>
+        <li><a href="/zh/guides/crypto-price-ticker-on-top-windows.html">Windows 如何让实时加密货币行情条置顶在其他窗口之上</a></li>
+        <li><a href="/zh/guides/floating-stopwatch-windows.html">Windows 电脑如何让秒表一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/choose-clipboard-manager-android.html">如何挑选安卓剪贴板管理器</a></li>
+        <li><a href="/zh/guides/force-screen-rotation-per-app-android.html">安卓如何按应用强制旋转屏幕（无需 root）</a></li>
+        <li><a href="/zh/guides/teleprompter-over-camera-app-android.html">如何在安卓相机应用上方显示提词器</a></li>
+        <li><a href="/zh/guides/floating-browser-over-other-apps-android.html">如何在安卓上用悬浮窗在其他应用之上打开网站</a></li>
+        <li><a href="/zh/guides/sticky-notes-sync-android-windows.html">能在安卓和 Windows 之间同步的便签：5 款应用对比</a></li>
+        <li><a href="/zh/guides/compare-floating-notes-apps-android.html">安卓悬浮便签应用对比：5 款应用的免费限制与同步</a></li>
+        <li><a href="/zh/guides/clipboard-sync-android-windows.html">安卓手机与 Windows 电脑剪贴板同步：6 款工具对比</a></li>
+        <li><a href="/zh/guides/compare-clipboard-managers-android.html">安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步</a></li>
+        <li><a href="/zh/guides/compare-reading-ruler-apps-android.html">安卓阅读标尺应用对比：5 款应用的悬浮显示、广告与付费版</a></li>
+        <li><a href="/zh/guides/compare-reading-rulers-windows.html">Windows 阅读标尺对比：7 款可在任意程序上使用的工具</a></li>
+        <li><a href="/zh/guides/compare-floating-timer-apps-android.html">安卓悬浮计时器应用对比：7 款应用的同时悬浮数量与广告</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-timers-windows.html">Windows 置顶计时器对比：7 款工具，从时钟应用到悬浮卡片</a></li>
+        <li><a href="/zh/guides/compare-crypto-ticker-apps-android.html">安卓悬浮加密货币行情应用对比：7 款应用的悬浮窗、小组件与价格提醒</a></li>
+        <li><a href="/zh/guides/compare-crypto-tickers-windows.html">Windows 加密货币行情工具对比：让价格一直显示在屏幕上的 6 种方法</a></li>
+        <li><a href="/zh/guides/compare-photo-redaction-apps-android.html">安卓照片打码、遮住个人信息的应用对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-redaction-tools-windows.html">Windows 截图和 PDF 打码工具对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-floating-browsers-android.html">安卓悬浮浏览器对比：7 款应用，以及手机自带的功能</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-browsers-windows.html">Windows 如何让网页始终置顶：7 种方法对比</a></li>
+        <li><a href="/zh/guides/compare-autostart-apps-android.html">安卓开机自动打开应用的工具对比：适合手机、车机和展示终端的 7 款应用</a></li>
+        <li><a href="/zh/guides/compare-screen-rotation-apps-android.html">安卓屏幕旋转应用对比：6 款应用的按应用规则与 Android 16 平板支持</a></li>
+        <li><a href="/zh/guides/compare-volume-booster-apps-android.html">安卓音量增强应用对比：8 款应用，以及它们真正能做到什么</a></li>
+        <li><a href="/zh/guides/compare-floating-calculator-apps-android.html">安卓悬浮计算器应用对比：8 款应用的换算、广告与系统自带功能</a></li>
+        <li><a href="/zh/guides/compare-teleprompter-apps-android.html">安卓提词器应用对比：8 款应用的悬浮窗、录制与语音滚动</a></li>
+        <li><a href="/zh/guides/open-app-when-car-head-unit-wakes-android.html">安卓车机休眠唤醒后如何自动打开 Waze 或 Google 地图</a></li>
+        <li><a href="/zh/guides/keep-car-head-unit-landscape-android.html">安卓车机如何让所有应用保持横屏</a></li>
+        <li><a href="/zh/guides/teleprompter-bluetooth-remote-mirror-android.html">安卓提词器应用如何使用蓝牙遥控器和镜像模式</a></li>
+        <li><a href="/zh/guides/make-quiet-video-louder-android.html">安卓手机视频声音太小怎么放大</a></li>
+        <li><a href="/zh/guides/keep-dashboard-ai-chat-on-screen-windows.html">Windows 办公时如何让 AI 聊天窗口或数据看板一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/countdown-timer-presentation-exam-windows.html">演讲或考试时如何在电脑屏幕上显示倒计时</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">韩国</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/zh/guides/">指南</a>
+        <a class="footer-email" href="/zh/privacy.html">隐私政策</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"zh","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/hide-id-number-on-id-card-photo-android.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/hide-id-number-on-id-card-photo-android.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=150"></script>
+</body>
+</html>

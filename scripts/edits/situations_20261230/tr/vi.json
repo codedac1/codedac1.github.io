@@ -1,0 +1,433 @@
+{
+ "open-app-when-car-head-unit-wakes-android": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Cách tự động mở Waze hoặc Google Maps khi màn hình Android ô tô thức dậy",
+  "desc": "Ứng dụng tự khởi động chỉ chạy lúc khởi động máy thường không làm gì trên ô tô, vì màn hình ô tô chỉ ngủ chứ không khởi động lại. Đây là cách mở bản đồ và nhạc mỗi lần bạn nổ máy xe.",
+  "intro": "Phần lớn màn hình Android ô tô không khởi động lại khi bạn nổ máy xe. Chúng chỉ thức dậy từ chế độ ngủ, nên ứng dụng chỉ hoạt động sau khi khởi động lại sẽ không bao giờ đến lượt. Bạn cần một ứng dụng phản ứng khi màn hình sáng lên. AutoStart+ (ứng dụng của chúng tôi) có “Chế độ ô tô” cho đúng việc này, và một ứng dụng tự động hóa như MacroDroid cũng làm được nếu bạn tự tạo quy tắc.",
+  "sections": [
+   {
+    "h": "Màn hình ô tô của bạn đang ngủ hay khởi động lại?",
+    "p": [
+     "Tắt máy xe mười phút rồi nổ máy lại. Nếu màn hình sáng lại trong một hai giây và ứng dụng gần nhất vẫn còn đó, thiết bị vừa ngủ. Nếu bạn thấy logo của hãng và phải chờ Android tải, nó đã khởi động lại.",
+     "Nhiều thiết bị có cả hai kiểu: ngủ khi dừng ngắn và tắt hẳn sau một thời gian dài hơn. Tốt nhất là chuẩn bị cho cả hai trường hợp."
+    ]
+   },
+   {
+    "h": "Xem trước cài đặt có sẵn của màn hình ô tô",
+    "p": [
+     "Một số màn hình ô tô có cài đặt mở ứng dụng dẫn đường hoặc ứng dụng dùng gần nhất khi nổ máy xe. Tên và vị trí khác nhau tùy hãng, nên hãy tìm trong phần cài đặt xe hoặc cài đặt nhà máy. Nếu máy của bạn có mục này và bạn chỉ cần một ứng dụng thì không cần gì thêm."
+    ]
+   },
+   {
+    "h": "Thiết lập bằng AutoStart+",
+    "p": [
+     "“Chế độ ô tô” mở các ứng dụng của bạn khi màn hình sáng lên sau khi đã tắt từ 3 phút trở lên. Sau một lần khởi động lại thật sự, AutoStart+ cũng mở chúng, nên cả hai trường hợp đều ổn. Không cần root."
+    ],
+    "steps": [
+     "Cài AutoStart+ từ Google Play trên màn hình ô tô và mở nó.",
+     "Thêm Waze, Google Maps, Spotify hoặc ứng dụng khác bạn dùng. Kéo các hàng để ứng dụng cần mở trước nằm trên cùng.",
+     "Cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi. Nếu không, Android sẽ chặn việc mở ứng dụng.",
+     "Mở “Cài đặt” và bật “Chế độ ô tô”.",
+     "Để màn hình tắt hơn 3 phút, hoặc tắt máy xe, rồi bật lại. Các ứng dụng của bạn sẽ mở."
+    ]
+   },
+   {
+    "h": "Nếu ứng dụng mở quá sớm hoặc không mở",
+    "p": [
+     "Ngay sau khi thức dậy, màn hình ô tô có thể vẫn đang kết nối GPS, Bluetooth hoặc internet. Với Pro, bạn có thể đặt thời gian chờ trước ứng dụng đầu tiên và khoảng cách giữa các ứng dụng.",
+     "Một số màn hình ô tô đóng các ứng dụng chạy nền khi ngủ. Khi đó “Chế độ ô tô” không thể biết màn hình đã sáng lại. Hãy tìm danh sách pin, chế độ ngủ hoặc ứng dụng chạy nền trong cài đặt của màn hình ô tô và cho phép AutoStart+ ở đó."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ứng dụng nào tự động mở Waze khi màn hình ô tô bật lên?",
+    "a": "AutoStart+ làm được khi bật “Chế độ ô tô”. Ứng dụng mở những ứng dụng bạn đã chọn khi màn hình thức dậy sau 3 phút trở lên, và cả sau khi khởi động lại hoàn toàn. MacroDroid cũng làm được nếu bạn tự tạo quy tắc khi bật màn hình."
+   },
+   {
+    "q": "Vì sao ứng dụng tự khởi động của tôi lúc chạy lúc không trên ô tô?",
+    "a": "Có lẽ nó chỉ phản ứng khi máy khởi động lại. Màn hình ô tô thường ngủ khi tắt máy xe và chỉ thỉnh thoảng mới khởi động lại, nên ứng dụng chỉ chạy vào những hôm đó."
+   },
+   {
+    "q": "Có nên bật “Chế độ ô tô” trên điện thoại không?",
+    "a": "Không. Trên điện thoại mang theo người, các ứng dụng sẽ mở mỗi lần màn hình sáng lên sau khi tắt vài phút. “Chế độ ô tô” dành cho màn hình gắn cố định trong xe."
+   },
+   {
+    "q": "Có thể mở cùng lúc bản đồ và nhạc không?",
+    "a": "Có. Thêm cả hai và sắp xếp thứ tự. Ứng dụng mở sau cùng sẽ nằm phía trước, nên hãy đặt ứng dụng bạn muốn nhìn thấy ở cuối."
+   }
+  ]
+ },
+ "keep-car-head-unit-landscape-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Cách giữ mọi ứng dụng ở màn hình ngang trên màn hình Android ô tô",
+  "desc": "Một số ứng dụng bị xoay nghiêng hoặc chỉ hiện thành dải dọc hẹp trên màn hình ô tô. Cách buộc màn hình Android ô tô luôn nằm ngang mà không cần root, và cách xử lý những ứng dụng cứ xoay lại.",
+  "intro": "Ứng dụng điện thoại chỉ hỗ trợ màn hình dọc có thể làm màn hình ô tô bị xoay nghiêng. Để tránh điều đó, hãy dùng ứng dụng xoay màn hình để buộc cả thiết bị nằm ngang. Không cần root. Rotate+ (ứng dụng của chúng tôi) làm việc này chỉ với một lần chạm, và Rotation Control cũng là một lựa chọn có từ lâu.",
+  "sections": [
+   {
+    "h": "Kiểm tra cài đặt có sẵn của màn hình ô tô trước",
+    "p": [
+     "Mở Cài đặt > Màn hình và tìm mục tự động xoay hoặc hướng màn hình. Trên một số thiết bị, mục này nằm trong cài đặt nhà máy. Nếu tắt tự động xoay mà mọi ứng dụng đều giữ ngang thì bạn đã xong. Thường thì cách này không có tác dụng với những ứng dụng tự yêu cầu màn hình dọc."
+    ]
+   },
+   {
+    "h": "Buộc nằm ngang bằng Rotate+",
+    "p": [
+     "Rotate+ hoạt động trên màn hình ô tô có Google Play và Android 8.0 trở lên. Các màn hình thiết lập được bố trí cho màn hình rộng và thấp."
+    ],
+    "steps": [
+     "Cài Rotate+ trên màn hình ô tô và mở nó.",
+     "Cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi.",
+     "Chạm “Ngang”. Nếu hình bị lộn ngược, chạm “Ngang ngược”.",
+     "Trong “Cài đặt”, bật “Chạy khi khởi động” để ứng dụng tiếp tục hoạt động sau khi màn hình ô tô khởi động lại.",
+     "Mở ứng dụng trước đây hay bị xoay nghiêng và kiểm tra."
+    ]
+   },
+   {
+    "h": "Khi một ứng dụng xoay màn hình trở lại",
+    "p": [
+     "Bật “Giữ hướng màn hình”. Khi một ứng dụng đổi hướng, Rotate+ sẽ đưa về hướng ngang, và dừng lại nếu ứng dụng đó cứ tiếp tục đổi, nên màn hình không bị lật qua lật lại.",
+     "Nếu chỉ một hai ứng dụng gây rắc rối, bạn có thể để yên các ứng dụng còn lại và tạo quy tắc riêng cho những ứng dụng đó. Quy tắc có hiệu lực khi ứng dụng mở và kết thúc khi bạn rời khỏi nó."
+    ]
+   },
+   {
+    "h": "Những gì việc buộc nằm ngang không sửa được",
+    "p": [
+     "Ứng dụng chỉ được thiết kế cho màn hình dọc có thể bị kéo giãn hoặc mất một phần nút khi buộc nằm ngang. Điều đó tùy vào ứng dụng. Nếu không dùng được, hãy tìm phiên bản dành cho ô tô hoặc máy tính bảng của cùng dịch vụ.",
+     "Một số màn hình ô tô dùng bản Android đã chỉnh sửa và bỏ qua các ứng dụng xoay màn hình. Nếu màn hình không xoay, Rotate+ sẽ báo cho bạn và có nút “Đổi” để thử cách khác. Nếu vẫn không được thì thiết bị đó không cho phép xoay."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ứng dụng nào giữ màn hình Android ô tô luôn nằm ngang?",
+    "a": "Rotate+ và Rotation Control đều có thể buộc mọi ứng dụng nằm ngang mà không cần root. Trong Rotate+, chạm “Ngang” và bật “Chạy khi khởi động”."
+   },
+   {
+    "q": "Vì sao màn hình ô tô bị xoay nghiêng khi tôi mở một số ứng dụng?",
+    "a": "Những ứng dụng đó yêu cầu Android hiển thị dọc. Điện thoại cầm dọc thì không sao, nhưng màn hình cố định trên xe sẽ hiện chúng nằm nghiêng hoặc thành một dải hẹp."
+   },
+   {
+    "q": "Có cần root không?",
+    "a": "Không. Rotate+ dùng quyền “Hiển thị trên các ứng dụng khác”. Quy tắc cho từng ứng dụng còn cần Trợ năng hoặc quyền “Dữ liệu sử dụng” để biết ứng dụng nào đang mở."
+   },
+   {
+    "q": "Sau khi tắt và nổ máy xe lại thì có còn tác dụng không?",
+    "a": "Có, khi “Chạy khi khởi động” đang bật. Nếu màn hình ô tô chỉ ngủ, Rotate+ vẫn tiếp tục như trước."
+   }
+  ]
+ },
+ "teleprompter-bluetooth-remote-mirror-android": {
+  "app": "floatprompter",
+  "updated": "2026-12-30",
+  "title": "Cách dùng điều khiển Bluetooth và chế độ gương với ứng dụng máy nhắc chữ trên Android",
+  "desc": "Kính nhắc chữ cần chữ lật ngược như trong gương, còn điều khiển từ xa giúp bạn không phải chạm vào điện thoại. Cách thiết lập cả hai trên Android, loại điều khiển nào dùng được và cần kiểm tra gì trước khi mua.",
+  "intro": "Để dùng với kính nhắc chữ, ứng dụng cần có hai thứ: chữ lật kiểu gương và điều khiển từ xa. FloatPrompter+ (ứng dụng của chúng tôi) có cả hai, ở chế độ toàn màn hình và khi quay trong ứng dụng. Elegant Teleprompter cũng có chữ lật kiểu gương và hỗ trợ điều khiển Bluetooth.",
+  "sections": [
+   {
+    "h": "Chế độ gương dùng để làm gì",
+    "p": [
+     "Kính nhắc chữ phản chiếu màn hình điện thoại, nên chữ bình thường sẽ bị ngược. “Lật trái–phải” đưa chữ về đúng chiều. “Lật ngược” dành cho giá đỡ đặt điện thoại theo chiều ngược lại. Nếu bạn đọc trực tiếp trên điện thoại, hãy tắt cả hai."
+    ]
+   },
+   {
+    "h": "Loại điều khiển nào dùng được",
+    "p": [
+     "Với Android, phần lớn điều khiển nhỏ giống như một bàn phím: nút chụp ảnh, bút trình chiếu, thiết bị lật trang và bàn đạp chân. FloatPrompter+ phản ứng với những phím mà chúng thường gửi.",
+     "Phát hoặc tạm dừng: phím cách, Enter, nút phát nhạc hoặc nút trên tai nghe. Tiến hoặc lùi trong kịch bản: giảm và tăng âm lượng, trang sau và trang trước, mũi tên xuống và lên, hoặc bài tiếp theo và bài trước. Nhanh hơn hoặc chậm hơn: mũi tên phải và trái.",
+     "Điều khiển chỉ hoạt động với ứng dụng riêng của hãng sẽ không dùng được. Trước khi mua, hãy kiểm tra xem sản phẩm có ghi là hoạt động như bàn phím Bluetooth, bút trình chiếu hoặc điều khiển đa phương tiện không."
+    ]
+   },
+   {
+    "h": "Thiết lập với FloatPrompter+",
+    "p": [],
+    "steps": [
+     "Bật điều khiển và ghép nối trong Cài đặt > Bluetooth của điện thoại.",
+     "Mở kịch bản trong FloatPrompter+ và chạm “Toàn màn hình”.",
+     "Nếu dùng kính nhắc chữ, bật “Chế độ gương” và chọn “Lật trái–phải”.",
+     "Nhấn từng nút trên điều khiển để xem nút nào làm gì.",
+     "Chỉnh tốc độ sao cho thời gian còn lại khớp với độ dài bạn muốn, quay về đầu kịch bản và đặt điện thoại vào vị trí."
+    ]
+   },
+   {
+    "h": "Điều khiển từ xa và cửa sổ nổi",
+    "p": [
+     "Điều khiển hoạt động ở chế độ toàn màn hình và khi bạn quay trong FloatPrompter+. Nó không điều khiển được cửa sổ nổi trên ứng dụng camera khác, vì Android gửi thao tác phím đến ứng dụng đang ở phía trước. Với nút chụp ảnh từ xa, ứng dụng camera sẽ nhận cú nhấn đó.",
+     "Nếu muốn vừa dùng điều khiển vừa quay video, hãy quay ngay trong FloatPrompter+. Lần nhấn đầu tiên bắt đầu đếm ngược và ghi hình, sau đó mỗi lần nhấn sẽ tạm dừng hoặc chạy tiếp chữ."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ứng dụng máy nhắc chữ nào trên Android dùng được với điều khiển Bluetooth và chế độ gương?",
+    "a": "FloatPrompter+ có cả hai ở chế độ toàn màn hình, và điều khiển cũng hoạt động khi bạn quay trong ứng dụng. Elegant Teleprompter là một ứng dụng khác có chữ lật kiểu gương và hỗ trợ điều khiển Bluetooth."
+   },
+   {
+    "q": "Có dùng được nút chụp ảnh Bluetooth giá rẻ không?",
+    "a": "Thường là được. Phần lớn chúng gửi phím âm lượng, và FloatPrompter+ di chuyển kịch bản khi nhận phím đó. Để tạm dừng và chạy tiếp, bạn cần loại có thêm nút phát hoặc Enter."
+   },
+   {
+    "q": "Vì sao điều khiển của tôi không điều khiển được cửa sổ nổi?",
+    "a": "Android chỉ gửi thao tác phím đến ứng dụng ở phía trước, tức là ứng dụng camera. Hãy dùng toàn màn hình hoặc quay trong FloatPrompter+."
+   },
+   {
+    "q": "Chữ lật ngược có hiện trong video của tôi không?",
+    "a": "Không. Camera quay xuyên qua kính và ghi hình bạn, không phải màn hình điện thoại."
+   }
+  ]
+ },
+ "hide-id-number-on-id-card-photo-android": {
+  "app": "photocleaner",
+  "updated": "2026-12-30",
+  "title": "Cách che số CCCD trên ảnh giấy tờ trước khi gửi (Android)",
+  "desc": "Chủ nhà, khách sạn và cửa hàng trực tuyến hay yêu cầu ảnh giấy tờ tùy thân. Cách che số để không thể khôi phục bằng Google Photos hoặc ứng dụng ngoại tuyến, và những gì cần kiểm tra trước khi gửi.",
+  "intro": "Hãy che số bằng một ô đặc, lưu một bản sao và gửi bản sao đó. Bạn có thể dùng Redact trong Google Photos, hoặc PhotoCleaner+ (ứng dụng của chúng tôi), ứng dụng tự tìm những chỗ có thể là số giấy tờ, khuôn mặt và số điện thoại, và hoạt động mà không tải ảnh lên. Đừng dùng làm mờ, bút dạ quang hay nét bút mảnh.",
+  "sections": [
+   {
+    "h": "Hỏi xem họ thật sự cần gì",
+    "p": [
+     "Nhiều khi bên kia chỉ cần tên và ảnh của bạn, hoặc chỉ cần bằng chứng về tuổi. Hãy hỏi trước khi gửi và che phần còn lại. Một số nơi thật sự cần số đầy đủ và có thể từ chối bản sao đã che. Khi đó, hãy hỏi cách nộp an toàn hơn so với tin nhắn hay email."
+    ]
+   },
+   {
+    "h": "Cần che những gì",
+    "p": [
+     "Số giấy tờ hoặc số hộ chiếu, cùng ngày sinh và địa chỉ nếu không cần đến. Đừng quên chữ ký và mọi mã vạch hay mã QR: các mã này có thể chứa cùng những thông tin đó ở dạng điện thoại đọc được. Với hộ chiếu, hãy che cả hai dòng chữ và số ở cuối trang ảnh, vì chúng lặp lại số hộ chiếu và ngày sinh."
+    ]
+   },
+   {
+    "h": "Bằng Google Photos",
+    "p": [
+     "Mở ảnh và chạm Chỉnh sửa > Đánh dấu (Markup) > Redact (trên một số điện thoại là Chỉnh sửa > Công cụ > Đánh dấu (Markup)), rồi tô lên số. Trong ứng dụng thư viện ảnh khác, hãy dùng hình tô đặc hoặc bút hoàn toàn không trong suốt."
+    ]
+   },
+   {
+    "h": "Bằng PhotoCleaner+",
+    "p": [
+     "Ứng dụng chạy trên điện thoại của bạn, không xin quyền truy cập thư viện ảnh và không tải gì lên."
+    ],
+    "steps": [
+     "Mở ảnh giấy tờ trong PhotoCleaner+.",
+     "Kiểm tra các ô được gợi ý. Dùng “Khung” để thêm những chỗ còn sót, chẳng hạn địa chỉ, chữ ký hoặc mã vạch.",
+     "Chọn “Màu đặc” làm kiểu che.",
+     "Chạm “Xuất” rồi lưu hoặc chia sẻ bản sao. Bản gốc không bị thay đổi, và bản sao không chứa dữ liệu vị trí."
+    ]
+   },
+   {
+    "h": "Trước khi nhấn gửi",
+    "p": [
+     "Mở bản sao, phóng to và xem các mép của từng ô. Hãy chắc rằng bạn đính kèm bản sao chứ không phải bản gốc nằm ngay cạnh trong thư viện ảnh. Bạn cũng có thể ghi lên bản sao là gửi cho ai và ngày nào, để khó bị dùng vào việc khác."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Có ứng dụng nào che số trên ảnh CCCD không?",
+    "a": "PhotoCleaner+ cho Android gợi ý các ô ở những chỗ có thể là số giấy tờ và che bằng lớp đặc ngay trên điện thoại. Google Photos có công cụ Redact để bạn tự tô lên số."
+   },
+   {
+    "q": "Người khác có thể gỡ ô đen đi không?",
+    "a": "Không thể với ảnh đã xuất. Ô đặc thay thế các điểm ảnh bên dưới nó. Làm mờ và bút trong suốt thì khác: chúng có thể để lại đủ dấu vết để suy ra số."
+   },
+   {
+    "q": "Dùng công cụ trực tuyến cho việc này có an toàn không?",
+    "a": "Công cụ trực tuyến thường có nghĩa là bạn phải tải giấy tờ lên máy chủ của người khác trước. Ứng dụng hoạt động ngoại tuyến tránh được điều đó."
+   },
+   {
+    "q": "Có làm tương tự với tệp PDF được không?",
+    "a": "Có. PhotoCleaner+ mở được PDF nhiều trang. Hãy kiểm tra từng trang trước khi xuất."
+   }
+  ]
+ },
+ "make-quiet-video-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Cách tăng âm lượng video quá nhỏ tiếng trên Android",
+  "desc": "Bài giảng, đoạn phim cũ hay giọng nói trong video gửi qua tin nhắn quá nhỏ dù đã mở hết âm lượng. Khi nào chỉ cần tăng âm lúc xem, khi nào nên lưu bản sao to hơn, và cách làm cả hai.",
+  "intro": "Điều này tùy vào việc bạn chỉ muốn nghe rõ video hay muốn giữ một bản to tiếng hơn. Để nghe, hãy tăng âm thanh của điện thoại bằng ứng dụng tăng âm lượng như VolumeBooster+ (ứng dụng của chúng tôi), dùng được trong hầu hết ứng dụng video, trò chuyện và phát trực tuyến. Để gửi hoặc đăng bản to hơn, hãy dùng ứng dụng chỉnh sửa video và tăng âm lượng của đoạn phim ở đó.",
+  "sections": [
+   {
+    "h": "Thử những cách này trước",
+    "p": [
+     "Tăng âm lượng nội dung đa phương tiện khi video đang phát, và kiểm tra cả thanh âm lượng trong ứng dụng video. Hãy thử tai nghe: giọng nói nhỏ dễ nghe hơn nhiều khi không lẫn tiếng ồn xung quanh. Nếu các video khác đủ to thì chính bản ghi này nhỏ tiếng, và các bước tiếp theo sẽ giúp được."
+    ]
+   },
+   {
+    "h": "Chỉ muốn nghe rõ: tăng âm thanh của điện thoại",
+    "p": [
+     "Nếu video là tệp trên điện thoại, trình phát miễn phí VLC có thể tự tăng quá 100%. Với video trên YouTube, trình duyệt, tin nhắn hay ứng dụng khóa học, bạn cần thứ gì đó có tác dụng trên mọi ứng dụng."
+    ],
+    "steps": [
+     "Cài VolumeBooster+ và chạm “Bắt đầu”. Âm lượng thiết bị tăng lên trước, rồi mức tăng âm mới được thêm vào.",
+     "Phát video.",
+     "Chạm mức cao hơn nếu cần: 125%, 150% hoặc 225%. Khoảng cao nhất thuộc bản Pro.",
+     "Với giọng nói, hãy thử các cài đặt sẵn của bộ chỉnh âm và chọn cái cho giọng rõ nhất.",
+     "Trở về 100% trước khi phát nhạc hoặc video khác."
+    ]
+   },
+   {
+    "h": "Muốn giữ bản to hơn: chỉnh sửa đoạn phim",
+    "p": [
+     "Mở video trong ứng dụng chỉnh sửa như CapCut, InShot hoặc VN, chạm vào đoạn phim, tăng âm lượng và xuất một bản sao. Hãy tăng từng chút một và nghe thử đoạn to nhất, vì những âm thanh vốn đã to có thể bắt đầu bị rè.",
+     "VolumeBooster+ không thay đổi tệp. Nếu bạn gửi video cho người khác, họ vẫn nghe nhỏ như cũ."
+    ]
+   },
+   {
+    "h": "Tăng âm làm được gì và không làm được gì",
+    "p": [
+     "Bản ghi nhỏ tiếng được lợi nhiều nhất, vì vẫn còn khoảng trống để tăng. Tăng âm cũng làm to cả tiếng xì và tạp âm trong bản ghi, và không thể lấy lại những lời micro không thu được.",
+     "Hãy cẩn thận khi dùng tai nghe. Khi video nhỏ tiếng kết thúc và video to tiếng bắt đầu, âm lượng tăng đột ngột có thể làm đau tai. Hãy để ý các màu An toàn, Thận trọng và Nguy hiểm, và giảm mức tăng âm khi xem xong."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ứng dụng nào làm video nhỏ tiếng to hơn trên Android?",
+    "a": "Để nghe to hơn trong mọi ứng dụng, hãy dùng ứng dụng tăng âm lượng như VolumeBooster+. Với tệp trên điện thoại, trình phát VLC cũng có thể tăng quá 100%. Để lưu bản sao to hơn, hãy dùng ứng dụng chỉnh sửa như CapCut."
+   },
+   {
+    "q": "Vì sao chỉ một video nhỏ tiếng còn các video khác vẫn bình thường?",
+    "a": "Video đó được ghi hoặc tải lên ở mức âm thấp, chẳng hạn vì người nói đứng xa micro. Điện thoại chỉ phát lại đúng như vậy."
+   },
+   {
+    "q": "Có tăng âm được cho YouTube hoặc ứng dụng học trực tuyến không?",
+    "a": "Phần lớn là được. VolumeBooster+ tăng âm thanh đầu ra của điện thoại chứ không phải của riêng một ứng dụng. Một số điện thoại và ứng dụng xử lý âm thanh theo cách riêng, nên hãy thử với một video ngắn trước."
+   },
+   {
+    "q": "Tăng âm có làm hỏng loa điện thoại không?",
+    "a": "Phát lâu ở mức rất cao có thể khiến loa nhỏ bị quá tải. Nếu âm thanh bị rè, hãy giảm xuống một mức."
+   }
+  ]
+ },
+ "keep-dashboard-ai-chat-on-screen-windows": {
+  "app": "floatwebwin",
+  "updated": "2026-12-30",
+  "title": "Cách giữ khung chat AI hoặc bảng điều khiển luôn hiện trên màn hình khi làm việc trên Windows",
+  "desc": "ChatGPT, Claude, trang chứng khoán hay bảng theo dõi biến mất sau cửa sổ làm việc ngay khi bạn nhấp chuột. Bốn cách giữ chúng luôn hiện trên Windows, và cách nào hợp với màn hình nào.",
+  "intro": "Trên màn hình rộng, hãy đặt hai cửa sổ cạnh nhau bằng Win+Z. Trên laptop không đủ chỗ, hãy để trang trong một cửa sổ nhỏ nằm trên cùng. PowerToys có thể ghim cửa sổ trình duyệt bạn đang dùng. FloatWeb+ (ứng dụng của chúng tôi) mở trang trong một cửa sổ nhỏ riêng, có thể để trong suốt và lần sau mở lại đúng chỗ cũ.",
+  "sections": [
+   {
+    "h": "Đặt cạnh nhau bằng tính năng Snap",
+    "p": [
+     "Nhấn Win+Z và chọn bố cục, hoặc nhấn Win+Mũi tên trái cho một cửa sổ và Win+Mũi tên phải cho cửa sổ kia. Không có gì chồng lên nhau và không phải cài gì. Trang luôn chiếm một phần màn hình, nên cách này hợp với màn hình lớn."
+    ]
+   },
+   {
+    "h": "Ghim trình duyệt bằng PowerToys",
+    "p": [
+     "Cài Microsoft PowerToys, nhấp vào cửa sổ trình duyệt có khung chat hoặc bảng điều khiển rồi nhấn Win+Ctrl+T. Cửa sổ nằm trên cùng cho đến khi bạn nhấn lại tổ hợp phím này. Bạn vẫn giữ nguyên các tài khoản đã đăng nhập và tiện ích mở rộng. Cửa sổ cũng giữ các thẻ và thanh địa chỉ nên không thu được quá nhỏ, và bạn phải ghim lại sau mỗi lần khởi động lại.",
+     "Hình trong hình của Chrome hoặc Edge được làm cho video. Tính năng này không giúp gì cho khung chat hay bảng điều khiển."
+    ]
+   },
+   {
+    "h": "Một cửa sổ nhỏ cho một trang: FloatWeb+",
+    "p": [
+     "Cách này hợp với những trang bạn xem suốt cả ngày."
+    ],
+    "steps": [
+     "Cài FloatWeb+ từ Microsoft Store, nhập địa chỉ của khung chat hoặc bảng điều khiển rồi nhấp “Thêm”.",
+     "Nhấp vào trang web. Trang mở trong cửa sổ riêng. Đăng nhập một lần nếu trang yêu cầu.",
+     "Nhấp ⋮ và chọn “Luôn ở trên cùng”.",
+     "Kéo cửa sổ vào một góc và thu nhỏ tùy ý. Giảm “Độ đục” nếu muốn nhìn thấy chữ phía sau.",
+     "Khi cần chỗ, nhấp ⌄ để thu gọn thành thẻ tiêu đề hoặc biểu tượng nhỏ."
+    ]
+   },
+   {
+    "h": "Đặt trên tài liệu bạn đang gõ",
+    "p": [
+     "Với bảng điều khiển chỉ để xem, hãy bật “Nhấp xuyên qua”. Khi đó cú nhấp của bạn đi tới chương trình phía sau, như thể trang được in trên kính. Nhấn Ctrl+Alt+T để tắt. Với khung chat bạn cần gõ vào, hãy để tắt."
+    ]
+   },
+   {
+    "h": "Khi chia sẻ màn hình",
+    "p": [
+     "Khi bạn chia sẻ toàn bộ màn hình, mọi người đều thấy cửa sổ nằm trên cùng. Trong cuộc họp, hãy chỉ chia sẻ cửa sổ bạn đang trình bày, hoặc thu gọn khung chat trước."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Làm sao để ChatGPT luôn ở trên cùng trên Windows?",
+    "a": "Ghim cửa sổ trình duyệt bằng PowerToys (Win+Ctrl+T), hoặc mở trang ChatGPT trong FloatWeb+ và bật “Luôn ở trên cùng”. Cách thứ hai cho bạn một cửa sổ nhỏ không có thẻ, lần sau mở lại đúng chỗ cũ."
+   },
+   {
+    "q": "Có thể giữ hai bảng điều khiển trên màn hình cùng lúc không?",
+    "a": "Có. Với PowerToys, bạn có thể ghim nhiều cửa sổ. Trong FloatWeb+, mở nhiều trang cùng lúc thuộc bản Pro."
+   },
+   {
+    "q": "Bảng điều khiển có tiếp tục cập nhật trong cửa sổ nhỏ không?",
+    "a": "Có, nếu trang tự cập nhật, giống như trong cửa sổ trình duyệt bình thường."
+   },
+   {
+    "q": "Tôi có phải đăng nhập lại không?",
+    "a": "Trong FloatWeb+ thì một lần cho mỗi trang, vì đây là trình duyệt riêng. Sau đó bạn vẫn ở trạng thái đăng nhập chừng nào trang web còn cho phép."
+   }
+  ]
+ },
+ "countdown-timer-presentation-exam-windows": {
+  "app": "floattimerwin",
+  "updated": "2026-12-30",
+  "title": "Cách hiện đồng hồ đếm ngược trên máy tính khi thuyết trình hoặc thi",
+  "desc": "Giữ thời gian còn lại luôn trong tầm mắt trên PowerPoint, trình duyệt hoặc trang toàn màn hình. Cách miễn phí có sẵn trong Windows, thẻ hẹn giờ nổi, và những gì cần kiểm tra khi trình chiếu hoặc chia sẻ màn hình.",
+  "intro": "Trước hết hãy xác định ai cần thấy thời gian. Nếu chỉ mình bạn cần, hãy đặt một bộ hẹn giờ nhỏ trên màn hình của bạn. Nếu cả phòng cần thấy, như trong kỳ thi hay buổi workshop, hãy đặt bộ hẹn giờ lớn trên màn hình trình chiếu. Ứng dụng Clock của Windows có thể giữ một bộ hẹn giờ ở trên cùng, còn FloatTimer+ (ứng dụng của chúng tôi) cho các bộ hẹn giờ nổi dưới dạng thẻ nhỏ mà bạn có thể đặt và đổi kích thước tùy ý.",
+  "sections": [
+   {
+    "h": "Miễn phí, có sẵn trong Windows: ứng dụng Clock",
+    "p": [
+     "Mở Clock, bắt đầu bộ hẹn giờ, mở rộng nó và chọn “Keep on top” (giữ ở trên cùng). Một cửa sổ nhỏ hiện thời gian sẽ luôn nằm trên các cửa sổ khác. Cách này là đủ nếu bạn chỉ cần một bộ hẹn giờ trên cửa sổ bình thường."
+    ]
+   },
+   {
+    "h": "Chỉ mình bạn thấy: Dạng xem Diễn giả của PowerPoint",
+    "p": [
+     "Khi nối màn hình thứ hai, Dạng xem Diễn giả hiện thời gian đã trôi qua trên màn hình của bạn, còn khán giả chỉ thấy trang chiếu. Nó đếm tiến chứ không đếm lùi, nên với thời lượng cố định, bạn phải tự tính thời gian còn lại hoặc đặt đồng hồ đếm ngược trên màn hình của mình."
+    ]
+   },
+   {
+    "h": "Đếm ngược trên mọi thứ: FloatTimer+ for Windows",
+    "p": [
+     "Mỗi bộ hẹn giờ là một thẻ luôn nằm trên các cửa sổ khác và không bao giờ chiếm bàn phím của chương trình bạn đang dùng. Bạn có thể nhấn phím mũi tên để sang trang chiếu tiếp theo mà không cần nhấp lại vào đó trước."
+    ],
+    "steps": [
+     "Cài FloatTimer+ từ Microsoft Store.",
+     "Tạo bộ hẹn giờ bằng thời lượng bài nói hoặc bài thi và cho nó nổi lên.",
+     "Kéo thẻ vào một góc và đổi kích thước: nhỏ cho riêng bạn, lớn cho cả phòng.",
+     "Nhấp ▶ khi bắt đầu. Một thanh sẽ hiện thời gian còn lại."
+    ]
+   },
+   {
+    "h": "Kỳ thi và lớp học",
+    "p": [
+     "Với cả phòng, hãy kéo thẻ sang màn hình trình chiếu và phóng đủ to để hàng cuối đọc được. Nếu các nhóm kết thúc vào giờ khác nhau, hãy dùng riêng cho mỗi nhóm một bộ hẹn giờ. Cho nổi nhiều bộ cùng lúc thuộc bản Pro.",
+     "Một số phần mềm thi khóa máy tính và đóng hoặc che mọi cửa sổ khác. Bộ hẹn giờ trên cùng máy sẽ không dùng được ở đó. Hãy dùng đồng hồ trong phần mềm thi hoặc một thiết bị thứ hai."
+    ]
+   },
+   {
+    "h": "Thử trước ngày chính thức",
+    "p": [
+     "Bắt đầu trình chiếu, kiểm tra xem bộ hẹn giờ có vẫn hiện không, rồi chuyển sang trang tiếp theo. Khi chia sẻ màn hình trong cuộc gọi video, chia sẻ một cửa sổ thường sẽ không kèm bộ hẹn giờ, còn chia sẻ toàn màn hình thì có. Hãy tắt hoặc giảm âm báo nếu không muốn người khác nghe thấy."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Làm sao để hiện đồng hồ đếm ngược trên PowerPoint?",
+    "a": "Cho bộ hẹn giờ nổi trên các cửa sổ khác, bằng “Keep on top” trong ứng dụng Clock của Windows hoặc bằng thẻ FloatTimer+, rồi bắt đầu trình chiếu và kiểm tra xem nó có vẫn hiện không."
+   },
+   {
+    "q": "Có thể chỉ mình tôi thấy bộ hẹn giờ, còn khán giả thì không?",
+    "a": "Có, nếu có hai màn hình. Để bộ hẹn giờ trên màn hình của bạn và trình chiếu màn hình kia. Với một màn hình, mọi người đều thấy những gì bạn thấy."
+   },
+   {
+    "q": "Có bộ hẹn giờ nào không lấy tiêu điểm khỏi trang chiếu không?",
+    "a": "Thẻ của FloatTimer+ không bao giờ lấy tiêu điểm, nên các phím mũi tên vẫn hoạt động trong PowerPoint sau khi bạn nhấp vào thẻ."
+   },
+   {
+    "q": "Có thể hiện hai đồng hồ đếm ngược, ví dụ cho giờ thi và thời gian cộng thêm không?",
+    "a": "Có. Trong FloatTimer+, bạn có thể tạo riêng từng bộ hẹn giờ. Hiện chúng cùng lúc thuộc bản Pro."
+   }
+  ]
+ }
+}

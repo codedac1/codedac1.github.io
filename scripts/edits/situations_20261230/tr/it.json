@@ -1,0 +1,433 @@
+{
+ "open-app-when-car-head-unit-wakes-android": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Come aprire Waze o Google Maps quando l'autoradio Android esce dallo standby",
+  "desc": "Le app che agiscono solo all'avvio in auto spesso non fanno nulla, perché l'autoradio va in standby invece di riavviarsi. Ecco come aprire navigatore e musica ogni volta che metti in moto.",
+  "intro": "La maggior parte delle autoradio Android non si riavvia quando metti in moto. Esce dallo standby, quindi un'app che funziona solo dopo un riavvio non entra mai in azione. Te ne serve una che reagisca quando lo schermo si riattiva. AutoStart+ (la nostra app) ha una «Modalità auto» fatta proprio per questo, e anche un'app di automazione come MacroDroid può farlo, se crei tu la regola.",
+  "sections": [
+   {
+    "h": "La tua autoradio va in standby o si riavvia?",
+    "p": [
+     "Spegni l'auto per dieci minuti e rimettila in moto. Se lo schermo torna in un secondo o due e c'è ancora l'ultima app che usavi, l'autoradio era in standby. Se vedi il logo del produttore e devi aspettare che Android si carichi, si è riavviata.",
+     "Molte autoradio fanno entrambe le cose: vanno in standby nelle soste brevi e si spengono del tutto dopo un tempo più lungo. Conviene coprire tutti e due i casi."
+    ]
+   },
+   {
+    "h": "Guarda prima nelle impostazioni dell'autoradio",
+    "p": [
+     "Alcune autoradio hanno un'impostazione che apre il navigatore o l'ultima app usata quando metti in moto. Il nome e la posizione cambiano da un produttore all'altro, quindi cerca nelle impostazioni dell'auto o di fabbrica. Se la tua ce l'ha e ti basta una sola app, non ti serve altro."
+    ]
+   },
+   {
+    "h": "Configurazione con AutoStart+",
+    "p": [
+     "«Modalità auto» apre le tue app quando lo schermo si riaccende dopo essere rimasto spento per 3 minuti o più. Dopo un vero riavvio AutoStart+ le apre comunque, quindi entrambi i casi sono coperti. Non serve il root."
+    ],
+    "steps": [
+     "Installa AutoStart+ da Google Play sull'autoradio e aprila.",
+     "Aggiungi Waze, Google Maps, Spotify o qualsiasi altra app che usi. Trascina le righe in modo che l'app da aprire per prima sia in alto.",
+     "Consenti «Mostra sopra altre app» quando ti viene chiesto. Senza questo permesso Android blocca l'avvio.",
+     "Apri «Impostazioni» e attiva «Modalità auto».",
+     "Lascia lo schermo spento per più di 3 minuti, oppure spegni l'auto, poi riaccendi. Le tue app si aprono."
+    ]
+   },
+   {
+    "h": "Se le app si aprono troppo presto o non si aprono",
+    "p": [
+     "Appena uscita dallo standby, l'autoradio potrebbe essere ancora in fase di connessione a GPS, Bluetooth o internet. In Pro puoi impostare un'attesa prima della prima app e un intervallo tra un'app e l'altra.",
+     "Alcune autoradio chiudono le app in background quando vanno in standby. In quel caso «Modalità auto» non può accorgersi che lo schermo si è riacceso. Cerca nelle impostazioni dell'autoradio un elenco relativo a batteria, standby o app in background e consenti lì AutoStart+."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quale app apre Waze automaticamente quando si accende l'autoradio?",
+    "a": "Può farlo AutoStart+, con «Modalità auto» attiva. Apre le app che hai scelto quando lo schermo si riattiva dopo 3 minuti o più, e anche dopo un riavvio completo. MacroDroid può fare lo stesso se crei tu una regola per l'accensione dello schermo."
+   },
+   {
+    "q": "Perché la mia app di avvio automatico in auto funziona solo a volte?",
+    "a": "Probabilmente reagisce solo a un riavvio. A motore spento le autoradio di solito vanno in standby e si riavviano solo ogni tanto, quindi l'app funziona solo in quei giorni."
+   },
+   {
+    "q": "Devo attivare «Modalità auto» sul telefono?",
+    "a": "No. Su un telefono che porti con te, le tue app si aprirebbero ogni volta che lo schermo resta spento per qualche minuto. «Modalità auto» è pensata per gli schermi integrati nell'auto."
+   },
+   {
+    "q": "Può aprire insieme navigatore e musica?",
+    "a": "Sì. Aggiungi entrambi e mettili in ordine. L'ultima app che si apre resta davanti, quindi metti in fondo quella che vuoi vedere."
+   }
+  ]
+ },
+ "keep-car-head-unit-landscape-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Come tenere tutte le app in orizzontale su un'autoradio Android",
+  "desc": "Alcune app si aprono di lato o come una stretta striscia verticale sullo schermo dell'auto. Come forzare l'orizzontale su un'autoradio Android senza root e cosa fare con le app che si oppongono.",
+  "intro": "Le app per telefono che supportano solo la verticale possono girare di lato lo schermo dell'auto. Per evitarlo, forza l'orizzontale su tutta l'autoradio con un'app di rotazione. Non serve il root. Rotate+ (la nostra app) lo fa con un tocco, e Rotation Control è un'altra scelta in circolazione da tempo.",
+  "sections": [
+   {
+    "h": "Controlla prima l'impostazione dell'autoradio",
+    "p": [
+     "Apri Impostazioni > Display e cerca la rotazione automatica o l'orientamento dello schermo. Su alcune autoradio si trova nelle impostazioni di fabbrica. Se disattivando la rotazione automatica tutte le app restano in orizzontale, hai finito. Di solito però non basta con le app che chiedono loro stesse la verticale."
+    ]
+   },
+   {
+    "h": "Forza l'orizzontale con Rotate+",
+    "p": [
+     "Rotate+ funziona sulle autoradio con Google Play e Android 8.0 o successivo. Le sue schermate di configurazione sono adattate a display larghi e bassi."
+    ],
+    "steps": [
+     "Installa Rotate+ sull'autoradio e aprila.",
+     "Consenti «Mostra sopra altre app» quando ti viene chiesto.",
+     "Tocca «Orizzontale». Se l'immagine è capovolta, tocca «Orizzontale inverso».",
+     "Nelle impostazioni dell'app attiva «Avvia all'accensione», così continua a funzionare dopo un riavvio dell'autoradio.",
+     "Apri l'app che prima si girava di lato e controlla."
+    ]
+   },
+   {
+    "h": "Quando un'app rigira lo schermo",
+    "p": [
+     "Attiva «Mantieni orientamento». Rotate+ rimette allora l'orizzontale quando un'app lo cambia, e smette di riprovare se l'app insiste, così lo schermo non continua a girare avanti e indietro.",
+     "Se il problema riguarda solo una o due app, puoi lasciare stare le altre e creare una regola per quelle. La regola si attiva quando l'app si apre e finisce quando esci."
+    ]
+   },
+   {
+    "h": "Cosa non si può risolvere forzando",
+    "p": [
+     "Un'app disegnata solo per la verticale può apparire allungata o avere pulsanti tagliati quando viene forzata in orizzontale. Dipende dall'app. Se è inutilizzabile, cerca una versione per auto o tablet dello stesso servizio.",
+     "Alcune autoradio usano una versione modificata di Android che ignora le app di rotazione. Se lo schermo non gira, Rotate+ te lo segnala e il pulsante «Cambia» prova un altro metodo. Se non funziona nemmeno quello, l'autoradio non lo consente."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quale app tiene un'autoradio Android in orizzontale?",
+    "a": "Rotate+ e Rotation Control possono entrambe forzare l'orizzontale per tutte le app senza root. In Rotate+ tocca «Orizzontale» e attiva «Avvia all'accensione»."
+   },
+   {
+    "q": "Perché lo schermo dell'autoradio si gira di lato quando apro certe app?",
+    "a": "Quelle app chiedono ad Android la verticale. Un telefono resterebbe semplicemente dritto, ma lo schermo fisso di un'auto le mostra di lato o come una striscia stretta."
+   },
+   {
+    "q": "Serve il root?",
+    "a": "No. Rotate+ usa il permesso «Mostra sopra altre app». Le regole per singole app richiedono anche l'accessibilità o l'accesso ai dati di utilizzo, per sapere quale app è aperta."
+   },
+   {
+    "q": "Continuerà a funzionare dopo aver spento e riacceso l'auto?",
+    "a": "Sì, se «Avvia all'accensione» è attivo. Se l'autoradio era solo in standby, Rotate+ prosegue come prima."
+   }
+  ]
+ },
+ "teleprompter-bluetooth-remote-mirror-android": {
+  "app": "floatprompter",
+  "updated": "2026-12-30",
+  "title": "Come usare un telecomando Bluetooth e la modalità specchio con un'app teleprompter su Android",
+  "desc": "Il vetro da teleprompter richiede il testo a specchio, e un telecomando ti evita di toccare il telefono. Come configurarli su Android, quali telecomandi funzionano e cosa controllare prima di comprarne uno.",
+  "intro": "Per usare un vetro da teleprompter, l'app deve offrirti due cose: il testo a specchio e il controllo a distanza. FloatPrompter+ (la nostra app) le ha entrambe, a schermo intero e durante la registrazione nell'app. Anche Elegant Teleprompter offre il testo a specchio e supporta i telecomandi Bluetooth.",
+  "sections": [
+   {
+    "h": "A cosa serve la modalità specchio",
+    "p": [
+     "Il vetro da teleprompter riflette lo schermo del telefono, quindi il testo normale si legge al contrario. «Specchia sinistra–destra» lo raddrizza. «Capovolgi» serve per i supporti in cui il telefono è appoggiato nell'altro verso. Se leggi direttamente dal telefono, lasciali disattivati entrambi."
+    ]
+   },
+   {
+    "h": "Quali telecomandi funzionano",
+    "p": [
+     "Per Android, quasi tutti i piccoli telecomandi sono come una tastiera: pulsanti di scatto per fotocamera, telecomandi per presentazioni, voltapagina e pedali. FloatPrompter+ reagisce ai tasti che questi inviano di solito.",
+     "Avvio o pausa: Spazio, Invio, il tasto multimediale di riproduzione o il pulsante delle cuffie. Avanti o indietro nel copione: volume giù e su, pagina giù e su, freccia giù e su, oppure brano successivo e precedente. Più veloce o più lento: freccia destra e sinistra.",
+     "Un telecomando che funziona solo con l'app del suo produttore non andrà bene. Prima di comprarne uno, controlla che dichiari di funzionare come tastiera Bluetooth, telecomando per presentazioni o telecomando multimediale."
+    ]
+   },
+   {
+    "h": "Configurazione con FloatPrompter+",
+    "p": [],
+    "steps": [
+     "Accendi il telecomando e associalo in Impostazioni > Bluetooth del telefono.",
+     "Apri il tuo copione in FloatPrompter+ e tocca «Schermo intero».",
+     "Se usi un vetro da teleprompter, attiva «Modalità specchio» e scegli «Specchia sinistra–destra».",
+     "Premi i pulsanti del telecomando e guarda cosa fa ciascuno.",
+     "Imposta la velocità in modo che il tempo rimanente corrisponda alla durata che vuoi, torna all'inizio e metti il telefono in posizione."
+    ]
+   },
+   {
+    "h": "Telecomando e finestra flottante",
+    "p": [
+     "Il telecomando funziona a schermo intero e mentre registri in FloatPrompter+. Non controlla la finestra flottante sopra un'altra app fotocamera, perché Android invia la pressione dei tasti all'app in primo piano. Con un pulsante di scatto, quindi, è la fotocamera a riceverla.",
+     "Se vuoi usare il telecomando e registrare un video insieme, registra dentro FloatPrompter+. La prima pressione avvia il conto alla rovescia e la registrazione, poi mette in pausa e fa ripartire il testo."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quale app teleprompter per Android funziona con telecomando Bluetooth e modalità specchio?",
+    "a": "FloatPrompter+ fa entrambe le cose a schermo intero, e il telecomando funziona anche mentre registri nell'app. Elegant Teleprompter è un'altra app con testo a specchio e supporto per telecomandi Bluetooth."
+   },
+   {
+    "q": "Posso usare un telecomando economico per lo scatto?",
+    "a": "Di solito sì. La maggior parte invia un tasto del volume, e FloatPrompter+ sposta il copione quando lo riceve. Per mettere in pausa e riprendere ti serve un telecomando che abbia anche un pulsante di riproduzione o Invio."
+   },
+   {
+    "q": "Perché il telecomando non controlla la finestra flottante?",
+    "a": "Android invia la pressione dei tasti solo all'app in primo piano, cioè la tua app fotocamera. Usa lo schermo intero o registra dentro FloatPrompter+."
+   },
+   {
+    "q": "Il testo a specchio si vede nel video?",
+    "a": "No. La fotocamera riprende attraverso il vetro e registra te, non lo schermo del telefono."
+   }
+  ]
+ },
+ "hide-id-number-on-id-card-photo-android": {
+  "app": "photocleaner",
+  "updated": "2026-12-30",
+  "title": "Come oscurare il numero della carta d'identità in una foto prima di inviarla (Android)",
+  "desc": "Proprietari di casa, hotel e negozi online chiedono una foto del documento. Come coprire il numero in modo che non sia recuperabile, con Google Foto o un'app offline, e cosa controllare prima di inviarla.",
+  "intro": "Copri il numero con un riquadro pieno, salva una copia e invia la copia. Puoi farlo con Oscura in Google Foto, oppure con PhotoCleaner+ (la nostra app), che trova per te i probabili numeri di documento, i volti e i numeri di telefono e funziona senza caricare la foto online. Non usare la sfocatura, un evidenziatore o una penna sottile.",
+  "sections": [
+   {
+    "h": "Chiedi cosa serve davvero",
+    "p": [
+     "Spesso all'altra persona bastano il nome e la foto, o solo una prova dell'età. Chiedi prima di inviare qualcosa e copri il resto. Alcuni uffici hanno davvero bisogno del numero completo e potrebbero rifiutare una copia oscurata. In quel caso chiedi un modo di consegnarla più sicuro di una chat o di un'email."
+    ]
+   },
+   {
+    "h": "Cosa coprire",
+    "p": [
+     "Il numero del documento o del passaporto, e la data di nascita e l'indirizzo se non servono. Ricordati della firma e di eventuali codici a barre o codici QR: possono contenere gli stessi dati in una forma leggibile da un telefono. Su un passaporto copri anche le due righe di lettere e numeri in fondo alla pagina con la foto, perché ripetono il numero e la data di nascita."
+    ]
+   },
+   {
+    "h": "Con Google Foto",
+    "p": [
+     "Apri la foto e tocca Modifica > Segni e linee > Oscura (su alcuni telefoni, Modifica > Strumenti > Segni e linee), poi disegna sopra il numero. In un'altra app galleria, usa una forma piena o una penna completamente opaca."
+    ]
+   },
+   {
+    "h": "Con PhotoCleaner+",
+    "p": [
+     "Funziona sul telefono, non chiede il permesso di accedere alla galleria e non carica nulla online."
+    ],
+    "steps": [
+     "Apri la foto del documento in PhotoCleaner+.",
+     "Controlla i riquadri suggeriti. Aggiungi con «Riquadro» quello che è sfuggito, come l'indirizzo, la firma o un codice a barre.",
+     "Scegli «Pieno» come copertura.",
+     "Tocca «Esporta» e salva o condividi la copia. L'originale non cambia, e la copia non contiene dati sulla posizione."
+    ]
+   },
+   {
+    "h": "Prima di premere Invia",
+    "p": [
+     "Apri la copia, ingrandisci e guarda i bordi di ogni riquadro. Assicurati di allegare la copia e non l'originale, che nella galleria è lì accanto. Puoi anche scrivere sulla copia a chi è destinata e la data, così è più difficile usarla altrove."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Esiste un'app che nasconde il numero della carta d'identità in una foto?",
+    "a": "PhotoCleaner+ per Android suggerisce riquadri per i probabili numeri di documento e li copre con una maschera piena, direttamente sul telefono. Google Foto ha lo strumento Oscura per disegnare a mano sopra il numero."
+   },
+   {
+    "q": "Qualcuno può togliere il riquadro nero?",
+    "a": "Non da un'immagine esportata. Un riquadro pieno sostituisce i pixel che ci sono sotto. La sfocatura e le penne trasparenti sono un'altra cosa: possono lasciare abbastanza per ricostruire il numero."
+   },
+   {
+    "q": "È sicuro usare uno strumento online?",
+    "a": "Uno strumento online di solito richiede di caricare prima il tuo documento sul server di qualcun altro. Un'app che funziona offline lo evita."
+   },
+   {
+    "q": "Posso fare lo stesso con un PDF?",
+    "a": "Sì. PhotoCleaner+ apre i PDF con più pagine. Controlla ogni pagina prima di esportare."
+   }
+  ]
+ },
+ "make-quiet-video-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Come alzare il volume di un video con l'audio troppo basso su Android",
+  "desc": "Una lezione, un vecchio video o una voce in un video della chat si sente troppo piano anche al massimo. Quando amplificare l'audio mentre guardi, quando salvare una copia più forte e come fare entrambe le cose.",
+  "intro": "Dipende se vuoi solo sentire il video o conservarne una copia con il volume più alto. Per sentirlo, alza l'audio del telefono con un amplificatore di volume come VolumeBooster+ (la nostra app), che funziona nella maggior parte delle app di video, chat e streaming. Per inviare o pubblicare una versione più forte, usa un editor video e alza lì il volume della clip.",
+  "sections": [
+   {
+    "h": "Prova prima così",
+    "p": [
+     "Alza il volume dei contenuti multimediali mentre il video è in riproduzione e controlla anche il cursore del volume nell'app video. Prova con le cuffie: una voce bassa si segue molto meglio senza i rumori intorno. Se gli altri video si sentono bene, è la registrazione a essere bassa, e i passaggi seguenti aiutano."
+    ]
+   },
+   {
+    "h": "Vuoi solo sentirlo: amplifica l'audio del telefono",
+    "p": [
+     "Se il video è un file sul telefono, il lettore gratuito VLC può superare il 100% da solo. Per i video su YouTube, in un browser, in una chat o in un'app di corsi, ti serve qualcosa che funzioni in tutte le app."
+    ],
+    "steps": [
+     "Installa VolumeBooster+ e tocca «Inizia». Prima si alza il volume del dispositivo, poi si aggiunge il boost.",
+     "Riproduci il video.",
+     "Tocca un livello più alto se ti serve: 125%, 150% o 225%. L'intervallo più alto fa parte di Pro.",
+     "Per il parlato, prova i preset dell'equalizzatore e scegli quello in cui la voce è più chiara.",
+     "Torna al 100% prima di riprodurre musica o un altro video."
+    ]
+   },
+   {
+    "h": "Vuoi conservarlo più forte: modifica la clip",
+    "p": [
+     "Apri il video in un editor come CapCut, InShot o VN, tocca la clip, alza il volume ed esporta una copia. Alzalo poco alla volta e ascolta la parte più forte, perché i suoni che erano già alti possono iniziare a gracchiare.",
+     "VolumeBooster+ non modifica il file. Se invii il video a qualcuno, lo sentirà piano come prima."
+    ]
+   },
+   {
+    "h": "Cosa può e cosa non può fare un boost",
+    "p": [
+     "Le registrazioni basse sono quelle che ci guadagnano di più, perché hanno ancora margine. Il boost alza però anche il fruscio e il rumore della registrazione, e non può recuperare parole che il microfono non ha mai captato.",
+     "Fai attenzione con le cuffie. Quando finisce un video basso e ne parte uno forte, lo sbalzo può far male. Tieni d'occhio i colori Sicuro, Attenzione e Pericolo, e abbassa il boost quando hai finito."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quale app alza il volume di un video troppo basso su Android?",
+    "a": "Per sentirlo più forte in qualsiasi app, usa un amplificatore di volume come VolumeBooster+. Per un file sul telefono, anche il lettore VLC può superare il 100%. Per salvare una copia più forte, usa un editor come CapCut."
+   },
+   {
+    "q": "Perché un video è così basso se gli altri si sentono bene?",
+    "a": "È stato registrato o caricato a un livello basso, per esempio perché chi parlava era lontano dal microfono. Il telefono lo riproduce così com'è."
+   },
+   {
+    "q": "Posso amplificare l'audio di YouTube o di un'app di lezioni?",
+    "a": "Nella maggior parte dei casi sì. VolumeBooster+ alza l'uscita audio del telefono e non quella di una singola app. Alcuni telefoni e alcune app gestiscono l'audio a modo loro, quindi prova prima con un video breve."
+   },
+   {
+    "q": "Il boost può danneggiare l'altoparlante del telefono?",
+    "a": "Una riproduzione lunga a un livello molto alto può affaticare un altoparlante piccolo. Se il suono gracchia, scendi di un livello."
+   }
+  ]
+ },
+ "keep-dashboard-ai-chat-on-screen-windows": {
+  "app": "floatwebwin",
+  "updated": "2026-12-30",
+  "title": "Come tenere ChatGPT, una chat IA o una dashboard sempre visibile su Windows",
+  "desc": "ChatGPT, Claude, una pagina di borsa o una dashboard di monitoraggio sparisce dietro il lavoro appena fai clic. Quattro modi per tenerla visibile in Windows e quale si adatta a ogni schermo.",
+  "intro": "Su un monitor largo, affianca le due finestre con Win+Z. Su un portatile, dove non c'è spazio per farlo, tieni la pagina in una piccola finestra in primo piano. PowerToys può bloccare in primo piano la finestra del browser che usi già. FloatWeb+ (la nostra app) apre la pagina in una piccola finestra propria, che può essere trasparente e la volta dopo torna nello stesso punto.",
+  "sections": [
+   {
+    "h": "Finestre affiancate con l'ancoraggio",
+    "p": [
+     "Premi Win+Z e scegli un layout, oppure premi Win+Freccia sinistra per una finestra e Win+Freccia destra per l'altra. Nulla si sovrappone e non c'è niente da installare. La pagina occupa sempre una parte dello schermo, quindi è adatto ai monitor grandi."
+    ]
+   },
+   {
+    "h": "Blocca il browser in primo piano con PowerToys",
+    "p": [
+     "Installa Microsoft PowerToys, fai clic sulla finestra del browser con la chat o la dashboard e premi Win+Ctrl+T. Resta in primo piano finché non premi di nuovo quei tasti. Mantieni i tuoi accessi e le tue estensioni. Restano però anche le schede e la barra degli indirizzi, quindi la finestra non può diventare molto piccola, e dopo ogni riavvio va bloccata di nuovo.",
+     "Picture-in-picture in Chrome o Edge è pensato per i video. Non aiuta con una chat o una dashboard."
+    ]
+   },
+   {
+    "h": "Una piccola finestra per una sola pagina: FloatWeb+",
+    "p": [
+     "È adatta alle pagine che guardi tutto il giorno."
+    ],
+    "steps": [
+     "Installa FloatWeb+ dal Microsoft Store, digita l'indirizzo della chat o della dashboard e fai clic su «Aggiungi».",
+     "Fai clic sul sito. Si apre in una finestra propria. Accedi una volta se il sito lo chiede.",
+     "Fai clic su ⋮ e scegli «Sempre in primo piano».",
+     "Trascina la finestra in un angolo e rimpiccioliscila quanto vuoi. Abbassa l'«Opacità» se vuoi vedere il testo che c'è dietro.",
+     "Quando ti serve spazio, fai clic su ⌄ e riducila a un chip con titolo o a una piccola icona."
+    ]
+   },
+   {
+    "h": "Sopra un documento in cui stai scrivendo",
+    "p": [
+     "Per una dashboard che leggi soltanto, attiva «Clic passante». I clic arrivano allora al programma che c'è dietro, come se la pagina fosse stampata su un vetro. Premi Ctrl+Alt+T per disattivarlo. Per una chat in cui scrivi, lascialo disattivato."
+    ]
+   },
+   {
+    "h": "Quando condividi lo schermo",
+    "p": [
+     "Se condividi tutto lo schermo, una finestra in primo piano è visibile a tutti. In una riunione condividi solo la finestra che stai presentando, oppure riduci prima la chat."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Come tengo ChatGPT sempre in primo piano su Windows?",
+    "a": "Blocca la finestra del browser con PowerToys (Win+Ctrl+T), oppure apri il sito di ChatGPT in FloatWeb+ e attiva «Sempre in primo piano». Il secondo modo ti dà una piccola finestra senza schede che si riapre nello stesso punto."
+   },
+   {
+    "q": "Posso tenere due dashboard sullo schermo insieme?",
+    "a": "Sì. Con PowerToys puoi bloccare più finestre. In FloatWeb+ avere più di un sito aperto contemporaneamente fa parte di Pro."
+   },
+   {
+    "q": "La dashboard continua ad aggiornarsi in una finestra piccola?",
+    "a": "Sì, se la pagina si aggiorna da sola, come farebbe in una normale finestra del browser."
+   },
+   {
+    "q": "Devo accedere di nuovo?",
+    "a": "In FloatWeb+ una volta per ogni sito, perché è un browser separato. Dopo, resti connesso finché il sito lo consente."
+   }
+  ]
+ },
+ "countdown-timer-presentation-exam-windows": {
+  "app": "floattimerwin",
+  "updated": "2026-12-30",
+  "title": "Come mostrare un conto alla rovescia sul PC durante una presentazione o un esame",
+  "desc": "Tieni in vista il tempo rimanente sopra PowerPoint, un browser o una pagina a schermo intero. Modi gratuiti in Windows, timer flottanti e cosa controllare quando proietti o condividi lo schermo.",
+  "intro": "Decidi prima chi deve vedere il tempo. Se serve solo a te, tieni un piccolo timer sul tuo schermo. Se deve vederlo tutta la sala, come in un esame o in un workshop, metti un timer grande sullo schermo proiettato. L'app Orologio di Windows può tenere un timer in primo piano, e FloatTimer+ (la nostra app) fa fluttuare i timer come piccole schede che puoi posizionare e ridimensionare.",
+  "sections": [
+   {
+    "h": "Gratis, in Windows: l'app Orologio",
+    "p": [
+     "Apri Orologio, avvia un timer, espandilo e scegli «Mantieni in primo piano». Una piccola finestra con il tempo resta sopra le altre. È sufficiente per un solo timer sopra una finestra normale."
+    ]
+   },
+   {
+    "h": "Solo per te: la visualizzazione Relatore di PowerPoint",
+    "p": [
+     "Con un secondo schermo collegato, la visualizzazione Relatore mostra sul tuo schermo il tempo trascorso, mentre il pubblico vede solo le diapositive. Conta in avanti, non all'indietro, quindi se hai un tempo fisso devi calcolare quanto manca, oppure mettere un conto alla rovescia sul tuo schermo."
+    ]
+   },
+   {
+    "h": "Un conto alla rovescia sopra tutto: FloatTimer+ per Windows",
+    "p": [
+     "Ogni timer è una scheda che resta sopra le altre finestre e non toglie mai la tastiera al programma che stai usando. Puoi premere i tasti freccia per passare alla diapositiva successiva senza dover prima farci di nuovo clic."
+    ],
+    "steps": [
+     "Installa FloatTimer+ dal Microsoft Store.",
+     "Crea un timer con la durata del tuo intervento o dell'esame e rendilo flottante.",
+     "Trascina la scheda in un angolo e ridimensionala: piccola per te, grande per una sala.",
+     "Fai clic su ▶ quando inizi. Una barra mostra il tempo rimanente."
+    ]
+   },
+   {
+    "h": "Esami e lezioni",
+    "p": [
+     "Per una sala, trascina la scheda sullo schermo proiettato e ingrandiscila finché si legge dall'ultima fila. Se i gruppi finiscono in momenti diversi, usa un timer per ciascuno. Farne fluttuare più di uno insieme fa parte di Pro.",
+     "Alcuni programmi d'esame bloccano il computer e chiudono o coprono tutte le altre finestre. Lì un timer sullo stesso PC non funziona. Usa l'orologio del programma d'esame o un secondo dispositivo."
+    ]
+   },
+   {
+    "h": "Fai una prova prima del giorno",
+    "p": [
+     "Avvia la presentazione, controlla che il timer resti visibile e passa alla diapositiva successiva. Quando condividi lo schermo in una videochiamata, se condividi una sola finestra il timer di solito non si vede, mentre se condividi tutto lo schermo si vede. Disattiva o abbassa il suono dell'allarme se non deve sentirsi."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Come mostro un conto alla rovescia sopra PowerPoint?",
+    "a": "Tieni un timer sopra le altre finestre, con «Mantieni in primo piano» nell'app Orologio di Windows o con una scheda di FloatTimer+, poi avvia la presentazione e controlla che resti visibile."
+   },
+   {
+    "q": "Posso vedere il timer solo io e non il pubblico?",
+    "a": "Sì, con due schermi. Lascia il timer sul tuo schermo e proietta l'altro. Con un solo schermo tutti vedono quello che vedi tu."
+   },
+   {
+    "q": "Esiste un timer che non toglie il focus alle diapositive?",
+    "a": "Le schede di FloatTimer+ non prendono mai il focus, quindi i tasti freccia continuano a funzionare in PowerPoint anche dopo un clic sulla scheda."
+   },
+   {
+    "q": "Posso mostrare due conti alla rovescia, per esempio per l'esame e per il tempo extra?",
+    "a": "Sì. In FloatTimer+ puoi creare un timer per ciascuno. Mostrarli contemporaneamente fa parte di Pro."
+   }
+  ]
+ }
+}

@@ -3552,6 +3552,437 @@
           "a": "Walang limitasyon sa haba ang FloatPrompter+ sa libreng bersyon nito, na may mga ad sa labas ng prompter. Libre rin ang Elegant Teleprompter na may mga ad, at walang binabanggit na limitasyon sa haba ang listing nito. Nililimitahan ng Teleprompter for Video at Floaty ang haba ng mga libreng script."
         }
       ]
+    },
+    "open-app-when-car-head-unit-wakes-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Paano buksan ang Waze o Google Maps kapag nagising ang Android head unit ng kotse",
+      "desc": "Madalas walang nagagawa sa kotse ang mga app na sa pag-boot lang gumagana, dahil natutulog ang head unit sa halip na mag-restart. Ganito buksan ang navigation at musika tuwing paaandarin mo ang kotse.",
+      "intro": "Karamihan ng Android head unit ay hindi nagre-restart kapag pinaandar mo ang kotse. Nagigising lang ang mga ito mula sa sleep, kaya hindi nagkakaroon ng pagkakataon ang app na gumagana lang pagkatapos mag-reboot. Kailangan mo ng app na tumutugon kapag nagising ang screen. May Car mode ang AutoStart+ (aming app) para mismo rito, at kaya rin ito ng automation app gaya ng MacroDroid kung ikaw ang gagawa ng rule.",
+      "sections": [
+        {
+          "h": "Natutulog ba o nagre-restart ang head unit mo?",
+          "p": [
+            "Patayin ang kotse nang sampung minuto at paandarin ulit. Kung bumalik ang screen sa loob ng isa o dalawang segundo at naroon pa rin ang huling app mo, natutulog lang ang unit. Kung nakita mo ang logo ng gumawa at kinailangan mong hintaying mag-load ang Android, nag-restart ito.",
+            "Maraming unit ang gumagawa ng pareho: natutulog sa maiikling hinto at tuluyang namamatay pagkalipas ng mas mahabang oras. Pinakamabuting sakupin ang dalawang sitwasyon."
+          ]
+        },
+        {
+          "h": "Tingnan muna ang sariling settings ng head unit",
+          "p": [
+            "May ilang head unit na may setting na nagbubukas ng navigation app o ng huling ginamit na app kapag umandar ang kotse. Iba-iba ang pangalan at lugar nito depende sa gumawa, kaya tingnan sa car settings o factory settings. Kung mayroon ang sa iyo at sapat na ang isang app, wala ka nang ibang kailangan."
+          ]
+        },
+        {
+          "h": "I-set up gamit ang AutoStart+",
+          "p": [
+            "Binubuksan ng Car mode ang mga app mo kapag nag-on ang screen matapos itong naka-off nang 3 minuto o higit pa. Pagkatapos ng totoong restart, binubuksan din ng AutoStart+ ang mga ito, kaya sakop ang dalawang sitwasyon. Hindi kailangan ng root."
+          ],
+          "steps": [
+            "I-install ang AutoStart+ mula sa Google Play sa head unit at buksan ito.",
+            "Idagdag ang Waze, Google Maps, Spotify o anumang app na ginagamit mo. I-drag ang mga hilera para nasa itaas ang app na dapat unang bumukas.",
+            "Payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi. Kung wala ito, haharangin ng Android ang pagbukas.",
+            "Buksan ang “Mga setting” at i-on ang Car mode.",
+            "I-off ang screen nang mahigit 3 minuto, o patayin ang kotse, saka buksan ulit. Bubukas ang mga app mo."
+          ]
+        },
+        {
+          "h": "Kung masyadong maaga bumukas ang mga app o hindi talaga bumubukas",
+          "p": [
+            "Pagkagising na pagkagising, maaaring kumokonekta pa ang head unit sa GPS, Bluetooth o internet. Sa Pro, puwede kang magtakda ng paghihintay bago ang unang app at ng pagitan ng mga app.",
+            "May ilang head unit na nagsasara ng mga background app kapag natutulog. Hindi na mapapansin ng Car mode na bumalik ang screen sa ganoong kaso. Hanapin sa settings ng head unit ang listahan para sa baterya, sleep o background app, at payagan doon ang AutoStart+."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Anong app ang awtomatikong nagbubukas ng Waze kapag nag-on ang head unit ng kotse ko?",
+          "a": "Kaya ito ng AutoStart+ kapag naka-on ang Car mode. Binubuksan nito ang mga app na pinili mo kapag nagising ang screen pagkalipas ng 3 minuto o higit pa, at pati pagkatapos ng buong restart. Kaya rin ito ng MacroDroid kung ikaw ang gagawa ng rule para sa pag-on ng screen."
+        },
+        {
+          "q": "Bakit paminsan-minsan lang gumagana sa kotse ang auto start app ko?",
+          "a": "Malamang na sa restart lang ito tumutugon. Karaniwang natutulog ang mga head unit kapag nakapatay ang kotse at paminsan-minsan lang nagre-restart, kaya sa mga araw na iyon lang gumagana ang app."
+        },
+        {
+          "q": "Dapat ko bang i-on ang Car mode sa telepono ko?",
+          "a": "Hindi. Sa teleponong dala-dala mo, bubukas ang mga app mo tuwing naka-off nang ilang minuto ang screen. Para sa mga screen na nakakabit sa kotse ang Car mode."
+        },
+        {
+          "q": "Kaya ba nitong buksan nang magkasama ang navigation at musika?",
+          "a": "Oo. Idagdag ang dalawa at ayusin ang pagkakasunod-sunod. Ang huling bumukas ang nananatili sa harap, kaya ilagay sa dulo ang app na gusto mong makita."
+        }
+      ]
+    },
+    "keep-car-head-unit-landscape-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Paano panatilihing naka-landscape ang lahat ng app sa Android head unit ng kotse",
+      "desc": "May mga app na bumubukas nang patagilid o bilang makitid na portrait sa screen ng kotse. Paano i-force ang landscape sa Android head unit nang walang root, at ano ang gagawin sa mga app na lumalaban.",
+      "intro": "Kayang ipatagilid ng mga phone app na portrait lang ang sinusuportahan ang screen ng kotse. Para maiwasan ito, i-force ang landscape sa buong head unit gamit ang rotation app. Hindi kailangan ng root. Ginagawa ito ng Rotate+ (aming app) sa isang tap, at isa pang matagal nang pagpipilian ang Rotation Control.",
+      "sections": [
+        {
+          "h": "Tingnan muna ang sariling setting ng head unit",
+          "p": [
+            "Buksan ang Settings > Display at hanapin ang auto-rotate o screen orientation. Sa ilang unit, nasa factory settings ito. Kung nananatiling naka-landscape ang lahat ng app kapag in-off mo ang auto-rotate, tapos ka na. Karaniwang hindi ito nakakatulong sa mga app na sila mismo ang humihingi ng portrait."
+          ]
+        },
+        {
+          "h": "I-force ang landscape gamit ang Rotate+",
+          "p": [
+            "Gumagana ang Rotate+ sa mga head unit na may Google Play at Android 8.0 o mas bago. Nakaayos ang mga setup screen nito para sa malapad at mababang display."
+          ],
+          "steps": [
+            "I-install ang Rotate+ sa head unit at buksan ito.",
+            "Payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi.",
+            "I-tap ang “Pahiga”. Kung baligtad ang larawan, i-tap ang “Baligtad na pahiga”.",
+            "Sa settings ng app, i-on ang “Magsimula pag-boot” para magpatuloy ito pagkatapos mag-restart ang head unit.",
+            "Buksan ang app na dating tumatagilid at tingnan kung ayos na."
+          ]
+        },
+        {
+          "h": "Kapag ibinabalik ng isang app ang ikot ng screen",
+          "p": [
+            "I-on ang “Panatilihin ang direksyon”. Ibinabalik ng Rotate+ ang landscape kapag binago ito ng app, at tumitigil ito kapag patuloy na lumalaban ang app, kaya hindi pabalik-balik ang ikot ng screen.",
+            "Kung isa o dalawang app lang ang problema, puwede mong hayaan ang iba at gumawa ng rule para sa mga app na iyon. Gumagana ang rule pagbukas ng app at natatapos pag-alis mo."
+          ]
+        },
+        {
+          "h": "Ang hindi kayang ayusin ng pag-force",
+          "p": [
+            "Ang app na idinisenyo para sa portrait lang ay maaaring magmukhang banat o may mga button na putol kapag ini-force sa landscape. Depende iyon sa app. Kung hindi na ito magamit, humanap ng bersyon para sa kotse o tablet ng parehong serbisyo.",
+            "May ilang head unit na gumagamit ng binagong bersyon ng Android na hindi pumapansin sa mga rotation app. Kung hindi umiikot ang screen, sasabihin ito sa iyo ng Rotate+ at susubok ng ibang paraan ang button na “Palitan”. Kung hindi pa rin gumana, hindi ito pinapayagan ng unit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aling app ang nagpapanatiling naka-landscape sa Android head unit?",
+          "a": "Parehong kayang i-force ng Rotate+ at Rotation Control ang landscape sa lahat ng app nang walang root. Sa Rotate+, i-tap ang “Pahiga” at i-on ang “Magsimula pag-boot”."
+        },
+        {
+          "q": "Bakit tumatagilid ang head unit ko kapag binubuksan ko ang ilang app?",
+          "a": "Humihingi ng portrait sa Android ang mga app na iyon. Mananatili lang na patayo ang telepono, pero ipinapakita sila ng nakapirming screen ng kotse nang patagilid o bilang makitid na bahagi."
+        },
+        {
+          "q": "Kailangan ko ba ng root?",
+          "a": "Hindi. Ginagamit ng Rotate+ ang pahintulot na “Ipakita sa ibabaw ng ibang app”. Kailangan din ng Accessibility o Usage access ang mga rule para sa isang partikular na app, para malaman nito kung aling app ang nakabukas."
+        },
+        {
+          "q": "Gagana pa rin ba ito pagkatapos kong patayin at paandarin ulit ang kotse?",
+          "a": "Oo, kapag naka-on ang “Magsimula pag-boot”. Kung natulog lang ang head unit, magpapatuloy ang Rotate+ gaya ng dati."
+        }
+      ]
+    },
+    "teleprompter-bluetooth-remote-mirror-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Paano gumamit ng Bluetooth remote at mirror mode sa teleprompter app sa Android",
+      "desc": "Kailangan ng teleprompter glass ang naka-mirror na text, at dahil sa remote, hindi mo na kailangang hawakan ang telepono. Paano i-set up ang dalawa sa Android, aling remote ang gumagana, at ano ang titingnan bago bumili.",
+      "intro": "Para sa teleprompter glass, dalawang bagay ang kailangan mo sa app: naka-mirror na text at kontrol mula sa malayo. Pareho itong nasa FloatPrompter+ (aming app), sa full screen at habang nagre-record sa app. May naka-mirror na text at suporta sa Bluetooth remote din ang Elegant Teleprompter.",
+      "sections": [
+        {
+          "h": "Para saan ang mirror mode",
+          "p": [
+            "Sinasalamin ng teleprompter glass ang screen ng telepono, kaya pabaligtad ang basa sa karaniwang text. Itinatama ito ng “I-mirror pakaliwa–pakanan”. Para naman sa mga rig na nasa kabilang posisyon ang telepono ang “Baligtarin”. Kung direkta kang nagbabasa sa telepono, iwanang naka-off ang dalawa."
+          ]
+        },
+        {
+          "h": "Aling mga remote ang gumagana",
+          "p": [
+            "Para sa Android, parang keyboard ang karamihan ng maliliit na remote: mga camera shutter button, presentation clicker, page turner at foot pedal. Tumutugon ang FloatPrompter+ sa mga key na karaniwang ipinapadala ng mga ito.",
+            "Play o pause: Space, Enter, ang media play button o button ng headset. Pasulong o pabalik sa script: volume down at up, page down at up, arrow down at up, o susunod at nakaraang track. Mas mabilis o mas mabagal: arrow right at left.",
+            "Hindi gagana ang remote na para lang sa app ng gumawa nito. Bago bumili, tingnan kung nakasaad na gumagana ito bilang Bluetooth keyboard, clicker o media remote."
+          ]
+        },
+        {
+          "h": "I-set up gamit ang FloatPrompter+",
+          "p": [],
+          "steps": [
+            "I-on ang remote at i-pair ito sa Settings > Bluetooth ng telepono.",
+            "Buksan ang script mo sa FloatPrompter+ at i-tap ang “Buong screen”.",
+            "Kung gumagamit ka ng teleprompter glass, i-on ang “Mode na salamin” at piliin ang “I-mirror pakaliwa–pakanan”.",
+            "Pindutin ang mga button ng remote at tingnan kung ano ang ginagawa ng bawat isa.",
+            "Itakda ang bilis para tumugma ang natitirang oras sa habang gusto mo, bumalik sa simula at ilagay ang telepono sa puwesto."
+          ]
+        },
+        {
+          "h": "Ang remote at ang floating window",
+          "p": [
+            "Gumagana ang remote sa full screen at habang nagre-record ka sa FloatPrompter+. Hindi nito kinokontrol ang floating window sa ibabaw ng ibang camera app, dahil ipinapadala ng Android ang mga pindot sa app na nasa harap. Sa shutter remote, ibig sabihin nito ay ang camera ang tatanggap ng pindot.",
+            "Kung gusto mong gumamit ng remote habang kumukuha ng video, mag-record sa loob ng FloatPrompter+. Sinisimulan ng unang pindot ang countdown at ang recording, at pagkatapos noon ay pino-pause at itinutuloy nito ang text."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aling Android teleprompter app ang gumagana sa Bluetooth remote at may mirror mode?",
+          "a": "Kaya ng FloatPrompter+ ang dalawa sa full screen, at gumagana rin ang remote habang nagre-record ka sa app. Isa pang app na may naka-mirror na text at suporta sa Bluetooth remote ang Elegant Teleprompter."
+        },
+        {
+          "q": "Puwede ba akong gumamit ng murang camera shutter remote?",
+          "a": "Kadalasan, oo. Volume key ang ipinapadala ng karamihan, at pinapagalaw ng FloatPrompter+ ang script kapag nakatanggap ito nito. Para makapag-pause at makapagpatuloy, kailangan mo ng remote na may play o enter button din."
+        },
+        {
+          "q": "Bakit hindi kinokontrol ng remote ko ang floating window?",
+          "a": "Ipinapadala lang ng Android ang mga pindot sa app na nasa harap, na siyang camera app mo. Gamitin ang full screen o mag-record sa loob ng FloatPrompter+."
+        },
+        {
+          "q": "Makikita ba sa video ko ang naka-mirror na text?",
+          "a": "Hindi. Kumukuha ang camera sa likod ng salamin at ikaw ang nare-record, hindi ang screen ng telepono."
+        }
+      ]
+    },
+    "hide-id-number-on-id-card-photo-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Paano takpan ang ID number sa litrato ng ID mo bago ito ipadala (Android)",
+      "desc": "Humihingi ng litrato ng ID ang mga may-ari ng paupahan, hotel at online shop. Paano takpan ang numero para hindi na ito mabawi, gamit ang Google Photos o offline na app, at ano ang titingnan bago ito ipadala.",
+      "intro": "Takpan ang numero ng buong kahon, mag-save ng kopya at ang kopya ang ipadala. Magagawa mo ito gamit ang Redact sa Google Photos, o ang PhotoCleaner+ (aming app), na naghahanap para sa iyo ng mga posibleng ID number, mukha at numero ng telepono at gumagana nang hindi ina-upload ang litrato. Huwag gumamit ng blur, highlighter o manipis na panulat.",
+      "sections": [
+        {
+          "h": "Itanong kung ano talaga ang kailangan nila",
+          "p": [
+            "Madalas na pangalan at litrato mo lang ang kailangan ng kabilang panig, o patunay lang ng edad. Magtanong bago magpadala ng kahit ano, at takpan ang iba pa. May ilang opisina na kailangan talaga ang buong numero, at maaaring hindi nila tanggapin ang kopyang may takip. Kung ganoon, humingi ng mas ligtas na paraan ng pagbibigay kaysa sa chat o email."
+          ]
+        },
+        {
+          "h": "Ano ang dapat takpan",
+          "p": [
+            "Ang ID number o passport number, at ang petsa ng kapanganakan at address kung hindi kailangan. Huwag kalimutan ang pirma at anumang barcode o QR code: maaaring laman ng mga ito ang parehong detalye sa anyong nababasa ng telepono. Sa passport, takpan din ang dalawang linya ng mga letra at numero sa ibaba ng pahinang may litrato, dahil inuulit ng mga ito ang numero at ang petsa ng kapanganakan."
+          ]
+        },
+        {
+          "h": "Gamit ang Google Photos",
+          "p": [
+            "Buksan ang litrato at i-tap ang Edit > Markup > Redact (sa ilang telepono, Edit > Tools > Markup), saka gumuhit sa ibabaw ng numero. Sa ibang gallery app, gumamit ng hugis na may laman o ganap na opaque na panulat."
+          ]
+        },
+        {
+          "h": "Gamit ang PhotoCleaner+",
+          "p": [
+            "Sa telepono mo ito gumagana, hindi humihingi ng pahintulot sa gallery at walang ina-upload."
+          ],
+          "steps": [
+            "Buksan ang litrato ng ID mo sa PhotoCleaner+.",
+            "Tingnan ang mga kahong iminumungkahi nito. Gamitin ang Kahon para idagdag ang nakaligtaan, gaya ng address, pirma o barcode.",
+            "Piliin ang Buo bilang takip.",
+            "I-tap ang I-export at i-save o i-share ang kopya. Hindi nagbabago ang orihinal mo, at walang data ng lokasyon ang kopya."
+          ]
+        },
+        {
+          "h": "Bago mo pindutin ang send",
+          "p": [
+            "Buksan ang kopya, mag-zoom in at tingnan ang mga gilid ng bawat kahon. Siguraduhing ang kopya ang ia-attach mo, hindi ang orihinal na katabi nito sa gallery. Puwede mo ring isulat sa kopya kung para kanino ito at ang petsa, para mas mahirap itong gamitin sa iba."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "May app ba na nagtatago ng ID number sa litrato ng ID ko?",
+          "a": "Nagmumungkahi ang PhotoCleaner+ para sa Android ng mga kahon para sa mga posibleng ID number at tinatakpan ang mga ito ng buong mask sa telepono mo. May Redact tool ang Google Photos para mano-mano kang gumuhit sa ibabaw ng numero."
+        },
+        {
+          "q": "May makakapag-alis ba ng itim na kahon?",
+          "a": "Hindi, kung na-export nang larawan. Pinapalitan ng buong kahon ang mga pixel sa ilalim nito. Iba ang blur at mga panulat na naaaninag: maaaring sapat pa ang naiiwan ng mga ito para mahulaan ang numero."
+        },
+        {
+          "q": "Ligtas bang gumamit ng online tool para dito?",
+          "a": "Karaniwang ang ibig sabihin ng online tool ay ia-upload mo muna ang ID mo sa server ng iba. Naiiwasan iyon ng app na gumagana offline."
+        },
+        {
+          "q": "Magagawa ko ba ito sa PDF?",
+          "a": "Oo. Nagbubukas ang PhotoCleaner+ ng mga PDF na may ilang pahina. Tingnan ang bawat pahina bago ka mag-export."
+        }
+      ]
+    },
+    "make-quiet-video-louder-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Paano palakasin ang tunog ng video na sobrang hina sa Android",
+      "desc": "Masyadong mahina ang isang lecture, lumang clip o boses sa video sa chat kahit todo na ang volume. Kailan dapat i-boost ang tunog habang nanonood, kailan mag-save ng mas malakas na kopya, at paano gawin ang dalawa.",
+      "intro": "Depende ito kung gusto mo lang marinig ang video o gusto mong magtago ng mas malakas na kopya. Para marinig ito, palakasin ang tunog ng telepono gamit ang volume booster gaya ng VolumeBooster+ (aming app), na gumagana sa karamihan ng video, chat at streaming app. Para magpadala o mag-upload ng mas malakas na bersyon, gumamit ng video editor at doon itaas ang volume ng clip.",
+      "sections": [
+        {
+          "h": "Subukan muna ang mga ito",
+          "p": [
+            "Itaas ang media volume habang nagpe-play ang video, at tingnan din ang volume slider sa loob ng video app. Subukan ang headphones: mas madaling sundan ang mahinang boses kapag walang ingay sa paligid. Kung sapat ang lakas ng ibang video, ang mismong recording ang mahina, at makakatulong ang mga susunod na hakbang."
+          ]
+        },
+        {
+          "h": "Gusto mo lang marinig: i-boost ang tunog ng telepono",
+          "p": [
+            "Kung file sa telepono mo ang video, kaya nang lumampas sa 100% ng libreng player na VLC. Para sa mga video sa YouTube, browser, chat o course app, kailangan mo ng gumagana sa iba't ibang app."
+          ],
+          "steps": [
+            "I-install ang VolumeBooster+ at i-tap ang Magsimula. Itataas muna ang volume ng device mo, saka idadagdag ang boost.",
+            "I-play ang video.",
+            "Mag-tap ng mas mataas na level kung kailangan: 125%, 150% o 225%. Bahagi ng Pro ang pinakamataas na saklaw.",
+            "Para sa nagsasalita, subukan ang mga equalizer preset at piliin kung saan pinakamalinaw ang boses.",
+            "Bumalik sa 100% bago ka magpatugtog ng musika o ng ibang video."
+          ]
+        },
+        {
+          "h": "Gusto mong magtago ng mas malakas: i-edit ang clip",
+          "p": [
+            "Buksan ang video sa editor gaya ng CapCut, InShot o VN, i-tap ang clip, itaas ang volume nito at mag-export ng kopya. Paunti-unti itong itaas at pakinggan ang pinakamalakas na bahagi, dahil maaaring magsimulang gumaralgal ang mga tunog na dati nang malakas.",
+            "Hindi binabago ng VolumeBooster+ ang file. Kung ipapadala mo ang video sa iba, kasinghina pa rin ito ng dati sa kanila."
+          ]
+        },
+        {
+          "h": "Ang kaya at hindi kaya ng boost",
+          "p": [
+            "Ang mahihinang recording ang pinakanakikinabang, dahil may natitira pang puwang para lumakas. Pinalalakas din ng boost ang sagitsit at ingay sa recording, at hindi nito maibabalik ang mga salitang hindi nakuha ng mikropono.",
+            "Mag-ingat kapag naka-headphones. Kapag natapos ang mahinang video at nagsimula ang malakas, maaaring sumakit ang tainga mo sa biglang paglakas. Bantayan ang mga kulay na Ligtas, Mag-ingat at Delikado, at ibaba ang boost kapag tapos ka na."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Anong app ang nagpapalakas ng mahinang video sa Android?",
+          "a": "Para marinig ito nang mas malakas sa kahit anong app, gumamit ng volume booster gaya ng VolumeBooster+. Para sa file sa telepono mo, kaya ring lumampas sa 100% ng player na VLC. Para mag-save ng mas malakas na kopya, gumamit ng editor gaya ng CapCut."
+        },
+        {
+          "q": "Bakit sobrang hina ng isang video samantalang ayos ang iba?",
+          "a": "Mahina ang level nito noong ni-record o in-upload, halimbawa dahil malayo sa mikropono ang nagsasalita. Pine-play lang ito ng telepono mo kung ano ito."
+        },
+        {
+          "q": "Puwede ko bang i-boost ang tunog ng YouTube o ng lecture app?",
+          "a": "Kadalasan, oo. Itinataas ng VolumeBooster+ ang output ng telepono at hindi ng iisang app. May sariling paraan ng paghawak ng tunog ang ilang telepono at app, kaya subukan muna ito sa maikling video."
+        },
+        {
+          "q": "Masisira ba ng boost ang speaker ng telepono ko?",
+          "a": "Puwedeng mapuwersa ang maliit na speaker kapag matagal na nagpe-play sa napakataas na level. Kung gumagaralgal ang tunog, bumaba ng isang level."
+        }
+      ]
+    },
+    "keep-dashboard-ai-chat-on-screen-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Paano panatilihing nakikita ang ChatGPT, AI chat o dashboard habang nagtatrabaho sa Windows",
+      "desc": "Nawawala sa likod ng trabaho mo ang ChatGPT, Claude, stock page o monitoring dashboard sa oras na mag-click ka. Apat na paraan para manatili itong nakikita sa Windows, at alin ang bagay sa aling screen.",
+      "intro": "Sa malapad na monitor, pagtabihin ang dalawang window gamit ang Win+Z. Sa laptop na walang puwang para doon, ilagay ang page sa maliit na window na nasa ibabaw. Kayang i-pin ng PowerToys ang browser window na ginagamit mo na. Binubuksan ng FloatWeb+ (aming app) ang page sa sarili nitong maliit na window, na puwedeng maaninag at bumabalik sa parehong puwesto sa susunod.",
+      "sections": [
+        {
+          "h": "Magkatabi gamit ang Snap",
+          "p": [
+            "Pindutin ang Win+Z at pumili ng layout, o pindutin ang Win+Left arrow para sa isang window at Win+Right arrow para sa isa pa. Walang nagpapatong at walang kailangang i-install. Laging sumasakop ng bahagi ng screen ang page, kaya bagay ito sa malalaking monitor."
+          ]
+        },
+        {
+          "h": "I-pin ang browser mo gamit ang PowerToys",
+          "p": [
+            "I-install ang Microsoft PowerToys, i-click ang browser window na may chat o dashboard at pindutin ang Win+Ctrl+T. Mananatili ito sa ibabaw hanggang pindutin mo ulit ang mga key. Nananatili ang mga naka-sign in mong account at extension. Nananatili rin ang mga tab at address bar ng window, kaya hindi ito puwedeng maging napakaliit, at kailangan mo itong i-pin ulit pagkatapos ng bawat restart.",
+            "Para sa mga video ang picture-in-picture sa Chrome o Edge. Hindi ito nakakatulong sa chat o dashboard."
+          ]
+        },
+        {
+          "h": "Maliit na window para sa isang page: FloatWeb+",
+          "p": [
+            "Bagay ito sa mga page na buong araw mong tinitingnan."
+          ],
+          "steps": [
+            "I-install ang FloatWeb+ mula sa Microsoft Store, i-type ang address ng chat o dashboard at i-click ang Idagdag.",
+            "I-click ang site. Bubukas ito sa sarili nitong window. Mag-sign in nang isang beses kung hihingin ng site.",
+            "I-click ang ⋮ at piliin ang “Laging nasa itaas”.",
+            "I-drag ang window sa sulok at paliitin ito ayon sa gusto mo. Ibaba ang Opacity kung gusto mong makita ang text sa likod nito.",
+            "Kapag kailangan mo ng espasyo, i-click ang ⌄ at itiklop ito bilang title chip o maliit na icon."
+          ]
+        },
+        {
+          "h": "Sa ibabaw ng dokumentong tina-type mo",
+          "p": [
+            "Para sa dashboard na binabasa mo lang, i-on ang “Paglusot ng click”. Mapupunta ang mga click mo sa program sa likod, na parang nakalimbag sa salamin ang page. Pindutin ang Ctrl+Alt+T para i-off ito. Para sa chat na tina-type-an mo, iwanan itong naka-off."
+          ]
+        },
+        {
+          "h": "Kapag nagshe-share ng screen",
+          "p": [
+            "Nakikita ng lahat ang window na nasa ibabaw kapag buong screen ang ishe-share mo. Sa meeting, i-share lang ang window na ipinepresenta mo, o itiklop muna ang chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ko pananatilihing laging nasa ibabaw ang ChatGPT sa Windows?",
+          "a": "I-pin ang browser window gamit ang PowerToys (Win+Ctrl+T), o buksan ang ChatGPT site sa FloatWeb+ at i-on ang “Laging nasa itaas”. Sa pangalawang paraan, may maliit kang window na walang tab at bumubukas ulit sa parehong puwesto."
+        },
+        {
+          "q": "Puwede bang dalawang dashboard ang nasa screen nang sabay?",
+          "a": "Oo. Sa PowerToys, puwede kang mag-pin ng ilang window. Sa FloatWeb+, bahagi ng Pro ang pagbubukas ng higit sa isang site nang sabay."
+        },
+        {
+          "q": "Patuloy bang nag-a-update ang dashboard sa maliit na window?",
+          "a": "Oo, kung kusang nag-a-update ang page, gaya ng sa karaniwang browser window."
+        },
+        {
+          "q": "Kailangan ko bang mag-sign in ulit?",
+          "a": "Sa FloatWeb+, isang beses sa bawat site, dahil hiwalay itong browser. Pagkatapos noon, mananatili kang naka-sign in hangga't pinapayagan ng site."
+        }
+      ]
+    },
+    "countdown-timer-presentation-exam-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Paano magpakita ng countdown timer sa PC habang may presentation o exam",
+      "desc": "Panatilihing nakikita ang natitirang oras sa ibabaw ng PowerPoint, browser o full-screen na page. Mga libreng paraan sa Windows, mga lumulutang na timer card, at ano ang titingnan kapag naka-project o naka-share ang screen.",
+      "intro": "Magpasya muna kung sino ang dapat makakita ng oras. Kung ikaw lang ang may kailangan, maglagay ng maliit na timer sa sarili mong screen. Kung dapat itong makita ng buong silid, gaya sa exam o workshop, maglagay ng malaking timer sa naka-project na screen. Kaya ng Clock app sa Windows na panatilihin sa ibabaw ang isang timer, at pinalulutang ng FloatTimer+ (aming app) ang mga timer bilang maliliit na card na puwede mong ilagay kahit saan at baguhin ang laki.",
+      "sections": [
+        {
+          "h": "Libre, nasa Windows na: ang Clock app",
+          "p": [
+            "Buksan ang Clock, magsimula ng timer, i-expand ito at piliin ang Keep on top. May maliit na window na may oras na mananatili sa ibabaw ng ibang window. Sapat na ito para sa isang timer sa karaniwang window."
+          ]
+        },
+        {
+          "h": "Para sa iyo lang: Presenter View ng PowerPoint",
+          "p": [
+            "Kapag may nakakonektang pangalawang screen, ipinapakita ng Presenter View sa screen mo ang lumipas na oras, at mga slide lang ang nakikita ng audience. Pataas ang bilang nito, hindi pababa, kaya kung may takdang oras ka, kailangan mong kuwentahin ang natitira o maglagay ng countdown sa sarili mong screen."
+          ]
+        },
+        {
+          "h": "Countdown sa ibabaw ng kahit ano: FloatTimer+ para sa Windows",
+          "p": [
+            "Isang card ang bawat timer na nananatili sa ibabaw ng ibang window at hindi kailanman inaagaw ang keyboard sa program na ginagamit mo. Puwede mong pindutin ang mga arrow key para sa susunod na slide nang hindi muna nagki-click pabalik."
+          ],
+          "steps": [
+            "I-install ang FloatTimer+ mula sa Microsoft Store.",
+            "Gumawa ng timer na kasinghaba ng talk o exam mo at palutangin ito.",
+            "I-drag ang card sa sulok at baguhin ang laki: maliit para sa iyo, malaki para sa buong silid.",
+            "I-click ang ▶ kapag nagsimula ka na. May bar na nagpapakita ng natitirang oras."
+          ]
+        },
+        {
+          "h": "Mga exam at klase",
+          "p": [
+            "Para sa isang silid, i-drag ang card sa naka-project na screen at palakihin ito hanggang mabasa mula sa pinakalikod na hanay. Kung magkakaiba ang oras ng pagtatapos ng mga grupo, gumamit ng tig-isang timer. Bahagi ng Pro ang pagpapalutang ng ilan nang sabay-sabay.",
+            "May ilang exam program na nagla-lock ng computer at isinasara o tinatakpan ang lahat ng ibang window. Hindi gagana roon ang timer sa parehong PC. Gamitin ang orasan sa exam program, o ang pangalawang device."
+          ]
+        },
+        {
+          "h": "Subukan ito bago ang mismong araw",
+          "p": [
+            "Simulan ang slide show, tingnan kung nananatiling nakikita ang timer, at lumipat sa susunod na slide. Kapag nag-share ka ng screen sa video call, karaniwang hindi kasama ang timer kung isang window lang ang ishe-share mo, pero makikita ito kung buong screen. I-off o hinaan ang tunog ng alarm kung hindi ito dapat marinig."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ako magpapakita ng countdown timer sa ibabaw ng PowerPoint?",
+          "a": "Magpalutang ng timer sa ibabaw ng ibang window, gamit ang Keep on top sa Windows Clock app o isang FloatTimer+ card, saka simulan ang slide show at tingnan kung nananatili itong nakikita."
+        },
+        {
+          "q": "Puwede bang ako lang ang makakita ng timer at hindi ang audience?",
+          "a": "Oo, kung may dalawang screen. Iwan ang timer sa sarili mong screen at i-project ang isa pa. Kung isa lang ang screen, nakikita ng lahat ang nakikita mo."
+        },
+        {
+          "q": "May timer ba na hindi kumukuha ng focus mula sa mga slide ko?",
+          "a": "Hindi kailanman kumukuha ng focus ang mga FloatTimer+ card, kaya patuloy na gumagana ang mga arrow key sa PowerPoint pagkatapos mong i-click ang card."
+        },
+        {
+          "q": "Puwede ba akong magpakita ng dalawang countdown, halimbawa para sa exam at para sa dagdag na oras?",
+          "a": "Oo. Sa FloatTimer+, puwede kang gumawa ng timer para sa bawat isa. Bahagi ng Pro ang sabay na pagpapakita ng mga ito."
+        }
+      ]
     }
   }
 }

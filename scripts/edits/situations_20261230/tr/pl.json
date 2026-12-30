@@ -1,0 +1,433 @@
+{
+ "open-app-when-car-head-unit-wakes-android": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Jak automatycznie otworzyć Waze lub Mapy Google, gdy radio samochodowe z Androidem się wybudza",
+  "desc": "Aplikacje do autostartu, które reagują tylko na restart, w samochodzie często nic nie robią, bo radio usypia zamiast się restartować. Zobacz, jak otwierać nawigację i muzykę przy każdym uruchomieniu auta.",
+  "intro": "Większość radioodtwarzaczy samochodowych z Androidem nie restartuje się, gdy uruchamiasz auto. Wybudzają się z uśpienia, więc aplikacja, która działa tylko po restarcie, nigdy nie ma okazji zadziałać. Potrzebujesz takiej, która reaguje na wybudzenie ekranu. AutoStart+ (nasza aplikacja) ma do tego „Tryb samochodowy”, a aplikacja do automatyzacji, taka jak MacroDroid, też to potrafi, jeśli samodzielnie utworzysz regułę.",
+  "sections": [
+   {
+    "h": "Twoje radio usypia czy się restartuje?",
+    "p": [
+     "Wyłącz samochód na dziesięć minut i uruchom go ponownie. Jeśli ekran wraca w sekundę lub dwie, a ostatnia aplikacja nadal jest otwarta, urządzenie było uśpione. Jeśli widzisz logo producenta i czekasz na załadowanie Androida, nastąpił restart.",
+     "Wiele urządzeń robi jedno i drugie: usypia przy krótkich postojach, a po dłuższym czasie wyłącza się całkowicie. Najlepiej uwzględnić oba przypadki."
+    ]
+   },
+   {
+    "h": "Najpierw zajrzyj do ustawień samego radia",
+    "p": [
+     "Niektóre radioodtwarzacze mają ustawienie, które po uruchomieniu auta otwiera nawigację albo ostatnio używaną aplikację. Nazwa i miejsce zależą od producenta, więc szukaj w ustawieniach samochodu lub fabrycznych. Jeśli twoje radio je ma i wystarcza ci jedna aplikacja, nie potrzebujesz niczego więcej."
+    ]
+   },
+   {
+    "h": "Skonfiguruj to w AutoStart+",
+    "p": [
+     "Tryb samochodowy otwiera aplikacje, gdy ekran włącza się po co najmniej 3 minutach wyłączenia. Po prawdziwym restarcie AutoStart+ też je otwiera, więc oba przypadki są uwzględnione. Root nie jest potrzebny."
+    ],
+    "steps": [
+     "Zainstaluj AutoStart+ z Google Play na radiu i otwórz aplikację.",
+     "Dodaj Waze, Mapy Google, Spotify lub inne aplikacje, których używasz. Przeciągnij wiersze tak, aby na górze była ta, która ma się otworzyć pierwsza.",
+     "Gdy pojawi się prośba, zezwól na „Wyświetlanie nad innymi aplikacjami”. Bez tego Android zablokuje uruchomienie.",
+     "Otwórz Ustawienia i włącz „Tryb samochodowy”.",
+     "Wyłącz ekran na ponad 3 minuty albo zgaś samochód, a potem uruchom go ponownie. Aplikacje się otworzą."
+    ]
+   },
+   {
+    "h": "Gdy aplikacje otwierają się za wcześnie albo wcale",
+    "p": [
+     "Tuż po wybudzeniu radio może jeszcze łączyć się z GPS, Bluetooth lub internetem. W Pro możesz ustawić czas oczekiwania przed pierwszą aplikacją i odstęp między aplikacjami.",
+     "Niektóre radioodtwarzacze przy usypianiu zamykają aplikacje działające w tle. Tryb samochodowy nie może wtedy zauważyć, że ekran znów się włączył. Poszukaj w ustawieniach radia listy dotyczącej baterii, uśpienia lub aplikacji w tle i zezwól tam na działanie AutoStart+."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jaka aplikacja automatycznie otwiera Waze, gdy włącza się radio w samochodzie?",
+    "a": "Potrafi to AutoStart+ z włączonym Trybem samochodowym. Otwiera wybrane aplikacje, gdy ekran wybudza się po co najmniej 3 minutach, a także po pełnym restarcie. MacroDroid może zrobić to samo, jeśli samodzielnie ustawisz regułę reagującą na włączenie ekranu."
+   },
+   {
+    "q": "Dlaczego moja aplikacja do autostartu działa w samochodzie tylko czasami?",
+    "a": "Prawdopodobnie reaguje tylko na restart. Radioodtwarzacze zwykle usypiają, gdy auto jest wyłączone, i restartują się tylko od czasu do czasu, więc aplikacja działa tylko w te dni."
+   },
+   {
+    "q": "Czy włączyć Tryb samochodowy w telefonie?",
+    "a": "Nie. Na telefonie, który nosisz przy sobie, aplikacje otwierałyby się za każdym razem, gdy ekran był wyłączony przez kilka minut. Tryb samochodowy jest przeznaczony do ekranów wbudowanych w samochód."
+   },
+   {
+    "q": "Czy może otworzyć nawigację i muzykę razem?",
+    "a": "Tak. Dodaj obie aplikacje i ustaw kolejność. Ta otwarta jako ostatnia zostaje na pierwszym planie, więc aplikację, którą chcesz widzieć, umieść na końcu."
+   }
+  ]
+ },
+ "keep-car-head-unit-landscape-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Jak utrzymać wszystkie aplikacje w poziomie na radiu samochodowym z Androidem",
+  "desc": "Niektóre aplikacje otwierają się na ekranie w aucie bokiem albo jako wąski pionowy pasek. Zobacz, jak wymusić orientację poziomą na radiu z Androidem bez roota i co zrobić z aplikacjami, które się opierają.",
+  "intro": "Aplikacje na telefon, które obsługują tylko pion, potrafią obrócić ekran w samochodzie na bok. Aby temu zapobiec, wymuś orientację poziomą na całym radiu za pomocą aplikacji do obracania ekranu. Root nie jest potrzebny. Rotate+ (nasza aplikacja) robi to jednym dotknięciem, a Rotation Control to inna opcja, dostępna od dawna.",
+  "sections": [
+   {
+    "h": "Najpierw sprawdź ustawienie w samym radiu",
+    "p": [
+     "Otwórz Ustawienia > Wyświetlacz i poszukaj autoobracania lub orientacji ekranu. W niektórych urządzeniach jest to w ustawieniach fabrycznych. Jeśli po wyłączeniu autoobracania wszystkie aplikacje zostają w poziomie, to wystarczy. Zwykle nie pomaga to przy aplikacjach, które same żądają pionu."
+    ]
+   },
+   {
+    "h": "Wymuś poziom w Rotate+",
+    "p": [
+     "Rotate+ działa na radioodtwarzaczach z Google Play i Androidem 8.0 lub nowszym. Ekrany konfiguracji są dopasowane do szerokich, niskich wyświetlaczy."
+    ],
+    "steps": [
+     "Zainstaluj Rotate+ na radiu i otwórz aplikację.",
+     "Gdy pojawi się prośba, zezwól na „Wyświetlanie nad innymi aplikacjami”.",
+     "Dotknij „Poziomo”. Jeśli obraz jest do góry nogami, dotknij „Poziomo odwrócone”.",
+     "W Ustawieniach włącz „Uruchamiaj przy starcie”, aby wszystko działało dalej po restarcie radia.",
+     "Otwórz aplikację, która wcześniej obracała się na bok, i sprawdź efekt."
+    ]
+   },
+   {
+    "h": "Gdy jedna aplikacja obraca ekran z powrotem",
+    "p": [
+     "Włącz „Pilnuj orientacji”. Rotate+ przywraca wtedy poziom, gdy aplikacja go zmieni, i przestaje próbować, jeśli aplikacja uparcie się opiera, więc ekran nie przeskakuje tam i z powrotem.",
+     "Jeśli problem sprawia tylko jedna lub dwie aplikacje, możesz zostawić pozostałe w spokoju i utworzyć regułę dla tych konkretnych. Reguła działa od otwarcia aplikacji do chwili, gdy z niej wyjdziesz."
+    ]
+   },
+   {
+    "h": "Czego nie da się wymusić",
+    "p": [
+     "Aplikacja zaprojektowana tylko do pionu może po wymuszeniu poziomu wyglądać na rozciągniętą albo mieć ucięte przyciski. To zależy od aplikacji. Jeśli nie da się jej używać, poszukaj wersji tej samej usługi na samochód lub tablet.",
+     "Niektóre radioodtwarzacze mają zmienioną wersję Androida, która ignoruje aplikacje do obracania. Jeśli ekran się nie obraca, Rotate+ cię o tym poinformuje, a przycisk „Zmień” wypróbuje inną metodę. Jeśli i to nie zadziała, urządzenie na to nie pozwala."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jaka aplikacja utrzymuje radio z Androidem w orientacji poziomej?",
+    "a": "Rotate+ i Rotation Control potrafią bez roota wymusić poziom we wszystkich aplikacjach. W Rotate+ dotknij „Poziomo” i włącz „Uruchamiaj przy starcie”."
+   },
+   {
+    "q": "Dlaczego ekran radia obraca się na bok, gdy otwieram niektóre aplikacje?",
+    "a": "Te aplikacje żądają od Androida orientacji pionowej. Telefon po prostu trzyma się pionowo, ale zamocowany na stałe ekran w aucie pokazuje je bokiem albo jako wąski pasek."
+   },
+   {
+    "q": "Czy potrzebuję roota?",
+    "a": "Nie. Rotate+ korzysta z uprawnienia „Wyświetlanie nad innymi aplikacjami”. Reguły dla pojedynczych aplikacji wymagają też Ułatwień dostępu lub dostępu do danych o użyciu, aby Rotate+ wiedział, która aplikacja jest otwarta."
+   },
+   {
+    "q": "Czy to będzie działać po ponownym uruchomieniu samochodu?",
+    "a": "Tak, jeśli opcja „Uruchamiaj przy starcie” jest włączona. Jeśli radio było tylko uśpione, Rotate+ działa dalej jak wcześniej."
+   }
+  ]
+ },
+ "teleprompter-bluetooth-remote-mirror-android": {
+  "app": "floatprompter",
+  "updated": "2026-12-30",
+  "title": "Jak używać pilota Bluetooth i trybu lustrzanego w aplikacji prompter na Androidzie",
+  "desc": "Szkło promptera wymaga lustrzanego tekstu, a z pilotem nie musisz dotykać telefonu. Zobacz, jak ustawić jedno i drugie na Androidzie, które piloty działają i co sprawdzić przed zakupem.",
+  "intro": "Do szkła promptera aplikacja musi mieć dwie rzeczy: lustrzany tekst i sterowanie na odległość. FloatPrompter+ (nasza aplikacja) ma obie, na pełnym ekranie i podczas nagrywania w aplikacji. Elegant Teleprompter też oferuje lustrzany tekst i obsługę pilotów Bluetooth.",
+  "sections": [
+   {
+    "h": "Do czego służy tryb lustrzany",
+    "p": [
+     "Szkło promptera odbija ekran telefonu, więc zwykły tekst wygląda w nim jak w lustrze. „Odbicie lewo–prawo” ustawia go prawidłowo. „Odwróć do góry nogami” jest dla zestawów, w których telefon leży odwrotnie. Jeśli czytasz prosto z telefonu, zostaw obie opcje wyłączone."
+    ]
+   },
+   {
+    "h": "Które piloty działają",
+    "p": [
+     "Dla Androida większość małych pilotów wygląda jak klawiatura: piloty do migawki aparatu, piloty do prezentacji, urządzenia do przewracania stron i pedały nożne. FloatPrompter+ reaguje na klawisze, które zwykle wysyłają.",
+     "Odtwarzanie lub pauza: spacja, Enter, przycisk odtwarzania multimediów albo przycisk na słuchawkach. Do przodu lub do tyłu w tekście: głośność w dół i w górę, Page Down i Page Up, strzałka w dół i w górę albo następny i poprzedni utwór. Szybciej lub wolniej: strzałka w prawo i w lewo.",
+     "Pilot, który działa tylko z aplikacją swojego producenta, nie zadziała. Przed zakupem sprawdź, czy w opisie jest informacja, że działa jako klawiatura Bluetooth, pilot do prezentacji lub pilot multimedialny."
+    ]
+   },
+   {
+    "h": "Skonfiguruj to w FloatPrompter+",
+    "p": [],
+    "steps": [
+     "Włącz pilota i sparuj go w telefonie w sekcji Ustawienia > Bluetooth.",
+     "Otwórz tekst w FloatPrompter+ i dotknij „Pełny ekran”.",
+     "Jeśli używasz szkła promptera, włącz „Tryb lustrzany” i wybierz „Odbicie lewo–prawo”.",
+     "Naciśnij przyciski pilota i sprawdź, co robi każdy z nich.",
+     "Ustaw prędkość tak, aby pozostały czas odpowiadał długości, którą chcesz uzyskać, wróć na początek i ustaw telefon na miejscu."
+    ]
+   },
+   {
+    "h": "Pilot a pływające okno",
+    "p": [
+     "Pilot działa na pełnym ekranie i podczas nagrywania w FloatPrompter+. Nie steruje pływającym oknem nad inną aplikacją aparatu, bo Android wysyła naciśnięcia klawiszy do aplikacji na pierwszym planie. W przypadku pilota do migawki oznacza to, że naciśnięcie odbiera aparat.",
+     "Jeśli chcesz jednocześnie używać pilota i nagrywać film, nagrywaj w FloatPrompter+. Pierwsze naciśnięcie uruchamia odliczanie i nagrywanie, a kolejne wstrzymują i wznawiają tekst."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jaka aplikacja prompter na Androida działa z pilotem Bluetooth i ma tryb lustrzany?",
+    "a": "FloatPrompter+ ma jedno i drugie na pełnym ekranie, a pilot działa też podczas nagrywania w aplikacji. Elegant Teleprompter to inna aplikacja z lustrzanym tekstem i obsługą pilotów Bluetooth."
+   },
+   {
+    "q": "Czy mogę użyć taniego pilota do migawki aparatu?",
+    "a": "Zwykle tak. Większość z nich wysyła klawisz głośności, a FloatPrompter+ przesuwa wtedy tekst. Do wstrzymywania i wznawiania potrzebujesz pilota, który ma też przycisk odtwarzania lub Enter."
+   },
+   {
+    "q": "Dlaczego pilot nie steruje pływającym oknem?",
+    "a": "Android wysyła naciśnięcia klawiszy tylko do aplikacji na pierwszym planie, a jest nią aplikacja aparatu. Użyj pełnego ekranu albo nagrywaj w FloatPrompter+."
+   },
+   {
+    "q": "Czy lustrzany tekst widać na nagraniu?",
+    "a": "Nie. Kamera filmuje przez szkło i nagrywa ciebie, a nie ekran telefonu."
+   }
+  ]
+ },
+ "hide-id-number-on-id-card-photo-android": {
+  "app": "photocleaner",
+  "updated": "2026-12-30",
+  "title": "Jak zakryć numer na zdjęciu dowodu osobistego przed wysłaniem (Android)",
+  "desc": "Wynajmujący, hotele i sklepy internetowe proszą o zdjęcie dokumentu. Zobacz, jak zakryć numer tak, by nie dało się go odtworzyć, w Zdjęciach Google lub w aplikacji offline, i co sprawdzić przed wysłaniem.",
+  "intro": "Zakryj numer pełnym, nieprzezroczystym prostokątem, zapisz kopię i wyślij kopię. Możesz to zrobić narzędziem „Redact” w Zdjęciach Google albo w PhotoCleaner+ (nasza aplikacja), która sama znajduje prawdopodobne numery dokumentów, twarze i numery telefonów i działa bez wysyłania zdjęcia. Nie używaj rozmycia, zakreślacza ani cienkiego pisaka.",
+  "sections": [
+   {
+    "h": "Zapytaj, co jest naprawdę potrzebne",
+    "p": [
+     "Często druga strona potrzebuje tylko imienia, nazwiska i zdjęcia albo samego potwierdzenia wieku. Zapytaj, zanim cokolwiek wyślesz, i zakryj resztę. Niektóre instytucje rzeczywiście potrzebują pełnego numeru i mogą nie przyjąć kopii z zakrytymi danymi. Wtedy poproś o bezpieczniejszy sposób przekazania niż czat lub e-mail."
+    ]
+   },
+   {
+    "h": "Co zakryć",
+    "p": [
+     "Numer dowodu lub paszportu, a także datę urodzenia i adres, jeśli nie są potrzebne. Pamiętaj o podpisie oraz o kodach kreskowych i kodach QR: mogą zawierać te same dane w postaci, którą odczyta telefon. W paszporcie zakryj też dwa wiersze liter i cyfr na dole strony ze zdjęciem, bo powtarzają numer i datę urodzenia."
+    ]
+   },
+   {
+    "h": "W Zdjęciach Google",
+    "p": [
+     "Otwórz zdjęcie i dotknij Edytuj > Adnotacje > „Redact” (na niektórych telefonach Edytuj > Narzędzia > Adnotacje), a potem zamaluj numer. W innej aplikacji galerii użyj wypełnionego kształtu albo całkowicie nieprzezroczystego pisaka."
+    ]
+   },
+   {
+    "h": "W PhotoCleaner+",
+    "p": [
+     "Aplikacja działa na telefonie, nie prosi o dostęp do galerii i niczego nie wysyła."
+    ],
+    "steps": [
+     "Otwórz zdjęcie dowodu w PhotoCleaner+.",
+     "Sprawdź podpowiedziane prostokąty. Narzędziem „Ramka” dodaj to, czego brakuje, na przykład adres, podpis lub kod kreskowy.",
+     "Jako styl zakrycia wybierz „Jednolity”.",
+     "Dotknij „Eksportuj” i zapisz lub udostępnij kopię. Oryginał pozostaje bez zmian, a kopia nie zawiera danych o lokalizacji."
+    ]
+   },
+   {
+    "h": "Zanim naciśniesz Wyślij",
+    "p": [
+     "Otwórz kopię, powiększ ją i obejrzyj krawędzie każdego prostokąta. Upewnij się, że załączasz kopię, a nie oryginał leżący obok w galerii. Możesz też napisać na kopii, dla kogo jest, i dodać datę, żeby trudniej było użyć jej gdzie indziej."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy jest aplikacja, która ukrywa numer na zdjęciu dowodu osobistego?",
+    "a": "PhotoCleaner+ na Androida podpowiada prostokąty na prawdopodobnych numerach dokumentów i zakrywa je jednolitą maską na telefonie. Zdjęcia Google mają narzędzie „Redact” do ręcznego zamalowania numeru."
+   },
+   {
+    "q": "Czy ktoś może usunąć czarny prostokąt?",
+    "a": "Nie z wyeksportowanego obrazu. Pełny prostokąt zastępuje piksele pod spodem. Inaczej jest z rozmyciem i półprzezroczystymi pisakami: mogą zostawić dość śladów, by odgadnąć numer."
+   },
+   {
+    "q": "Czy używanie do tego narzędzia online jest bezpieczne?",
+    "a": "W narzędziu online zwykle trzeba najpierw przesłać dokument na cudzy serwer. Aplikacja działająca offline pozwala tego uniknąć."
+   },
+   {
+    "q": "Czy mogę zrobić to samo z plikiem PDF?",
+    "a": "Tak. PhotoCleaner+ otwiera wielostronicowe pliki PDF. Przed eksportem sprawdź każdą stronę."
+   }
+  ]
+ },
+ "make-quiet-video-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Jak pogłośnić film z bardzo cichym dźwiękiem na Androidzie",
+  "desc": "Wykład, stary klip albo głos w filmie z czatu jest za cichy nawet przy pełnej głośności. Kiedy wzmocnić dźwięk podczas oglądania, kiedy zapisać głośniejszą kopię i jak zrobić jedno i drugie.",
+  "intro": "To zależy, czy chcesz tylko usłyszeć film, czy zachować głośniejszą kopię. Aby go usłyszeć, wzmocnij dźwięk telefonu wzmacniaczem głośności, takim jak VolumeBooster+ (nasza aplikacja), który działa w większości aplikacji z filmami, czatem i streamingiem. Aby wysłać lub opublikować głośniejszą wersję, użyj edytora wideo i zwiększ w nim głośność klipu.",
+  "sections": [
+   {
+    "h": "Najpierw spróbuj tego",
+    "p": [
+     "Zwiększ głośność multimediów podczas odtwarzania filmu i sprawdź też suwak głośności w samej aplikacji wideo. Wypróbuj słuchawki: cichy głos dużo łatwiej zrozumieć bez odgłosów z otoczenia. Jeśli inne filmy są wystarczająco głośne, to samo nagranie jest ciche i pomogą kolejne kroki."
+    ]
+   },
+   {
+    "h": "Chcesz tylko usłyszeć: wzmocnij dźwięk telefonu",
+    "p": [
+     "Jeśli film jest plikiem w telefonie, darmowy odtwarzacz VLC sam potrafi przekroczyć 100%. Do filmów w YouTube, przeglądarce, czacie lub aplikacji z kursami potrzebujesz czegoś, co działa we wszystkich aplikacjach."
+    ],
+    "steps": [
+     "Zainstaluj VolumeBooster+ i dotknij „Rozpocznij”. Najpierw rośnie głośność urządzenia, a potem dodawane jest wzmocnienie.",
+     "Odtwórz film.",
+     "W razie potrzeby dotknij wyższego poziomu: 125%, 150% lub 225%. Najwyższy zakres należy do Pro.",
+     "Przy mowie wypróbuj presety korektora i wybierz ten, w którym głos jest najwyraźniejszy.",
+     "Wróć do 100%, zanim włączysz muzykę lub inny film."
+    ]
+   },
+   {
+    "h": "Chcesz zachować głośniejszą wersję: edytuj klip",
+    "p": [
+     "Otwórz film w edytorze, takim jak CapCut, InShot lub VN, dotknij klipu, zwiększ jego głośność i wyeksportuj kopię. Zwiększaj ją małymi krokami i odsłuchaj najgłośniejszy fragment, bo dźwięki, które już były głośne, mogą zacząć trzeszczeć.",
+     "VolumeBooster+ nie zmienia pliku. Jeśli wyślesz komuś film, będzie dla tej osoby tak samo cichy jak wcześniej."
+    ]
+   },
+   {
+    "h": "Co wzmocnienie może, a czego nie",
+    "p": [
+     "Najwięcej zyskują ciche nagrania, bo mają jeszcze zapas głośności. Wzmocnienie podnosi też szum i zakłócenia w nagraniu i nie przywróci słów, których mikrofon nigdy nie zarejestrował.",
+     "Uważaj przy słuchawkach. Gdy cichy film się kończy, a zaczyna głośny, nagły skok może zaboleć. Obserwuj kolory Bezpiecznie, Uwaga i Niebezpiecznie i zmniejsz wzmocnienie, gdy skończysz."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jaka aplikacja pogłośni cichy film na Androidzie?",
+    "a": "Aby słyszeć go głośniej w dowolnej aplikacji, użyj wzmacniacza głośności, takiego jak VolumeBooster+. W przypadku pliku w telefonie odtwarzacz VLC też może przekroczyć 100%. Aby zapisać głośniejszą kopię, użyj edytora, takiego jak CapCut."
+   },
+   {
+    "q": "Dlaczego jeden film jest tak cichy, a inne są w porządku?",
+    "a": "Nagrano go lub przesłano z niskim poziomem dźwięku, na przykład dlatego, że mówiąca osoba była daleko od mikrofonu. Telefon odtwarza go takim, jaki jest."
+   },
+   {
+    "q": "Czy mogę wzmocnić dźwięk YouTube lub aplikacji z wykładami?",
+    "a": "W większości przypadków tak. VolumeBooster+ wzmacnia dźwięk całego telefonu, a nie jednej aplikacji. Niektóre telefony i aplikacje obsługują dźwięk po swojemu, więc najpierw wypróbuj to na krótkim filmie."
+   },
+   {
+    "q": "Czy wzmocnienie uszkodzi głośnik telefonu?",
+    "a": "Długie odtwarzanie na bardzo wysokim poziomie może obciążać mały głośnik. Jeśli dźwięk trzeszczy, zejdź o poziom niżej."
+   }
+  ]
+ },
+ "keep-dashboard-ai-chat-on-screen-windows": {
+  "app": "floatwebwin",
+  "updated": "2026-12-30",
+  "title": "Jak mieć czat AI lub pulpit z danymi stale na ekranie podczas pracy w Windows",
+  "desc": "ChatGPT, Claude, strona z notowaniami lub pulpit monitoringu znika za oknem z pracą, gdy tylko klikniesz. Cztery sposoby, by strona była stale widoczna w Windows, i który pasuje do jakiego ekranu.",
+  "intro": "Na szerokim monitorze ustaw oba okna obok siebie za pomocą Win+Z. Na laptopie, gdzie nie ma na to miejsca, trzymaj stronę w małym oknie na wierzchu. PowerToys może przypiąć okno przeglądarki, z której już korzystasz. FloatWeb+ (nasza aplikacja) otwiera stronę w osobnym małym oknie, które może być przezroczyste i następnym razem wraca w to samo miejsce.",
+  "sections": [
+   {
+    "h": "Obok siebie dzięki przyciąganiu okien",
+    "p": [
+     "Naciśnij Win+Z i wybierz układ albo naciśnij Win+strzałka w lewo dla jednego okna i Win+strzałka w prawo dla drugiego. Nic się nie nakłada i niczego nie trzeba instalować. Strona cały czas zajmuje część ekranu, więc to rozwiązanie na duże monitory."
+    ]
+   },
+   {
+    "h": "Przypnij przeglądarkę w PowerToys",
+    "p": [
+     "Zainstaluj Microsoft PowerToys, kliknij okno przeglądarki z czatem lub pulpitem i naciśnij Win+Ctrl+T. Zostanie na wierzchu, dopóki nie naciśniesz tych klawiszy ponownie. Pozostajesz zalogowany i masz swoje rozszerzenia. Okno zachowuje też karty i pasek adresu, więc nie może być bardzo małe, a po każdym restarcie trzeba je przypiąć od nowa.",
+     "Obraz w obrazie w Chrome lub Edge jest przeznaczony do filmów. Przy czacie lub pulpicie z danymi nie pomoże."
+    ]
+   },
+   {
+    "h": "Małe okno na jedną stronę: FloatWeb+",
+    "p": [
+     "To rozwiązanie dla stron, na które patrzysz przez cały dzień."
+    ],
+    "steps": [
+     "Zainstaluj FloatWeb+ z Microsoft Store, wpisz adres czatu lub pulpitu i kliknij „Dodaj”.",
+     "Kliknij stronę. Otworzy się w osobnym oknie. Zaloguj się raz, jeśli strona o to poprosi.",
+     "Kliknij ⋮ i wybierz „Zawsze na wierzchu”.",
+     "Przeciągnij okno do rogu i zmniejsz je tak, jak chcesz. Zmniejsz „Krycie”, jeśli chcesz widzieć tekst pod spodem.",
+     "Gdy potrzebujesz miejsca, kliknij ⌄ i zwiń okno do etykiety z tytułem lub małej ikony."
+    ]
+   },
+   {
+    "h": "Nad dokumentem, w którym piszesz",
+    "p": [
+     "Przy pulpicie, który tylko czytasz, włącz „Przepuszczanie kliknięć”. Kliknięcia trafiają wtedy do programu pod spodem, jakby strona była wydrukowana na szkle. Naciśnij Ctrl+Alt+T, aby to wyłączyć. Przy czacie, w którym piszesz, zostaw tę opcję wyłączoną."
+    ]
+   },
+   {
+    "h": "Gdy udostępniasz ekran",
+    "p": [
+     "Gdy udostępniasz cały ekran, okno na wierzchu widzą wszyscy. Na spotkaniu udostępniaj tylko okno, które prezentujesz, albo najpierw zwiń czat."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jak utrzymać ChatGPT zawsze na wierzchu w Windows?",
+    "a": "Przypnij okno przeglądarki w PowerToys (Win+Ctrl+T) albo otwórz stronę ChatGPT w FloatWeb+ i włącz „Zawsze na wierzchu”. Drugi sposób daje małe okno bez kart, które otwiera się ponownie w tym samym miejscu."
+   },
+   {
+    "q": "Czy mogę mieć na ekranie dwa pulpity z danymi jednocześnie?",
+    "a": "Tak. W PowerToys możesz przypiąć kilka okien. W FloatWeb+ otwarcie więcej niż jednej strony naraz należy do Pro."
+   },
+   {
+    "q": "Czy pulpit aktualizuje się w małym oknie?",
+    "a": "Tak, jeśli strona aktualizuje się sama, tak jak w zwykłym oknie przeglądarki."
+   },
+   {
+    "q": "Czy muszę zalogować się ponownie?",
+    "a": "W FloatWeb+ raz na każdej stronie, bo to osobna przeglądarka. Potem pozostajesz zalogowany tak długo, jak pozwala na to strona."
+   }
+  ]
+ },
+ "countdown-timer-presentation-exam-windows": {
+  "app": "floattimerwin",
+  "updated": "2026-12-30",
+  "title": "Jak wyświetlić odliczanie czasu na komputerze podczas prezentacji lub egzaminu",
+  "desc": "Miej pozostały czas na widoku nad PowerPointem, przeglądarką lub stroną na pełnym ekranie. Darmowe sposoby w Windows, pływające karteczki z minutnikiem i co sprawdzić, gdy ekran jest wyświetlany z projektora lub udostępniany.",
+  "intro": "Najpierw zdecyduj, kto ma widzieć czas. Jeśli potrzebujesz go tylko ty, trzymaj mały minutnik na własnym ekranie. Jeśli ma go widzieć cała sala, jak na egzaminie lub warsztatach, umieść duży minutnik na ekranie z projektora. Aplikacja Zegar w Windows może utrzymać jeden minutnik na wierzchu, a FloatTimer+ (nasza aplikacja) wyświetla minutniki jako małe pływające karteczki, które możesz ustawić w dowolnym miejscu i skalować.",
+  "sections": [
+   {
+    "h": "Za darmo w Windows: aplikacja Zegar",
+    "p": [
+     "Otwórz Zegar, uruchom minutnik, powiększ go i wybierz „Keep on top” (zawsze na wierzchu). Małe okno z czasem pozostaje nad innymi oknami. Na jeden minutnik w zwykłym oknie to wystarczy."
+    ]
+   },
+   {
+    "h": "Tylko dla ciebie: Widok prezentera w PowerPoincie",
+    "p": [
+     "Gdy podłączony jest drugi ekran, Widok prezentera pokazuje na twoim ekranie, ile czasu minęło, a publiczność widzi tylko slajdy. Czas liczony jest w górę, a nie w dół, więc przy ustalonym czasie wystąpienia trzeba samemu obliczyć, ile zostało, albo umieścić odliczanie na własnym ekranie."
+    ]
+   },
+   {
+    "h": "Odliczanie nad wszystkim: FloatTimer+ dla Windows",
+    "p": [
+     "Każdy minutnik to karteczka, która pozostaje nad innymi oknami i nigdy nie przejmuje klawiatury od programu, z którego korzystasz. Możesz przejść strzałką do następnego slajdu bez wcześniejszego klikania z powrotem w prezentację."
+    ],
+    "steps": [
+     "Zainstaluj FloatTimer+ z Microsoft Store.",
+     "Utwórz minutnik o długości wystąpienia lub egzaminu i wyświetl go jako pływającą karteczkę.",
+     "Przeciągnij karteczkę do rogu i zmień jej rozmiar: mała dla ciebie, duża dla całej sali.",
+     "Na początku kliknij ▶. Pasek pokazuje pozostały czas."
+    ]
+   },
+   {
+    "h": "Egzaminy i zajęcia",
+    "p": [
+     "W sali przeciągnij karteczkę na ekran z projektora i powiększ ją tak, by dało się ją odczytać z ostatniego rzędu. Jeśli grupy kończą o różnych porach, użyj osobnego minutnika dla każdej. Wyświetlanie kilku pływających karteczek jednocześnie należy do Pro.",
+     "Niektóre programy egzaminacyjne blokują komputer i zamykają lub zasłaniają wszystkie inne okna. Minutnik na tym samym komputerze wtedy nie zadziała. Użyj zegara w programie egzaminacyjnym albo drugiego urządzenia."
+    ]
+   },
+   {
+    "h": "Przetestuj to wcześniej",
+    "p": [
+     "Uruchom pokaz slajdów, sprawdź, czy minutnik pozostaje widoczny, i przejdź do następnego slajdu. Gdy podczas wideorozmowy udostępniasz jedno okno, minutnika zwykle nie widać, a gdy udostępniasz cały ekran, jest widoczny. Wyłącz lub ścisz dźwięk alarmu, jeśli nikt nie powinien go słyszeć."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jak wyświetlić odliczanie nad PowerPointem?",
+    "a": "Umieść minutnik nad innymi oknami, używając „Keep on top” w aplikacji Zegar w Windows albo karteczki FloatTimer+, a potem uruchom pokaz slajdów i sprawdź, czy pozostaje widoczny."
+   },
+   {
+    "q": "Czy mogę widzieć minutnik tylko ja, a publiczność nie?",
+    "a": "Tak, przy dwóch ekranach. Zostaw minutnik na własnym ekranie, a z projektora wyświetlaj drugi. Przy jednym ekranie wszyscy widzą to, co ty."
+   },
+   {
+    "q": "Czy jest minutnik, który nie odbiera fokusu slajdom?",
+    "a": "Karteczki FloatTimer+ nigdy nie przejmują fokusu, więc strzałki nadal działają w PowerPoincie po kliknięciu karteczki."
+   },
+   {
+    "q": "Czy mogę pokazać dwa odliczania, na przykład dla egzaminu i dla dodatkowego czasu?",
+    "a": "Tak. W FloatTimer+ możesz utworzyć minutnik dla każdego z nich. Wyświetlanie ich jednocześnie należy do Pro."
+   }
+  ]
+ }
+}

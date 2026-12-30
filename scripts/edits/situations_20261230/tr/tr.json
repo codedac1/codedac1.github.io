@@ -1,0 +1,433 @@
+{
+ "open-app-when-car-head-unit-wakes-android": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Android araç multimedyası uykudan uyanınca Waze veya Google Haritalar otomatik nasıl açılır",
+  "desc": "Yalnızca açılışta çalışan otomatik başlatma uygulamaları araçta çoğu zaman işe yaramaz, çünkü multimedya cihazı yeniden başlamaz, uykuya geçer. Aracı her çalıştırdığınızda navigasyonu ve müziği nasıl açacağınızı anlatıyoruz.",
+  "intro": "Android araç multimedya cihazlarının çoğu, aracı çalıştırdığınızda yeniden başlamaz. Uykudan uyanır; bu yüzden yalnızca yeniden başlatmadan sonra çalışan bir uygulamaya hiç sıra gelmez. Ekran uyandığında harekete geçen bir uygulama gerekir. AutoStart+'ta (bizim uygulamamız) tam da bunun için bir Araç modu vardır. Kuralı kendiniz oluşturursanız MacroDroid gibi bir otomasyon uygulaması da bunu yapabilir.",
+  "sections": [
+   {
+    "h": "Cihazınız uykuya mı geçiyor, yeniden mi başlıyor?",
+    "p": [
+     "Aracı on dakika kapatıp yeniden çalıştırın. Ekran bir iki saniyede geliyor ve son kullandığınız uygulama hâlâ oradaysa cihaz uykudaydı. Üreticinin logosunu görüyor ve Android'in yüklenmesini bekliyorsanız cihaz yeniden başlamıştır.",
+     "Birçok cihaz ikisini de yapar: kısa duraklamalarda uyur, daha uzun süre sonra tamamen kapanır. En iyisi iki duruma da hazırlıklı olmaktır."
+    ]
+   },
+   {
+    "h": "Önce cihazın kendi ayarlarına bakın",
+    "p": [
+     "Bazı multimedya cihazlarında araç çalışınca navigasyon uygulamasını veya son kullanılan uygulamayı açan bir ayar bulunur. Adı ve yeri üreticiye göre değişir; araç ayarlarına veya fabrika ayarları menüsüne bakın. Sizinkinde varsa ve tek uygulama yetiyorsa başka bir şeye ihtiyacınız yoktur."
+    ]
+   },
+   {
+    "h": "AutoStart+ ile ayarlayın",
+    "p": [
+     "Araç modu, ekran 3 dakika veya daha uzun süre kapalı kaldıktan sonra açıldığında uygulamalarınızı açar. AutoStart+ gerçek bir yeniden başlatmadan sonra da onları açar, yani iki durum da karşılanır. Root gerekmez."
+    ],
+    "steps": [
+     "AutoStart+'ı multimedya cihazına Google Play'den yükleyin ve açın.",
+     "Waze, Google Haritalar, Spotify veya kullandığınız başka bir uygulamayı ekleyin. İlk açılması gereken uygulama en üstte olacak şekilde satırları sürükleyin.",
+     "İstendiğinde “Diğer uygulamaların üzerinde göster” iznini verin. Bu izin olmadan Android açılışı engeller.",
+     "Ayarlar'ı açın ve “Araç modu”nu etkinleştirin.",
+     "Ekranı 3 dakikadan uzun süre kapatın veya aracı kapatın, sonra yeniden çalıştırın. Uygulamalarınız açılır."
+    ]
+   },
+   {
+    "h": "Uygulamalar çok erken açılıyorsa veya hiç açılmıyorsa",
+    "p": [
+     "Cihaz uyandıktan hemen sonra GPS'e, Bluetooth'a veya internete hâlâ bağlanıyor olabilir. Pro'da ilk uygulama için “Açmadan önce bekle” ve “Uygulamalar arası süre” değerlerini ayarlayabilirsiniz.",
+     "Bazı multimedya cihazları uykuya geçerken arka plan uygulamalarını kapatır. O zaman Araç modu ekranın yeniden açıldığını fark edemez. Cihazın ayarlarında pil, uyku veya arka plan uygulamaları listesini bulun ve AutoStart+'a orada izin verin."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Araç multimedyası açılınca Waze'i otomatik açan uygulama hangisi?",
+    "a": "Araç modu açıkken AutoStart+ bunu yapar. Seçtiğiniz uygulamaları, ekran 3 dakika veya daha uzun süre sonra uyandığında ve tam bir yeniden başlatmadan sonra açar. Ekran açılınca çalışan bir kuralı kendiniz kurarsanız MacroDroid de aynısını yapabilir."
+   },
+   {
+    "q": "Otomatik başlatma uygulamam araçta neden yalnızca bazen çalışıyor?",
+    "a": "Büyük olasılıkla yalnızca yeniden başlatmaya tepki veriyordur. Multimedya cihazları araç kapalıyken genellikle uyur ve ancak arada bir yeniden başlar, bu yüzden uygulama yalnızca o günlerde çalışır."
+   },
+   {
+    "q": "Araç modunu telefonumda da açmalı mıyım?",
+    "a": "Hayır. Yanınızda taşıdığınız telefonda, ekran birkaç dakika kapalı kaldığı her seferde uygulamalarınız açılırdı. Araç modu, araca yerleşik ekranlar içindir."
+   },
+   {
+    "q": "Navigasyonu ve müziği birlikte açabilir mi?",
+    "a": "Evet. İkisini de ekleyin ve sıralayın. En son açılan önde kalır; bu yüzden görmek istediğiniz uygulamayı sona koyun."
+   }
+  ]
+ },
+ "keep-car-head-unit-landscape-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Android araç multimedyasında tüm uygulamalar yatay ekranda nasıl tutulur",
+  "desc": "Bazı uygulamalar araç ekranında yan ya da dar, dikey bir şerit olarak açılır. Android multimedya cihazında root olmadan yatay ekranı nasıl zorunlu kılacağınızı ve direnen uygulamalarla ne yapacağınızı anlatıyoruz.",
+  "intro": "Yalnızca dikey yönü destekleyen telefon uygulamaları araç ekranını yan çevirebilir. Bunu önlemek için bir ekran döndürme uygulamasıyla tüm cihazı yatay yöne zorlayın. Root gerekmez. Rotate+ (bizim uygulamamız) bunu tek dokunuşla yapar; Rotation Control da uzun süredir kullanılan bir başka seçenektir.",
+  "sections": [
+   {
+    "h": "Önce cihazın kendi ayarını kontrol edin",
+    "p": [
+     "Ayarlar > Ekran bölümünü açın ve otomatik döndürme veya ekran yönü seçeneğini arayın. Bazı cihazlarda bu, fabrika ayarları menüsündedir. Otomatik döndürmeyi kapatmak tüm uygulamaları yatay tutuyorsa işiniz bitmiştir. Ancak dikey yönü kendisi isteyen uygulamalarda bu genellikle işe yaramaz."
+    ]
+   },
+   {
+    "h": "Rotate+ ile yatay ekranı zorunlu kılın",
+    "p": [
+     "Rotate+, Google Play bulunan ve Android 8.0 veya üzerini çalıştıran multimedya cihazlarında çalışır. Kurulum ekranları geniş ve alçak ekranlara göre düzenlenmiştir."
+    ],
+    "steps": [
+     "Rotate+'ı multimedya cihazına yükleyin ve açın.",
+     "İstendiğinde “Diğer uygulamaların üzerinde göster” iznini verin.",
+     "“Yatay”a dokunun. Görüntü baş aşağıysa “Ters yatay”a dokunun.",
+     "Cihaz yeniden başladıktan sonra da devam etmesi için Ayarlar'da “Açılışta başlat”ı açın.",
+     "Daha önce yan dönen uygulamayı açıp kontrol edin."
+    ]
+   },
+   {
+    "h": "Bir uygulama ekranı geri çeviriyorsa",
+    "p": [
+     "“Yönü koru”yu açın. Rotate+ bir uygulama yönü değiştirdiğinde yatayı geri getirir; uygulama direnmeye devam ederse ekran sürekli gidip gelmesin diye denemeyi bırakır.",
+     "Sorun yalnızca bir iki uygulamadaysa diğerlerine dokunmadan sadece onlar için kural oluşturabilirsiniz. Kural, uygulama açılınca uygulanır ve siz çıkınca sona erer."
+    ]
+   },
+   {
+    "h": "Zorlamanın düzeltemeyeceği şeyler",
+    "p": [
+     "Yalnızca dikey yön için tasarlanmış bir uygulama yataya zorlandığında gerilmiş görünebilir veya düğmeleri kesilebilir. Bu, uygulamaya bağlıdır. Kullanılamaz hâldeyse aynı hizmetin araç veya tablet sürümünü arayın.",
+     "Bazı multimedya cihazları, döndürme uygulamalarını yok sayan değiştirilmiş bir Android sürümü kullanır. Ekran dönmezse Rotate+ bunu size bildirir ve “Değiştir” düğmesi başka bir yöntem dener. O da işe yaramazsa cihaz buna izin vermiyordur."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Android araç multimedyasını yatay tutan uygulama hangisi?",
+    "a": "Rotate+ ve Rotation Control, root olmadan her uygulamayı yatay yöne zorlayabilir. Rotate+'ta “Yatay”a dokunun ve “Açılışta başlat”ı açın."
+   },
+   {
+    "q": "Bazı uygulamaları açınca araç ekranım neden yan dönüyor?",
+    "a": "Bu uygulamalar Android'den dikey yön ister. Telefon bu durumda dik kalır, ama sabit bir araç ekranı onları yan ya da dar bir şerit olarak gösterir."
+   },
+   {
+    "q": "Root gerekir mi?",
+    "a": "Hayır. Rotate+ “Diğer uygulamaların üzerinde göster” iznini kullanır. Tek tek uygulamalara özel kurallar için, hangi uygulamanın açık olduğunu bilebilmesi amacıyla Erişilebilirlik veya kullanım erişimi de gerekir."
+   },
+   {
+    "q": "Aracı yeniden çalıştırdıktan sonra da çalışır mı?",
+    "a": "Evet, “Açılışta başlat” açıksa çalışır. Cihaz yalnızca uykudaysa Rotate+ eskisi gibi devam eder."
+   }
+  ]
+ },
+ "teleprompter-bluetooth-remote-mirror-android": {
+  "app": "floatprompter",
+  "updated": "2026-12-30",
+  "title": "Android teleprompter uygulamasında Bluetooth kumanda ve ayna modu nasıl kullanılır",
+  "desc": "Teleprompter camı için aynalanmış metin gerekir, kumanda ise telefona dokunmaktan kurtarır. İkisini Android'de nasıl ayarlayacağınızı, hangi kumandaların çalıştığını ve satın almadan önce neye bakacağınızı anlatıyoruz.",
+  "intro": "Teleprompter camı için uygulamada iki şey gerekir: aynalanmış metin ve uzaktan kontrol. FloatPrompter+'ta (bizim uygulamamız) tam ekranda ve uygulama içinde kayıt yaparken ikisi de vardır. Elegant Teleprompter da aynalanmış metin ve Bluetooth kumanda desteği sunar.",
+  "sections": [
+   {
+    "h": "Ayna modu ne işe yarar",
+    "p": [
+     "Teleprompter camı telefonun ekranını yansıtır, bu yüzden normal metin ters okunur. “Sol–sağ aynala” metni düzeltir. “Baş aşağı çevir”, telefonun diğer yönde durduğu düzenekler içindir. Doğrudan telefondan okuyorsanız ikisini de kapalı bırakın."
+    ]
+   },
+   {
+    "h": "Hangi kumandalar çalışır",
+    "p": [
+     "Android, küçük kumandaların çoğunu klavye olarak görür: kamera deklanşör düğmeleri, sunum kumandaları, sayfa çeviriciler ve ayak pedalları. FloatPrompter+ bunların genellikle gönderdiği tuşlara tepki verir.",
+     "Oynat veya duraklat: Boşluk, Enter, medya oynatma düğmesi veya kulaklık düğmesi. Metinde ileri veya geri: ses kısma ve açma, Page Down ve Page Up, aşağı ve yukarı ok ya da sonraki ve önceki parça. Daha hızlı veya daha yavaş: sağ ve sol ok.",
+     "Yalnızca üreticisinin kendi uygulamasıyla çalışan bir kumanda işe yaramaz. Satın almadan önce Bluetooth klavye, sunum kumandası veya medya kumandası olarak çalıştığının belirtilip belirtilmediğine bakın."
+    ]
+   },
+   {
+    "h": "FloatPrompter+ ile ayarlayın",
+    "p": [],
+    "steps": [
+     "Kumandayı açın ve telefonda Ayarlar > Bluetooth bölümünden eşleştirin.",
+     "Metninizi FloatPrompter+'ta açın ve “Tam ekran”a dokunun.",
+     "Teleprompter camı kullanıyorsanız “Ayna modu”nu açın ve “Sol–sağ aynala”yı seçin.",
+     "Kumandanın düğmelerine basıp her birinin ne yaptığına bakın.",
+     "Hızı, kalan süre istediğiniz uzunluğa denk gelecek şekilde ayarlayın, başa dönün ve telefonu yerine koyun."
+    ]
+   },
+   {
+    "h": "Kumanda ve yüzen pencere",
+    "p": [
+     "Kumanda, tam ekranda ve FloatPrompter+'ta kayıt yaparken çalışır. Başka bir kamera uygulamasının üstündeki yüzen pencereyi kontrol etmez, çünkü Android tuş basışlarını öndeki uygulamaya gönderir. Deklanşör kumandasında bu, basışı kameranın alacağı anlamına gelir.",
+     "Kumandayı ve videoyu aynı anda istiyorsanız kaydı FloatPrompter+ içinde yapın. İlk basış geri sayımı ve kaydı başlatır, sonraki basışlar metni duraklatır ve sürdürür."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bluetooth kumanda ve ayna moduyla çalışan Android teleprompter uygulaması hangisi?",
+    "a": "FloatPrompter+ tam ekranda ikisini de yapar; kumanda uygulama içinde kayıt yaparken de çalışır. Elegant Teleprompter da aynalanmış metin ve Bluetooth kumanda desteği olan bir başka uygulamadır."
+   },
+   {
+    "q": "Ucuz bir kamera deklanşör kumandası kullanabilir miyim?",
+    "a": "Genellikle evet. Çoğu bir ses tuşu gönderir ve FloatPrompter+ bunu alınca metni kaydırır. Duraklatmak ve sürdürmek için oynatma veya Enter düğmesi de olan bir kumanda gerekir."
+   },
+   {
+    "q": "Kumandam neden yüzen pencereyi kontrol etmiyor?",
+    "a": "Android tuş basışlarını yalnızca öndeki uygulamaya, yani kamera uygulamanıza gönderir. Tam ekranı kullanın veya kaydı FloatPrompter+ içinde yapın."
+   },
+   {
+    "q": "Aynalanmış metin videomda görünür mü?",
+    "a": "Hayır. Kamera camın arkasından çeker ve telefonun ekranını değil, sizi kaydeder."
+   }
+  ]
+ },
+ "hide-id-number-on-id-card-photo-android": {
+  "app": "photocleaner",
+  "updated": "2026-12-30",
+  "title": "Kimlik fotoğrafı göndermeden önce kimlik numarası nasıl kapatılır (Android)",
+  "desc": "Ev sahipleri, oteller ve internet mağazaları kimlik fotoğrafı ister. Numarayı Google Fotoğraflar veya çevrimdışı bir uygulamayla geri getirilemeyecek şekilde nasıl kapatacağınızı ve göndermeden önce neyi kontrol edeceğinizi anlatıyoruz.",
+  "intro": "Numarayı düz renkli bir kutuyla kapatın, bir kopya kaydedin ve kopyayı gönderin. Bunu Google Fotoğraflar'daki “Redact” aracıyla ya da PhotoCleaner+ (bizim uygulamamız) ile yapabilirsiniz; PhotoCleaner+ olası kimlik numaralarını, yüzleri ve telefon numaralarını sizin için bulur ve fotoğrafı yüklemeden çalışır. Bulanıklaştırma, fosforlu kalem veya ince kalem kullanmayın.",
+  "sections": [
+   {
+    "h": "Gerçekten neye ihtiyaçları olduğunu sorun",
+    "p": [
+     "Karşı tarafa çoğu zaman yalnızca adınız ve fotoğrafınız ya da yalnızca yaşınızın kanıtı gerekir. Bir şey göndermeden önce sorun ve geri kalanı kapatın. Bazı kurumlar numaranın tamamına gerçekten ihtiyaç duyar ve kapatılmış bir kopya orada reddedilebilir. Bu durumda sohbet veya e-postadan daha güvenli bir teslim yolu isteyin."
+    ]
+   },
+   {
+    "h": "Neleri kapatmalı",
+    "p": [
+     "Kimlik veya pasaport numarasını, gerekmiyorsa doğum tarihini ve adresi de kapatın. İmzayı ve varsa barkodu veya QR kodunu unutmayın: aynı bilgiler bunlarda telefonun okuyabileceği biçimde bulunabilir. Pasaportta fotoğraflı sayfanın altındaki iki satır harf ve rakamı da kapatın, çünkü numarayı ve doğum tarihini tekrar ederler."
+    ]
+   },
+   {
+    "h": "Google Fotoğraflar ile",
+    "p": [
+     "Fotoğrafı açın ve Düzenle > İşaretleme > Redact'e dokunun (bazı telefonlarda Düzenle > Araçlar > İşaretleme), sonra numaranın üzerini çizin. Başka bir galeri uygulamasında içi dolu bir şekil veya tamamen opak bir kalem kullanın."
+    ]
+   },
+   {
+    "h": "PhotoCleaner+ ile",
+    "p": [
+     "Telefonunuzda çalışır, galeri izni istemez ve hiçbir şey yüklemez."
+    ],
+    "steps": [
+     "Kimliğinizin fotoğrafını PhotoCleaner+'ta açın.",
+     "Önerdiği kutuları kontrol edin. Adres, imza veya barkod gibi atladıklarını “Kutu” ile ekleyin.",
+     "Kapatma biçimi olarak “Düz”ü seçin.",
+     "“Dışa aktar”a dokunun ve kopyayı kaydedin veya paylaşın. Orijinal değişmez, kopyada konum bilgisi bulunmaz."
+    ]
+   },
+   {
+    "h": "Gönder'e basmadan önce",
+    "p": [
+     "Kopyayı açın, yakınlaştırın ve her kutunun kenarlarına bakın. Galeride hemen yanında duran orijinali değil, kopyayı eklediğinizden emin olun. Kopyanın üzerine kimin için olduğunu ve tarihi de yazabilirsiniz; böylece başka yerde kullanılması zorlaşır."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kimlik fotoğrafındaki kimlik numarasını gizleyen bir uygulama var mı?",
+    "a": "Android için PhotoCleaner+, olası kimlik numaraları için kutular önerir ve onları telefonunuzda düz renkli bir maskeyle kapatır. Google Fotoğraflar'da ise numaranın üzerini elle çizmek için “Redact” aracı vardır."
+   },
+   {
+    "q": "Biri siyah kutuyu kaldırabilir mi?",
+    "a": "Dışa aktarılmış bir resimden kaldıramaz. Düz renkli kutu, altındaki piksellerin yerine geçer. Bulanıklaştırma ve yarı saydam kalemler farklıdır: numarayı çıkarmaya yetecek kadar iz bırakabilirler."
+   },
+   {
+    "q": "Bunun için çevrimiçi bir araç kullanmak güvenli mi?",
+    "a": "Çevrimiçi araç, genellikle kimliğinizi önce başkasının sunucusuna yüklemek demektir. Çevrimdışı çalışan bir uygulamada buna gerek kalmaz."
+   },
+   {
+    "q": "Aynısını PDF ile yapabilir miyim?",
+    "a": "Evet. PhotoCleaner+ çok sayfalı PDF'leri açar. Dışa aktarmadan önce her sayfayı kontrol edin."
+   }
+  ]
+ },
+ "make-quiet-video-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Android'de sesi çok kısık olan videonun sesi nasıl yükseltilir",
+  "desc": "Bir ders, eski bir klip veya sohbetten gelen videodaki ses, tam seste bile çok mu kısık? Ne zaman izlerken sesi yükselteceğinizi, ne zaman daha yüksek sesli bir kopya kaydedeceğinizi ve ikisini nasıl yapacağınızı anlatıyoruz.",
+  "intro": "Bu, videoyu yalnızca duymak mı yoksa daha yüksek sesli bir kopya saklamak mı istediğinize bağlıdır. Duymak için telefonun sesini, çoğu video, sohbet ve yayın uygulamasında çalışan VolumeBooster+ (bizim uygulamamız) gibi bir ses yükselticiyle artırın. Daha yüksek sesli bir sürümü göndermek veya yüklemek için bir video düzenleyici kullanın ve klibin sesini orada artırın.",
+  "sections": [
+   {
+    "h": "Önce bunları deneyin",
+    "p": [
+     "Video oynarken medya sesini açın ve video uygulamasının kendi ses kaydırıcısını da kontrol edin. Kulaklık deneyin: kısık bir sesi, etraftaki gürültü olmadan takip etmek çok daha kolaydır. Diğer videoların sesi yeterliyse kısık olan kaydın kendisidir ve sonraki adımlar işe yarar."
+    ]
+   },
+   {
+    "h": "Yalnızca duymak istiyorsanız: telefonun sesini yükseltin",
+    "p": [
+     "Video telefonunuzda bir dosyaysa ücretsiz oynatıcı VLC kendi başına %100'ün üzerine çıkabilir. YouTube'daki, tarayıcıdaki, sohbetteki veya ders uygulamasındaki videolar için farklı uygulamalarda çalışan bir şey gerekir."
+    ],
+    "steps": [
+     "VolumeBooster+'ı yükleyin ve “Başla”ya dokunun. Önce cihaz sesi yükselir, sonra güçlendirme eklenir.",
+     "Videoyu oynatın.",
+     "Gerekirse daha yüksek bir seviyeye dokunun: %125, %150 veya %225. En yüksek aralık Pro'ya dahildir.",
+     "Konuşma için ekolayzır hazır ayarlarını deneyin ve sesin en net olduğunu seçin.",
+     "Müzik veya başka bir video oynatmadan önce %100'e dönün."
+    ]
+   },
+   {
+    "h": "Yüksek sesli kopya istiyorsanız: klibi düzenleyin",
+    "p": [
+     "Videoyu CapCut, InShot veya VN gibi bir düzenleyicide açın, klibe dokunun, sesini artırın ve bir kopyayı dışa aktarın. Azar azar artırın ve en yüksek sesli bölümü dinleyin, çünkü zaten yüksek olan sesler cızırdamaya başlayabilir.",
+     "VolumeBooster+ dosyayı değiştirmez. Videoyu birine gönderirseniz onda da eskisi kadar kısık olur."
+    ]
+   },
+   {
+    "h": "Güçlendirme ne yapabilir, ne yapamaz",
+    "p": [
+     "En çok kısık kayıtlar kazanır, çünkü üstlerinde hâlâ pay vardır. Güçlendirme, kayıttaki hışırtıyı ve gürültüyü de yükseltir; mikrofonun hiç yakalamadığı sözleri ise geri getiremez.",
+     "Kulaklıkla dikkatli olun. Kısık bir video bitip yüksek sesli bir video başladığında ani artış kulağınızı acıtabilir. Güvenli, Dikkat ve Tehlike renklerini izleyin ve işiniz bitince güçlendirmeyi azaltın."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Android'de kısık sesli videonun sesini hangi uygulama yükseltir?",
+    "a": "Herhangi bir uygulamada daha yüksek duymak için VolumeBooster+ gibi bir ses yükseltici kullanın. Telefonunuzdaki bir dosya için VLC oynatıcısı da %100'ün üzerine çıkabilir. Daha yüksek sesli bir kopya kaydetmek için CapCut gibi bir düzenleyici kullanın."
+   },
+   {
+    "q": "Diğerleri normalken bir videonun sesi neden bu kadar kısık?",
+    "a": "Düşük bir seviyede kaydedilmiş veya yüklenmiştir; örneğin konuşan kişi mikrofondan uzaktaydı. Telefonunuz onu olduğu gibi oynatır."
+   },
+   {
+    "q": "YouTube'un veya bir ders uygulamasının sesini yükseltebilir miyim?",
+    "a": "Çoğu durumda evet. VolumeBooster+ tek bir uygulamanın değil, telefonun ses çıkışını yükseltir. Bazı telefonlar ve uygulamalar sesi kendine göre işler, bu yüzden önce kısa bir videoyla deneyin."
+   },
+   {
+    "q": "Güçlendirme telefonumun hoparlörüne zarar verir mi?",
+    "a": "Çok yüksek seviyede uzun süre çalmak küçük bir hoparlörü zorlayabilir. Ses cızırdıyorsa bir seviye aşağı inin."
+   }
+  ]
+ },
+ "keep-dashboard-ai-chat-on-screen-windows": {
+  "app": "floatwebwin",
+  "updated": "2026-12-30",
+  "title": "Windows'ta çalışırken ChatGPT veya bir gösterge paneli ekranda nasıl sabit tutulur",
+  "desc": "ChatGPT, Claude, bir borsa sayfası veya izleme paneli, siz tıklar tıklamaz işinizin arkasında kaybolur. Windows'ta görünür tutmanın dört yolu ve hangisinin hangi ekrana uygun olduğu.",
+  "intro": "Geniş bir monitörde iki pencereyi Win+Z ile yan yana koyun. Buna yer olmayan bir dizüstünde sayfayı üstte duran küçük bir pencerede tutun. PowerToys, zaten kullandığınız tarayıcı penceresini sabitleyebilir. FloatWeb+ (bizim uygulamamız) sayfayı kendi küçük penceresinde açar; bu pencere yarı saydam yapılabilir ve bir dahaki sefere aynı yerde açılır.",
+  "sections": [
+   {
+    "h": "Pencereleri yan yana yerleştirme",
+    "p": [
+     "Win+Z tuşlarına basıp bir düzen seçin ya da bir pencere için Win+Sol ok, diğeri için Win+Sağ ok tuşlarına basın. Hiçbir şey üst üste gelmez, yüklenecek bir şey de yoktur. Sayfa ekranın bir bölümünü sürekli kapladığı için bu yol büyük monitörlere uygundur."
+    ]
+   },
+   {
+    "h": "Tarayıcınızı PowerToys ile sabitleyin",
+    "p": [
+     "Microsoft PowerToys'u yükleyin, sohbetin veya panelin bulunduğu tarayıcı penceresine tıklayın ve Win+Ctrl+T tuşlarına basın. Tuşlara yeniden basana kadar üstte kalır. Oturumlarınız ve uzantılarınız korunur. Ancak pencerede sekmeler ve adres çubuğu da kalır; bu yüzden çok küçülmez ve her yeniden başlatmadan sonra yeniden sabitlemeniz gerekir.",
+     "Chrome veya Edge'deki pencere içinde pencere özelliği videolar içindir. Sohbette veya panelde işe yaramaz."
+    ]
+   },
+   {
+    "h": "Tek sayfa için küçük bir pencere: FloatWeb+",
+    "p": [
+     "Bu yol, gün boyu baktığınız sayfalara uygundur."
+    ],
+    "steps": [
+     "FloatWeb+'ı Microsoft Store'dan yükleyin, sohbetin veya panelin adresini yazın ve “Ekle”ye tıklayın.",
+     "Siteye tıklayın. Kendi penceresinde açılır. Site isterse bir kez oturum açın.",
+     "⋮ simgesine tıklayın ve “Her zaman üstte”yi seçin.",
+     "Pencereyi bir köşeye sürükleyin ve istediğiniz kadar küçültün. Arkasındaki metni görmek isterseniz “Opaklık” değerini düşürün.",
+     "Yere ihtiyacınız olduğunda ⌄ simgesine tıklayıp pencereyi bir başlık etiketine veya küçük bir simgeye küçültün."
+    ]
+   },
+   {
+    "h": "Yazı yazdığınız bir belgenin üstünde",
+    "p": [
+     "Yalnızca okuduğunuz bir panel için “Tıklama geçirme”yi açın. Tıklamalarınız, sayfa cama basılmış gibi arkadaki programa gider. Kapatmak için Ctrl+Alt+T tuşlarına basın. İçine yazdığınız bir sohbette kapalı bırakın."
+    ]
+   },
+   {
+    "h": "Ekran paylaşırken",
+    "p": [
+     "Tüm ekranınızı paylaştığınızda üstteki pencereyi herkes görür. Toplantıda yalnızca sunduğunuz pencereyi paylaşın veya önce sohbeti küçültün."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Windows'ta ChatGPT'yi her zaman üstte nasıl tutarım?",
+    "a": "Tarayıcı penceresini PowerToys ile (Win+Ctrl+T) sabitleyin ya da ChatGPT sitesini FloatWeb+'ta açıp “Her zaman üstte”yi etkinleştirin. İkinci yol size sekmesiz, aynı yerde yeniden açılan küçük bir pencere verir."
+   },
+   {
+    "q": "Ekranda aynı anda iki panel tutabilir miyim?",
+    "a": "Evet. PowerToys ile birden fazla pencereyi sabitleyebilirsiniz. FloatWeb+'ta aynı anda birden fazla sitenin açık olması Pro'ya dahildir."
+   },
+   {
+    "q": "Panel küçük pencerede güncellenmeye devam eder mi?",
+    "a": "Evet, sayfa normal bir tarayıcı penceresinde olduğu gibi kendiliğinden güncelleniyorsa devam eder."
+   },
+   {
+    "q": "Yeniden oturum açmam gerekir mi?",
+    "a": "FloatWeb+'ta her site için bir kez gerekir, çünkü ayrı bir tarayıcıdır. Sonrasında site izin verdiği sürece oturumunuz açık kalır."
+   }
+  ]
+ },
+ "countdown-timer-presentation-exam-windows": {
+  "app": "floattimerwin",
+  "updated": "2026-12-30",
+  "title": "Sunum veya sınav sırasında bilgisayar ekranında geri sayım sayacı nasıl gösterilir",
+  "desc": "Kalan süreyi PowerPoint'in, tarayıcının veya tam ekran bir sayfanın üstünde göz önünde tutun. Windows'taki ücretsiz yollar, yüzen zamanlayıcı kartları ve ekran yansıtılırken ya da paylaşılırken neyi kontrol edeceğiniz.",
+  "intro": "Önce süreyi kimin göreceğine karar verin. Yalnızca size gerekiyorsa kendi ekranınızda küçük bir zamanlayıcı tutun. Sınavda veya atölyede olduğu gibi tüm salon görecekse yansıtılan ekrana büyük bir zamanlayıcı koyun. Windows'taki Saat uygulaması bir zamanlayıcıyı üstte tutabilir; FloatTimer+ (bizim uygulamamız) ise zamanlayıcıları yerini ve boyutunu değiştirebileceğiniz küçük yüzen kartlar olarak gösterir.",
+  "sections": [
+   {
+    "h": "Windows'ta ücretsiz: Saat uygulaması",
+    "p": [
+     "Saat uygulamasını açın, bir zamanlayıcı başlatın, genişletin ve “Keep on top”ı (üstte tut) seçin. Süreyi gösteren küçük bir pencere diğer pencerelerin üstünde kalır. Normal bir penceredeki tek zamanlayıcı için bu yeterlidir."
+    ]
+   },
+   {
+    "h": "Yalnızca sizin için: PowerPoint Sunucu Görünümü",
+    "p": [
+     "İkinci bir ekran bağlıyken Sunucu Görünümü, geçen süreyi sizin ekranınızda gösterir; izleyiciler yalnızca slaytları görür. Süre geriye değil ileriye doğru sayar. Bu yüzden süreniz sınırlıysa kalanı kendiniz hesaplamanız ya da kendi ekranınıza bir geri sayım koymanız gerekir."
+    ]
+   },
+   {
+    "h": "Her şeyin üstünde geri sayım: FloatTimer+ for Windows",
+    "p": [
+     "Her zamanlayıcı, diğer pencerelerin üstünde kalan ve kullandığınız programdan klavyeyi asla almayan bir karttır. Önce sunuma tıklamadan, ok tuşlarıyla sonraki slayta geçebilirsiniz."
+    ],
+    "steps": [
+     "FloatTimer+'ı Microsoft Store'dan yükleyin.",
+     "Konuşmanızın veya sınavın süresi kadar bir zamanlayıcı oluşturun ve yüzdürün.",
+     "Kartı bir köşeye sürükleyin ve boyutlandırın: kendiniz için küçük, salon için büyük.",
+     "Başlarken ▶ simgesine tıklayın. Bir çubuk kalan süreyi gösterir."
+    ]
+   },
+   {
+    "h": "Sınavlar ve dersler",
+    "p": [
+     "Salon için kartı yansıtılan ekrana sürükleyin ve arka sıradan okunacak kadar büyütün. Gruplar farklı zamanlarda bitiriyorsa her biri için ayrı bir zamanlayıcı kullanın. Aynı anda birden fazlasını yüzdürmek Pro'ya dahildir.",
+     "Bazı sınav programları bilgisayarı kilitler ve diğer tüm pencereleri kapatır veya örter. Aynı bilgisayardaki bir zamanlayıcı orada çalışmaz. Sınav programındaki saati veya ikinci bir cihazı kullanın."
+    ]
+   },
+   {
+    "h": "Önceden deneyin",
+    "p": [
+     "Slayt gösterisini başlatın, zamanlayıcının görünür kaldığını kontrol edin ve sonraki slayta geçin. Görüntülü görüşmede tek bir pencereyi paylaşmak genellikle zamanlayıcıyı dışarıda bırakır, tüm ekranı paylaşmak ise gösterir. Alarm sesinin duyulmaması gerekiyorsa kapatın veya kısın."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "PowerPoint'in üstünde geri sayım sayacı nasıl gösterilir?",
+    "a": "Windows Saat uygulamasındaki “Keep on top” ile veya bir FloatTimer+ kartıyla zamanlayıcıyı diğer pencerelerin üstünde tutun, sonra slayt gösterisini başlatın ve görünür kaldığını kontrol edin."
+   },
+   {
+    "q": "Zamanlayıcıyı izleyiciler değil, yalnızca ben görebilir miyim?",
+    "a": "Evet, iki ekranla mümkün. Zamanlayıcıyı kendi ekranınızda bırakın ve diğerini yansıtın. Tek ekranda herkes sizin gördüğünüzü görür."
+   },
+   {
+    "q": "Slaytlarımdan odağı almayan bir zamanlayıcı var mı?",
+    "a": "FloatTimer+ kartları odağı asla almaz; bu yüzden karta tıkladıktan sonra da ok tuşları PowerPoint'te çalışmaya devam eder."
+   },
+   {
+    "q": "Örneğin sınav ve ek süre için iki geri sayım gösterebilir miyim?",
+    "a": "Evet. FloatTimer+'ta her biri için bir zamanlayıcı oluşturabilirsiniz. İkisini aynı anda göstermek Pro'ya dahildir."
+   }
+  ]
+ }
+}

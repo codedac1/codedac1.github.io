@@ -1,0 +1,433 @@
+{
+ "open-app-when-car-head-unit-wakes-android": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Waze of Google Maps automatisch openen als je Android-autoradio uit slaapstand komt",
+  "desc": "Autostart-apps die alleen op een herstart reageren, doen in de auto vaak niets, omdat de autoradio slaapt in plaats van opnieuw op te starten. Zo openen navigatie en muziek elke keer dat je de auto start.",
+  "intro": "De meeste Android-autoradio’s starten niet opnieuw op als je de auto start. Ze komen uit slaapstand, dus een app die alleen na een herstart werkt, komt nooit aan de beurt. Je hebt een app nodig die reageert als het scherm aangaat. AutoStart+ (onze app) heeft daar de Automodus voor, en een automatiseringsapp zoals MacroDroid kan het ook als je de regel zelf maakt.",
+  "sections": [
+   {
+    "h": "Slaapt je autoradio of start hij opnieuw op?",
+    "p": [
+     "Zet de auto tien minuten uit en start hem weer. Is het scherm binnen een paar tellen terug en staat je laatste app er nog, dan sliep de autoradio. Zie je het logo van de fabrikant en moet je wachten tot Android geladen is, dan is hij opnieuw opgestart.",
+     "Veel autoradio’s doen beide: ze slapen bij korte stops en gaan na langere tijd helemaal uit. Je kunt het beste met beide gevallen rekening houden."
+    ]
+   },
+   {
+    "h": "Kijk eerst in de instellingen van de autoradio zelf",
+    "p": [
+     "Sommige autoradio’s hebben een instelling die de navigatie-app of de laatst gebruikte app opent als de auto start. De naam en plek verschillen per fabrikant, dus kijk bij de auto- of fabrieksinstellingen. Heeft jouw autoradio die instelling en is één app genoeg, dan heb je verder niets nodig."
+    ]
+   },
+   {
+    "h": "Instellen met AutoStart+",
+    "p": [
+     "Automodus opent je apps als het scherm aangaat nadat het 3 minuten of langer uit was. Na een echte herstart opent AutoStart+ ze ook, dus beide gevallen zijn gedekt. Root is niet nodig."
+    ],
+    "steps": [
+     "Installeer AutoStart+ via Google Play op de autoradio en open de app.",
+     "Voeg Waze, Google Maps, Spotify of andere apps toe die je gebruikt. Sleep de rijen zodat de app die als eerste moet openen bovenaan staat.",
+     "Sta ‘Weergeven over andere apps’ toe als daarom gevraagd wordt. Zonder die toestemming blokkeert Android het starten.",
+     "Open Instellingen en zet Automodus aan.",
+     "Laat het scherm langer dan 3 minuten uit, of zet de auto uit, en start weer. Je apps openen."
+    ]
+   },
+   {
+    "h": "Als de apps te vroeg of helemaal niet openen",
+    "p": [
+     "Vlak na het ontwaken maakt een autoradio soms nog verbinding met gps, Bluetooth of internet. Met Pro kun je een wachttijd vóór de eerste app en tijd tussen de apps instellen.",
+     "Sommige autoradio’s sluiten achtergrondapps als ze in slaapstand gaan. Automodus merkt dan niet dat het scherm weer aan is. Zoek in de instellingen van de autoradio naar een lijst voor batterij, slaapstand of achtergrondapps en sta AutoStart+ daar toe."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welke app opent Waze automatisch als mijn autoradio aangaat?",
+    "a": "Dat kan AutoStart+, met Automodus aan. De app opent de apps die je hebt gekozen als het scherm na 3 minuten of langer weer aangaat, en ook na een volledige herstart. MacroDroid kan hetzelfde als je zelf een regel maakt voor het aangaan van het scherm."
+   },
+   {
+    "q": "Waarom werkt mijn autostart-app in de auto maar soms?",
+    "a": "Waarschijnlijk reageert hij alleen op een herstart. Autoradio’s slapen meestal als de auto uit staat en starten maar af en toe opnieuw op, dus de app werkt alleen op die dagen."
+   },
+   {
+    "q": "Moet ik Automodus aanzetten op mijn telefoon?",
+    "a": "Nee. Op een telefoon die je bij je draagt, zouden je apps openen telkens als het scherm een paar minuten uit is geweest. Automodus is bedoeld voor schermen die in een auto zijn ingebouwd."
+   },
+   {
+    "q": "Kunnen navigatie en muziek samen openen?",
+    "a": "Ja. Voeg ze allebei toe en zet ze in de juiste volgorde. De app die als laatste opent, blijft op de voorgrond, dus zet de app die je wilt zien achteraan."
+   }
+  ]
+ },
+ "keep-car-head-unit-landscape-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Alle apps liggend houden op een Android-autoradio",
+  "desc": "Sommige apps openen gekanteld of als smalle staande strook op het scherm in de auto. Zo dwing je de liggende stand af op een Android-autoradio zonder root, en dit doe je met apps die tegenwerken.",
+  "intro": "Telefoonapps die alleen de staande stand kennen, kunnen het scherm in de auto een kwartslag draaien. Dat voorkom je door met een rotatie-app de liggende stand af te dwingen voor de hele autoradio. Root is niet nodig. Rotate+ (onze app) doet dit met één tik, en Rotation Control is een andere keuze die al lang bestaat.",
+  "sections": [
+   {
+    "h": "Kijk eerst bij de instelling van de autoradio zelf",
+    "p": [
+     "Open Instellingen > Scherm en zoek naar automatisch draaien of schermstand. Bij sommige autoradio’s staat dit in de fabrieksinstellingen. Blijven alle apps liggend als je automatisch draaien uitzet, dan ben je klaar. Bij apps die zelf om de staande stand vragen, helpt het meestal niet."
+    ]
+   },
+   {
+    "h": "Liggend afdwingen met Rotate+",
+    "p": [
+     "Rotate+ werkt op autoradio’s met Google Play en Android 8.0 of nieuwer. De instelschermen zijn gemaakt voor brede, lage beeldschermen."
+    ],
+    "steps": [
+     "Installeer Rotate+ op de autoradio en open de app.",
+     "Sta ‘Weergeven over andere apps’ toe als daarom gevraagd wordt.",
+     "Tik op ‘Liggend’. Staat het beeld ondersteboven, tik dan op ‘Liggend omgekeerd’.",
+     "Zet in Instellingen ‘Starten bij opstarten’ aan, zodat het doorgaat nadat de autoradio opnieuw is opgestart.",
+     "Open de app die eerst gekanteld was en controleer het resultaat."
+    ]
+   },
+   {
+    "h": "Als één app het scherm terugdraait",
+    "p": [
+     "Zet ‘Stand vasthouden’ aan. Rotate+ zet het scherm dan weer liggend als een app dat verandert, en stopt met proberen als de app blijft tegenwerken, zodat het scherm niet heen en weer springt.",
+     "Zijn maar één of twee apps het probleem, dan kun je de rest met rust laten en een regel voor die apps maken. De regel geldt zodra de app opent en stopt als je de app verlaat."
+    ]
+   },
+   {
+    "h": "Wat je hiermee niet oplost",
+    "p": [
+     "Een app die alleen voor de staande stand is ontworpen, kan er uitgerekt uitzien of afgesneden knoppen hebben als je hem liggend afdwingt. Dat hangt van de app af. Is hij onbruikbaar, zoek dan een auto- of tabletversie van dezelfde dienst.",
+     "Sommige autoradio’s gebruiken een aangepaste Android-versie die rotatie-apps negeert. Draait het scherm niet, dan meldt Rotate+ dat en probeer je met de knop ‘Wijzigen’ een andere methode. Werkt die ook niet, dan laat de autoradio het niet toe."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welke app houdt een Android-autoradio in de liggende stand?",
+    "a": "Rotate+ en Rotation Control kunnen allebei zonder root de liggende stand afdwingen voor elke app. Tik in Rotate+ op ‘Liggend’ en zet ‘Starten bij opstarten’ aan."
+   },
+   {
+    "q": "Waarom draait mijn autoradio een kwartslag als ik sommige apps open?",
+    "a": "Die apps vragen Android om de staande stand. Een telefoon houd je dan gewoon rechtop, maar een vast scherm in de auto toont ze gekanteld of als een smalle strook."
+   },
+   {
+    "q": "Heb ik root nodig?",
+    "a": "Nee. Rotate+ gebruikt de toestemming ‘Weergeven over andere apps’. Regels voor losse apps hebben ook Toegankelijkheid of Gebruikstoegang nodig, zodat Rotate+ weet welke app open is."
+   },
+   {
+    "q": "Werkt het nog nadat ik de auto opnieuw heb gestart?",
+    "a": "Ja, als ‘Starten bij opstarten’ aan staat. Was de autoradio alleen in slaapstand, dan gaat Rotate+ gewoon verder."
+   }
+  ]
+ },
+ "teleprompter-bluetooth-remote-mirror-android": {
+  "app": "floatprompter",
+  "updated": "2026-12-30",
+  "title": "Teleprompter-app met Bluetooth-afstandsbediening en spiegelmodus gebruiken op Android",
+  "desc": "Teleprompterglas heeft gespiegelde tekst nodig, en met een afstandsbediening hoef je de telefoon niet aan te raken. Zo stel je beide in op Android, welke afstandsbedieningen werken en waar je op let voordat je er een koopt.",
+  "intro": "Voor teleprompterglas moet de app twee dingen kunnen: tekst spiegelen en op afstand bediend worden. FloatPrompter+ (onze app) kan beide, op volledig scherm en tijdens het opnemen in de app. Ook Elegant Teleprompter biedt gespiegelde tekst en ondersteuning voor Bluetooth-afstandsbedieningen.",
+  "sections": [
+   {
+    "h": "Waar de spiegelmodus voor is",
+    "p": [
+     "Teleprompterglas weerspiegelt het scherm van de telefoon, dus gewone tekst staat in spiegelbeeld. ‘Links–rechts spiegelen’ zet die weer goed. ‘Ondersteboven draaien’ is voor opstellingen waarin de telefoon andersom ligt. Lees je rechtstreeks van de telefoon, laat dan beide uit."
+    ]
+   },
+   {
+    "h": "Welke afstandsbedieningen werken",
+    "p": [
+     "Voor Android lijken de meeste kleine afstandsbedieningen op een toetsenbord: ontspanknoppen voor de camera, presentatieklikkers, bladomslaanders en voetpedalen. FloatPrompter+ reageert op de toetsen die ze meestal sturen.",
+     "Afspelen of pauzeren: spatie, Enter, de afspeeltoets of een knop op je headset. Vooruit of terug in de tekst: volume omlaag en omhoog, Page Down en Page Up, pijl omlaag en omhoog, of volgend en vorig nummer. Sneller of langzamer: pijl naar rechts en links.",
+     "Een afstandsbediening die alleen met de app van de fabrikant werkt, werkt hier niet. Controleer voordat je er een koopt of erbij staat dat hij werkt als Bluetooth-toetsenbord, presentatieklikker of mediabediening."
+    ]
+   },
+   {
+    "h": "Instellen met FloatPrompter+",
+    "p": [],
+    "steps": [
+     "Zet de afstandsbediening aan en koppel hem op de telefoon via Instellingen > Bluetooth.",
+     "Open je tekst in FloatPrompter+ en tik op ‘Volledig scherm’.",
+     "Gebruik je teleprompterglas, zet dan ‘Spiegelmodus’ aan en kies ‘Links–rechts spiegelen’.",
+     "Druk op de knoppen van de afstandsbediening en kijk wat elke knop doet.",
+     "Stel de snelheid zo in dat de resterende tijd past bij de lengte die je wilt, ga terug naar het begin en zet de telefoon op zijn plek."
+    ]
+   },
+   {
+    "h": "Afstandsbediening en zwevend venster",
+    "p": [
+     "De afstandsbediening werkt op volledig scherm en terwijl je opneemt in FloatPrompter+. Het zwevende venster boven een andere camera-app bedient hij niet, omdat Android toetsaanslagen naar de app op de voorgrond stuurt. Met een ontspanknop krijgt dus de camera de druk op de knop.",
+     "Wil je tegelijk een afstandsbediening en een video, neem dan op in FloatPrompter+. De eerste druk start de aftelling en de opname, en daarna pauzeert en hervat hij de tekst."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welke teleprompter-app voor Android werkt met een Bluetooth-afstandsbediening en spiegelmodus?",
+    "a": "FloatPrompter+ doet beide op volledig scherm, en de afstandsbediening werkt ook terwijl je in de app opneemt. Elegant Teleprompter is een andere app met gespiegelde tekst en ondersteuning voor Bluetooth-afstandsbedieningen."
+   },
+   {
+    "q": "Kan ik een goedkope ontspanknop voor de camera gebruiken?",
+    "a": "Meestal wel. De meeste sturen een volumetoets, en FloatPrompter+ verschuift dan de tekst. Om te pauzeren en te hervatten heb je een afstandsbediening nodig die ook een afspeel- of Enter-knop heeft."
+   },
+   {
+    "q": "Waarom bedient mijn afstandsbediening het zwevende venster niet?",
+    "a": "Android stuurt toetsaanslagen alleen naar de app op de voorgrond, en dat is je camera-app. Gebruik volledig scherm of neem op in FloatPrompter+."
+   },
+   {
+    "q": "Is de gespiegelde tekst te zien in mijn video?",
+    "a": "Nee. De camera filmt door het glas heen en neemt jou op, niet het scherm van de telefoon."
+   }
+  ]
+ },
+ "hide-id-number-on-id-card-photo-android": {
+  "app": "photocleaner",
+  "updated": "2026-12-30",
+  "title": "Documentnummer op een foto van je ID-kaart afschermen voordat je hem verstuurt (Android)",
+  "desc": "Verhuurders, hotels en webwinkels vragen om een foto van je ID. Zo bedek je het nummer zodat het niet te achterhalen is, met Google Foto’s of een offline app, en dit controleer je voordat je hem verstuurt.",
+  "intro": "Bedek het nummer met een dekkend vlak, sla een kopie op en verstuur de kopie. Dat kan met Verbergen in Google Foto’s, of met PhotoCleaner+ (onze app), dat waarschijnlijke ID-nummers, gezichten en telefoonnummers voor je opspoort en werkt zonder de foto te uploaden. Gebruik geen vervaging, markeerstift of dunne pen.",
+  "sections": [
+   {
+    "h": "Vraag wat ze echt nodig hebben",
+    "p": [
+     "Vaak heeft de ander alleen je naam en foto nodig, of alleen een bewijs van je leeftijd. Vraag het voordat je iets verstuurt en bedek de rest. Sommige instanties hebben het volledige nummer wel nodig en weigeren een afgeschermde kopie misschien. Vraag dan om een veiligere manier om het aan te leveren dan via chat of e-mail."
+    ]
+   },
+   {
+    "h": "Wat je moet bedekken",
+    "p": [
+     "Het ID- of paspoortnummer, en de geboortedatum en het adres als die niet nodig zijn. Denk ook aan de handtekening en aan barcodes of QR-codes: die kunnen dezelfde gegevens bevatten in een vorm die een telefoon kan lezen. Bedek op een paspoort ook de twee regels met letters en cijfers onderaan de fotopagina, want die herhalen het nummer en de geboortedatum."
+    ]
+   },
+   {
+    "h": "Met Google Foto’s",
+    "p": [
+     "Open de foto en tik op Bewerken > Opmaak > Verbergen (op sommige telefoons Bewerken > Tools > Opmaak) en teken dan over het nummer. Gebruik in een andere galerij-app een gevulde vorm of een volledig dekkende pen."
+    ]
+   },
+   {
+    "h": "Met PhotoCleaner+",
+    "p": [
+     "De app werkt op je telefoon zelf, vraagt geen toegang tot je galerij en uploadt niets."
+    ],
+    "steps": [
+     "Open de foto van je ID-kaart in PhotoCleaner+.",
+     "Controleer de voorgestelde vakken. Voeg met ‘Kader’ toe wat ontbreekt, zoals het adres, de handtekening of een barcode.",
+     "Kies ‘Effen’ als bedekking.",
+     "Tik op ‘Exporteren’ en sla de kopie op of deel die. Je origineel blijft ongewijzigd, en de kopie bevat geen locatiegegevens."
+    ]
+   },
+   {
+    "h": "Voordat je op verzenden tikt",
+    "p": [
+     "Open de kopie, zoom in en bekijk de randen van elk vak. Zorg dat je de kopie bijvoegt en niet het origineel dat ernaast in de galerij staat. Je kunt ook op de kopie schrijven voor wie die is, met de datum, zodat die moeilijker ergens anders te gebruiken is."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is er een app die het nummer op een foto van mijn ID-kaart verbergt?",
+    "a": "PhotoCleaner+ voor Android stelt vakken voor op waarschijnlijke ID-nummers en bedekt die met een dekkend masker, op je telefoon zelf. Google Foto’s heeft een tool Verbergen om met de hand over het nummer te tekenen."
+   },
+   {
+    "q": "Kan iemand het zwarte vlak weghalen?",
+    "a": "Niet uit een geëxporteerde afbeelding. Een dekkend vlak vervangt de pixels eronder. Bij vervaging en doorzichtige pennen is dat anders: die kunnen genoeg overlaten om het nummer te achterhalen."
+   },
+   {
+    "q": "Is het veilig om hiervoor een online tool te gebruiken?",
+    "a": "Bij een online tool upload je je ID meestal eerst naar de server van iemand anders. Met een app die offline werkt, voorkom je dat."
+   },
+   {
+    "q": "Kan ik hetzelfde doen met een pdf?",
+    "a": "Ja. PhotoCleaner+ opent pdf’s met meerdere pagina’s. Controleer elke pagina voordat je exporteert."
+   }
+  ]
+ },
+ "make-quiet-video-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Een video met te zacht geluid harder zetten op Android",
+  "desc": "Een college, een oud filmpje of een stem in een chatvideo is zelfs op vol volume te zacht. Wanneer je het geluid versterkt tijdens het kijken, wanneer je een luidere kopie opslaat, en hoe je beide doet.",
+  "intro": "Het hangt ervan af of je de video alleen wilt horen of een luidere kopie wilt bewaren. Om hem te horen versterk je het geluid van de telefoon met een volumebooster zoals VolumeBooster+ (onze app), die in de meeste video-, chat- en streamingapps werkt. Wil je een luidere versie versturen of uploaden, gebruik dan een video-editor en zet daar het volume van de clip hoger.",
+  "sections": [
+   {
+    "h": "Probeer dit eerst",
+    "p": [
+     "Zet het mediavolume hoger terwijl de video speelt, en controleer ook de volumeregelaar in de video-app zelf. Probeer een koptelefoon: een zachte stem is veel makkelijker te volgen zonder het geluid van de kamer. Zijn andere video’s luid genoeg, dan is de opname zelf zacht en helpen de volgende stappen."
+    ]
+   },
+   {
+    "h": "Alleen horen: versterk het geluid van de telefoon",
+    "p": [
+     "Staat de video als bestand op je telefoon, dan kan de gratis speler VLC zelf boven de 100% gaan. Voor video’s in YouTube, een browser, een chat of een cursusapp heb je iets nodig dat in alle apps werkt."
+    ],
+    "steps": [
+     "Installeer VolumeBooster+ en tik op ‘Beginnen’. Eerst gaat het volume van je toestel omhoog, daarna komt de versterking erbij.",
+     "Speel de video af.",
+     "Tik zo nodig op een hoger niveau: 125%, 150% of 225%. Het hoogste bereik hoort bij Pro.",
+     "Probeer voor spraak de presets van de equalizer en kies die waarbij de stem het duidelijkst is.",
+     "Ga terug naar 100% voordat je muziek of een andere video afspeelt."
+    ]
+   },
+   {
+    "h": "Luider bewaren: bewerk de clip",
+    "p": [
+     "Open de video in een editor zoals CapCut, InShot of VN, tik op de clip, zet het volume hoger en exporteer een kopie. Doe dat in kleine stappen en luister naar het luidste stuk, want geluiden die al luid waren, kunnen gaan kraken.",
+     "VolumeBooster+ verandert het bestand niet. Stuur je de video naar iemand, dan is hij voor die persoon even zacht als eerst."
+    ]
+   },
+   {
+    "h": "Wat versterken wel en niet kan",
+    "p": [
+     "Zachte opnamen hebben er het meest aan, omdat daar nog ruimte boven zit. Versterken maakt ook de ruis en bijgeluiden in de opname luider, en het kan geen woorden terughalen die de microfoon nooit heeft opgevangen.",
+     "Wees voorzichtig met een koptelefoon. Als een zachte video eindigt en een luide begint, kan de sprong pijn doen. Let op de kleuren Veilig, Let op en Gevaar en zet de versterking lager als je klaar bent."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welke app maakt een zachte video luider op Android?",
+    "a": "Om hem in elke app luider te horen, gebruik je een volumebooster zoals VolumeBooster+. Voor een bestand op je telefoon kan de speler VLC ook boven de 100% gaan. Om een luidere kopie op te slaan, gebruik je een editor zoals CapCut."
+   },
+   {
+    "q": "Waarom is één video zo zacht terwijl andere prima zijn?",
+    "a": "Hij is met een laag geluidsniveau opgenomen of geüpload, bijvoorbeeld omdat de spreker ver van de microfoon stond. Je telefoon speelt hem af zoals hij is."
+   },
+   {
+    "q": "Kan ik het geluid van YouTube of een college-app versterken?",
+    "a": "In de meeste gevallen wel. VolumeBooster+ versterkt de uitvoer van de telefoon en niet één app. Sommige telefoons en apps verwerken geluid op hun eigen manier, dus probeer het eerst met een korte video."
+   },
+   {
+    "q": "Beschadigt versterken de luidspreker van mijn telefoon?",
+    "a": "Lang afspelen op een heel hoog niveau kan een kleine luidspreker belasten. Kraakt het geluid, ga dan een niveau omlaag."
+   }
+  ]
+ },
+ "keep-dashboard-ai-chat-on-screen-windows": {
+  "app": "floatwebwin",
+  "updated": "2026-12-30",
+  "title": "Een AI-chat of dashboard in beeld houden terwijl je werkt in Windows",
+  "desc": "ChatGPT, Claude, een beurspagina of een monitoringdashboard verdwijnt achter je werk zodra je klikt. Vier manieren om de pagina zichtbaar te houden in Windows, en welke bij welk scherm past.",
+  "intro": "Op een brede monitor zet je de twee vensters naast elkaar met Win+Z. Op een laptop, waar daar geen ruimte voor is, houd je de pagina in een klein venster op de voorgrond. PowerToys kan het browservenster vastzetten dat je al gebruikt. FloatWeb+ (onze app) opent de pagina in een eigen klein venster, dat doorzichtig kan zijn en de volgende keer op dezelfde plek terugkomt.",
+  "sections": [
+   {
+    "h": "Naast elkaar met vensters uitlijnen",
+    "p": [
+     "Druk op Win+Z en kies een indeling, of druk op Win+pijl-links voor het ene venster en Win+pijl-rechts voor het andere. Niets overlapt en je hoeft niets te installeren. De pagina neemt de hele tijd een deel van het scherm in, dus dit past bij grote monitoren."
+    ]
+   },
+   {
+    "h": "Je browser vastzetten met PowerToys",
+    "p": [
+     "Installeer Microsoft PowerToys, klik op het browservenster met de chat of het dashboard en druk op Win+Ctrl+T. Het blijft op de voorgrond tot je de toetsen nog eens indrukt. Je blijft ingelogd en houdt je extensies. Het venster houdt ook de tabbladen en adresbalk, dus heel klein kan het niet worden, en na elke herstart zet je het opnieuw vast.",
+     "Beeld-in-beeld in Chrome of Edge is bedoeld voor video’s. Voor een chat of dashboard heb je er niets aan."
+    ]
+   },
+   {
+    "h": "Een klein venster voor één pagina: FloatWeb+",
+    "p": [
+     "Dit past bij pagina’s waar je de hele dag naar kijkt."
+    ],
+    "steps": [
+     "Installeer FloatWeb+ via de Microsoft Store, typ het adres van de chat of het dashboard en klik op ‘Toevoegen’.",
+     "Klik op de site. Die opent in een eigen venster. Log één keer in als de site daarom vraagt.",
+     "Klik op ⋮ en kies ‘Altijd op voorgrond’.",
+     "Sleep het venster naar een hoek en maak het zo klein als je wilt. Verlaag de ‘Dekking’ als je de tekst erachter wilt zien.",
+     "Heb je de ruimte nodig, klik dan op ⌄ en klap het in tot een titelchip of een klein pictogram."
+    ]
+   },
+   {
+    "h": "Boven een document waarin je typt",
+    "p": [
+     "Zet voor een dashboard dat je alleen leest ‘Doorklikken’ aan. Je klikken gaan dan naar het programma erachter, alsof de pagina op glas is gedrukt. Druk op Ctrl+Alt+T om het uit te zetten. Laat het uit bij een chat waarin je typt."
+    ]
+   },
+   {
+    "h": "Als je je scherm deelt",
+    "p": [
+     "Een venster op de voorgrond is voor iedereen zichtbaar als je je hele scherm deelt. Deel in een vergadering alleen het venster dat je presenteert, of klap de chat eerst in."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Hoe houd ik ChatGPT altijd op de voorgrond in Windows?",
+    "a": "Zet het browservenster vast met PowerToys (Win+Ctrl+T), of open de site van ChatGPT in FloatWeb+ en zet ‘Altijd op voorgrond’ aan. Met de tweede manier krijg je een klein venster zonder tabbladen dat op dezelfde plek weer opent."
+   },
+   {
+    "q": "Kan ik twee dashboards tegelijk in beeld houden?",
+    "a": "Ja. Met PowerToys kun je meerdere vensters vastzetten. In FloatWeb+ hoort meer dan één site tegelijk open hebben bij Pro."
+   },
+   {
+    "q": "Blijft het dashboard zich bijwerken in een klein venster?",
+    "a": "Ja, als de pagina zichzelf bijwerkt, net als in een gewoon browservenster."
+   },
+   {
+    "q": "Moet ik opnieuw inloggen?",
+    "a": "In FloatWeb+ één keer per site, omdat het een aparte browser is. Daarna blijf je ingelogd zolang de site dat toestaat."
+   }
+  ]
+ },
+ "countdown-timer-presentation-exam-windows": {
+  "app": "floattimerwin",
+  "updated": "2026-12-30",
+  "title": "Een afteltimer op je pc tonen tijdens een presentatie of examen",
+  "desc": "Houd de resterende tijd in beeld boven PowerPoint, een browser of een pagina op volledig scherm. Gratis manieren in Windows, zwevende timerkaartjes en wat je controleert als het scherm wordt geprojecteerd of gedeeld.",
+  "intro": "Bepaal eerst wie de tijd moet zien. Heb alleen jij die nodig, houd dan een kleine timer op je eigen scherm. Moet de hele zaal hem zien, zoals bij een examen of workshop, zet dan een grote timer op het geprojecteerde scherm. De Klok-app in Windows kan één timer op de voorgrond houden, en FloatTimer+ (onze app) laat timers zweven als kleine kaartjes die je kunt plaatsen en vergroten of verkleinen.",
+  "sections": [
+   {
+    "h": "Gratis in Windows: de Klok-app",
+    "p": [
+     "Open Klok, start een timer, vergroot hem en kies ‘Keep on top’ (op de voorgrond houden). Een klein venster met de tijd blijft boven andere vensters. Voor één timer in een gewoon venster is dat genoeg."
+    ]
+   },
+   {
+    "h": "Alleen voor jou: de Presentatorweergave van PowerPoint",
+    "p": [
+     "Met een tweede scherm aangesloten toont de Presentatorweergave op jouw scherm hoeveel tijd er voorbij is, en ziet het publiek alleen de dia’s. De tijd telt op, niet af, dus bij een vaste spreektijd moet je zelf uitrekenen hoeveel er over is, of een aftelling op je eigen scherm zetten."
+    ]
+   },
+   {
+    "h": "Een aftelling boven alles: FloatTimer+ voor Windows",
+    "p": [
+     "Elke timer is een kaartje dat boven andere vensters blijft en nooit het toetsenbord overneemt van het programma dat je gebruikt. Je kunt met de pijltoetsen naar de volgende dia zonder eerst terug te klikken."
+    ],
+    "steps": [
+     "Installeer FloatTimer+ via de Microsoft Store.",
+     "Maak een timer met de lengte van je praatje of examen en laat hem zweven.",
+     "Sleep het kaartje naar een hoek en pas de grootte aan: klein voor jezelf, groot voor een zaal.",
+     "Klik op ▶ als je begint. Een balk toont de resterende tijd."
+    ]
+   },
+   {
+    "h": "Examens en lessen",
+    "p": [
+     "Sleep het kaartje voor een zaal naar het geprojecteerde scherm en maak het groot genoeg om vanaf de achterste rij te lezen. Zijn groepen op verschillende tijden klaar, gebruik dan voor elke groep een eigen timer. Meerdere tegelijk laten zweven hoort bij Pro.",
+     "Sommige examenprogramma’s vergrendelen de computer en sluiten of bedekken elk ander venster. Een timer op dezelfde pc werkt daar niet. Gebruik de klok in het examenprogramma of een tweede apparaat."
+    ]
+   },
+   {
+    "h": "Test het van tevoren",
+    "p": [
+     "Start de diavoorstelling, controleer of de timer zichtbaar blijft en ga naar de volgende dia. Deel je in een videogesprek één venster, dan valt de timer er meestal buiten. Deel je het hele scherm, dan is hij te zien. Zet het alarmgeluid uit of zachter als niemand het mag horen."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Hoe toon ik een afteltimer boven PowerPoint?",
+    "a": "Laat een timer boven andere vensters zweven, met ‘Keep on top’ in de Klok-app van Windows of met een kaartje van FloatTimer+. Start daarna de diavoorstelling en controleer of hij zichtbaar blijft."
+   },
+   {
+    "q": "Kan alleen ik de timer zien en het publiek niet?",
+    "a": "Ja, met twee schermen. Laat de timer op je eigen scherm staan en projecteer het andere. Met één scherm ziet iedereen wat jij ziet."
+   },
+   {
+    "q": "Is er een timer die de focus niet van mijn dia’s wegneemt?",
+    "a": "Kaartjes van FloatTimer+ pakken nooit de focus, dus de pijltoetsen blijven werken in PowerPoint nadat je op het kaartje hebt geklikt."
+   },
+   {
+    "q": "Kan ik twee aftellingen tonen, bijvoorbeeld voor het examen en voor de extra tijd?",
+    "a": "Ja. In FloatTimer+ kun je voor elk een timer maken. Ze tegelijk tonen hoort bij Pro."
+   }
+  ]
+ }
+}

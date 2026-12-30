@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법 | CodeDAC</title>
+  <meta name="description" content="파워포인트, 브라우저, 전체 화면 위에 남은 시간을 계속 보여 주는 방법입니다. 윈도우 기본 기능과 플로팅 타이머 카드, 화면을 비추거나 공유할 때 확인할 점을 정리했습니다." />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/ko/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/countdown-timer-presentation-exam-windows.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/countdown-timer-presentation-exam-windows.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법 | CodeDAC" />
+  <meta property="og:description" content="파워포인트, 브라우저, 전체 화면 위에 남은 시간을 계속 보여 주는 방법입니다. 윈도우 기본 기능과 플로팅 타이머 카드, 화면을 비추거나 공유할 때 확인할 점을 정리했습니다." />
+  <meta property="og:url" content="https://codedac.com/ko/guides/countdown-timer-presentation-exam-windows.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/floattimerwin.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법 | CodeDAC" />
+  <meta name="twitter:description" content="파워포인트, 브라우저, 전체 화면 위에 남은 시간을 계속 보여 주는 방법입니다. 윈도우 기본 기능과 플로팅 타이머 카드, 화면을 비추거나 공유할 때 확인할 점을 정리했습니다." />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/floattimerwin.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=150" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법",
+  "description": "파워포인트, 브라우저, 전체 화면 위에 남은 시간을 계속 보여 주는 방법입니다. 윈도우 기본 기능과 플로팅 타이머 카드, 화면을 비추거나 공유할 때 확인할 점을 정리했습니다.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/ko/guides/countdown-timer-presentation-exam-windows.html",
+  "image": "https://codedac.com/images/icons/floattimerwin.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "FloatTimer+ for Windows",
+    "url": "https://codedac.com/ko/apps/floattimerwin.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FloatTimer+ for Windows",
+      "item": "https://codedac.com/ko/apps/floattimerwin.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법",
+      "item": "https://codedac.com/ko/guides/countdown-timer-presentation-exam-windows.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "파워포인트 위에 카운트다운 타이머를 띄우려면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "윈도우 시계 앱의 맨 위에 유지나 FloatTimer+ 카드로 타이머를 다른 창 위에 띄우고, 슬라이드 쇼를 시작해 계속 보이는지 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "청중에게는 안 보이고 나만 볼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "화면이 두 개면 됩니다. 타이머는 내 화면에 두고 다른 화면을 비추세요. 화면이 하나면 모두에게 같은 화면이 보입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "슬라이드의 포커스를 뺏지 않는 타이머가 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FloatTimer+ 카드는 포커스를 가져가지 않습니다. 카드를 눌러도 파워포인트에서 화살표 키가 그대로 동작합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "시험 시간과 추가 시간처럼 카운트다운 두 개를 보여 줄 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. FloatTimer+에서 타이머를 각각 만들면 됩니다. 동시에 띄우는 것은 Pro 기능입니다."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/ko/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/ko/examscan.html">컨닝 탐지기</a>
+        <a href="/ko/#apps">앱 소개</a>
+        <a href="/ko/#reviews">후기</a>
+        <a href="/ko/guides/">가이드</a>
+        <a href="/ko/#about">회사 소개</a>
+        <a href="/ko/#contact">함께 만들기</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="다크 모드 전환" title="다크 모드 전환">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="한국어"><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item is-active" data-lang="ko" href="/ko/guides/countdown-timer-presentation-exam-windows.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/countdown-timer-presentation-exam-windows.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/countdown-timer-presentation-exam-windows.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/countdown-timer-presentation-exam-windows.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/countdown-timer-presentation-exam-windows.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/countdown-timer-presentation-exam-windows.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/countdown-timer-presentation-exam-windows.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/countdown-timer-presentation-exam-windows.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/countdown-timer-presentation-exam-windows.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/countdown-timer-presentation-exam-windows.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item" data-lang="zh" href="/zh/guides/countdown-timer-presentation-exam-windows.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/countdown-timer-presentation-exam-windows.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/countdown-timer-presentation-exam-windows.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/countdown-timer-presentation-exam-windows.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/countdown-timer-presentation-exam-windows.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/countdown-timer-presentation-exam-windows.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/countdown-timer-presentation-exam-windows.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/countdown-timer-presentation-exam-windows.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/countdown-timer-presentation-exam-windows.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/countdown-timer-presentation-exam-windows.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/countdown-timer-presentation-exam-windows.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-windows guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/ko/">홈</a>
+        <span class="sep">/</span>
+        <a href="/ko/apps/floattimerwin.html"><bdi>FloatTimer+ for Windows</bdi></a>
+        <span class="sep">/</span>
+        <a href="/ko/guides/">가이드</a>
+      </nav>
+      <h1>발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법</h1>
+      <p class="guide-meta">업데이트 <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">시간을 누가 봐야 하는지부터 정하세요. 나만 보면 된다면 내 화면에 작은 타이머를 둡니다. 시험이나 워크숍처럼 모두가 봐야 한다면 프로젝터 화면에 큰 타이머를 띄웁니다. 윈도우 시계 앱은 타이머 하나를 맨 위에 둘 수 있고, FloatTimer+(저희 앱)는 타이머를 카드로 띄워 자리와 크기를 정할 수 있습니다.</p>
+
+        <h2>윈도우 기본 기능: 시계 앱</h2>
+        <p>시계 앱에서 타이머를 시작하고 확장한 뒤 맨 위에 유지를 누르세요. 시간이 표시된 작은 창이 다른 창 위에 남습니다. 일반 창에서 타이머 하나만 쓴다면 충분합니다.</p>
+
+        <h2>나만 볼 때: 파워포인트 발표자 보기</h2>
+        <p>화면을 하나 더 연결하면 발표자 보기가 내 화면에 지난 시간을 보여 주고, 청중은 슬라이드만 봅니다. 남은 시간이 아니라 지난 시간이라서, 발표 시간이 정해져 있다면 직접 계산하거나 내 화면에 카운트다운을 따로 띄워야 합니다.</p>
+
+        <h2>어디서나 카운트다운: 윈도우용 FloatTimer+</h2>
+        <p>타이머가 카드로 떠서 다른 창 위에 남고, 쓰고 있는 프로그램의 키보드 입력을 가져가지 않습니다. 카드를 누른 뒤에도 바로 화살표 키로 다음 슬라이드로 넘어갈 수 있습니다.</p>
+        <ol class="guide-steps">
+          <li>Microsoft Store에서 FloatTimer+를 설치합니다.</li>
+          <li>발표나 시험 시간에 맞춰 타이머를 만들고 화면에 띄웁니다.</li>
+          <li>카드를 구석으로 옮기고 크기를 맞춥니다. 나만 보면 작게, 모두가 보면 크게 합니다.</li>
+          <li>시작할 때 ▶를 누릅니다. 막대가 남은 시간을 보여 줍니다.</li>
+        </ol>
+
+        <h2>시험과 수업</h2>
+        <p>교실에서는 카드를 프로젝터 화면으로 옮기고 맨 뒷줄에서도 보일 만큼 키우세요. 끝나는 시간이 다르면 타이머를 따로 만드세요. 여러 개를 동시에 띄우는 것은 Pro 기능입니다.</p>
+        <p>컴퓨터를 잠그고 다른 창을 모두 닫거나 덮는 시험 프로그램도 있습니다. 이때는 같은 PC에서 타이머를 쓸 수 없으니 시험 프로그램의 시계나 다른 기기를 쓰세요.</p>
+
+        <h2>미리 시험해 보세요</h2>
+        <p>슬라이드 쇼를 시작하고 타이머가 계속 보이는지, 다음 슬라이드로 잘 넘어가는지 확인하세요. 화상 회의에서 창 하나만 공유하면 보통 타이머가 보이지 않고, 전체 화면을 공유하면 보입니다. 소리가 나면 안 되는 자리라면 알림음을 끄거나 줄이세요.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">이 가이드의 앱</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/floattimerwin.png?v=150" alt="FloatTimer+ for Windows icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>FloatTimer+ for Windows</bdi></p>
+          <p class="rc-desc">Windows의 어떤 창 위에도 작은 파스텔 카드로 떠 있는 타이머·카운터·스톱워치.</p>
+          <div class="guide-app-actions">
+            <a href="https://apps.microsoft.com/detail/9P3CTX3SXTGW?cid=site-guide-ko" class="btn btn-primary" target="_blank" rel="noopener">Microsoft Store에서 보기 →</a>
+            <a href="/ko/apps/floattimerwin.html" class="btn btn-ghost">앱 자세히 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">파워포인트 위에 카운트다운 타이머를 띄우려면 어떻게 하나요?</p><p class="faq-a">윈도우 시계 앱의 맨 위에 유지나 FloatTimer+ 카드로 타이머를 다른 창 위에 띄우고, 슬라이드 쇼를 시작해 계속 보이는지 확인하세요.</p></div>
+        <div class="faq-item"><p class="faq-q">청중에게는 안 보이고 나만 볼 수 있나요?</p><p class="faq-a">화면이 두 개면 됩니다. 타이머는 내 화면에 두고 다른 화면을 비추세요. 화면이 하나면 모두에게 같은 화면이 보입니다.</p></div>
+        <div class="faq-item"><p class="faq-q">슬라이드의 포커스를 뺏지 않는 타이머가 있나요?</p><p class="faq-a">FloatTimer+ 카드는 포커스를 가져가지 않습니다. 카드를 눌러도 파워포인트에서 화살표 키가 그대로 동작합니다.</p></div>
+        <div class="faq-item"><p class="faq-q">시험 시간과 추가 시간처럼 카운트다운 두 개를 보여 줄 수 있나요?</p><p class="faq-a">네. FloatTimer+에서 타이머를 각각 만들면 됩니다. 동시에 띄우는 것은 Pro 기능입니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">다른 가이드</h2>
+      <ul class="guide-links">
+        <li><a href="/ko/guides/android-clipboard-history.html">안드로이드 클립보드 기록 보는 법</a></li>
+        <li><a href="/ko/guides/open-app-automatically-after-reboot-android.html">안드로이드 재부팅 후 앱 자동 실행하는 법 (루팅 없이)</a></li>
+        <li><a href="/ko/guides/floating-notes-over-other-apps-android.html">안드로이드에서 메모를 다른 앱 위에 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/floating-timer-over-other-apps-android.html">안드로이드에서 다른 앱을 쓰며 타이머 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/hide-personal-info-in-screenshots.html">캡처를 공유하기 전에 개인정보 가리는 법</a></li>
+        <li><a href="/ko/guides/sticky-notes-always-on-top-windows.html">윈도우에서 스티커 메모를 항상 위에 두는 법</a></li>
+        <li><a href="/ko/guides/clipboard-history-windows.html">윈도우 클립보드 기록 보는 법</a></li>
+        <li><a href="/ko/guides/timer-always-on-top-windows.html">윈도우에서 타이머를 다른 창 위에 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/reading-ruler-dyslexia-adhd-android.html">난독증·ADHD를 위한 안드로이드 리딩 룰러: 읽던 줄 놓치지 않기</a></li>
+        <li><a href="/ko/guides/reading-ruler-windows.html">윈도우에서 리딩 룰러 쓰는 법 (난독증·ADHD)</a></li>
+        <li><a href="/ko/guides/floating-calculator-over-other-apps-android.html">안드로이드에서 다른 앱 위에 계산기 띄우는 법</a></li>
+        <li><a href="/ko/guides/crypto-price-ticker-over-other-apps-android.html">안드로이드에서 다른 앱을 쓰며 코인 시세 보는 법</a></li>
+        <li><a href="/ko/guides/make-android-phone-louder.html">안드로이드 폰 소리를 더 크게 하는 법</a></li>
+        <li><a href="/ko/guides/hide-personal-info-in-screenshots-windows.html">윈도우에서 캡처·PDF의 개인정보 가리는 법</a></li>
+        <li><a href="/ko/guides/crypto-price-ticker-on-top-windows.html">윈도우에서 코인 시세를 다른 창 위에 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/floating-stopwatch-windows.html">윈도우 PC에서 스톱워치를 화면에 계속 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/choose-clipboard-manager-android.html">안드로이드 클립보드 앱 고르는 법: 확인할 5가지</a></li>
+        <li><a href="/ko/guides/force-screen-rotation-per-app-android.html">안드로이드 앱별로 화면 회전 고정하는 법 (루팅 없이)</a></li>
+        <li><a href="/ko/guides/teleprompter-over-camera-app-android.html">안드로이드 카메라 앱 위에 프롬프터 띄우는 법</a></li>
+        <li><a href="/ko/guides/floating-browser-over-other-apps-android.html">안드로이드에서 웹사이트를 다른 앱 위에 떠 있는 창으로 여는 법</a></li>
+        <li><a href="/ko/guides/sticky-notes-sync-android-windows.html">휴대폰과 윈도우 PC에서 동기화되는 스티커 메모 앱 5가지 비교</a></li>
+        <li><a href="/ko/guides/compare-floating-notes-apps-android.html">안드로이드 플로팅 메모 앱 5가지 비교: 무료 제한과 PC 동기화</a></li>
+        <li><a href="/ko/guides/clipboard-sync-android-windows.html">휴대폰과 윈도우 PC 클립보드 동기화: 6가지 방법 비교</a></li>
+        <li><a href="/ko/guides/compare-clipboard-managers-android.html">안드로이드 클립보드 관리 앱 6가지 비교: 무료 제한과 PC 동기화</a></li>
+        <li><a href="/ko/guides/compare-reading-ruler-apps-android.html">안드로이드 읽기 자 앱 5가지 비교: 다른 앱 위 표시, 광고, 유료판</a></li>
+        <li><a href="/ko/guides/compare-reading-rulers-windows.html">윈도우 읽기 자 7가지 비교: 모든 프로그램 위에서 쓰는 도구</a></li>
+        <li><a href="/ko/guides/compare-floating-timer-apps-android.html">안드로이드 플로팅 타이머 앱 7가지 비교: 동시에 몇 개, 광고, 유료판</a></li>
+        <li><a href="/ko/guides/compare-always-on-top-timers-windows.html">윈도우 항상 위 타이머 7가지 비교: 시계 앱부터 떠 있는 카드까지</a></li>
+        <li><a href="/ko/guides/compare-crypto-ticker-apps-android.html">안드로이드 코인 시세 띄우기 앱 7가지 비교: 플로팅 티커, 위젯, 가격 알림</a></li>
+        <li><a href="/ko/guides/compare-crypto-tickers-windows.html">윈도우 코인 시세 프로그램 6가지 비교: 화면에 시세를 계속 띄우는 방법</a></li>
+        <li><a href="/ko/guides/compare-photo-redaction-apps-android.html">안드로이드 사진 개인정보 가리기 앱 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-redaction-tools-windows.html">윈도우에서 캡처·PDF 개인정보 가리는 도구 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-floating-browsers-android.html">안드로이드 플로팅 브라우저 앱 7가지 비교: 휴대폰 기본 기능까지</a></li>
+        <li><a href="/ko/guides/compare-always-on-top-browsers-windows.html">윈도우에서 웹 페이지를 항상 위에 띄우는 방법 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-autostart-apps-android.html">안드로이드를 켤 때 앱을 자동으로 여는 앱 7가지 비교: 휴대폰, 차량 화면, 키오스크</a></li>
+        <li><a href="/ko/guides/compare-screen-rotation-apps-android.html">안드로이드 화면 회전 앱 6가지 비교: 앱별 규칙과 안드로이드 16 태블릿</a></li>
+        <li><a href="/ko/guides/compare-volume-booster-apps-android.html">안드로이드 볼륨 부스터 앱 8가지 비교: 실제로 어디까지 커지나</a></li>
+        <li><a href="/ko/guides/compare-floating-calculator-apps-android.html">안드로이드 플로팅 계산기 앱 8가지 비교: 환율·단위 변환, 광고, 기본 기능</a></li>
+        <li><a href="/ko/guides/compare-teleprompter-apps-android.html">안드로이드 텔레프롬프터 앱 8가지 비교: 카메라 위에 띄우기, 녹화, 음성 스크롤</a></li>
+        <li><a href="/ko/guides/open-app-when-car-head-unit-wakes-android.html">안드로이드 헤드유닛 시동 걸 때마다 내비 앱 자동 실행하는 법</a></li>
+        <li><a href="/ko/guides/keep-car-head-unit-landscape-android.html">차량용 안드로이드 헤드유닛에서 모든 앱을 가로로 고정하는 법</a></li>
+        <li><a href="/ko/guides/teleprompter-bluetooth-remote-mirror-android.html">안드로이드 프롬프터 앱에서 블루투스 리모컨과 미러(거울) 모드 쓰는 법</a></li>
+        <li><a href="/ko/guides/hide-id-number-on-id-card-photo-android.html">신분증 사진 보내기 전에 주민번호 뒷자리 가리는 법 (안드로이드)</a></li>
+        <li><a href="/ko/guides/make-quiet-video-louder-android.html">소리가 너무 작은 영상 크게 듣는 법 (안드로이드)</a></li>
+        <li><a href="/ko/guides/keep-dashboard-ai-chat-on-screen-windows.html">윈도우에서 일하면서 AI 채팅이나 대시보드를 화면에 계속 띄워 두는 법</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">대한민국</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/ko/guides/">가이드</a>
+        <a class="footer-email" href="https://blog.naver.com/codedac" target="_blank" rel="noopener">네이버 블로그</a>
+        <a class="footer-email" href="/ko/privacy.html">개인정보처리방침</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"ko","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/countdown-timer-presentation-exam-windows.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/countdown-timer-presentation-exam-windows.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=150"></script>
+</body>
+</html>

@@ -3552,6 +3552,437 @@
           "a": "FloatPrompter+ tidak membatasi panjang naskah di versi gratisnya, yang menampilkan iklan di luar prompter. Elegant Teleprompter juga gratis dengan iklan, dan halamannya tidak menyebutkan batas panjang. Teleprompter for Video dan Floaty membatasi panjang naskah gratis."
         }
       ]
+    },
+    "open-app-when-car-head-unit-wakes-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Cara membuka Waze atau Google Maps otomatis saat head unit Android bangun dari mode tidur",
+      "desc": "Aplikasi auto start yang hanya bekerja setelah booting sering tidak berguna di mobil, karena head unit tidur, bukan restart. Begini cara membuka navigasi dan musik setiap kali mobil dinyalakan.",
+      "intro": "Kebanyakan head unit Android tidak restart saat Anda menyalakan mobil. Head unit hanya bangun dari mode tidur, jadi aplikasi yang bekerja setelah restart saja tidak pernah mendapat giliran. Anda perlu aplikasi yang bereaksi saat layar menyala lagi. AutoStart+ (aplikasi kami) punya “Mode mobil” khusus untuk ini, dan aplikasi otomatisasi seperti MacroDroid juga bisa melakukannya jika Anda membuat aturannya sendiri.",
+      "sections": [
+        {
+          "h": "Head unit Anda tidur atau restart?",
+          "p": [
+            "Matikan mobil selama sepuluh menit, lalu nyalakan lagi. Jika layar kembali dalam satu atau dua detik dan aplikasi terakhir masih terbuka, berarti head unit tadi tidur. Jika logo pabrikan muncul dan Anda harus menunggu Android dimuat, berarti head unit restart.",
+            "Banyak head unit melakukan keduanya: tidur saat mobil berhenti sebentar, dan mati total setelah lebih lama. Sebaiknya siapkan untuk kedua keadaan itu."
+          ]
+        },
+        {
+          "h": "Cek dulu pengaturan bawaan head unit",
+          "p": [
+            "Sebagian head unit punya pengaturan untuk membuka aplikasi navigasi atau aplikasi terakhir saat mobil dinyalakan. Nama dan letaknya berbeda di tiap merek, jadi cari di pengaturan mobil atau pengaturan pabrik. Jika head unit Anda punya dan satu aplikasi sudah cukup, Anda tidak perlu apa-apa lagi."
+          ]
+        },
+        {
+          "h": "Atur dengan AutoStart+",
+          "p": [
+            "“Mode mobil” membuka aplikasi Anda saat layar menyala setelah mati selama 3 menit atau lebih. Setelah restart sungguhan, AutoStart+ juga membukanya, jadi kedua keadaan tertangani. Tidak perlu root."
+          ],
+          "steps": [
+            "Pasang AutoStart+ dari Google Play di head unit, lalu buka.",
+            "Tambahkan Waze, Google Maps, Spotify, atau aplikasi lain yang Anda pakai. Seret barisnya agar aplikasi yang harus dibuka lebih dulu ada di paling atas.",
+            "Izinkan “Tampilkan di atas aplikasi lain” saat diminta. Tanpa izin ini, Android memblokir pembukaan aplikasi.",
+            "Buka “Pengaturan” dan aktifkan “Mode mobil”.",
+            "Matikan layar lebih dari 3 menit, atau matikan mobil, lalu nyalakan lagi. Aplikasi Anda akan terbuka."
+          ]
+        },
+        {
+          "h": "Jika aplikasi terbuka terlalu cepat atau tidak terbuka sama sekali",
+          "p": [
+            "Tepat setelah bangun, head unit mungkin masih menyambung ke GPS, Bluetooth, atau internet. Di Pro, Anda bisa mengatur waktu tunggu sebelum aplikasi pertama dan jeda antar aplikasi.",
+            "Sebagian head unit menutup aplikasi latar belakang saat tidur. Akibatnya, “Mode mobil” tidak bisa mengetahui bahwa layar sudah menyala lagi. Cari daftar baterai, mode tidur, atau aplikasi latar belakang di pengaturan head unit, lalu izinkan AutoStart+ di sana."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aplikasi apa yang membuka Waze otomatis saat head unit mobil menyala?",
+          "a": "AutoStart+ bisa, dengan “Mode mobil” aktif. Aplikasi pilihan Anda dibuka saat layar menyala lagi setelah 3 menit atau lebih, dan juga setelah restart penuh. MacroDroid bisa melakukan hal yang sama jika Anda membuat sendiri aturan saat layar menyala."
+        },
+        {
+          "q": "Kenapa aplikasi auto start saya hanya kadang-kadang berfungsi di mobil?",
+          "a": "Kemungkinan aplikasi itu hanya bereaksi terhadap restart. Head unit biasanya tidur saat mobil mati dan hanya sesekali restart, jadi aplikasinya hanya berjalan pada hari-hari itu."
+        },
+        {
+          "q": "Perlukah saya mengaktifkan “Mode mobil” di ponsel?",
+          "a": "Tidak. Di ponsel yang Anda bawa sehari-hari, aplikasi akan terbuka setiap kali layar sempat mati beberapa menit. “Mode mobil” dibuat untuk layar yang terpasang di mobil."
+        },
+        {
+          "q": "Bisakah navigasi dan musik dibuka bersamaan?",
+          "a": "Bisa. Tambahkan keduanya dan atur urutannya. Aplikasi yang terakhir dibuka tetap di depan, jadi letakkan aplikasi yang ingin Anda lihat di urutan terakhir."
+        }
+      ]
+    },
+    "keep-car-head-unit-landscape-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Cara membuat semua aplikasi tetap lanskap di head unit Android mobil",
+      "desc": "Sebagian aplikasi terbuka miring atau jadi strip potret sempit di layar mobil. Cara memaksa lanskap di head unit Android tanpa root, dan apa yang bisa dilakukan jika ada aplikasi yang melawan.",
+      "intro": "Aplikasi ponsel yang hanya mendukung potret bisa membuat layar mobil jadi miring. Untuk mencegahnya, paksa lanskap di seluruh head unit dengan aplikasi rotasi. Tidak perlu root. Rotate+ (aplikasi kami) melakukannya dengan sekali ketuk, dan Rotation Control adalah pilihan lain yang sudah lama ada.",
+      "sections": [
+        {
+          "h": "Cek dulu pengaturan bawaan head unit",
+          "p": [
+            "Buka Pengaturan > Tampilan, lalu cari putar otomatis atau orientasi layar. Di sebagian head unit, letaknya di pengaturan pabrik. Jika mematikan putar otomatis sudah membuat semua aplikasi tetap lanskap, Anda selesai. Biasanya cara ini tidak mempan untuk aplikasi yang memang meminta potret."
+          ]
+        },
+        {
+          "h": "Paksa lanskap dengan Rotate+",
+          "p": [
+            "Rotate+ berfungsi di head unit yang punya Google Play dan Android 8.0 atau lebih baru. Layar persiapannya ditata untuk layar yang lebar dan pendek."
+          ],
+          "steps": [
+            "Pasang Rotate+ di head unit, lalu buka.",
+            "Izinkan “Tampilkan di atas aplikasi lain” saat diminta.",
+            "Ketuk “Lanskap”. Jika gambarnya terbalik, ketuk “Lanskap terbalik”.",
+            "Di Setelan, aktifkan “Mulai saat perangkat menyala” agar Rotate+ tetap bekerja setelah head unit restart.",
+            "Buka aplikasi yang tadinya membuat layar miring, lalu periksa hasilnya."
+          ]
+        },
+        {
+          "h": "Jika satu aplikasi memutar layar kembali",
+          "p": [
+            "Aktifkan “Pertahankan orientasi”. Rotate+ akan mengembalikan lanskap saat ada aplikasi yang mengubahnya, dan berhenti mencoba jika aplikasi itu terus melawan, sehingga layar tidak bolak-balik berputar.",
+            "Jika hanya satu atau dua aplikasi yang bermasalah, Anda bisa membiarkan yang lain dan membuat aturan khusus untuk aplikasi itu. Aturan berlaku saat aplikasi dibuka dan berakhir saat Anda keluar."
+          ]
+        },
+        {
+          "h": "Yang tidak bisa diatasi dengan memaksa lanskap",
+          "p": [
+            "Aplikasi yang dirancang untuk potret saja bisa tampak melar, atau tombolnya terpotong, saat dipaksa lanskap. Itu bergantung pada aplikasinya. Jika tidak bisa dipakai, cari versi mobil atau tablet dari layanan yang sama.",
+            "Sebagian head unit memakai Android yang sudah diubah dan mengabaikan aplikasi rotasi. Jika layar tidak berputar, Rotate+ memberi tahu Anda dan tombol “Ganti” mencoba cara lain. Jika itu juga tidak berhasil, head unit tersebut memang tidak mengizinkannya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aplikasi apa yang membuat head unit Android tetap lanskap?",
+          "a": "Rotate+ dan Rotation Control sama-sama bisa memaksa lanskap untuk semua aplikasi tanpa root. Di Rotate+, ketuk “Lanskap” dan aktifkan “Mulai saat perangkat menyala”."
+        },
+        {
+          "q": "Kenapa layar head unit jadi miring saat saya membuka aplikasi tertentu?",
+          "a": "Aplikasi itu meminta tampilan potret kepada Android. Di ponsel, Anda tinggal memegangnya tegak, tetapi layar mobil yang terpasang tetap menampilkannya miring atau sebagai strip sempit."
+        },
+        {
+          "q": "Apakah perlu root?",
+          "a": "Tidak. Rotate+ memakai izin “Tampilkan di atas aplikasi lain”. Aturan untuk aplikasi tertentu juga memerlukan “Aksesibilitas” atau “Akses penggunaan”, supaya Rotate+ tahu aplikasi mana yang sedang dibuka."
+        },
+        {
+          "q": "Apakah tetap berfungsi setelah mobil dinyalakan ulang?",
+          "a": "Ya, jika “Mulai saat perangkat menyala” aktif. Jika head unit hanya tidur, Rotate+ melanjutkan seperti sebelumnya."
+        }
+      ]
+    },
+    "teleprompter-bluetooth-remote-mirror-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Cara memakai remote Bluetooth dan mode cermin di aplikasi teleprompter Android",
+      "desc": "Kaca teleprompter memerlukan teks yang dicerminkan, dan remote membuat Anda tidak perlu menyentuh ponsel. Cara mengatur keduanya di Android, remote mana yang berfungsi, dan apa yang perlu dicek sebelum membeli.",
+      "intro": "Untuk kaca teleprompter, Anda memerlukan dua hal dari aplikasinya: teks yang dicerminkan dan kendali dari jauh. FloatPrompter+ (aplikasi kami) punya keduanya, di layar penuh dan saat merekam di dalam aplikasi. Elegant Teleprompter juga menawarkan teks cermin dan dukungan remote Bluetooth.",
+      "sections": [
+        {
+          "h": "Kegunaan mode cermin",
+          "p": [
+            "Kaca teleprompter memantulkan layar ponsel, sehingga teks biasa terbaca terbalik. “Cerminkan kiri–kanan” membuatnya terbaca benar lagi. “Balik atas–bawah” untuk alat yang posisi ponselnya terbalik. Jika Anda membaca langsung dari ponsel, biarkan keduanya nonaktif."
+          ]
+        },
+        {
+          "h": "Remote yang berfungsi",
+          "p": [
+            "Bagi Android, kebanyakan remote kecil terlihat seperti keyboard: tombol shutter kamera, clicker presentasi, alat pembalik halaman, dan pedal kaki. FloatPrompter+ bereaksi terhadap tombol yang biasanya dikirim alat-alat ini.",
+            "Putar atau jeda: Spasi, Enter, tombol putar media, atau tombol headset. Maju atau mundur di naskah: volume turun dan naik, Page Down dan Page Up, panah bawah dan atas, atau lagu berikutnya dan sebelumnya. Lebih cepat atau lebih lambat: panah kanan dan kiri.",
+            "Remote yang hanya bekerja dengan aplikasi buatan produsennya tidak akan berfungsi. Sebelum membeli, pastikan keterangannya menyebut bahwa alat itu bekerja sebagai keyboard Bluetooth, clicker, atau remote media."
+          ]
+        },
+        {
+          "h": "Atur dengan FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Nyalakan remote dan sandingkan di Pengaturan > Bluetooth pada ponsel.",
+            "Buka naskah Anda di FloatPrompter+ dan ketuk “Layar penuh”.",
+            "Jika memakai kaca teleprompter, aktifkan “Mode cermin” dan pilih “Cerminkan kiri–kanan”.",
+            "Tekan tombol-tombol di remote dan lihat apa fungsi masing-masing.",
+            "Atur kecepatan agar sisa waktunya sesuai dengan durasi yang Anda inginkan, kembali ke awal, lalu pasang ponsel di tempatnya."
+          ]
+        },
+        {
+          "h": "Remote dan jendela mengambang",
+          "p": [
+            "Remote berfungsi di layar penuh dan saat Anda merekam di FloatPrompter+. Remote tidak mengendalikan jendela mengambang di atas aplikasi kamera lain, karena Android mengirim penekanan tombol ke aplikasi yang ada di depan. Dengan remote shutter, artinya kameralah yang menerima tombol itu.",
+            "Jika Anda ingin memakai remote sambil merekam video, rekam di dalam FloatPrompter+. Penekanan pertama memulai hitung mundur dan rekaman, dan setelah itu tombol yang sama menjeda dan melanjutkan teks."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aplikasi teleprompter Android mana yang mendukung remote Bluetooth dan mode cermin?",
+          "a": "FloatPrompter+ punya keduanya di layar penuh, dan remote juga berfungsi saat Anda merekam di dalam aplikasi. Elegant Teleprompter adalah aplikasi lain dengan teks cermin dan dukungan remote Bluetooth."
+        },
+        {
+          "q": "Bisakah saya memakai remote shutter kamera yang murah?",
+          "a": "Biasanya bisa. Kebanyakan mengirim tombol volume, dan FloatPrompter+ menggerakkan naskah saat menerimanya. Untuk menjeda dan melanjutkan, Anda perlu remote yang juga punya tombol putar atau Enter."
+        },
+        {
+          "q": "Kenapa remote saya tidak mengendalikan jendela mengambang?",
+          "a": "Android mengirim penekanan tombol hanya ke aplikasi yang ada di depan, yaitu aplikasi kamera Anda. Gunakan layar penuh atau rekam di dalam FloatPrompter+."
+        },
+        {
+          "q": "Apakah teks cermin terlihat di video saya?",
+          "a": "Tidak. Kamera merekam menembus kaca dan menangkap Anda, bukan layar ponsel."
+        }
+      ]
+    },
+    "hide-id-number-on-id-card-photo-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Cara menutup nomor identitas (NIK) di foto KTP sebelum dikirim (Android)",
+      "desc": "Pemilik kontrakan, hotel, dan toko online sering meminta foto KTP. Cara menutup nomornya agar tidak bisa dipulihkan, dengan Google Foto atau aplikasi offline, dan apa yang perlu dicek sebelum mengirim.",
+      "intro": "Tutup nomornya dengan kotak padat, simpan salinannya, lalu kirim salinan itu. Anda bisa memakai Redact di Google Foto, atau PhotoCleaner+ (aplikasi kami), yang mencarikan bagian yang kemungkinan nomor identitas, wajah, dan nomor telepon serta bekerja tanpa mengunggah foto. Jangan memakai blur, stabilo, atau pena tipis.",
+      "sections": [
+        {
+          "h": "Tanyakan apa yang benar-benar diperlukan",
+          "p": [
+            "Sering kali pihak lain hanya perlu nama dan foto Anda, atau hanya bukti usia. Tanyakan dulu sebelum mengirim apa pun, lalu tutup sisanya. Sebagian instansi memang memerlukan nomor lengkap dan bisa menolak salinan yang ditutup. Dalam hal itu, mintalah cara penyerahan yang lebih aman daripada chat atau email."
+          ]
+        },
+        {
+          "h": "Apa saja yang perlu ditutup",
+          "p": [
+            "Nomor identitas atau nomor paspor, serta tanggal lahir dan alamat jika tidak diperlukan. Jangan lupa tanda tangan dan barcode atau kode QR: keduanya bisa memuat data yang sama dalam bentuk yang bisa dibaca ponsel. Di paspor, tutup juga dua baris huruf dan angka di bagian bawah halaman foto, karena isinya mengulang nomor paspor dan tanggal lahir."
+          ]
+        },
+        {
+          "h": "Dengan Google Foto",
+          "p": [
+            "Buka foto lalu ketuk Edit > Markup > Redact (di sebagian ponsel, Edit > Tools > Markup), kemudian gambar di atas nomornya. Di aplikasi galeri lain, pakai bentuk yang terisi penuh atau pena yang sama sekali tidak tembus pandang."
+          ]
+        },
+        {
+          "h": "Dengan PhotoCleaner+",
+          "p": [
+            "Aplikasi ini berjalan di ponsel Anda, tidak meminta izin galeri, dan tidak mengunggah apa pun."
+          ],
+          "steps": [
+            "Buka foto kartu identitas Anda di PhotoCleaner+.",
+            "Periksa kotak yang disarankan. Tambahkan yang terlewat dengan “Kotak”, misalnya alamat, tanda tangan, atau barcode.",
+            "Pilih “Solid” sebagai penutupnya.",
+            "Ketuk “Ekspor”, lalu simpan atau bagikan salinannya. Foto asli tidak berubah, dan salinannya tidak memuat data lokasi."
+          ]
+        },
+        {
+          "h": "Sebelum menekan kirim",
+          "p": [
+            "Buka salinannya, perbesar, dan lihat tepi setiap kotak. Pastikan yang Anda lampirkan adalah salinannya, bukan foto asli yang ada di sebelahnya di galeri. Anda juga bisa menuliskan di salinan itu untuk siapa dan tanggalnya, supaya lebih sulit dipakai di tempat lain."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Adakah aplikasi untuk menutup nomor identitas di foto KTP?",
+          "a": "PhotoCleaner+ untuk Android menyarankan kotak untuk bagian yang kemungkinan nomor identitas dan menutupnya dengan masker padat di ponsel Anda. Google Foto punya alat Redact untuk menutup nomornya secara manual."
+        },
+        {
+          "q": "Bisakah orang lain menghapus kotak hitamnya?",
+          "a": "Tidak dari gambar yang sudah diekspor. Kotak padat menggantikan piksel di bawahnya. Blur dan pena tembus pandang berbeda: sisanya bisa cukup untuk menebak nomornya."
+        },
+        {
+          "q": "Amankah memakai alat online untuk ini?",
+          "a": "Alat online biasanya berarti mengunggah kartu identitas Anda ke server orang lain lebih dulu. Aplikasi yang bekerja offline menghindari hal itu."
+        },
+        {
+          "q": "Bisakah saya melakukan hal yang sama pada PDF?",
+          "a": "Bisa. PhotoCleaner+ membuka PDF yang berisi beberapa halaman. Periksa setiap halaman sebelum mengekspor."
+        }
+      ]
+    },
+    "make-quiet-video-louder-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Cara mengeraskan suara video yang terlalu kecil di Android",
+      "desc": "Rekaman kuliah, klip lama, atau suara di video chat terlalu pelan meski volume sudah penuh. Kapan cukup menguatkan suara saat menonton, kapan perlu menyimpan salinan yang lebih keras, dan cara melakukan keduanya.",
+      "intro": "Tergantung apakah Anda hanya ingin mendengar videonya atau ingin menyimpan salinan yang lebih keras. Untuk mendengarnya, naikkan suara ponsel dengan penguat volume seperti VolumeBooster+ (aplikasi kami), yang berfungsi di sebagian besar aplikasi video, chat, dan streaming. Untuk mengirim atau mengunggah versi yang lebih keras, pakai editor video dan naikkan volume klipnya di sana.",
+      "sections": [
+        {
+          "h": "Coba ini dulu",
+          "p": [
+            "Naikkan volume media saat video sedang diputar, dan periksa juga penggeser volume di dalam aplikasi videonya. Coba pakai headphone: suara yang pelan jauh lebih mudah diikuti tanpa kebisingan di sekitar. Jika video lain cukup keras, berarti rekamannya sendiri yang pelan, dan langkah berikut bisa membantu."
+          ]
+        },
+        {
+          "h": "Hanya ingin mendengar: kuatkan suara ponsel",
+          "p": [
+            "Jika videonya berupa file di ponsel, pemutar gratis VLC bisa menaikkan volume di atas 100% sendiri. Untuk video di YouTube, browser, chat, atau aplikasi kursus, Anda perlu sesuatu yang bekerja di semua aplikasi."
+          ],
+          "steps": [
+            "Pasang VolumeBooster+ dan ketuk “Mulai”. Volume perangkat naik lebih dulu, lalu boost ditambahkan.",
+            "Putar videonya.",
+            "Ketuk level yang lebih tinggi jika perlu: 125%, 150%, atau 225%. Rentang tertinggi adalah bagian dari Pro.",
+            "Untuk ucapan, coba preset equalizer dan pilih yang membuat suara orangnya paling jelas.",
+            "Kembalikan ke 100% sebelum memutar musik atau video lain."
+          ]
+        },
+        {
+          "h": "Ingin menyimpan versi yang lebih keras: edit klipnya",
+          "p": [
+            "Buka video di editor seperti CapCut, InShot, atau VN, ketuk klipnya, naikkan volumenya, lalu ekspor salinannya. Naikkan sedikit demi sedikit dan dengarkan bagian yang paling keras, karena suara yang memang sudah keras bisa mulai pecah.",
+            "VolumeBooster+ tidak mengubah filenya. Jika Anda mengirim video itu ke orang lain, suaranya tetap sepelan semula bagi mereka."
+          ]
+        },
+        {
+          "h": "Yang bisa dan tidak bisa dilakukan boost",
+          "p": [
+            "Rekaman yang pelan paling terbantu, karena masih ada ruang untuk dinaikkan. Boost juga ikut menaikkan desis dan derau di rekaman, dan tidak bisa mengembalikan kata-kata yang tidak pernah tertangkap mikrofon.",
+            "Hati-hati dengan headphone. Saat video yang pelan selesai dan video yang keras dimulai, lonjakannya bisa menyakitkan. Perhatikan warna Aman, Hati-hati, dan Bahaya, dan turunkan boost setelah selesai."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aplikasi apa yang bisa mengeraskan suara video yang pelan di Android?",
+          "a": "Agar terdengar lebih keras di aplikasi apa pun, pakai penguat volume seperti VolumeBooster+. Untuk file di ponsel, pemutar VLC juga bisa melewati 100%. Untuk menyimpan salinan yang lebih keras, pakai editor seperti CapCut."
+        },
+        {
+          "q": "Kenapa satu video sangat pelan padahal yang lain normal?",
+          "a": "Video itu direkam atau diunggah dengan level suara rendah, misalnya karena pembicaranya jauh dari mikrofon. Ponsel Anda memutarnya apa adanya."
+        },
+        {
+          "q": "Bisakah saya menguatkan suara YouTube atau aplikasi kuliah?",
+          "a": "Dalam kebanyakan kasus, bisa. VolumeBooster+ menaikkan keluaran suara ponsel, bukan satu aplikasi. Sebagian ponsel dan aplikasi mengolah suara dengan caranya sendiri, jadi coba dulu dengan video pendek."
+        },
+        {
+          "q": "Apakah boost bisa merusak speaker ponsel saya?",
+          "a": "Memutar lama pada level sangat tinggi bisa membebani speaker kecil. Jika suaranya pecah, turunkan satu level."
+        }
+      ]
+    },
+    "keep-dashboard-ai-chat-on-screen-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Cara membuat chat AI atau dashboard tetap terlihat di layar saat bekerja di Windows",
+      "desc": "ChatGPT, Claude, halaman saham, atau dashboard pemantauan hilang di balik pekerjaan Anda begitu Anda mengeklik. Empat cara agar tetap terlihat di Windows, dan mana yang cocok untuk layar Anda.",
+      "intro": "Di monitor lebar, taruh kedua jendela berdampingan dengan Win+Z. Di laptop yang tidak cukup luas untuk itu, biarkan halamannya di jendela kecil di atas jendela lain. PowerToys bisa menyematkan jendela browser yang sudah Anda pakai. FloatWeb+ (aplikasi kami) membuka halaman itu di jendela kecilnya sendiri, yang bisa dibuat tembus pandang dan muncul lagi di tempat yang sama berikutnya.",
+      "sections": [
+        {
+          "h": "Berdampingan dengan Snap",
+          "p": [
+            "Tekan Win+Z dan pilih tata letak, atau tekan Win+Panah kiri untuk satu jendela dan Win+Panah kanan untuk yang lain. Tidak ada yang tertutup, dan tidak perlu memasang apa pun. Halamannya terus memakan sebagian layar, jadi cara ini cocok untuk monitor besar."
+          ]
+        },
+        {
+          "h": "Sematkan browser dengan PowerToys",
+          "p": [
+            "Pasang Microsoft PowerToys, klik jendela browser yang berisi chat atau dashboard, lalu tekan Win+Ctrl+T. Jendela tetap di atas sampai Anda menekan tombol itu lagi. Login dan ekstensi Anda tetap ada. Tab dan bilah alamatnya juga tetap ada, jadi jendela tidak bisa dibuat sangat kecil, dan Anda perlu menyematkannya lagi setiap habis restart.",
+            "Gambar-dalam-gambar di Chrome atau Edge dibuat untuk video. Fitur itu tidak membantu untuk chat atau dashboard."
+          ]
+        },
+        {
+          "h": "Jendela kecil untuk satu halaman: FloatWeb+",
+          "p": [
+            "Cocok untuk halaman yang Anda lihat sepanjang hari."
+          ],
+          "steps": [
+            "Pasang FloatWeb+ dari Microsoft Store, ketik alamat chat atau dashboard, dan klik “Tambah”.",
+            "Klik situsnya. Situs terbuka di jendelanya sendiri. Login sekali jika situs memintanya.",
+            "Klik ⋮ dan pilih “Selalu di atas”.",
+            "Seret jendela ke sudut dan kecilkan sesuka Anda. Turunkan “Opasitas” jika ingin melihat teks di baliknya.",
+            "Saat memerlukan ruang, klik ⌄ dan lipat menjadi chip judul atau ikon kecil."
+          ]
+        },
+        {
+          "h": "Di atas dokumen yang sedang Anda ketik",
+          "p": [
+            "Untuk dashboard yang hanya dibaca, aktifkan “Klik tembus”. Klik Anda akan diteruskan ke program di belakangnya, seolah-olah halaman itu tercetak di kaca. Tekan Ctrl+Alt+T untuk mematikannya. Untuk chat tempat Anda mengetik, biarkan nonaktif."
+          ]
+        },
+        {
+          "h": "Saat berbagi layar",
+          "p": [
+            "Jendela yang selalu di atas terlihat oleh semua orang saat Anda membagikan seluruh layar. Dalam rapat, bagikan hanya jendela yang Anda presentasikan, atau lipat dulu chatnya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana agar ChatGPT selalu di atas di Windows?",
+          "a": "Sematkan jendela browser dengan PowerToys (Win+Ctrl+T), atau buka situs ChatGPT di FloatWeb+ dan aktifkan “Selalu di atas”. Cara kedua memberi Anda jendela kecil tanpa tab yang terbuka lagi di tempat yang sama."
+        },
+        {
+          "q": "Bisakah dua dashboard ditampilkan sekaligus di layar?",
+          "a": "Bisa. Dengan PowerToys, Anda bisa menyematkan beberapa jendela. Di FloatWeb+, membuka lebih dari satu situs sekaligus adalah bagian dari Pro."
+        },
+        {
+          "q": "Apakah dashboard tetap diperbarui di jendela kecil?",
+          "a": "Ya, jika halamannya memperbarui diri sendiri, sama seperti di jendela browser biasa."
+        },
+        {
+          "q": "Apakah saya harus login lagi?",
+          "a": "Di FloatWeb+, sekali untuk setiap situs, karena ini browser terpisah. Setelah itu Anda tetap login selama situsnya mengizinkan."
+        }
+      ]
+    },
+    "countdown-timer-presentation-exam-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Cara menampilkan timer hitung mundur di PC saat presentasi atau ujian",
+      "desc": "Biarkan sisa waktu tetap terlihat di atas PowerPoint, browser, atau halaman layar penuh. Cara gratis di Windows, kartu timer mengambang, dan apa yang perlu dicek saat layar diproyeksikan atau dibagikan.",
+      "intro": "Tentukan dulu siapa yang perlu melihat waktunya. Jika hanya Anda, taruh timer kecil di layar Anda sendiri. Jika seisi ruangan perlu melihatnya, seperti saat ujian atau lokakarya, taruh timer besar di layar yang diproyeksikan. Aplikasi Jam di Windows bisa menjaga satu timer tetap di atas, dan FloatTimer+ (aplikasi kami) menampilkan timer sebagai kartu kecil mengambang yang bisa Anda letakkan dan ubah ukurannya.",
+      "sections": [
+        {
+          "h": "Gratis di Windows: aplikasi Jam",
+          "p": [
+            "Buka Jam, mulai timer, perbesar tampilannya, lalu pilih “Keep on top”. Jendela kecil berisi waktunya tetap di atas jendela lain. Ini cukup untuk satu timer di jendela biasa."
+          ]
+        },
+        {
+          "h": "Hanya untuk Anda: Tampilan Penyaji di PowerPoint",
+          "p": [
+            "Jika layar kedua tersambung, Tampilan Penyaji (Presenter View) menunjukkan waktu yang sudah berjalan di layar Anda, sedangkan penonton hanya melihat slide. Waktunya dihitung maju, bukan mundur, jadi untuk jatah waktu yang tetap Anda harus menghitung sendiri sisanya, atau menaruh hitung mundur di layar Anda."
+          ]
+        },
+        {
+          "h": "Hitung mundur di atas apa pun: FloatTimer+ untuk Windows",
+          "p": [
+            "Setiap timer berupa kartu yang tetap di atas jendela lain dan tidak pernah merebut keyboard dari program yang sedang Anda pakai. Anda bisa langsung menekan tombol panah untuk slide berikutnya tanpa mengeklik slide dulu."
+          ],
+          "steps": [
+            "Pasang FloatTimer+ dari Microsoft Store.",
+            "Buat timer sesuai durasi presentasi atau ujian Anda, lalu jadikan mengambang.",
+            "Seret kartunya ke sudut dan ubah ukurannya: kecil untuk Anda sendiri, besar untuk seisi ruangan.",
+            "Klik ▶ saat mulai. Sebuah bilah menunjukkan sisa waktu."
+          ]
+        },
+        {
+          "h": "Ujian dan kelas",
+          "p": [
+            "Untuk satu ruangan, seret kartunya ke layar yang diproyeksikan dan buat cukup besar agar terbaca dari baris belakang. Jika ada kelompok yang selesai pada waktu berbeda, pakai satu timer untuk masing-masing. Menampilkan beberapa timer mengambang sekaligus adalah bagian dari Pro.",
+            "Sebagian program ujian mengunci komputer dan menutup atau menutupi semua jendela lain. Timer di PC yang sama tidak akan berfungsi di sana. Gunakan jam di program ujian itu, atau perangkat kedua."
+          ]
+        },
+        {
+          "h": "Uji sebelum hari H",
+          "p": [
+            "Mulai peragaan slide, pastikan timernya tetap terlihat, lalu pindah ke slide berikutnya. Saat berbagi layar dalam panggilan video, membagikan satu jendela biasanya tidak menyertakan timer, sedangkan membagikan seluruh layar akan menampilkannya. Matikan atau kecilkan suara alarm jika tidak boleh terdengar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana cara menampilkan timer hitung mundur di atas PowerPoint?",
+          "a": "Tampilkan timer di atas jendela lain, dengan “Keep on top” di aplikasi Jam Windows atau dengan kartu FloatTimer+, lalu mulai peragaan slide dan pastikan timernya tetap terlihat."
+        },
+        {
+          "q": "Bisakah hanya saya yang melihat timer, bukan penonton?",
+          "a": "Bisa, dengan dua layar. Biarkan timer di layar Anda sendiri dan proyeksikan layar yang lain. Dengan satu layar, semua orang melihat apa yang Anda lihat."
+        },
+        {
+          "q": "Adakah timer yang tidak mengambil fokus dari slide saya?",
+          "a": "Kartu FloatTimer+ tidak pernah mengambil fokus, jadi tombol panah tetap berfungsi di PowerPoint setelah Anda mengeklik kartunya."
+        },
+        {
+          "q": "Bisakah saya menampilkan dua hitung mundur, misalnya untuk ujian dan untuk waktu tambahan?",
+          "a": "Bisa. Di FloatTimer+, Anda bisa membuat timer untuk masing-masing. Menampilkannya bersamaan adalah bagian dari Pro."
+        }
+      ]
     }
   }
 }
