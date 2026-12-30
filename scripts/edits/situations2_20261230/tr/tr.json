@@ -1,0 +1,183 @@
+{
+ "rotate-screen-when-charging-or-docked-android": {
+  "app": "rotate",
+  "updated": "2026-12-30",
+  "title": "Android telefon şarja veya yuvaya takılınca ekran otomatik nasıl döndürülür",
+  "desc": "Araç tutucusunda ya da şarj standında yatay, elinizdeyken dikey. Android'in kendiliğinden geçiş yapması için ne yapmalı ve yuva ayarı neden çoğu zaman işe yaramıyor?",
+  "intro": "Android'de ekran yönünü şarja veya yuvaya bağlayan bir ayar yoktur. Koşul desteği olan bir döndürme uygulaması bunu yapabilir: Rotate+ (bizim uygulamamız) ve Rotation: Orientation Manager bu özelliği sunar. Samsung Galaxy telefonlarda önce telefonda hazır gelen Modlar ve Rutinler'i deneyin.",
+  "sections": [
+   {
+    "h": "Bu gerçekten bir yuva mı?",
+    "p": [
+     "Android bir yuvayı ancak yuva kendini telefona bildirirse fark eder. Araç tutucularının ve şarj standlarının çoğu bunu yapmaz. Telefon için bunlar yalnızca bir tutucu ya da şarj cihazıdır, bu yüzden yuva için yazılan kural hiç başlamaz.",
+     "Telefonunuzun gerçekten aldığı sinyali seçin: telefon kabloya takılıysa ya da standda kablosuz şarj oluyorsa şarj, değilse aracınızla kurulan Bluetooth bağlantısı. Araçta genellikle Bluetooth daha iyi bir seçimdir, çünkü şarj kuralı masanızda da ekranı döndürür."
+    ]
+   },
+   {
+    "h": "Samsung Galaxy telefonda",
+    "p": [
+     "Ayarlar > Modlar ve Rutinler > Rutinler'i açın ve bir rutin ekleyin. Koşul olarak şarj durumunu veya bir Bluetooth cihazını, eylem olarak ekran yönünü seçin. Adlar yazılım sürümüne göre değişir. Telefonunuzda ikisi de varsa başka bir uygulamaya ihtiyacınız olmayabilir."
+    ]
+   },
+   {
+    "h": "Rotate+ ile ayarlayın",
+    "p": [
+     "Koşullar Pro'ya dahildir."
+    ],
+    "steps": [
+     "Rotate+'ı yükleyin ve istendiğinde “Diğer uygulamaların üzerinde göster” iznini verin.",
+     "“Koşullar” bölümünde “Koşul ekle”ye dokunun.",
+     "“Şarj olurken”, “Bluetooth cihazı”, “Araç yuvasında” veya “Masa yuvasında” seçeneğini belirleyin. Bluetooth için “Yakındaki cihazlar” iznini verin ve aracınızı ya da hoparlörünüzü seçin.",
+     "Modu ayarlayın, örneğin “Yatay”.",
+     "Telefonu şarja takın veya araca bağlayın ve ekranın dönüp dönmediğine bakın. Koşul sona erince ekran önceki haline döner."
+    ]
+   },
+   {
+    "h": "Yalnızca bazı uygulamalar için veya birden fazla koşul",
+    "p": [
+     "Bir koşul yalnızca belirli uygulamalarda geçerli olabilir; örneğin navigasyon yatay olur, geri kalanı olduğu gibi kalır.",
+     "Koşullar, tek tek uygulamalar için olan kurallardan önce gelir. Aynı anda iki koşul sağlanıyorsa listede üstte olan geçerli olur, bu yüzden daha önemli olanı yukarı sürükleyin. Diğer koşullar kulaklık, aramalar, günün saatleri ve telefonun katlanması ya da açılmasıdır."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Araç yuvasında veya şarj sırasında ekran yönünü değiştiren bir Android uygulaması var mı?",
+    "a": "Evet. Rotate+'ta şarj, araç ve masa yuvası ile seçtiğiniz bir Bluetooth cihazı için koşullar vardır. Rotation: Orientation Manager da şarj ve yuva ayarları olan bir başka uygulamadır."
+   },
+   {
+    "q": "Telefonumu araç tutucusuna koyunca neden hiçbir şey olmuyor?",
+    "a": "Tutucu büyük olasılıkla telefona bir yuva olduğunu bildirmiyor. Bunun yerine koşul olarak şarjı veya aracınızın Bluetooth'unu kullanın."
+   },
+   {
+    "q": "Şarjdan çıkarınca ekran dikeye döner mi?",
+    "a": "Rotate+'ta evet. Koşul sona erer ve her zamanki modunuz yeniden geçerli olur."
+   },
+   {
+    "q": "Şarj standında yalnızca geceleri yatay kullanabilir miyim?",
+    "a": "Koşullar tek tek kontrol edilir, bu yüzden şarj ile günün saati tek koşulda birleştirilemez. Şarj koşulunu bir saat uygulamasıyla sınırlayabilirsiniz; bu da neredeyse aynı sonucu verir."
+   }
+  ]
+ },
+ "make-bluetooth-earbuds-louder-android": {
+  "app": "volumebooster",
+  "updated": "2026-12-30",
+  "title": "Android'de Bluetooth kulaklık sesi nasıl yükseltilir",
+  "desc": "Ses sonuna kadar açıkken bile kulaklığın sesi kısık mı? Önce ses sınırını, kulaklığın kendi sesini ve kulağa oturuşunu kontrol edin, sonra ses yükseltici kullanın. Her adımın ne işe yaradığı, denemeye değer sırayla.",
+  "intro": "Ayarlarla başlayın, çünkü kısık sesin nedeni çoğu zaman kulaklığın kendisi değil, bir sınırdır. Medya ses sınırını kapatın, kulaklığın kendi sesini açın ve kulağınıza iyi oturup oturmadığına bakın. Bu yetmezse VolumeBooster+ (bizim uygulamamız) gibi bir ses yükseltici sesi daha da artırabilir.",
+  "sections": [
+   {
+    "h": "Önce bunları kontrol edin",
+    "p": [
+     "Ses sınırı: Samsung telefonlarda Ayarlar > “Sounds and vibration” > “Volume” > “More options” > “Media volume limit” bölümünü açın. Diğer telefonlarda benzer bir ayar olabilir. Bunu bir ebeveyn veya okul ayarladıysa değiştirmeden önce sorun.",
+     "Kulaklığın kendi sesi: birçok kulaklığın ayrı bir ses düzeyi vardır. Düğmelerinden, dokunmatik kontrollerinden veya uygulamasından açın.",
+     "Oturuş ve kir: gevşek bir kulaklık ucu basları dışarı kaçırır, ses ince ve kısık gelir. Başka bir uç boyutu deneyin ve ızgarayı kuru, yumuşak bir fırçayla temizleyin.",
+     "Bir taraf kısıksa: telefonun erişilebilirlik ayarlarında sol ve sağ dengesini bulun ve ortaya getirin."
+    ]
+   },
+   {
+    "h": "İki ses düzeyini ayırın",
+    "p": [
+     "Android normalde telefonun sesini kulaklığın sesine bağlar. Bazı modellerde bu, kulaklığın olabileceğinden daha kısık kalmasına yol açar. İkisini ayırmak için geliştirici seçeneklerini açın (telefonun “Telefon hakkında” veya “Yazılım bilgileri” sayfasında yapım numarasına yedi kez dokunun), ardından “Mutlak sesi iptal et” (Disable absolute volume) seçeneğini açın ve kulaklığı yeniden bağlayın.",
+     "Denemeden önce sesi kısın, çünkü ses birden çok yükselebilir. Bir iyileşme olmazsa veya kulaklığın düğmeleri artık sesi değiştirmiyorsa ayarı eski haline getirin. Bu ayar her telefonda yoktur."
+    ]
+   },
+   {
+    "h": "VolumeBooster+ ile sesi yükseltin",
+    "p": [
+     "Ses yükseltici, sesi kulaklığa gönderilmeden önce artırır; bu yüzden en çok düşük düzeyde kaydedilmiş videolarda, podcast'lerde ve görüşmelerde işe yarar."
+    ],
+    "steps": [
+     "Kulaklığı bağlayın, VolumeBooster+'ı yükleyin ve “Başla”ya dokunun.",
+     "İyi bildiğiniz bir şeyi rahat bir ses düzeyinde çalın.",
+     "Her seferinde bir kademe çıkın: önce %125, sonra %150. En yüksek aralık, %225'e kadar, Pro'ya dahildir.",
+     "AutoEQ'yu açın ve modelinizi arayın. Sesi dengeler; bu da sesi açmadan konuşmaları daha net hale getirebilir."
+    ]
+   },
+   {
+    "h": "İşitmenizi koruyun",
+    "p": [
+     "Kulaklık kulak zarına yakındır, bu yüzden yükseltmenin etkisi hoparlördekinden daha fazladır. Net duyduğunuz en düşük kademeyi kullanın, ara verin ve kulaklarınız çınlarsa sesi kısın. Gürültülü bir yerde kulağa sıkı oturan veya gürültü engelleyen bir kulaklık, fazladan sesten daha çok işe yarar. Uygulamadaki sayılar tahminidir ve uygulama tıbbi bir cihaz değildir."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Android'de Bluetooth kulaklığımın sesi neden bu kadar kısık?",
+    "a": "Olağan nedenler medya ses sınırı, kulaklığın kısılmış kendi sesi, gevşek oturuş veya kirli ızgaradır. Bir şey yüklemeden önce bunları kontrol edin."
+   },
+   {
+    "q": "Bluetooth kulaklığın sesini yükselten bir uygulama var mı?",
+    "a": "Evet. VolumeBooster+ telefonun sesini kulaklığa gitmeden önce yükseltir. Bazı kulaklıkların kendi sınırı vardır, bu yüzden kazanç modele göre değişir."
+   },
+   {
+    "q": "“Mutlak sesi iptal et” ne işe yarar?",
+    "a": "Telefonun sesini kulaklığın sesinden ayırır, böylece her birini ayrı ayrı açabilirsiniz. Android'in geliştirici seçeneklerinde bulunur."
+   },
+   {
+    "q": "Ses yükseltici kulaklığıma zarar verebilir mi?",
+    "a": "Uzun süre çok yüksek ses küçük hoparlörleri, işitmenizi ise daha da çok zorlayabilir. Ses cızırdıyorsa bir kademe inin."
+   }
+  ]
+ },
+ "calculate-selected-number-any-app-android": {
+  "app": "floatcalc",
+  "updated": "2026-12-30",
+  "title": "Android'de herhangi bir uygulamada sayı seçip hemen hesaplama nasıl yapılır",
+  "desc": "Fiyatları aklınızda tutup yeniden yazmaya son. Android'de seçtiğiniz sayıyı doğrudan hesap makinesine göndermenin yolu ve bir uygulama metin seçtirmediğinde yapılabilecekler.",
+  "intro": "Evet, yapabilirsiniz. Sayıya basılı tutun, ardından açılan küçük menüde “FloatCalc+ ile hesapla”ya dokunun. FloatCalc+ (bizim uygulamamız), bulunduğunuz uygulamanın üzerinde sayının yazılı olduğu bir hesap makinesi açar. Telefondaki normal Hesap Makinesi uygulamasında bu yoktur; orada sayıyı kopyalayıp yapıştırmanız gerekir.",
+  "sections": [
+   {
+    "h": "Bir kez ayarlayın",
+    "p": [],
+    "steps": [
+     "FloatCalc+'ı Google Play'den yükleyin ve açın.",
+     "Hesap makinesinin diğer uygulamaların üstünde görünebilmesi için “Diğer uygulamaların üzerinde göster” iznini verin.",
+     "Tarayıcıyı veya bir sohbeti açın ve bir sayı bulun."
+    ]
+   },
+   {
+    "h": "Seçin ve hesaplayın",
+    "p": [],
+    "steps": [
+     "Sayıya basılı tutun ve yalnızca sayı seçili kalana kadar tutamaçları sürükleyin.",
+     "“FloatCalc+ ile hesapla”ya dokunun. Göremiyorsanız menünün sonundaki üç noktaya dokunun.",
+     "Gerisini yazın. %30 indirim için fiyattan sonra - 30% girin. Üç adet için × 3 yazın.",
+     "Kopyalamak için sonuca basılı tutun, sonra ihtiyacınız olan yere yapıştırın.",
+     "Hesap makinesini simgeye küçültün ve uygulamanızda kaldığınız yerden devam edin."
+    ]
+   },
+   {
+    "h": "Hesap makinesine neler aktarılır",
+    "p": [
+     "Para birimi işaretleri, boşluklar ve harfler atılır, yani “24,99 ₺” 24,99 olarak gelir. 12,50 + 8,90 gibi bir işlemin tamamını da seçebilirsiniz. Her seferinde yalnızca bir fiyat seçin: arasında sadece boşluk olan iki sayı birleşir.",
+     "Nokta ve virgüller, telefonunuzun sayıları yazdığı biçime göre okunur. Başka bir ülkenin sayfasındaysanız devam etmeden önce sayıyı kontrol edin."
+    ]
+   },
+   {
+    "h": "Metni seçemediğinizde",
+    "p": [
+     "Birçok alışveriş uygulamasında fiyatlar seçilemez, resimlerdeki yazılar ise hiçbir zaman seçilemez. Üç çözüm var: aynı sayfayı tarayıcıda açın, telefonun kendi metin aracını kullanın (Circle to Search, Google Lens veya bazı telefonlarda son uygulamalar ekranındaki Seç) ya da yüzen hesap makinesini açık tutup sayıya bakarak yazın."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bir Android uygulamasında sayı seçip hemen hesaplayabilir miyim?",
+    "a": "Evet, kendini metin menüsüne ekleyen bir uygulamayla. FloatCalc+ kullanıyorsanız sayıyı seçin ve “FloatCalc+ ile hesapla”ya dokunun. Uygulamanın üzerinde, sayının yazılı olduğu bir hesap makinesi açılır."
+   },
+   {
+    "q": "Bu seçenek neden menümde yok?",
+    "a": "Menü başta yalnızca birkaç öğe gösterir, bu yüzden üç noktaya dokunun. Bazı uygulamalar kendi menüsünü kullanır ve diğer uygulamaları göstermez. Bu durumda sayıyı kopyalayıp hesap makinesine yapıştırın."
+   },
+   {
+    "q": "Chrome'da çalışır mı?",
+    "a": "Evet. Sayfadaki sayıya basılı tutun ve menüye ya da üç noktanın arkasına bakın."
+   },
+   {
+    "q": "FloatCalc+ ekranımdakileri okuyabilir mi?",
+    "a": "Hayır. Yalnızca seçip ona gönderdiğiniz metni alır."
+   }
+  ]
+ }
+}

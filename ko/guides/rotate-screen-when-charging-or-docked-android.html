@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>휴대폰을 거치대에 꽂거나 충전할 때 화면 자동으로 가로로 돌리는 법 (안드로이드) | CodeDAC</title>
+  <meta name="description" content="차량 거치대나 충전 스탠드에서는 가로, 손에 들면 세로로 바뀌게 하는 방법입니다. 거치대 조건을 켜도 아무 반응이 없는 이유도 정리했습니다." />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/ko/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/rotate-screen-when-charging-or-docked-android.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="휴대폰을 거치대에 꽂거나 충전할 때 화면 자동으로 가로로 돌리는 법 (안드로이드) | CodeDAC" />
+  <meta property="og:description" content="차량 거치대나 충전 스탠드에서는 가로, 손에 들면 세로로 바뀌게 하는 방법입니다. 거치대 조건을 켜도 아무 반응이 없는 이유도 정리했습니다." />
+  <meta property="og:url" content="https://codedac.com/ko/guides/rotate-screen-when-charging-or-docked-android.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/rotate.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="휴대폰을 거치대에 꽂거나 충전할 때 화면 자동으로 가로로 돌리는 법 (안드로이드) | CodeDAC" />
+  <meta name="twitter:description" content="차량 거치대나 충전 스탠드에서는 가로, 손에 들면 세로로 바뀌게 하는 방법입니다. 거치대 조건을 켜도 아무 반응이 없는 이유도 정리했습니다." />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/rotate.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=150" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "휴대폰을 거치대에 꽂거나 충전할 때 화면 자동으로 가로로 돌리는 법 (안드로이드)",
+  "description": "차량 거치대나 충전 스탠드에서는 가로, 손에 들면 세로로 바뀌게 하는 방법입니다. 거치대 조건을 켜도 아무 반응이 없는 이유도 정리했습니다.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/ko/guides/rotate-screen-when-charging-or-docked-android.html",
+  "image": "https://codedac.com/images/icons/rotate.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Rotate+",
+    "url": "https://codedac.com/ko/apps/rotate.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Rotate+",
+      "item": "https://codedac.com/ko/apps/rotate.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "휴대폰을 거치대에 꽂거나 충전할 때 화면 자동으로 가로로 돌리는 법 (안드로이드)",
+      "item": "https://codedac.com/ko/guides/rotate-screen-when-charging-or-docked-android.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "차량 거치대에 꽂거나 충전할 때 화면 방향을 바꿔 주는 안드로이드 앱이 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. Rotate+에는 충전 중, 차량·탁상 거치대, 지정한 블루투스 기기 조건이 있습니다. Rotation: Orientation Manager에도 충전과 거치대 설정이 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "차량 거치대에 꽂아도 아무 반응이 없는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "거치대가 휴대폰에 신호를 보내지 않는 제품일 가능성이 큽니다. 충전이나 차량 블루투스를 조건으로 쓰세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "충전기를 빼면 다시 세로로 돌아오나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rotate+에서는 돌아옵니다. 조건이 끝나면 평소에 쓰던 모드가 다시 적용됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "밤에 충전 스탠드에 둘 때만 가로로 할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "조건은 하나씩 확인하므로 충전과 시간대를 하나로 묶을 수는 없습니다. 충전 조건을 시계 앱에서만 적용하면 거의 같은 효과를 볼 수 있습니다."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/ko/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/ko/examscan.html">컨닝 탐지기</a>
+        <a href="/ko/#apps">앱 소개</a>
+        <a href="/ko/#reviews">후기</a>
+        <a href="/ko/guides/">가이드</a>
+        <a href="/ko/#about">회사 소개</a>
+        <a href="/ko/#contact">함께 만들기</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="다크 모드 전환" title="다크 모드 전환">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="한국어"><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item is-active" data-lang="ko" href="/ko/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item" data-lang="zh" href="/zh/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/rotate-screen-when-charging-or-docked-android.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-android guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/ko/">홈</a>
+        <span class="sep">/</span>
+        <a href="/ko/apps/rotate.html"><bdi>Rotate+</bdi></a>
+        <span class="sep">/</span>
+        <a href="/ko/guides/">가이드</a>
+      </nav>
+      <h1>휴대폰을 거치대에 꽂거나 충전할 때 화면 자동으로 가로로 돌리는 법 (안드로이드)</h1>
+      <p class="guide-meta">업데이트 <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">안드로이드에는 충전이나 거치대에 맞춰 화면 방향을 바꾸는 설정이 없습니다. 조건을 정할 수 있는 회전 앱을 쓰면 됩니다. Rotate+(저희 앱)와 Rotation: Orientation Manager가 이 기능을 제공합니다. 삼성 갤럭시라면 기본 기능인 모드 및 루틴부터 확인해 보세요.</p>
+
+        <h2>그 거치대를 휴대폰이 알아볼까요?</h2>
+        <p>안드로이드는 거치대가 스스로 신호를 보낼 때만 거치대로 인식합니다. 차량 거치대와 충전 스탠드는 대부분 신호를 보내지 않습니다. 휴대폰에게는 그냥 받침대나 충전기라서 거치대 조건이 시작되지 않습니다.</p>
+        <p>휴대폰이 확실히 알 수 있는 신호를 고르세요. 스탠드에서 유선이나 무선으로 충전한다면 충전, 차에서 쓴다면 차량 블루투스 연결입니다. 차에서는 보통 블루투스가 낫습니다. 충전을 조건으로 하면 책상에서 충전할 때도 화면이 돌아갑니다.</p>
+
+        <h2>삼성 갤럭시라면</h2>
+        <p>설정 → 모드 및 루틴 → 루틴에서 새 루틴을 만드세요. 조건으로 충전 상태나 블루투스 기기를, 동작으로 화면 방향을 고릅니다. 이름은 소프트웨어 버전에 따라 다릅니다. 두 항목이 모두 있으면 다른 앱이 필요 없을 수 있습니다.</p>
+
+        <h2>Rotate+로 설정하기</h2>
+        <p>조건은 Pro 기능입니다.</p>
+        <ol class="guide-steps">
+          <li>Rotate+를 설치하고 '다른 앱 위에 표시' 권한을 허용합니다.</li>
+          <li>조건에서 조건 추가를 누릅니다.</li>
+          <li>충전 중, 블루투스 기기, 차량 거치대, 탁상 거치대 중에서 고릅니다. 블루투스는 근처 기기 권한을 허용하고 차나 스피커를 고릅니다.</li>
+          <li>가로처럼 원하는 모드를 정합니다.</li>
+          <li>충전기를 꽂거나 차에 연결해 화면이 돌아가는지 확인합니다. 조건이 끝나면 원래 쓰던 방향으로 돌아갑니다.</li>
+        </ol>
+
+        <h2>일부 앱에서만 쓰거나 조건이 여러 개일 때</h2>
+        <p>특정 앱에서만 조건을 적용할 수도 있습니다. 예를 들어 내비 앱만 가로로 돌리고 나머지는 그대로 둡니다.</p>
+        <p>조건은 앱별 규칙보다 먼저 적용됩니다. 두 조건이 동시에 맞으면 목록에서 위에 있는 것이 적용되므로, 더 중요한 조건을 위로 끌어 두세요. 이어폰 연결, 통화, 시간대, 폴더블을 접거나 펼 때도 조건으로 쓸 수 있습니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">이 가이드의 앱</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/rotate.png?v=150" alt="Rotate+ icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>Rotate+</bdi></p>
+          <p class="rc-desc">휴대폰 전체나 앱마다 화면 방향을 세로·가로·자동으로 한 번에 고정. 루팅 필요 없음.</p>
+          <div class="guide-app-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.codedac.rotate&amp;referrer=utm_source%3Dcodedac_site%26utm_medium%3Dguide%26utm_campaign%3Dko" class="btn btn-primary" target="_blank" rel="noopener">Google Play에서 보기 →</a>
+            <a href="/ko/apps/rotate.html" class="btn btn-ghost">앱 자세히 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">차량 거치대에 꽂거나 충전할 때 화면 방향을 바꿔 주는 안드로이드 앱이 있나요?</p><p class="faq-a">네. Rotate+에는 충전 중, 차량·탁상 거치대, 지정한 블루투스 기기 조건이 있습니다. Rotation: Orientation Manager에도 충전과 거치대 설정이 있습니다.</p></div>
+        <div class="faq-item"><p class="faq-q">차량 거치대에 꽂아도 아무 반응이 없는 이유는 무엇인가요?</p><p class="faq-a">거치대가 휴대폰에 신호를 보내지 않는 제품일 가능성이 큽니다. 충전이나 차량 블루투스를 조건으로 쓰세요.</p></div>
+        <div class="faq-item"><p class="faq-q">충전기를 빼면 다시 세로로 돌아오나요?</p><p class="faq-a">Rotate+에서는 돌아옵니다. 조건이 끝나면 평소에 쓰던 모드가 다시 적용됩니다.</p></div>
+        <div class="faq-item"><p class="faq-q">밤에 충전 스탠드에 둘 때만 가로로 할 수 있나요?</p><p class="faq-a">조건은 하나씩 확인하므로 충전과 시간대를 하나로 묶을 수는 없습니다. 충전 조건을 시계 앱에서만 적용하면 거의 같은 효과를 볼 수 있습니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">다른 가이드</h2>
+      <ul class="guide-links">
+        <li><a href="/ko/guides/android-clipboard-history.html">안드로이드 클립보드 기록 보는 법</a></li>
+        <li><a href="/ko/guides/open-app-automatically-after-reboot-android.html">안드로이드 재부팅 후 앱 자동 실행하는 법 (루팅 없이)</a></li>
+        <li><a href="/ko/guides/floating-notes-over-other-apps-android.html">안드로이드에서 메모를 다른 앱 위에 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/floating-timer-over-other-apps-android.html">안드로이드에서 다른 앱을 쓰며 타이머 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/hide-personal-info-in-screenshots.html">캡처를 공유하기 전에 개인정보 가리는 법</a></li>
+        <li><a href="/ko/guides/sticky-notes-always-on-top-windows.html">윈도우에서 스티커 메모를 항상 위에 두는 법</a></li>
+        <li><a href="/ko/guides/clipboard-history-windows.html">윈도우 클립보드 기록 보는 법</a></li>
+        <li><a href="/ko/guides/timer-always-on-top-windows.html">윈도우에서 타이머를 다른 창 위에 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/reading-ruler-dyslexia-adhd-android.html">난독증·ADHD를 위한 안드로이드 리딩 룰러: 읽던 줄 놓치지 않기</a></li>
+        <li><a href="/ko/guides/reading-ruler-windows.html">윈도우에서 리딩 룰러 쓰는 법 (난독증·ADHD)</a></li>
+        <li><a href="/ko/guides/floating-calculator-over-other-apps-android.html">안드로이드에서 다른 앱 위에 계산기 띄우는 법</a></li>
+        <li><a href="/ko/guides/crypto-price-ticker-over-other-apps-android.html">안드로이드에서 다른 앱을 쓰며 코인 시세 보는 법</a></li>
+        <li><a href="/ko/guides/make-android-phone-louder.html">안드로이드 폰 소리를 더 크게 하는 법</a></li>
+        <li><a href="/ko/guides/hide-personal-info-in-screenshots-windows.html">윈도우에서 캡처·PDF의 개인정보 가리는 법</a></li>
+        <li><a href="/ko/guides/crypto-price-ticker-on-top-windows.html">윈도우에서 코인 시세를 다른 창 위에 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/floating-stopwatch-windows.html">윈도우 PC에서 스톱워치를 화면에 계속 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/choose-clipboard-manager-android.html">안드로이드 클립보드 앱 고르는 법: 확인할 5가지</a></li>
+        <li><a href="/ko/guides/force-screen-rotation-per-app-android.html">안드로이드 앱별로 화면 회전 고정하는 법 (루팅 없이)</a></li>
+        <li><a href="/ko/guides/teleprompter-over-camera-app-android.html">안드로이드 카메라 앱 위에 프롬프터 띄우는 법</a></li>
+        <li><a href="/ko/guides/floating-browser-over-other-apps-android.html">안드로이드에서 웹사이트를 다른 앱 위에 떠 있는 창으로 여는 법</a></li>
+        <li><a href="/ko/guides/sticky-notes-sync-android-windows.html">휴대폰과 윈도우 PC에서 동기화되는 스티커 메모 앱 5가지 비교</a></li>
+        <li><a href="/ko/guides/compare-floating-notes-apps-android.html">안드로이드 플로팅 메모 앱 5가지 비교: 무료 제한과 PC 동기화</a></li>
+        <li><a href="/ko/guides/clipboard-sync-android-windows.html">휴대폰과 윈도우 PC 클립보드 동기화: 6가지 방법 비교</a></li>
+        <li><a href="/ko/guides/compare-clipboard-managers-android.html">안드로이드 클립보드 관리 앱 6가지 비교: 무료 제한과 PC 동기화</a></li>
+        <li><a href="/ko/guides/compare-reading-ruler-apps-android.html">안드로이드 읽기 자 앱 5가지 비교: 다른 앱 위 표시, 광고, 유료판</a></li>
+        <li><a href="/ko/guides/compare-reading-rulers-windows.html">윈도우 읽기 자 7가지 비교: 모든 프로그램 위에서 쓰는 도구</a></li>
+        <li><a href="/ko/guides/compare-floating-timer-apps-android.html">안드로이드 플로팅 타이머 앱 7가지 비교: 동시에 몇 개, 광고, 유료판</a></li>
+        <li><a href="/ko/guides/compare-always-on-top-timers-windows.html">윈도우 항상 위 타이머 7가지 비교: 시계 앱부터 떠 있는 카드까지</a></li>
+        <li><a href="/ko/guides/compare-crypto-ticker-apps-android.html">안드로이드 코인 시세 띄우기 앱 7가지 비교: 플로팅 티커, 위젯, 가격 알림</a></li>
+        <li><a href="/ko/guides/compare-crypto-tickers-windows.html">윈도우 코인 시세 프로그램 6가지 비교: 화면에 시세를 계속 띄우는 방법</a></li>
+        <li><a href="/ko/guides/compare-photo-redaction-apps-android.html">안드로이드 사진 개인정보 가리기 앱 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-redaction-tools-windows.html">윈도우에서 캡처·PDF 개인정보 가리는 도구 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-floating-browsers-android.html">안드로이드 플로팅 브라우저 앱 7가지 비교: 휴대폰 기본 기능까지</a></li>
+        <li><a href="/ko/guides/compare-always-on-top-browsers-windows.html">윈도우에서 웹 페이지를 항상 위에 띄우는 방법 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-autostart-apps-android.html">안드로이드를 켤 때 앱을 자동으로 여는 앱 7가지 비교: 휴대폰, 차량 화면, 키오스크</a></li>
+        <li><a href="/ko/guides/compare-screen-rotation-apps-android.html">안드로이드 화면 회전 앱 6가지 비교: 앱별 규칙과 안드로이드 16 태블릿</a></li>
+        <li><a href="/ko/guides/compare-volume-booster-apps-android.html">안드로이드 볼륨 부스터 앱 8가지 비교: 실제로 어디까지 커지나</a></li>
+        <li><a href="/ko/guides/compare-floating-calculator-apps-android.html">안드로이드 플로팅 계산기 앱 8가지 비교: 환율·단위 변환, 광고, 기본 기능</a></li>
+        <li><a href="/ko/guides/compare-teleprompter-apps-android.html">안드로이드 텔레프롬프터 앱 8가지 비교: 카메라 위에 띄우기, 녹화, 음성 스크롤</a></li>
+        <li><a href="/ko/guides/open-app-when-car-head-unit-wakes-android.html">안드로이드 헤드유닛 시동 걸 때마다 내비 앱 자동 실행하는 법</a></li>
+        <li><a href="/ko/guides/keep-car-head-unit-landscape-android.html">차량용 안드로이드 헤드유닛에서 모든 앱을 가로로 고정하는 법</a></li>
+        <li><a href="/ko/guides/teleprompter-bluetooth-remote-mirror-android.html">안드로이드 프롬프터 앱에서 블루투스 리모컨과 미러(거울) 모드 쓰는 법</a></li>
+        <li><a href="/ko/guides/hide-id-number-on-id-card-photo-android.html">신분증 사진 보내기 전에 주민번호 뒷자리 가리는 법 (안드로이드)</a></li>
+        <li><a href="/ko/guides/make-quiet-video-louder-android.html">소리가 너무 작은 영상 크게 듣는 법 (안드로이드)</a></li>
+        <li><a href="/ko/guides/keep-dashboard-ai-chat-on-screen-windows.html">윈도우에서 일하면서 AI 채팅이나 대시보드를 화면에 계속 띄워 두는 법</a></li>
+        <li><a href="/ko/guides/countdown-timer-presentation-exam-windows.html">발표나 시험 중에 PC 화면에 카운트다운 타이머 띄우는 법</a></li>
+        <li><a href="/ko/guides/make-bluetooth-earbuds-louder-android.html">블루투스 이어폰 소리가 작을 때 크게 하는 법 (안드로이드)</a></li>
+        <li><a href="/ko/guides/calculate-selected-number-any-app-android.html">다른 앱에서 숫자를 선택해 바로 계산하는 법 (안드로이드)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">대한민국</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/ko/guides/">가이드</a>
+        <a class="footer-email" href="https://blog.naver.com/codedac" target="_blank" rel="noopener">네이버 블로그</a>
+        <a class="footer-email" href="/ko/privacy.html">개인정보처리방침</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"ko","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/rotate-screen-when-charging-or-docked-android.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/rotate-screen-when-charging-or-docked-android.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=150"></script>
+</body>
+</html>
