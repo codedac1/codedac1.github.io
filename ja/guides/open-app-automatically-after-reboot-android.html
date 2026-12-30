@@ -63,8 +63,8 @@
   "headline": "Androidで再起動後にアプリを自動で起動する方法（root不要）",
   "description": "Androidには、スマホの起動時にアプリを立ち上げる設定がありません。rootなしで再起動後にアプリを自動で開く方法と、再起動せずに動作を確かめる方法を紹介します。",
   "inLanguage": "ja",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/ja/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Androidでアプリを自動起動するのにrootは必要ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "いいえ。AutoStart+はrootなしで動作し、必要なのは「他のアプリの上に重ねて表示」の権限だけです。"
+        "text": "いいえ。AutoStart+はrootなしで動作し、必要なのは「他のアプリの上に重ねて表示」の権限です。Xiaomi、OPPO、vivo、HUAWEIのスマホでは、端末の「自動起動」画面でも許可してください。AutoStart+からその画面に移動できます。"
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Galaxyのスマホで毎朝アプリが閉じているのはなぜですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Samsungの自動再起動が、夜の間にスマホを再起動しているのかもしれません。設定 > デバイスケア > 自動最適化 でオフにできます。オンのままにして、再起動のたびにAutoStart+でアプリを開き直すこともできます。"
+        "text": "Samsungの自動再起動が、寝ている間にスマホを再起動しているのかもしれません。設定 > デバイスケア > 自動最適化 > 自動再起動 でオフにできます。オンのままにして、再起動のたびにAutoStart+でアプリを開き直すこともできます。"
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/ja/guides/">ガイド</a>
       </nav>
       <h1>Androidで再起動後にアプリを自動で起動する方法（root不要）</h1>
-      <p class="guide-meta">更新日 <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">更新日 <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Android 10以降、アプリはバックグラウンドから自分で画面を開くことが許されていません。そのため再起動後にほかのアプリを開くアプリには「他のアプリの上に重ねて表示」の権限が必要で、しかも起動できるのは、スマホのロックが初めて解除されてからです。</p>
 
         <h2>始める前に：何がスマホを再起動しているのか</h2>
-        <p>毎朝アプリが閉じているなら、原因はSamsung Galaxyの自動再起動かもしれません。夜の間にスマホを再起動する機能で、これをオフにするだけで済むこともあります。設定 &gt; デバイスケア &gt; 自動最適化 で「Restart when needed」（バージョンによっては「Auto restart」）をオフにします。メニューの名前はOne UIのバージョンによって異なります。また、再起動にはスマホを快適に動かし続ける効果もあるので、オフにするのが常に正解とは限りません。</p>
+        <p>毎朝アプリが閉じているなら、原因はSamsung Galaxyの自動再起動かもしれません。使っていない間にスマホを再起動する機能で、これをオフにするだけで済むこともあります。設定 &gt; デバイスケア &gt; 自動最適化 &gt; 自動再起動 で「必要なときに再起動」（Restart when needed）と「スケジュールに従って再起動」（Restart on schedule）をオフにします。メニューの名前は機種やソフトウェアのバージョンによって異なります。Samsungによると、両方をオフにしても再起動することがあります。また、再起動にはスマホを快適に動かし続ける効果もあるので、オフにするのが常に正解とは限りません。</p>
         <p>車でナビや音楽を使いたいなら、まず車がAndroid Autoに対応しているか確認してください。スマホをつなぐと、車の画面に表示されます。車が対応していない場合や、スマホをホルダーに付けて使う場合は、自動起動アプリを使いましょう。</p>
 
         <h2>AutoStart+で設定する</h2>
-        <p>AutoStart+（私たちのアプリ）は、再起動のたびに、ロックを解除するとすぐ選んだアプリを開きます。rootは不要です。</p>
+        <p>AutoStart+（私たちのアプリ）は、再起動のたびに、ロックを解除するとすぐ選んだアプリを開きます。rootは不要です。無料版が開くアプリはひとつで、Proなら好きなだけ開けます。</p>
         <ol class="guide-steps">
           <li>Google PlayからAutoStart+をインストールして開きます。</li>
-          <li>「アプリを追加」をタップし、再起動後に開きたいアプリを選びます。行をドラッグして、どれから開くかを決めます。</li>
+          <li>再起動後に開きたいアプリを選びます。後から＋ボタンで追加できます。行をドラッグして、どれから開くかを決めます。</li>
           <li>求められたら「他のアプリの上に重ねて表示」を許可します。許可しないとAndroidが起動をブロックします。</li>
           <li>「今すぐテスト」をタップすると、スマホを再起動しなくても何が起きるかを確かめられます。</li>
           <li>スマホを再起動してロックを解除すると、設定した順番でアプリが開きます。</li>
         </ol>
 
         <h2>車載ヘッドユニットやスリープする端末</h2>
-        <p>Androidのヘッドユニットの多くは、実際には再起動せず、車のエンジンを切るとスリープに入ります。AutoStart+の「車載モード」を使えば、画面がスリープから戻るたびにアプリがもう一度開きます。</p>
+        <p>Androidのヘッドユニットの多くは、実際には再起動せず、車のエンジンを切るとスリープに入ります。AutoStart+の「車載モード」をオンにすると、画面が3分以上消えていた後にスリープから戻ったとき、アプリがもう一度開きます。持ち歩くスマホではオフのままにしてください。</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">よくある質問</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Androidでアプリを自動起動するのにrootは必要ですか？</p><p class="faq-a">いいえ。AutoStart+はrootなしで動作し、必要なのは「他のアプリの上に重ねて表示」の権限だけです。</p></div>
+        <div class="faq-item"><p class="faq-q">Androidでアプリを自動起動するのにrootは必要ですか？</p><p class="faq-a">いいえ。AutoStart+はrootなしで動作し、必要なのは「他のアプリの上に重ねて表示」の権限です。Xiaomi、OPPO、vivo、HUAWEIのスマホでは、端末の「自動起動」画面でも許可してください。AutoStart+からその画面に移動できます。</p></div>
         <div class="faq-item"><p class="faq-q">ロックを解除する前にアプリが開かないのはなぜですか？</p><p class="faq-a">Androidは、再起動後にスマホのロックが一度解除されるまで、アプリがほかのアプリを開くことを許可していません。ロックを解除するとすぐにアプリが開きます。</p></div>
-        <div class="faq-item"><p class="faq-q">Galaxyのスマホで毎朝アプリが閉じているのはなぜですか？</p><p class="faq-a">Samsungの自動再起動が、夜の間にスマホを再起動しているのかもしれません。設定 &gt; デバイスケア &gt; 自動最適化 でオフにできます。オンのままにして、再起動のたびにAutoStart+でアプリを開き直すこともできます。</p></div>
+        <div class="faq-item"><p class="faq-q">Galaxyのスマホで毎朝アプリが閉じているのはなぜですか？</p><p class="faq-a">Samsungの自動再起動が、寝ている間にスマホを再起動しているのかもしれません。設定 &gt; デバイスケア &gt; 自動最適化 &gt; 自動再起動 でオフにできます。オンのままにして、再起動のたびにAutoStart+でアプリを開き直すこともできます。</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/ja/guides/compare-clipboard-managers-android.html">Androidのクリップボード管理アプリ6つを比較：無料版の制限とPC同期</a></li>
         <li><a href="/ja/guides/compare-reading-ruler-apps-android.html">Androidのリーディングルーラーアプリ5つを比較：他のアプリへの重ね表示、広告、有料版</a></li>
         <li><a href="/ja/guides/compare-reading-rulers-windows.html">Windowsのリーディングルーラー7つを比較：どのプログラムの上でも使えるツール</a></li>
+        <li><a href="/ja/guides/compare-floating-timer-apps-android.html">Androidのフローティングタイマーアプリ7つを比較：同時に浮かべられる数と広告</a></li>
+        <li><a href="/ja/guides/compare-always-on-top-timers-windows.html">Windowsで常に手前に表示できるタイマー7つを比較：「クロック」アプリからフローティングカードまで</a></li>
+        <li><a href="/ja/guides/compare-crypto-ticker-apps-android.html">Androidの仮想通貨フローティングティッカー7つを比較：重ね表示、ウィジェット、アラート</a></li>
+        <li><a href="/ja/guides/compare-crypto-tickers-windows.html">Windowsの仮想通貨ティッカーを比較：価格を画面に出しておく6つの方法</a></li>
+        <li><a href="/ja/guides/compare-photo-redaction-apps-android.html">写真の個人情報を隠すAndroidアプリを比較：7つの選択肢</a></li>
+        <li><a href="/ja/guides/compare-redaction-tools-windows.html">WindowsでスクリーンショットとPDFを墨消しするツールを比較：7つの選択肢</a></li>
+        <li><a href="/ja/guides/compare-floating-browsers-android.html">Androidのフローティングブラウザ7つを比較：スマホの標準機能でできることも紹介</a></li>
+        <li><a href="/ja/guides/compare-always-on-top-browsers-windows.html">WindowsでWebページを常に手前に表示する方法：7つを比較</a></li>
+        <li><a href="/ja/guides/compare-autostart-apps-android.html">Androidの起動時にアプリを自動で開くアプリ7つを比較：スマホ、車載ディスプレイ、キオスク向け</a></li>
+        <li><a href="/ja/guides/compare-screen-rotation-apps-android.html">Androidの画面回転アプリ6つを比較：アプリ別ルールとAndroid 16タブレット対応</a></li>
+        <li><a href="/ja/guides/compare-volume-booster-apps-android.html">Androidの音量ブースターアプリ8つを比較：本当にできることとできないこと</a></li>
+        <li><a href="/ja/guides/compare-floating-calculator-apps-android.html">Androidのフローティング電卓アプリ8つを比較：単位・通貨換算、広告、標準機能</a></li>
+        <li><a href="/ja/guides/compare-teleprompter-apps-android.html">Androidのプロンプターアプリ8つを比較：フローティング表示、録画、音声スクロール</a></li>
       </ul>
     </div>
   </section>

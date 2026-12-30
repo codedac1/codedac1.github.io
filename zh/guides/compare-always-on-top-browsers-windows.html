@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>Windows 如何让网页始终置顶：7 种方法对比 | CodeDAC</title>
+  <meta name="description" content="对比 PowerToys、浏览器画中画、FloatWeb+、Flōt、Overlay Browser、Transparent Browser 和 WindowTop：什么能置顶、透明度、点击穿透和费用。" />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/zh/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/compare-always-on-top-browsers-windows.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="Windows 如何让网页始终置顶：7 种方法对比 | CodeDAC" />
+  <meta property="og:description" content="对比 PowerToys、浏览器画中画、FloatWeb+、Flōt、Overlay Browser、Transparent Browser 和 WindowTop：什么能置顶、透明度、点击穿透和费用。" />
+  <meta property="og:url" content="https://codedac.com/zh/guides/compare-always-on-top-browsers-windows.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/floatwebwin.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Windows 如何让网页始终置顶：7 种方法对比 | CodeDAC" />
+  <meta name="twitter:description" content="对比 PowerToys、浏览器画中画、FloatWeb+、Flōt、Overlay Browser、Transparent Browser 和 WindowTop：什么能置顶、透明度、点击穿透和费用。" />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/floatwebwin.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=150" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Windows 如何让网页始终置顶：7 种方法对比",
+  "description": "对比 PowerToys、浏览器画中画、FloatWeb+、Flōt、Overlay Browser、Transparent Browser 和 WindowTop：什么能置顶、透明度、点击穿透和费用。",
+  "inLanguage": "zh-Hans",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/zh/guides/compare-always-on-top-browsers-windows.html",
+  "image": "https://codedac.com/images/icons/floatwebwin.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "FloatWeb+ for Windows",
+    "url": "https://codedac.com/zh/apps/floatwebwin.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/zh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FloatWeb+ for Windows",
+      "item": "https://codedac.com/zh/apps/floatwebwin.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Windows 如何让网页始终置顶：7 种方法对比",
+      "item": "https://codedac.com/zh/guides/compare-always-on-top-browsers-windows.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "在 Windows 11 上，怎样让浏览器窗口始终置顶？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "安装 Microsoft PowerToys，点击浏览器窗口，然后按 Win+Ctrl+T。再按一次即可取消置顶。如果只想把单个网站放进小窗口，而不是整个浏览器，可以用 FloatWeb+ 这样的悬浮浏览器。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Windows 有没有可以点击穿透的透明浏览器？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FloatWeb+ 和 Flōt 都提供带点击穿透模式的半透明网页窗口。WindowTop 可以让你正在用的浏览器做到同样的效果。在 FloatWeb+ 中，可以从窗口标题栏或系统托盘关闭点击穿透。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "工作时怎样让 AI 聊天或仪表板一直可见？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "画中画是为视频设计的，所以要用能让整个页面置顶的工具。PowerToys 可以固定你的浏览器窗口。FloatWeb+ 会在单独的小窗口中打开页面，下次还会出现在同一位置。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能在全屏游戏上显示网站吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "如果游戏以无边框窗口模式运行，通常可以。在独占全屏模式下，游戏可能会盖住其他所有窗口。Overlay Browser 是为游戏设计的，也有同样的限制。它的介绍建议使用无边框窗口模式。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/zh/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/zh/examscan.html">作弊探测器</a>
+        <a href="/zh/#apps">应用</a>
+        <a href="/zh/#reviews">评价</a>
+        <a href="/zh/guides/">指南</a>
+        <a href="/zh/#about">关于我们</a>
+        <a href="/zh/#contact">合作</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换深色模式" title="切换深色模式">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="简体中文"><span class="lang-name">简体中文</span><span class="lang-code" aria-hidden="true">ZH</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/compare-always-on-top-browsers-windows.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/compare-always-on-top-browsers-windows.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/compare-always-on-top-browsers-windows.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/compare-always-on-top-browsers-windows.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/compare-always-on-top-browsers-windows.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/compare-always-on-top-browsers-windows.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/compare-always-on-top-browsers-windows.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/compare-always-on-top-browsers-windows.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/compare-always-on-top-browsers-windows.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item" data-lang="vi" href="/vi/guides/compare-always-on-top-browsers-windows.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item is-active" data-lang="zh" href="/zh/guides/compare-always-on-top-browsers-windows.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/compare-always-on-top-browsers-windows.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/compare-always-on-top-browsers-windows.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/compare-always-on-top-browsers-windows.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/compare-always-on-top-browsers-windows.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/compare-always-on-top-browsers-windows.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/compare-always-on-top-browsers-windows.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/compare-always-on-top-browsers-windows.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/compare-always-on-top-browsers-windows.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/compare-always-on-top-browsers-windows.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/compare-always-on-top-browsers-windows.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-windows guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/zh/">首页</a>
+        <span class="sep">/</span>
+        <a href="/zh/apps/floatwebwin.html"><bdi>FloatWeb+ for Windows</bdi></a>
+        <span class="sep">/</span>
+        <a href="/zh/guides/">指南</a>
+      </nav>
+      <h1>Windows 如何让网页始终置顶：7 种方法对比</h1>
+      <p class="guide-meta">更新于 <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">想让正在用的浏览器保持置顶，安装 Microsoft PowerToys，按 Win+Ctrl+T 即可，而且免费。只想看视频，浏览器的画中画按钮就够了，无需安装任何东西。想把某些网站放进各自的小窗口，还能半透明显示或让点击穿透，选 FloatWeb+。想在游戏上看 Wiki，Overlay Browser 正是为此而做。</p>
+
+        <h2>本文由谁撰写</h2>
+        <p>下面的工具中，FloatWeb+ 是我们开发的。其他工具的信息来自 Microsoft 的帮助页面、Microsoft Store 介绍，以及各工具的官网或 GitHub 页面，核对日期为 2026 年 12 月 30 日。“未说明”表示这些页面没有提到。排列顺序按字母排序。</p>
+
+        <h2>一览对比</h2>
+
+        <div class="guide-table"><table>
+          <thead><tr><th scope="col">工具</th><th scope="col">什么能置顶</th><th scope="col">半透明</th><th scope="col">点击穿透</th><th scope="col">费用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">浏览器画中画（Chrome、Edge、Firefox、Opera）</th><td>只有视频</td><td>未说明</td><td>未说明</td><td>免费，浏览器自带</td></tr>
+            <tr><th scope="row">FloatWeb+（我们的应用）</th><td>开启“始终置顶”后，独立窗口中的任意网站</td><td>有，最低 30%</td><td>有</td><td>免费版和付费的 Pro</td></tr>
+            <tr><th scope="row">Flōt</th><td>一个网站</td><td>有</td><td>有</td><td>开源</td></tr>
+            <tr><th scope="row">Overlay Browser</th><td>标签页中的网站，按游戏分别列出</td><td>有</td><td>未说明</td><td>免费、开源</td></tr>
+            <tr><th scope="row">PowerToys Always On Top</th><td>任意窗口，包括你自己的浏览器</td><td>未说明</td><td>未说明</td><td>免费，由 Microsoft 提供</td></tr>
+            <tr><th scope="row">Transparent Browser</th><td>标签页中的网站</td><td>有，最低 10%</td><td>未说明</td><td>免费版有广告，另有付费的 Pro</td></tr>
+            <tr><th scope="row">WindowTop</th><td>任意窗口，包括你自己的浏览器</td><td>有</td><td>有</td><td>从官网下载可免费供个人使用，另有付费的 Pro</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2>哪一款适合你</h2>
+        <p>继续用平时的浏览器，保留标签页、密码和扩展：PowerToys；如果还想让窗口半透明，选 WindowTop。</p>
+        <p>工作时看一个视频：画中画。在 Edge 中，把鼠标悬停在视频上，点击图标。在 Chrome 中，点击右上角的媒体控制图标，选择“进入画中画模式”。</p>
+        <p>多个网站，各有自己的小窗口：FloatWeb+。每个网站都会以上次的位置、大小和不透明度重新打开，还能收起为图标或标题标签。同时打开一个以上需要 Pro。</p>
+        <p>打字时把网页叠在文档上：FloatWeb+、Flōt 或 WindowTop。三款都能半透明显示，并让点击穿透。</p>
+        <p>在游戏上看 Wiki 或地图：Overlay Browser 可以用按键显示和隐藏，并为每个游戏保存单独的网站列表。</p>
+        <p>想在手机上使用同样的网站列表：FloatWeb+ 也有安卓应用。同步列表是 Pro 功能。</p>
+
+        <h2>FloatWeb+ 的不足之处</h2>
+        <p>它只能让网站置顶，不能置顶其他程序。它是一款独立的浏览器，所以你需要重新登录网站，平时浏览器里的书签、已保存的密码和扩展也不在其中。窗口内没有标签页。免费版只能打开一个窗口，最多保存 5 个网站。它没有 Mac 版。</p>
+
+        <h2>需要先知道的两件事</h2>
+        <p>全屏游戏可能会盖住一切。Overlay Browser 自己的介绍写道，独占全屏模式的游戏可能会遮住任何窗口，并建议把游戏设为无边框窗口模式。</p>
+        <p>较早的指南常推荐 Glass Browser，这是 GitHub 上一款免费的半透明浏览器。页面上显示的最近一次更改是在 2018 年 7 月。Flōt 的作者提醒大家不要在其中输入密码，也不要用它办理银行业务，因为它关闭了一些网页保护功能。需要登录的网站，请使用其他工具。</p>
+
+        <h2>FloatWeb+ 使用入门</h2>
+
+        <ol class="guide-steps">
+          <li>从 Microsoft Store 安装 FloatWeb+，输入网址，点击“添加”。</li>
+          <li>点击该网站，它会在自己的窗口中打开。</li>
+          <li>点击 ⋮，选择“始终置顶”。“不透明度”和“点击穿透”也在同一个菜单中，点击 ⌄ 可以隐藏标题栏或收起窗口。</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">本指南使用的应用</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/floatwebwin.png?v=150" alt="FloatWeb+ for Windows icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>FloatWeb+ for Windows</bdi></p>
+          <p class="rc-desc">把任何网站放进悬浮浏览器窗口，始终置顶在其他应用上方。支持透明度、点击穿透和画中画 (PiP) 模式。</p>
+          <div class="guide-app-actions">
+            <a href="https://apps.microsoft.com/detail/9PJXXPVMF4BW?cid=site-guide-zh" class="btn btn-primary" target="_blank" rel="noopener">在 Microsoft Store 查看 →</a>
+            <a href="/zh/apps/floatwebwin.html" class="btn btn-ghost">应用详情</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">常见问题</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">在 Windows 11 上，怎样让浏览器窗口始终置顶？</p><p class="faq-a">安装 Microsoft PowerToys，点击浏览器窗口，然后按 Win+Ctrl+T。再按一次即可取消置顶。如果只想把单个网站放进小窗口，而不是整个浏览器，可以用 FloatWeb+ 这样的悬浮浏览器。</p></div>
+        <div class="faq-item"><p class="faq-q">Windows 有没有可以点击穿透的透明浏览器？</p><p class="faq-a">FloatWeb+ 和 Flōt 都提供带点击穿透模式的半透明网页窗口。WindowTop 可以让你正在用的浏览器做到同样的效果。在 FloatWeb+ 中，可以从窗口标题栏或系统托盘关闭点击穿透。</p></div>
+        <div class="faq-item"><p class="faq-q">工作时怎样让 AI 聊天或仪表板一直可见？</p><p class="faq-a">画中画是为视频设计的，所以要用能让整个页面置顶的工具。PowerToys 可以固定你的浏览器窗口。FloatWeb+ 会在单独的小窗口中打开页面，下次还会出现在同一位置。</p></div>
+        <div class="faq-item"><p class="faq-q">能在全屏游戏上显示网站吗？</p><p class="faq-a">如果游戏以无边框窗口模式运行，通常可以。在独占全屏模式下，游戏可能会盖住其他所有窗口。Overlay Browser 是为游戏设计的，也有同样的限制。它的介绍建议使用无边框窗口模式。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">更多指南</h2>
+      <ul class="guide-links">
+        <li><a href="/zh/guides/android-clipboard-history.html">如何在安卓手机上查看剪贴板历史</a></li>
+        <li><a href="/zh/guides/open-app-automatically-after-reboot-android.html">安卓如何设置重启后自动打开应用（无需 root）</a></li>
+        <li><a href="/zh/guides/floating-notes-over-other-apps-android.html">安卓如何让便签悬浮在其他应用之上</a></li>
+        <li><a href="/zh/guides/floating-timer-over-other-apps-android.html">安卓如何在使用其他应用时让计时器一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/hide-personal-info-in-screenshots.html">分享截图前如何遮住个人信息</a></li>
+        <li><a href="/zh/guides/sticky-notes-always-on-top-windows.html">Windows 如何让便签始终置顶</a></li>
+        <li><a href="/zh/guides/clipboard-history-windows.html">如何在 Windows 上查看剪贴板历史</a></li>
+        <li><a href="/zh/guides/timer-always-on-top-windows.html">Windows 如何让计时器保持在其他窗口之上</a></li>
+        <li><a href="/zh/guides/reading-ruler-dyslexia-adhd-android.html">安卓阅读标尺：帮助阅读障碍和多动症人士读书不串行</a></li>
+        <li><a href="/zh/guides/reading-ruler-windows.html">如何在 Windows 上使用阅读标尺（适合阅读障碍和多动症人士）</a></li>
+        <li><a href="/zh/guides/floating-calculator-over-other-apps-android.html">安卓如何在其他应用上方使用计算器</a></li>
+        <li><a href="/zh/guides/crypto-price-ticker-over-other-apps-android.html">安卓如何在使用其他应用时查看加密货币价格</a></li>
+        <li><a href="/zh/guides/make-android-phone-louder.html">如何让安卓手机声音更大</a></li>
+        <li><a href="/zh/guides/hide-personal-info-in-screenshots-windows.html">Windows 如何遮住截图和 PDF 中的个人信息</a></li>
+        <li><a href="/zh/guides/crypto-price-ticker-on-top-windows.html">Windows 如何让实时加密货币行情条置顶在其他窗口之上</a></li>
+        <li><a href="/zh/guides/floating-stopwatch-windows.html">Windows 电脑如何让秒表一直显示在屏幕上</a></li>
+        <li><a href="/zh/guides/choose-clipboard-manager-android.html">如何挑选安卓剪贴板管理器</a></li>
+        <li><a href="/zh/guides/force-screen-rotation-per-app-android.html">安卓如何按应用强制旋转屏幕（无需 root）</a></li>
+        <li><a href="/zh/guides/teleprompter-over-camera-app-android.html">如何在安卓相机应用上方显示提词器</a></li>
+        <li><a href="/zh/guides/floating-browser-over-other-apps-android.html">如何在安卓上用悬浮窗在其他应用之上打开网站</a></li>
+        <li><a href="/zh/guides/sticky-notes-sync-android-windows.html">能在安卓和 Windows 之间同步的便签：5 款应用对比</a></li>
+        <li><a href="/zh/guides/compare-floating-notes-apps-android.html">安卓悬浮便签应用对比：5 款应用的免费限制与同步</a></li>
+        <li><a href="/zh/guides/clipboard-sync-android-windows.html">安卓手机与 Windows 电脑剪贴板同步：6 款工具对比</a></li>
+        <li><a href="/zh/guides/compare-clipboard-managers-android.html">安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步</a></li>
+        <li><a href="/zh/guides/compare-reading-ruler-apps-android.html">安卓阅读标尺应用对比：5 款应用的悬浮显示、广告与付费版</a></li>
+        <li><a href="/zh/guides/compare-reading-rulers-windows.html">Windows 阅读标尺对比：7 款可在任意程序上使用的工具</a></li>
+        <li><a href="/zh/guides/compare-floating-timer-apps-android.html">安卓悬浮计时器应用对比：7 款应用的同时悬浮数量与广告</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-timers-windows.html">Windows 置顶计时器对比：7 款工具，从时钟应用到悬浮卡片</a></li>
+        <li><a href="/zh/guides/compare-crypto-ticker-apps-android.html">安卓悬浮加密货币行情应用对比：7 款应用的悬浮窗、小组件与价格提醒</a></li>
+        <li><a href="/zh/guides/compare-crypto-tickers-windows.html">Windows 加密货币行情工具对比：让价格一直显示在屏幕上的 6 种方法</a></li>
+        <li><a href="/zh/guides/compare-photo-redaction-apps-android.html">安卓照片打码、遮住个人信息的应用对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-redaction-tools-windows.html">Windows 截图和 PDF 打码工具对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-floating-browsers-android.html">安卓悬浮浏览器对比：7 款应用，以及手机自带的功能</a></li>
+        <li><a href="/zh/guides/compare-autostart-apps-android.html">安卓开机自动打开应用的工具对比：适合手机、车机和展示终端的 7 款应用</a></li>
+        <li><a href="/zh/guides/compare-screen-rotation-apps-android.html">安卓屏幕旋转应用对比：6 款应用的按应用规则与 Android 16 平板支持</a></li>
+        <li><a href="/zh/guides/compare-volume-booster-apps-android.html">安卓音量增强应用对比：8 款应用，以及它们真正能做到什么</a></li>
+        <li><a href="/zh/guides/compare-floating-calculator-apps-android.html">安卓悬浮计算器应用对比：8 款应用的换算、广告与系统自带功能</a></li>
+        <li><a href="/zh/guides/compare-teleprompter-apps-android.html">安卓提词器应用对比：8 款应用的悬浮窗、录制与语音滚动</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">韩国</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/zh/guides/">指南</a>
+        <a class="footer-email" href="/zh/privacy.html">隐私政策</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"zh","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/compare-always-on-top-browsers-windows.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/compare-always-on-top-browsers-windows.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=150"></script>
+</body>
+</html>

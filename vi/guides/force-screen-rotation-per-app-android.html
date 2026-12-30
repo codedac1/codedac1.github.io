@@ -63,8 +63,8 @@
   "headline": "Cách ép xoay màn hình theo từng ứng dụng trên Android (không cần root)",
   "description": "Tự động xoay của Android là một công tắc chung cho cả điện thoại, và có ứng dụng không chịu xoay. Đây là cách giữ video ở hướng ngang và trò chuyện ở hướng dọc, theo từng ứng dụng, không cần root.",
   "inLanguage": "vi",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/vi/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Tôi có thể ép hướng ngang trong ứng dụng chỉ hỗ trợ hướng dọc không?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Thường là được — Rotate+ được làm ra chính để làm việc đó. Nó giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel, không cần root. Nếu ứng dụng xoay màn hình trở lại, “Giữ hướng màn hình” sẽ đưa về lựa chọn của bạn; nếu ứng dụng cứ chống lại, Rotate+ ngừng thử nên màn hình không xoay liên tục."
+        "text": "Thường là được — Rotate+ được làm ra chính để làm việc đó. Nó giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel, không cần root. Ứng dụng có thể trông bị kéo giãn hoặc bị cắt mất nếu nó chỉ được làm cho hướng dọc. Nếu ứng dụng xoay màn hình trở lại, “Giữ hướng màn hình” sẽ đưa về lựa chọn của bạn; nếu ứng dụng cứ chống lại, Rotate+ ngừng thử nên màn hình không xoay liên tục."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Vì sao Rotate+ cần Trợ năng?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chỉ để biết ứng dụng nào đang trên màn hình (cho quy tắc theo ứng dụng) và giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel. Rotate+ không bao giờ đọc nội dung màn hình, văn bản hay mật khẩu. Bạn có thể dùng quyền truy cập dữ liệu sử dụng thay thế, và không có dữ liệu nào được gửi đi đâu."
+        "text": "Chỉ để biết ứng dụng nào đang trên màn hình (cho quy tắc theo ứng dụng) và giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel. Rotate+ không bao giờ đọc nội dung màn hình, văn bản hay mật khẩu. Bạn có thể dùng quyền “Dữ liệu sử dụng” thay thế."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </nav>
       <h1>Cách ép xoay màn hình theo từng ứng dụng trên Android (không cần root)</h1>
-      <p class="guide-meta">Cập nhật <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Cập nhật <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Android tự làm được gì</h2>
         <p>“Tự động xoay” trong cài đặt nhanh xoay màn hình theo điện thoại, cho mọi ứng dụng cùng lúc. Khi tắt, màn hình đứng yên; trên nhiều điện thoại, lúc đó một nút xoay nhỏ sẽ hiện trên thanh điều hướng khi bạn xoay điện thoại, để bạn xoay riêng lần đó.</p>
-        <p>Điều Android không làm được là ghi nhớ một hướng riêng cho từng ứng dụng, và ứng dụng chỉ làm cho hướng dọc thì vẫn ở hướng dọc dù cài đặt thế nào.</p>
+        <p>Bản thân Android không có cài đặt nào ghi nhớ một hướng riêng cho từng ứng dụng. Trên điện thoại Samsung Galaxy, một thói quen trong Chế độ và Thói quen (Modes and Routines) có thể đổi hướng màn hình khi một ứng dụng mở ra. Trên điện thoại, ứng dụng chỉ làm cho hướng dọc thì vẫn ở hướng dọc ngay cả khi bật tự động xoay.</p>
 
         <h2>Máy tính bảng và màn hình lớn chạy Android 16</h2>
-        <p>Trên Android 16, màn hình lớn như máy tính bảng bỏ qua yêu cầu xoay thông thường của ứng dụng — chính yêu cầu mà các ứng dụng xoay màn hình vẫn dùng để ép hướng. Rotate+ nhận ra điều này và tự chuyển sang dùng cài đặt xoay của hệ thống, nên vẫn hoạt động ở đó.</p>
+        <p>Trên Android 16 trở lên, màn hình lớn như máy tính bảng và điện thoại gập đang mở ra bỏ qua yêu cầu xoay thông thường của ứng dụng — chính yêu cầu mà các ứng dụng xoay màn hình vẫn dùng để ép hướng. Rotate+ nhận ra điều này và tự chuyển sang dùng cài đặt xoay của hệ thống, nên vẫn hoạt động ở đó. Nhiều ứng dụng trước đây chỉ nằm ở hướng dọc nay tự xoay trên những màn hình này, nhưng trò chơi vẫn có thể giữ hướng riêng.</p>
 
         <h2>Thiết lập bằng Rotate+</h2>
-        <p>Rotate+ (ứng dụng của chúng tôi) ép hướng màn hình cho cả điện thoại hoặc cho từng ứng dụng chỉ bằng một chạm, không cần root.</p>
+        <p>Rotate+ (ứng dụng của chúng tôi) ép hướng màn hình cho cả điện thoại hoặc cho từng ứng dụng chỉ bằng một chạm, không cần root. Bản miễn phí có một quy tắc ứng dụng; Pro không giới hạn.</p>
         <ol class="guide-steps">
           <li>Cài Rotate+ từ Google Play, mở nó và cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi.</li>
           <li>Chạm một chế độ — Tự động, Dọc, Ngang, Dọc ngược, Ngang ngược hoặc Khóa hướng hiện tại. Chế độ áp dụng ngay cho cả điện thoại.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Khi ứng dụng xoay màn hình trở lại</h2>
-        <p>Một số ứng dụng tự đặt lại hướng của chúng. “Giữ hướng màn hình” đưa về lựa chọn của bạn và ngừng thử nếu ứng dụng cứ chống lại, nên màn hình không xoay liên tục.</p>
-        <p>Khi chỉ cần một lần, “Xoay một lần” chỉ xoay ứng dụng đang mở sang hướng còn lại và tự hủy khi bạn chuyển ứng dụng hoặc tắt màn hình. Hai ô cài đặt nhanh, tiện ích màn hình chính và lối tắt ứng dụng giúp việc này chỉ cách một chạm.</p>
+        <p>Một số ứng dụng tự đặt lại hướng của chúng. “Giữ hướng màn hình” đưa về lựa chọn của bạn và ngừng thử nếu ứng dụng cứ chống lại, nên màn hình không xoay liên tục. Nếu màn hình hoàn toàn không xoay trên thiết bị của bạn, Rotate+ sẽ báo cho bạn và có nút “Đổi” để đổi cách xoay.</p>
+        <p>Khi chỉ cần một lần, “Xoay ứng dụng này” chỉ xoay ứng dụng đang mở sang hướng còn lại và tự hủy khi bạn chuyển ứng dụng hoặc tắt màn hình. Ở bản Pro, hai ô Cài đặt nhanh, tiện ích màn hình chính và lối tắt ứng dụng giúp việc điều khiển chỉ cách một chạm.</p>
 
         <h2>Điều kiện và nút xoay nổi</h2>
-        <p>Rotate+ còn cho đặt bao nhiêu quy tắc theo ứng dụng tùy cần, điều kiện tự đổi hướng (khi sạc, khi cắm tai nghe, thiết bị Bluetooth, đế xe hơi hoặc đế bàn, trong cuộc gọi hay vào khung giờ đã đặt) và nút xoay nổi trên các ứng dụng khác.</p>
+        <p>Pro còn cho đặt bao nhiêu quy tắc theo ứng dụng tùy cần, quy tắc theo danh mục cho mọi trò chơi hoặc ứng dụng video, điều kiện tự đổi hướng (khi sạc, khi cắm tai nghe, thiết bị Bluetooth, đế xe hơi hoặc đế bàn, trong cuộc gọi, vào khung giờ đã đặt, hoặc khi gập hay mở điện thoại gập) và nút xoay nổi trên các ứng dụng khác.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Câu hỏi thường gặp</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Tôi có thể ép hướng ngang trong ứng dụng chỉ hỗ trợ hướng dọc không?</p><p class="faq-a">Thường là được — Rotate+ được làm ra chính để làm việc đó. Nó giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel, không cần root. Nếu ứng dụng xoay màn hình trở lại, “Giữ hướng màn hình” sẽ đưa về lựa chọn của bạn; nếu ứng dụng cứ chống lại, Rotate+ ngừng thử nên màn hình không xoay liên tục.</p></div>
+        <div class="faq-item"><p class="faq-q">Tôi có thể ép hướng ngang trong ứng dụng chỉ hỗ trợ hướng dọc không?</p><p class="faq-a">Thường là được — Rotate+ được làm ra chính để làm việc đó. Nó giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel, không cần root. Ứng dụng có thể trông bị kéo giãn hoặc bị cắt mất nếu nó chỉ được làm cho hướng dọc. Nếu ứng dụng xoay màn hình trở lại, “Giữ hướng màn hình” sẽ đưa về lựa chọn của bạn; nếu ứng dụng cứ chống lại, Rotate+ ngừng thử nên màn hình không xoay liên tục.</p></div>
         <div class="faq-item"><p class="faq-q">Có cần root không?</p><p class="faq-a">Không. Rotate+ hoạt động không cần root. Trên màn hình lớn chạy Android 16, vốn bỏ qua yêu cầu xoay thông thường của ứng dụng, nó tự chuyển sang dùng cài đặt xoay của hệ thống.</p></div>
-        <div class="faq-item"><p class="faq-q">Vì sao Rotate+ cần Trợ năng?</p><p class="faq-a">Chỉ để biết ứng dụng nào đang trên màn hình (cho quy tắc theo ứng dụng) và giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel. Rotate+ không bao giờ đọc nội dung màn hình, văn bản hay mật khẩu. Bạn có thể dùng quyền truy cập dữ liệu sử dụng thay thế, và không có dữ liệu nào được gửi đi đâu.</p></div>
+        <div class="faq-item"><p class="faq-q">Vì sao Rotate+ cần Trợ năng?</p><p class="faq-a">Chỉ để biết ứng dụng nào đang trên màn hình (cho quy tắc theo ứng dụng) và giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel. Rotate+ không bao giờ đọc nội dung màn hình, văn bản hay mật khẩu. Bạn có thể dùng quyền “Dữ liệu sử dụng” thay thế.</p></div>
         <div class="faq-item"><p class="faq-q">Nó có hoạt động trên mọi màn hình không?</p><p class="faq-a">Không hẳn. Một vài màn hình hệ thống, chẳng hạn một số trang cài đặt trên điện thoại Samsung, có thể không theo hướng bạn đã chọn. Hướng sẽ trở lại ngay khi bạn rời khỏi chúng.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/vi/guides/compare-clipboard-managers-android.html">So sánh 6 ứng dụng quản lý bộ nhớ tạm (clipboard) Android: giới hạn miễn phí, đồng bộ máy tính</a></li>
         <li><a href="/vi/guides/compare-reading-ruler-apps-android.html">So sánh 5 ứng dụng thước đọc cho Android: hiển thị trên ứng dụng khác, quảng cáo và bản trả phí</a></li>
         <li><a href="/vi/guides/compare-reading-rulers-windows.html">So sánh 7 thước đọc cho Windows: các công cụ dùng được trên mọi chương trình</a></li>
+        <li><a href="/vi/guides/compare-floating-timer-apps-android.html">So sánh 7 ứng dụng hẹn giờ nổi cho Android: hiện được bao nhiêu bộ cùng lúc và quảng cáo</a></li>
+        <li><a href="/vi/guides/compare-always-on-top-timers-windows.html">So sánh 7 bộ hẹn giờ luôn ở trên cùng cho Windows: từ ứng dụng Clock đến thẻ nổi</a></li>
+        <li><a href="/vi/guides/compare-crypto-ticker-apps-android.html">So sánh 7 ứng dụng thanh giá crypto nổi cho Android: lớp nổi, tiện ích và cảnh báo giá</a></li>
+        <li><a href="/vi/guides/compare-crypto-tickers-windows.html">So sánh thanh giá crypto cho Windows: 6 cách giữ giá luôn trên màn hình</a></li>
+        <li><a href="/vi/guides/compare-photo-redaction-apps-android.html">So sánh 7 ứng dụng che thông tin cá nhân trong ảnh trên Android</a></li>
+        <li><a href="/vi/guides/compare-redaction-tools-windows.html">So sánh 7 công cụ che thông tin trong ảnh chụp màn hình và PDF trên Windows</a></li>
+        <li><a href="/vi/guides/compare-floating-browsers-android.html">So sánh 7 trình duyệt nổi cho Android và những gì điện thoại của bạn đã làm được</a></li>
+        <li><a href="/vi/guides/compare-always-on-top-browsers-windows.html">Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách</a></li>
+        <li><a href="/vi/guides/compare-autostart-apps-android.html">So sánh 7 ứng dụng tự mở ứng dụng khác khi khởi động trên Android: cho điện thoại, màn hình ô tô và kiosk</a></li>
+        <li><a href="/vi/guides/compare-screen-rotation-apps-android.html">So sánh 6 ứng dụng xoay màn hình cho Android: quy tắc theo ứng dụng và máy tính bảng Android 16</a></li>
+        <li><a href="/vi/guides/compare-volume-booster-apps-android.html">So sánh 8 ứng dụng tăng âm lượng cho Android và những gì chúng thật sự làm được</a></li>
+        <li><a href="/vi/guides/compare-floating-calculator-apps-android.html">So sánh 8 ứng dụng máy tính nổi cho Android: bộ chuyển đổi, quảng cáo và tùy chọn có sẵn</a></li>
+        <li><a href="/vi/guides/compare-teleprompter-apps-android.html">So sánh 8 ứng dụng máy nhắc chữ cho Android: cửa sổ nổi, quay video và cuộn theo giọng nói</a></li>
       </ul>
     </div>
   </section>

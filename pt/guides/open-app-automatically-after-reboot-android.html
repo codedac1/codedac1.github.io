@@ -63,8 +63,8 @@
   "headline": "Como abrir um app automaticamente ao reiniciar o Android (sem root)",
   "description": "O Android não tem uma configuração para abrir um app quando o celular liga. Veja como fazer seus apps abrirem sozinhos depois de reiniciar, sem root — e como testar sem reiniciar.",
   "inLanguage": "pt-BR",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/pt/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Preciso de root para iniciar apps automaticamente no Android?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. O AutoStart+ funciona sem root; ele só precisa da permissão “Sobrepor a outros apps”."
+        "text": "Não. O AutoStart+ funciona sem root; ele precisa da permissão “Sobrepor a outros apps”. Em celulares Xiaomi, OPPO, vivo e HUAWEI, permita-o também na tela de início automático do celular. O AutoStart+ leva você até lá."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Por que meus apps estão fechados toda manhã no meu celular Galaxy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O reinício automático da Samsung pode estar reiniciando o celular durante a noite. Você pode desativá-lo em Configurações > “Device care” > “Automatic optimization” ou mantê-lo e deixar o AutoStart+ abrir seus apps de novo depois de cada reinício."
+        "text": "O reinício automático da Samsung pode estar reiniciando o celular enquanto você dorme. Você pode desativá-lo em Configurações > Assistência do dispositivo > Otimização automática > Reinício automático ou mantê-lo e deixar o AutoStart+ abrir seus apps de novo depois de cada reinício."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/pt/guides/">Guias</a>
       </nav>
       <h1>Como abrir um app automaticamente ao reiniciar o Android (sem root)</h1>
-      <p class="guide-meta">Atualizado <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Atualizado <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Desde o Android 10, os apps não podem abrir telas por conta própria em segundo plano. Por isso, um app que precisa abrir outros depois de um reinício precisa da permissão “Sobrepor a outros apps”, e só consegue iniciá-los depois que o celular for desbloqueado pela primeira vez.</p>
 
         <h2>Antes de começar: o que está reiniciando seu celular?</h2>
-        <p>Se seus apps aparecem fechados toda manhã, a causa pode ser o reinício automático dos celulares Samsung Galaxy, que reinicia o aparelho durante a noite. Desativá-lo pode ser tudo de que você precisa: vá em Configurações &gt; “Device care” &gt; “Automatic optimization” e desative “Restart when needed” (“Auto restart” em algumas versões). Os nomes dos menus variam conforme a versão da One UI, e reiniciar ajuda a manter o celular funcionando bem, então desativar nem sempre é a melhor escolha.</p>
+        <p>Se seus apps aparecem fechados toda manhã, a causa pode ser o reinício automático dos celulares Samsung Galaxy, que reinicia o aparelho enquanto você não o está usando. Desativá-lo pode ser tudo de que você precisa: vá em Configurações &gt; Assistência do dispositivo &gt; Otimização automática &gt; Reinício automático e desative “Reiniciar quando necessário” e “Reiniciar conforme programado”. Os nomes dos menus variam conforme o modelo e a versão do software. A Samsung diz que o celular ainda pode reiniciar às vezes com as duas opções desativadas, e reiniciar ajuda a manter o celular funcionando bem, então desativar nem sempre é a melhor escolha.</p>
         <p>Se você precisa de navegação ou música no carro, primeiro veja se o carro é compatível com o Android Auto: conecte o celular e esses apps aparecem na tela do carro. Se o carro não for compatível, ou se você usa o celular em um suporte, o caminho é um app de início automático.</p>
 
         <h2>Configure com o AutoStart+</h2>
-        <p>O AutoStart+ (nosso app) abre os apps que você escolher depois de cada reinício, assim que você desbloqueia o celular. Não precisa de root.</p>
+        <p>O AutoStart+ (nosso app) abre os apps que você escolher depois de cada reinício, assim que você desbloqueia o celular. Não precisa de root. A versão gratuita abre um app; o Pro abre quantos você quiser.</p>
         <ol class="guide-steps">
           <li>Instale o AutoStart+ pelo Google Play e abra o app.</li>
-          <li>Toque em “Adicionar apps” e escolha os apps que quer abrir depois de um reinício. Arraste as linhas para definir qual abre primeiro.</li>
+          <li>Escolha os apps que quer abrir depois de um reinício. Você pode adicionar mais depois com o botão +. Arraste as linhas para definir qual abre primeiro.</li>
           <li>Permita “Sobrepor a outros apps” quando for solicitado — sem isso, o Android bloqueia a abertura.</li>
           <li>Toque em “Testar agora” para ver o que vai acontecer, sem reiniciar o celular.</li>
           <li>Reinicie o celular e desbloqueie: seus apps abrem na ordem que você definiu.</li>
         </ol>
 
         <h2>Centrais multimídia e aparelhos que entram em repouso</h2>
-        <p>Muitas centrais multimídia Android não reiniciam de verdade — elas entram em repouso quando o carro é desligado. O AutoStart+ tem um “Modo carro” que abre seus apps de novo toda vez que a tela liga.</p>
+        <p>Muitas centrais multimídia Android não reiniciam de verdade — elas entram em repouso quando o carro é desligado. Ative o “Modo carro” no AutoStart+ e seus apps abrem de novo quando a tela acende depois de ficar apagada por 3 minutos ou mais. Deixe-o desativado em um celular que você leva com você.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Perguntas</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Preciso de root para iniciar apps automaticamente no Android?</p><p class="faq-a">Não. O AutoStart+ funciona sem root; ele só precisa da permissão “Sobrepor a outros apps”.</p></div>
+        <div class="faq-item"><p class="faq-q">Preciso de root para iniciar apps automaticamente no Android?</p><p class="faq-a">Não. O AutoStart+ funciona sem root; ele precisa da permissão “Sobrepor a outros apps”. Em celulares Xiaomi, OPPO, vivo e HUAWEI, permita-o também na tela de início automático do celular. O AutoStart+ leva você até lá.</p></div>
         <div class="faq-item"><p class="faq-q">Por que meus apps não abrem antes de eu desbloquear o celular?</p><p class="faq-a">O Android não deixa um app abrir outros até que o celular seja desbloqueado uma vez depois do reinício. Seus apps abrem logo depois que você desbloqueia.</p></div>
-        <div class="faq-item"><p class="faq-q">Por que meus apps estão fechados toda manhã no meu celular Galaxy?</p><p class="faq-a">O reinício automático da Samsung pode estar reiniciando o celular durante a noite. Você pode desativá-lo em Configurações &gt; “Device care” &gt; “Automatic optimization” ou mantê-lo e deixar o AutoStart+ abrir seus apps de novo depois de cada reinício.</p></div>
+        <div class="faq-item"><p class="faq-q">Por que meus apps estão fechados toda manhã no meu celular Galaxy?</p><p class="faq-a">O reinício automático da Samsung pode estar reiniciando o celular enquanto você dorme. Você pode desativá-lo em Configurações &gt; Assistência do dispositivo &gt; Otimização automática &gt; Reinício automático ou mantê-lo e deixar o AutoStart+ abrir seus apps de novo depois de cada reinício.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/pt/guides/compare-clipboard-managers-android.html">Gerenciadores de área de transferência para Android: 6 apps comparados, limites grátis e sincronização com o PC</a></li>
         <li><a href="/pt/guides/compare-reading-ruler-apps-android.html">Apps de régua de leitura para Android: 5 apps comparados, sobreposição, anúncios e versões pagas</a></li>
         <li><a href="/pt/guides/compare-reading-rulers-windows.html">Réguas de leitura para Windows: 7 ferramentas comparadas que funcionam sobre qualquer programa</a></li>
+        <li><a href="/pt/guides/compare-floating-timer-apps-android.html">Apps de timer flutuante para Android: 7 apps comparados, quantos ao mesmo tempo e anúncios</a></li>
+        <li><a href="/pt/guides/compare-always-on-top-timers-windows.html">Timers sempre visíveis para Windows: 7 ferramentas comparadas, do app Relógio aos cartões flutuantes</a></li>
+        <li><a href="/pt/guides/compare-crypto-ticker-apps-android.html">Tickers flutuantes de preços de cripto para Android: 7 apps comparados, sobreposição, widgets e alertas</a></li>
+        <li><a href="/pt/guides/compare-crypto-tickers-windows.html">Tickers de preços de cripto para Windows: 6 formas comparadas de manter os preços na tela</a></li>
+        <li><a href="/pt/guides/compare-photo-redaction-apps-android.html">Apps para esconder dados pessoais em fotos no Android: 7 opções comparadas</a></li>
+        <li><a href="/pt/guides/compare-redaction-tools-windows.html">Ferramentas para ocultar dados em capturas de tela e PDFs no Windows: 7 opções comparadas</a></li>
+        <li><a href="/pt/guides/compare-floating-browsers-android.html">Navegadores flutuantes para Android: 7 apps comparados e o que o seu celular já faz</a></li>
+        <li><a href="/pt/guides/compare-always-on-top-browsers-windows.html">Como manter uma página da web sempre visível no Windows: 7 formas comparadas</a></li>
+        <li><a href="/pt/guides/compare-autostart-apps-android.html">Apps que abrem outros apps ao ligar o Android: 7 comparados para celulares, centrais multimídia e quiosques</a></li>
+        <li><a href="/pt/guides/compare-screen-rotation-apps-android.html">Apps de rotação de tela para Android: 6 apps comparados, regras por app e tablets com Android 16</a></li>
+        <li><a href="/pt/guides/compare-volume-booster-apps-android.html">Apps para aumentar o volume no Android: 8 apps comparados e o que eles realmente conseguem fazer</a></li>
+        <li><a href="/pt/guides/compare-floating-calculator-apps-android.html">Apps de calculadora flutuante para Android: 8 apps comparados, conversores, anúncios e opções do próprio celular</a></li>
+        <li><a href="/pt/guides/compare-teleprompter-apps-android.html">Apps de teleprompter para Android: 8 apps comparados, janelas flutuantes, gravação e rolagem por voz</a></li>
       </ul>
     </div>
   </section>

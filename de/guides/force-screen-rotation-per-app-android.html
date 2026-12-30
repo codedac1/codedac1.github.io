@@ -63,8 +63,8 @@
   "headline": "Android: Bildschirmdrehung pro App erzwingen (ohne Root)",
   "description": "Die automatische Drehung von Android ist ein Schalter fürs ganze Handy, und manche Apps drehen sich einfach nicht. So bleiben Videos im Querformat und Chats im Hochformat – App für App, ganz ohne Root.",
   "inLanguage": "de",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/de/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Kann ich das Querformat in einer App erzwingen, die nur Hochformat unterstützt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Meistens ja – genau dafür ist Rotate+ da. Es hält die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster, ohne Root. Dreht die App den Bildschirm zurück, stellt „Ausrichtung halten“ deine Wahl wieder her; wehrt sie sich dauerhaft, hört Rotate+ auf, damit sich der Bildschirm nicht endlos hin und her dreht."
+        "text": "Meistens ja – genau dafür ist Rotate+ da. Es hält die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster, ohne Root. Ist die App nur fürs Hochformat gemacht, kann sie gestreckt oder abgeschnitten aussehen. Dreht die App den Bildschirm zurück, stellt „Ausrichtung halten“ deine Wahl wieder her; wehrt sie sich dauerhaft, hört Rotate+ auf, damit sich der Bildschirm nicht endlos hin und her dreht."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Warum fragt Rotate+ nach den Bedienungshilfen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nur, um zu erkennen, welche App gerade angezeigt wird (für App-Regeln), und um die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster zu halten. Rotate+ liest niemals Bildschirminhalte, Texte oder Passwörter. Du kannst stattdessen den Nutzungsdatenzugriff verwenden, und es werden keinerlei Daten übertragen."
+        "text": "Nur, um zu erkennen, welche App gerade angezeigt wird (für App-Regeln), und um die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster zu halten. Rotate+ liest niemals Bildschirminhalte, Texte oder Passwörter. Du kannst stattdessen den „Nutzungszugriff“ verwenden."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/de/guides/">Anleitungen</a>
       </nav>
       <h1>Android: Bildschirmdrehung pro App erzwingen (ohne Root)</h1>
-      <p class="guide-meta">Aktualisiert <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Aktualisiert <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Was Android von sich aus kann</h2>
         <p>„Automatisch drehen“ in den Schnelleinstellungen dreht den Bildschirm mit dem Handy, für alle Apps gleichzeitig. Ist es aus, bleibt der Bildschirm, wie er ist; auf vielen Handys erscheint dann in der Navigationsleiste eine kleine Dreh-Taste, wenn du das Handy drehst, sodass du nur dieses eine Mal drehen kannst.</p>
-        <p>Was Android nicht kann: sich für jede App eine andere Ausrichtung merken. Und eine App, die nur fürs Hochformat gebaut ist, bleibt im Hochformat, ganz egal, was die Einstellung sagt.</p>
+        <p>Android selbst hat keine Einstellung, die sich für jede App eine andere Ausrichtung merkt. Auf Samsung-Galaxy-Handys kann eine Routine in „Modi und Routinen“ die Bildschirmausrichtung ändern, wenn sich eine App öffnet. Auf Handys bleibt eine App, die nur fürs Hochformat gebaut ist, auch bei eingeschaltetem automatischem Drehen im Hochformat.</p>
 
         <h2>Tablets und große Bildschirme mit Android 16</h2>
-        <p>Unter Android 16 ignorieren große Bildschirme wie Tablets die übliche Drehanforderung von Apps – genau die Anforderung, mit der eine Dreh-App normalerweise eine Ausrichtung erzwingt. Rotate+ erkennt das und wechselt automatisch zur System-Dreheinstellung, damit es dort weiter funktioniert.</p>
+        <p>Ab Android 16 ignorieren große Bildschirme wie Tablets und aufgeklappte Foldables die übliche Drehanforderung von Apps – genau die Anforderung, mit der eine Dreh-App normalerweise eine Ausrichtung erzwingt. Rotate+ erkennt das und wechselt automatisch zur System-Dreheinstellung, damit es dort weiter funktioniert. Viele Apps, die früher im Hochformat blieben, drehen sich auf diesen Bildschirmen jetzt von selbst, aber Spiele können ihre eigene Ausrichtung behalten.</p>
 
         <h2>Einrichten mit Rotate+</h2>
-        <p>Rotate+ (unsere App) legt die Bildschirmausrichtung fürs ganze Handy oder für jede App fest – mit einem Tipp und ohne Root.</p>
+        <p>Rotate+ (unsere App) legt die Bildschirmausrichtung fürs ganze Handy oder für jede App fest – mit einem Tipp und ohne Root. Die kostenlose Version enthält eine App-Regel; in Pro gibt es keine Grenze.</p>
         <ol class="guide-steps">
           <li>Installiere Rotate+ aus Google Play, öffne die App und erlaube „Über anderen Apps einblenden“, wenn du gefragt wirst.</li>
           <li>Tippe auf einen Modus – Auto, Hochformat, Querformat, Kopfüber, Querformat umgekehrt oder Aktuelle sperren. Er gilt sofort fürs ganze Handy.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Wenn eine App den Bildschirm zurückdreht</h2>
-        <p>Manche Apps setzen ihre eigene Ausrichtung erneut. „Ausrichtung halten“ stellt deine Wahl wieder her und hört auf, wenn sich eine App dauerhaft wehrt – so gibt es kein endloses Hin und Her.</p>
-        <p>Für ein einzelnes Mal dreht „Einmal drehen“ nur die aktuelle App in die andere Ausrichtung und endet von selbst, wenn du die App wechselst oder den Bildschirm ausschaltest. Zwei Schnelleinstellungs-Kacheln, Startbildschirm-Widgets und App-Verknüpfungen halten alles einen Tipp entfernt.</p>
+        <p>Manche Apps setzen ihre eigene Ausrichtung erneut. „Ausrichtung halten“ stellt deine Wahl wieder her und hört auf, wenn sich eine App dauerhaft wehrt – so gibt es kein endloses Hin und Her. Dreht sich der Bildschirm auf deinem Gerät gar nicht, sagt Rotate+ dir das, und die Taste „Wechseln“ ändert die Drehmethode.</p>
+        <p>Für ein einzelnes Mal dreht „Diese App drehen“ nur die aktuelle App in die andere Ausrichtung und endet von selbst, wenn du die App wechselst oder den Bildschirm ausschaltest. In Pro halten zwei Schnelleinstellungen-Kacheln, Startbildschirm-Widgets und App-Verknüpfungen die Steuerung einen Tipp entfernt.</p>
 
         <h2>Bedingungen und eine schwebende Taste</h2>
-        <p>Rotate+ bietet außerdem so viele App-Regeln, wie du brauchst, Bedingungen, die die Ausrichtung automatisch ändern (beim Laden, mit Kopfhörern, einem Bluetooth-Gerät, im Auto- oder Tischdock, während eines Anrufs oder zu festen Zeiten), und eine schwebende Dreh-Taste über anderen Apps.</p>
+        <p>Pro bietet außerdem so viele App-Regeln, wie du brauchst, Kategorie-Regeln für alle Spiele oder Video-Apps, Bedingungen, die die Ausrichtung automatisch ändern (beim Laden, mit Kopfhörern, einem Bluetooth-Gerät, im Auto- oder Tischdock, während eines Anrufs, zu festen Zeiten oder beim Auf- oder Zuklappen eines Foldables), und eine schwebende Dreh-Taste über anderen Apps.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Fragen</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Kann ich das Querformat in einer App erzwingen, die nur Hochformat unterstützt?</p><p class="faq-a">Meistens ja – genau dafür ist Rotate+ da. Es hält die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster, ohne Root. Dreht die App den Bildschirm zurück, stellt „Ausrichtung halten“ deine Wahl wieder her; wehrt sie sich dauerhaft, hört Rotate+ auf, damit sich der Bildschirm nicht endlos hin und her dreht.</p></div>
+        <div class="faq-item"><p class="faq-q">Kann ich das Querformat in einer App erzwingen, die nur Hochformat unterstützt?</p><p class="faq-a">Meistens ja – genau dafür ist Rotate+ da. Es hält die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster, ohne Root. Ist die App nur fürs Hochformat gemacht, kann sie gestreckt oder abgeschnitten aussehen. Dreht die App den Bildschirm zurück, stellt „Ausrichtung halten“ deine Wahl wieder her; wehrt sie sich dauerhaft, hört Rotate+ auf, damit sich der Bildschirm nicht endlos hin und her dreht.</p></div>
         <div class="faq-item"><p class="faq-q">Brauche ich Root?</p><p class="faq-a">Nein. Rotate+ funktioniert ohne Root. Auf großen Bildschirmen mit Android 16, die die übliche Drehanforderung von Apps ignorieren, wechselt es automatisch zur System-Dreheinstellung.</p></div>
-        <div class="faq-item"><p class="faq-q">Warum fragt Rotate+ nach den Bedienungshilfen?</p><p class="faq-a">Nur, um zu erkennen, welche App gerade angezeigt wird (für App-Regeln), und um die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster zu halten. Rotate+ liest niemals Bildschirminhalte, Texte oder Passwörter. Du kannst stattdessen den Nutzungsdatenzugriff verwenden, und es werden keinerlei Daten übertragen.</p></div>
+        <div class="faq-item"><p class="faq-q">Warum fragt Rotate+ nach den Bedienungshilfen?</p><p class="faq-a">Nur, um zu erkennen, welche App gerade angezeigt wird (für App-Regeln), und um die gewählte Ausrichtung mit einem unsichtbaren 1-Pixel-Fenster zu halten. Rotate+ liest niemals Bildschirminhalte, Texte oder Passwörter. Du kannst stattdessen den „Nutzungszugriff“ verwenden.</p></div>
         <div class="faq-item"><p class="faq-q">Funktioniert das auf jedem Bildschirm?</p><p class="faq-a">Nicht ganz. Einige Systembildschirme, etwa manche Einstellungsseiten auf Samsung-Handys, folgen der gewählten Ausrichtung möglicherweise nicht. Sobald du sie verlässt, gilt sie wieder.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/de/guides/compare-clipboard-managers-android.html">Zwischenablage-Manager für Android im Vergleich: 6 Apps, Gratis-Grenzen und PC-Sync</a></li>
         <li><a href="/de/guides/compare-reading-ruler-apps-android.html">Leselineal-Apps für Android im Vergleich: 5 Apps, Overlays, Werbung und Bezahlversionen</a></li>
         <li><a href="/de/guides/compare-reading-rulers-windows.html">Leselineale für Windows im Vergleich: 7 Tools, die über jedem Programm funktionieren</a></li>
+        <li><a href="/de/guides/compare-floating-timer-apps-android.html">Schwebende Timer-Apps für Android im Vergleich: 7 Apps, Anzahl gleichzeitiger Timer und Werbung</a></li>
+        <li><a href="/de/guides/compare-always-on-top-timers-windows.html">Timer für Windows, die immer im Vordergrund bleiben: 7 Tools im Vergleich, von der Uhr-App bis zu schwebenden Karten</a></li>
+        <li><a href="/de/guides/compare-crypto-ticker-apps-android.html">Schwebende Krypto-Ticker für Android im Vergleich: 7 Apps, Overlays, Widgets und Preisalarme</a></li>
+        <li><a href="/de/guides/compare-crypto-tickers-windows.html">Krypto-Ticker für Windows im Vergleich: 6 Wege, Kurse auf dem Bildschirm zu behalten</a></li>
+        <li><a href="/de/guides/compare-photo-redaction-apps-android.html">Apps zum Unkenntlichmachen persönlicher Daten in Fotos auf Android: 7 Optionen im Vergleich</a></li>
+        <li><a href="/de/guides/compare-redaction-tools-windows.html">Screenshots und PDFs unter Windows schwärzen: 7 Tools im Vergleich</a></li>
+        <li><a href="/de/guides/compare-floating-browsers-android.html">Schwebende Browser für Android im Vergleich: 7 Apps und was dein Handy schon kann</a></li>
+        <li><a href="/de/guides/compare-always-on-top-browsers-windows.html">Webseite unter Windows immer im Vordergrund halten: 7 Wege im Vergleich</a></li>
+        <li><a href="/de/guides/compare-autostart-apps-android.html">Apps beim Start automatisch öffnen auf Android: 7 Apps für Handy, Autoradio und Kiosk im Vergleich</a></li>
+        <li><a href="/de/guides/compare-screen-rotation-apps-android.html">Apps zum Bildschirmdrehen für Android im Vergleich: 6 Apps, Regeln pro App und Tablets mit Android 16</a></li>
+        <li><a href="/de/guides/compare-volume-booster-apps-android.html">Lautstärke-Booster-Apps für Android im Vergleich: 8 Apps und was sie wirklich können</a></li>
+        <li><a href="/de/guides/compare-floating-calculator-apps-android.html">Schwebende Taschenrechner-Apps für Android im Vergleich: 8 Apps, Umrechner, Werbung und Bordmittel</a></li>
+        <li><a href="/de/guides/compare-teleprompter-apps-android.html">Teleprompter-Apps für Android im Vergleich: 8 Apps, schwebende Fenster, Aufnahme und Scrollen per Stimme</a></li>
       </ul>
     </div>
   </section>

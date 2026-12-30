@@ -63,8 +63,8 @@
   "headline": "Cara memaksa rotasi layar per aplikasi di Android (tanpa root)",
   "description": "Putar otomatis di Android hanya satu sakelar untuk seluruh ponsel, dan ada aplikasi yang tidak mau berputar. Berikut cara membuat video tetap lanskap dan chat tetap potret, per aplikasi, tanpa root.",
   "inLanguage": "id",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/id/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Bisakah saya memaksa lanskap di aplikasi yang hanya mendukung potret?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Biasanya bisa — justru untuk itulah Rotate+ dibuat. Rotate+ mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel, tanpa root. Jika aplikasi memutar layar kembali, “Pertahankan orientasi” mengembalikan pilihan Anda; jika aplikasi terus melawan, Rotate+ berhenti mencoba agar layar tidak berputar terus."
+        "text": "Biasanya bisa — justru untuk itulah Rotate+ dibuat. Rotate+ mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel, tanpa root. Aplikasi mungkin tampak melar atau terpotong jika dibuat khusus potret. Jika aplikasi memutar layar kembali, “Pertahankan orientasi” mengembalikan pilihan Anda; jika aplikasi terus melawan, Rotate+ berhenti mencoba agar layar tidak berputar terus."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Mengapa Rotate+ meminta aksesibilitas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hanya untuk mengetahui aplikasi yang sedang tampil (untuk aturan per aplikasi) dan untuk mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel. Rotate+ tidak pernah membaca isi layar, teks, atau kata sandi. Anda bisa memakai akses penggunaan sebagai gantinya, dan tidak ada yang dikirim ke mana pun."
+        "text": "Hanya untuk mengetahui aplikasi yang sedang tampil (untuk aturan per aplikasi) dan untuk mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel. Rotate+ tidak pernah membaca isi layar, teks, atau kata sandi. Anda bisa memakai “Akses penggunaan” sebagai gantinya."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/id/guides/">Panduan</a>
       </nav>
       <h1>Cara memaksa rotasi layar per aplikasi di Android (tanpa root)</h1>
-      <p class="guide-meta">Diperbarui <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Diperbarui <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Yang bisa dilakukan Android sendiri</h2>
         <p>“Putar otomatis” di setelan cepat memutar layar mengikuti ponsel, untuk semua aplikasi sekaligus. Jika dimatikan, layar tetap di posisinya; di banyak ponsel, tombol putar kecil lalu muncul di bilah navigasi saat Anda memutar ponsel, sehingga Anda bisa memutarnya sekali itu saja.</p>
-        <p>Yang tidak bisa dilakukan Android adalah mengingat orientasi yang berbeda untuk tiap aplikasi, dan aplikasi yang dibuat khusus potret tetap potret apa pun setelannya.</p>
+        <p>Android sendiri tidak punya setelan yang mengingat orientasi berbeda untuk tiap aplikasi. Di ponsel Samsung Galaxy, rutinitas di Mode dan Rutinitas bisa mengubah orientasi layar saat aplikasi dibuka. Di ponsel, aplikasi yang dibuat khusus potret tetap potret meski putar otomatis aktif.</p>
 
         <h2>Tablet Android 16 dan layar besar</h2>
-        <p>Di Android 16, layar besar seperti tablet mengabaikan permintaan rotasi biasa dari aplikasi — permintaan yang sama yang biasanya dipakai aplikasi rotasi untuk memaksa orientasi. Rotate+ mendeteksinya dan otomatis beralih ke setelan rotasi sistem, sehingga tetap berfungsi di sana.</p>
+        <p>Di Android 16 dan yang lebih baru, layar besar seperti tablet dan ponsel lipat yang dibuka mengabaikan permintaan rotasi biasa dari aplikasi — permintaan yang sama yang biasanya dipakai aplikasi rotasi untuk memaksa orientasi. Rotate+ mendeteksinya dan otomatis beralih ke setelan rotasi sistem, sehingga tetap berfungsi di sana. Banyak aplikasi yang dulu tetap potret kini berputar sendiri di layar ini, tetapi game masih bisa mempertahankan orientasinya sendiri.</p>
 
         <h2>Atur dengan Rotate+</h2>
-        <p>Rotate+ (aplikasi kami) memaksa orientasi layar untuk seluruh ponsel atau tiap aplikasi, dengan sekali ketuk dan tanpa root.</p>
+        <p>Rotate+ (aplikasi kami) memaksa orientasi layar untuk seluruh ponsel atau tiap aplikasi, dengan sekali ketuk dan tanpa root. Versi gratis mencakup satu aturan aplikasi; Pro tidak punya batas.</p>
         <ol class="guide-steps">
           <li>Pasang Rotate+ dari Google Play, buka, lalu izinkan “Tampilkan di atas aplikasi lain” saat diminta.</li>
           <li>Ketuk sebuah mode — Otomatis, Potret, Lanskap, Potret terbalik, Lanskap terbalik, atau Kunci saat ini. Mode langsung diterapkan ke seluruh ponsel.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Saat aplikasi memutar layar kembali</h2>
-        <p>Beberapa aplikasi mengatur orientasinya sendiri lagi. “Pertahankan orientasi” mengembalikan pilihan Anda, dan berhenti mencoba jika aplikasi terus melawan, sehingga layar tidak berputar terus.</p>
-        <p>Untuk sesekali, “Putar sekali” hanya memutar aplikasi yang terbuka ke orientasi sebaliknya dan lepas sendiri saat Anda berganti aplikasi atau mematikan layar. Dua ubin setelan cepat, widget layar utama, dan pintasan aplikasi membuatnya cukup sekali ketuk.</p>
+        <p>Beberapa aplikasi mengatur orientasinya sendiri lagi. “Pertahankan orientasi” mengembalikan pilihan Anda, dan berhenti mencoba jika aplikasi terus melawan, sehingga layar tidak berputar terus. Jika layar sama sekali tidak berputar di perangkat Anda, Rotate+ memberi tahu Anda dan tombol “Ganti” mengubah metode rotasinya.</p>
+        <p>Untuk sesekali, “Putar aplikasi ini” hanya memutar aplikasi yang terbuka ke orientasi sebaliknya dan lepas sendiri saat Anda berganti aplikasi atau mematikan layar. Di Pro, dua kotak Setelan Cepat, widget layar utama, dan pintasan aplikasi membuat kontrolnya cukup sekali ketuk.</p>
 
         <h2>Kondisi dan tombol mengambang</h2>
-        <p>Rotate+ juga mendukung aturan per aplikasi sebanyak yang Anda butuhkan, kondisi yang mengubah orientasi otomatis (saat mengisi daya, memakai headphone, perangkat Bluetooth, dok mobil atau meja, saat menelepon, atau pada jam tertentu), dan tombol putar mengambang di atas aplikasi lain.</p>
+        <p>Pro juga menambahkan aturan per aplikasi sebanyak yang Anda butuhkan, aturan kategori untuk semua game atau aplikasi video, kondisi yang mengubah orientasi otomatis (saat mengisi daya, memakai headphone, perangkat Bluetooth, dok mobil atau meja, saat menelepon, pada jam tertentu, atau saat ponsel lipat ditutup atau dibuka), dan tombol putar mengambang di atas aplikasi lain.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Pertanyaan</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Bisakah saya memaksa lanskap di aplikasi yang hanya mendukung potret?</p><p class="faq-a">Biasanya bisa — justru untuk itulah Rotate+ dibuat. Rotate+ mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel, tanpa root. Jika aplikasi memutar layar kembali, “Pertahankan orientasi” mengembalikan pilihan Anda; jika aplikasi terus melawan, Rotate+ berhenti mencoba agar layar tidak berputar terus.</p></div>
+        <div class="faq-item"><p class="faq-q">Bisakah saya memaksa lanskap di aplikasi yang hanya mendukung potret?</p><p class="faq-a">Biasanya bisa — justru untuk itulah Rotate+ dibuat. Rotate+ mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel, tanpa root. Aplikasi mungkin tampak melar atau terpotong jika dibuat khusus potret. Jika aplikasi memutar layar kembali, “Pertahankan orientasi” mengembalikan pilihan Anda; jika aplikasi terus melawan, Rotate+ berhenti mencoba agar layar tidak berputar terus.</p></div>
         <div class="faq-item"><p class="faq-q">Apakah perlu root?</p><p class="faq-a">Tidak. Rotate+ berjalan tanpa root. Di layar besar Android 16, yang mengabaikan permintaan rotasi biasa dari aplikasi, Rotate+ otomatis beralih ke setelan rotasi sistem.</p></div>
-        <div class="faq-item"><p class="faq-q">Mengapa Rotate+ meminta aksesibilitas?</p><p class="faq-a">Hanya untuk mengetahui aplikasi yang sedang tampil (untuk aturan per aplikasi) dan untuk mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel. Rotate+ tidak pernah membaca isi layar, teks, atau kata sandi. Anda bisa memakai akses penggunaan sebagai gantinya, dan tidak ada yang dikirim ke mana pun.</p></div>
+        <div class="faq-item"><p class="faq-q">Mengapa Rotate+ meminta aksesibilitas?</p><p class="faq-a">Hanya untuk mengetahui aplikasi yang sedang tampil (untuk aturan per aplikasi) dan untuk mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel. Rotate+ tidak pernah membaca isi layar, teks, atau kata sandi. Anda bisa memakai “Akses penggunaan” sebagai gantinya.</p></div>
         <div class="faq-item"><p class="faq-q">Apakah berfungsi di semua layar?</p><p class="faq-a">Tidak sepenuhnya. Beberapa layar sistem, seperti sebagian halaman setelan di ponsel Samsung, mungkin tidak mengikuti orientasi yang Anda pilih. Orientasi pilihan Anda kembali begitu Anda keluar dari layar itu.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/id/guides/compare-clipboard-managers-android.html">Perbandingan 6 aplikasi clipboard Android: batas gratis dan sinkronisasi PC</a></li>
         <li><a href="/id/guides/compare-reading-ruler-apps-android.html">Perbandingan aplikasi penggaris baca Android: 5 aplikasi, overlay, iklan, dan versi berbayar</a></li>
         <li><a href="/id/guides/compare-reading-rulers-windows.html">Perbandingan penggaris baca Windows: 7 alat yang bisa dipakai di atas program apa pun</a></li>
+        <li><a href="/id/guides/compare-floating-timer-apps-android.html">Perbandingan aplikasi timer mengambang Android: 7 aplikasi, jumlah timer sekaligus, dan iklan</a></li>
+        <li><a href="/id/guides/compare-always-on-top-timers-windows.html">Perbandingan timer yang selalu di atas untuk Windows: 7 alat, dari aplikasi Jam hingga kartu mengambang</a></li>
+        <li><a href="/id/guides/compare-crypto-ticker-apps-android.html">Perbandingan ticker harga kripto mengambang untuk Android: 7 aplikasi, overlay, widget, dan peringatan harga</a></li>
+        <li><a href="/id/guides/compare-crypto-tickers-windows.html">Perbandingan ticker harga kripto untuk Windows: 6 cara menjaga harga tetap di layar</a></li>
+        <li><a href="/id/guides/compare-photo-redaction-apps-android.html">Perbandingan aplikasi untuk menyembunyikan info pribadi di foto di Android: 7 pilihan</a></li>
+        <li><a href="/id/guides/compare-redaction-tools-windows.html">Perbandingan alat untuk menutupi info di screenshot dan PDF di Windows: 7 pilihan</a></li>
+        <li><a href="/id/guides/compare-floating-browsers-android.html">Perbandingan browser mengambang untuk Android: 7 aplikasi dan yang sudah bisa dilakukan ponsel Anda</a></li>
+        <li><a href="/id/guides/compare-always-on-top-browsers-windows.html">Cara membuat halaman web selalu di atas di Windows: perbandingan 7 cara</a></li>
+        <li><a href="/id/guides/compare-autostart-apps-android.html">Aplikasi yang membuka aplikasi lain otomatis saat Android menyala: perbandingan 7 aplikasi untuk ponsel, layar mobil, dan kios</a></li>
+        <li><a href="/id/guides/compare-screen-rotation-apps-android.html">Perbandingan aplikasi rotasi layar Android: 6 aplikasi, aturan per aplikasi, dan tablet Android 16</a></li>
+        <li><a href="/id/guides/compare-volume-booster-apps-android.html">Perbandingan aplikasi penguat volume Android: 8 aplikasi dan kemampuan sebenarnya</a></li>
+        <li><a href="/id/guides/compare-floating-calculator-apps-android.html">Perbandingan aplikasi kalkulator mengambang Android: 8 aplikasi, konverter, iklan, dan opsi bawaan</a></li>
+        <li><a href="/id/guides/compare-teleprompter-apps-android.html">Perbandingan aplikasi teleprompter Android: 8 aplikasi, jendela mengambang, perekaman, dan gulir dengan suara</a></li>
       </ul>
     </div>
   </section>

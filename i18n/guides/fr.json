@@ -63,7 +63,7 @@
     },
     "open-app-automatically-after-reboot-android": {
       "app": "autostart",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Ouvrir une appli automatiquement après un redémarrage sur Android (sans root)",
       "desc": "Android n’a aucun réglage pour lancer une appli au démarrage du téléphone. Voici comment faire s’ouvrir vos applis toutes seules après un redémarrage, sans root, et comment tester sans redémarrer.",
       "intro": "Android n’a pas de réglage qui ouvre une appli au démarrage du téléphone. Si vous ouvrez les mêmes applis après chaque redémarrage — une appli de navigation dans la voiture, un launcher sur une tablette en mode kiosque, une appli de musique sur un autoradio —, une appli de démarrage automatique peut le faire pour vous.",
@@ -77,18 +77,18 @@
         {
           "h": "Avant de commencer : qu’est-ce qui redémarre votre téléphone ?",
           "p": [
-            "Si vos applis sont fermées chaque matin, la cause est peut-être le redémarrage automatique des téléphones Samsung Galaxy, qui redémarre le téléphone pendant la nuit. Le désactiver peut suffire : allez dans Paramètres > Maintenance de l’appareil > Optimisation automatique et désactivez « Restart when needed » (« Auto restart » sur certaines versions). Les noms des menus varient selon la version de One UI, et le redémarrage aide le téléphone à rester fluide : le désactiver n’est donc pas toujours le bon choix.",
+            "Si vos applis sont fermées chaque matin, la cause est peut-être le redémarrage automatique des téléphones Samsung Galaxy, qui redémarre le téléphone pendant que vous ne l’utilisez pas. Le désactiver peut suffire : allez dans Paramètres > Maintenance de l’appareil > Optimisation automatique > Redémarrage automatique et désactivez « Redémarrage en cas de besoin » et « Redémarrage selon le programme ». Les noms des menus varient selon le modèle et la version du logiciel. Samsung indique que le téléphone peut encore redémarrer parfois même si les deux sont désactivés, et le redémarrage aide le téléphone à rester fluide : le désactiver n’est donc pas toujours le bon choix.",
             "Si vous avez besoin de la navigation ou de la musique en voiture, vérifiez d’abord si votre voiture prend en charge Android Auto : branchez le téléphone et ces applis s’affichent sur l’écran de la voiture. Si la voiture ne le prend pas en charge, ou si vous posez le téléphone sur un support, une appli de démarrage automatique est la solution."
           ]
         },
         {
           "h": "Configurer avec AutoStart+",
           "p": [
-            "AutoStart+ (notre appli) ouvre les applis de votre choix après chaque redémarrage, dès que vous déverrouillez le téléphone. Aucun root n’est nécessaire."
+            "AutoStart+ (notre appli) ouvre les applis de votre choix après chaque redémarrage, dès que vous déverrouillez le téléphone. Aucun root n’est nécessaire. La version gratuite ouvre une appli ; Pro en ouvre autant que vous voulez."
           ],
           "steps": [
             "Installez AutoStart+ depuis Google Play et ouvrez-la.",
-            "Touchez « Ajouter des applis » et choisissez celles à ouvrir après un redémarrage. Faites glisser les lignes pour décider laquelle s’ouvre en premier.",
+            "Choisissez les applis à ouvrir après un redémarrage. Vous pourrez en ajouter d’autres plus tard avec le bouton +. Faites glisser les lignes pour décider laquelle s’ouvre en premier.",
             "Autorisez « Superposition sur d’autres applis » quand on vous le demande : sans cela, Android bloque le lancement.",
             "Touchez « Tester maintenant » pour voir ce qui va se passer, sans redémarrer le téléphone.",
             "Redémarrez le téléphone et déverrouillez-le : vos applis s’ouvrent dans l’ordre choisi."
@@ -97,14 +97,14 @@
         {
           "h": "Autoradios et appareils qui se mettent en veille",
           "p": [
-            "Beaucoup d’autoradios Android ne redémarrent pas vraiment : ils se mettent en veille quand la voiture est éteinte. AutoStart+ dispose d’un « Mode voiture » qui rouvre vos applis à chaque réveil de l’écran."
+            "Beaucoup d’autoradios Android ne redémarrent pas vraiment : ils se mettent en veille quand la voiture est éteinte. Activez le Mode voiture dans AutoStart+ et vos applis se rouvrent quand l’écran se réveille après avoir été éteint 3 minutes ou plus. Laissez-le désactivé sur un téléphone que vous gardez sur vous."
           ]
         }
       ],
       "faq": [
         {
           "q": "Faut-il le root pour lancer des applis automatiquement sur Android ?",
-          "a": "Non. AutoStart+ fonctionne sans root ; il a seulement besoin de l’autorisation « Superposition sur d’autres applis »."
+          "a": "Non. AutoStart+ fonctionne sans root ; il a besoin de l’autorisation « Superposition sur d’autres applis ». Sur les téléphones Xiaomi, OPPO, vivo et HUAWEI, autorisez-le aussi dans l’écran Démarrage automatique du téléphone. AutoStart+ vous y conduit."
         },
         {
           "q": "Pourquoi mes applis ne s’ouvrent-elles pas avant que je déverrouille le téléphone ?",
@@ -112,7 +112,7 @@
         },
         {
           "q": "Pourquoi mes applis sont-elles fermées chaque matin sur mon téléphone Galaxy ?",
-          "a": "Le redémarrage automatique de Samsung redémarre peut-être le téléphone pendant la nuit. Vous pouvez le désactiver dans Paramètres > Maintenance de l’appareil > Optimisation automatique, ou le garder et laisser AutoStart+ rouvrir vos applis après chaque redémarrage."
+          "a": "Le redémarrage automatique de Samsung redémarre peut-être le téléphone pendant que vous dormez. Vous pouvez le désactiver dans Paramètres > Maintenance de l’appareil > Optimisation automatique > Redémarrage automatique, ou le garder et laisser AutoStart+ rouvrir vos applis après chaque redémarrage."
         }
       ]
     },
@@ -179,7 +179,7 @@
     },
     "floating-timer-over-other-apps-android": {
       "app": "floattimer",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Garder un minuteur à l’écran pendant que vous utilisez d’autres applis Android",
       "desc": "Le minuteur de l’appli Horloge disparaît quand vous changez d’appli. Voici comment faire flotter un compte à rebours, un chronomètre ou un compteur au-dessus de toute appli.",
       "intro": "Le minuteur de l’appli Horloge tourne en arrière-plan, mais vous ne le voyez pas dans une autre appli : il faut dérouler les notifications ou revenir en arrière. Pour réviser en suivant un cours, chronométrer une présentation ou jouer, il est utile d’avoir le temps à l’écran en permanence.",
@@ -211,7 +211,7 @@
         {
           "h": "Plusieurs à la fois",
           "p": [
-            "Vous pouvez créer autant de minuteurs, compteurs et chronomètres que vous voulez, en faire flotter autant que vous voulez simultanément, et ils continuent tous de tourner."
+            "Vous pouvez créer autant de minuteurs, compteurs et chronomètres que vous voulez, et ils continuent tous de tourner. La version gratuite en fait flotter un à la fois par-dessus les autres applis ; Pro en fait flotter plusieurs simultanément."
           ]
         }
       ],
@@ -232,44 +232,48 @@
     },
     "hide-personal-info-in-screenshots": {
       "app": "photocleaner",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Masquer ses informations personnelles sur une capture d’écran avant de la partager",
-      "desc": "Le flou, un trait léger ou un surligneur peuvent laisser le texte lisible. Voici comment cacher numéros de téléphone, numéros de carte et visages de façon irrécupérable, sur votre téléphone, sans rien envoyer en ligne.",
+      "desc": "Le flou, un trait léger ou un surligneur peuvent laisser le texte lisible. Voici comment cacher correctement numéros de téléphone, numéros de carte et visages sur votre téléphone, sans rien envoyer en ligne.",
       "intro": "Les captures d’écran et photos de documents en montrent souvent plus que prévu : un numéro de téléphone, un numéro de pièce d’identité ou de carte, une adresse, un visage, un QR code. Avant de les publier ou de les envoyer, cachez correctement ces informations.",
       "sections": [
         {
           "h": "Ce qu’il faut éviter",
           "p": [
-            "Un surligneur semi-transparent ou de fins traits de stylo peuvent laisser le texte lisible si quelqu’un augmente le contraste, et un flou ou une mosaïque sur du petit texte peuvent parfois se deviner. Posez un cache plein et opaque sur tout ce qui est privé, et partagez une copie plutôt que l’original."
+            "Un surligneur semi-transparent ou de fins traits de stylo peuvent laisser le texte lisible si quelqu’un modifie la luminosité ou le contraste, et un texte pixellisé ou flouté peut parfois être retrouvé. Posez un cache plein et opaque sur tout ce qui est privé, et partagez une copie plutôt que l’original."
           ]
         },
         {
-          "h": "Option 1 : l’éditeur photo de votre téléphone",
+          "h": "Option 1 : Google Photos ou l’éditeur photo de votre téléphone",
           "p": [
-            "La plupart des applis de galerie ont un outil d’annotation ou de dessin. Si vous l’utilisez, choisissez une forme pleine ou un stylo entièrement opaque, couvrez complètement chaque élément et zoomez pour vérifier les bords avant d’enregistrer."
+            "Dans Google Photos, ouvrez la photo et touchez Modifier > Annoter > Masquer (sur certains téléphones, Modifier > Outils > Annoter). Google indique que les personnes avec qui vous partagez la photo masquée ne peuvent ni annuler la modification ni révéler les pixels cachés. Dans une autre appli de galerie, choisissez une forme pleine ou un stylo entièrement opaque, couvrez complètement chaque élément et zoomez pour vérifier les bords avant d’enregistrer."
           ]
         },
         {
           "h": "Option 2 : PhotoCleaner+",
           "p": [
-            "PhotoCleaner+ (notre appli) est conçue pour cela. Elle suggère les informations probablement personnelles, vous vérifiez chaque cadre, et elle exporte une copie avec des caches opaques — tout se passe sur votre téléphone, rien n’est envoyé en ligne."
+            "PhotoCleaner+ (notre appli) est conçue pour cela. Elle suggère les informations probablement personnelles, vous vérifiez chaque cadre, et elle exporte une copie avec des caches opaques. La pixellisation et le flou sont là aussi, mais Uni est le plus sûr pour le texte et les numéros d’identité. Tout se passe sur votre téléphone, rien n’est envoyé en ligne."
           ],
           "steps": [
             "Ouvrez une photo, une capture d’écran ou un PDF dans PhotoCleaner+.",
-            "Vérifiez les cadres suggérés — numéros de téléphone, e-mails, numéros de carte et textes similaires — et ajoutez les vôtres en dessinant.",
+            "Vérifiez les cadres suggérés (numéros d’identité, de carte, de compte et de téléphone, e-mails, visages, codes QR) et ajoutez les vôtres avec Cadre ou Stylo. Couvrez les adresses postales à la main.",
             "Déplacez, redimensionnez ou supprimez les cadres jusqu’à ce que tout ce qui est privé soit couvert.",
-            "Exportez la copie masquée et partagez-la. Votre original n’est pas modifié, et les copies enregistrées ne contiennent aucune donnée EXIF ni GPS."
+            "Touchez Exporter, puis enregistrez ou partagez la copie masquée. Votre original n’est pas modifié, et les copies enregistrées ne contiennent aucune donnée EXIF ni GPS."
           ]
         }
       ],
       "faq": [
         {
           "q": "Le flou suffit-il pour cacher un numéro de téléphone ?",
-          "a": "Pas toujours. Un flou léger sur du petit texte peut parfois être lu ou deviné. Un cache plein et opaque est le choix sûr."
+          "a": "Pas toujours. Un texte flouté ou pixellisé peut parfois être lu ou retrouvé. Un cache plein et opaque est le choix sûr."
         },
         {
           "q": "PhotoCleaner+ envoie-t-il mes photos en ligne ?",
           "a": "Non. La détection et le masquage se font sur votre téléphone, et vos photos et documents ne sont jamais envoyés en ligne."
+        },
+        {
+          "q": "Puis-je supprimer uniquement la localisation d’une photo ?",
+          "a": "Oui. Dans PhotoCleaner+, touchez « Retirer position et infos appareil » et choisissez vos photos. L’appli enregistre des copies propres, sans position GPS, date de prise de vue ni modèle d’appareil photo, et vos originaux restent tels quels."
         }
       ]
     },
@@ -383,7 +387,7 @@
     },
     "timer-always-on-top-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Garder un minuteur au premier plan sous Windows",
       "desc": "Gardez un compte à rebours en vue pendant que vous travaillez dans d’autres fenêtres : avec l’option « Keep on top » de l’appli Horloge, ou avec des minuteurs qui flottent en petites cartes au-dessus de tout.",
       "intro": "Chronométrer une présentation, une séance de concentration ou un appel est plus simple quand le temps reste visible. Windows propose une solution intégrée, et une appli de minuteurs flottants en offre davantage.",
@@ -409,7 +413,7 @@
         {
           "h": "Ce que vous obtenez",
           "p": [
-            "Vous pouvez créer autant de minuteurs, compteurs et chronomètres que vous voulez et faire flotter autant de cartes que vous voulez à la fois, avec des minuteurs répétitifs et des alertes personnalisées."
+            "Vous pouvez créer autant de minuteurs, compteurs et chronomètres que vous voulez. La version gratuite fait flotter une carte à la fois ; Pro en fait flotter plusieurs simultanément et ajoute des minuteurs répétitifs et des alertes personnalisées."
           ]
         }
       ],
@@ -512,33 +516,35 @@
     },
     "floating-calculator-over-other-apps-android": {
       "app": "floatcalc",
-      "updated": "2026-10-24",
+      "updated": "2026-12-30",
       "title": "Utiliser une calculatrice par-dessus d’autres applis sur Android",
       "desc": "Calculez une remise ou convertissez un prix sans quitter votre écran de shopping, de banque ou votre navigateur : une calculatrice flottante qui reste au-dessus de toute appli, avec convertisseurs d’unités et de devises.",
       "intro": "Vérifier un prix dans une appli de shopping, partager une addition dans une conversation, convertir une devise pendant une réservation : passer à l’appli Calculatrice puis revenir, c’est perdre le fil et retenir des chiffres de tête. Une calculatrice flottante reste à l’écran au-dessus de l’appli que vous utilisez.",
       "sections": [
         {
-          "h": "Option 1 : l’écran partagé",
+          "h": "Option 1 : les fenêtres que votre téléphone propose déjà",
           "p": [
-            "Android peut afficher deux applis à la fois en écran partagé. Ouvrez l’écran des applis récentes, choisissez l’écran partagé pour une appli et sélectionnez la Calculatrice pour l’autre moitié. Ça fonctionne, mais chaque appli n’a que la moitié de l’écran."
+            "Écran partagé : ouvrez l’écran des applis récentes, choisissez l’écran partagé pour une appli et sélectionnez la Calculatrice pour l’autre moitié. Ça fonctionne, mais chaque appli n’a que la moitié de l’écran.",
+            "Fenêtre pop-up sur Samsung Galaxy : ouvrez les applis récentes, touchez l’icône de la Calculatrice et choisissez « Ouvrir dans l’affichage contextuel ».",
+            "Bulles d’applis sur Android 17 : appuyez longuement sur l’icône de la Calculatrice et choisissez l’option pour l’ouvrir en bulle. Elle se replie en petite icône quand vous touchez en dehors."
           ]
         },
         {
           "h": "Option 2 : une calculatrice flottante",
           "p": [
-            "FloatCalc+ (notre appli) est une fenêtre de calculatrice qui flotte au-dessus de toute appli. La calculatrice, le convertisseur d’unités et le convertisseur de devises partagent une même fenêtre et un même clavier ; déplacez-la n’importe où, et réduisez-la en une icône au bord de l’écran quand vous avez besoin de place."
+            "FloatCalc+ (notre appli) est une fenêtre de calculatrice qui flotte au-dessus de toute appli et reste ouverte pendant que vous utilisez l’appli du dessous. La calculatrice, le convertisseur d’unités et le convertisseur de devises partagent une même fenêtre et un même clavier. Déplacez-la n’importe où, et repliez-la en une icône au bord de l’écran ou en une puce de titre qui affiche le résultat quand vous avez besoin de place."
           ],
           "steps": [
             "Installez FloatCalc+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
             "Ouvrez la calculatrice flottante depuis l’appli, la vignette des Réglages rapides ou le widget de l’écran d’accueil, et placez-la là où elle ne cache pas ce dont vous avez besoin.",
-            "Tapez l’opération sur le clavier — le résultat s’affiche pendant la saisie. Pour utiliser un nombre d’une autre appli, sélectionnez-le et touchez « Calculer avec FloatCalc+ » ; copiez le résultat depuis le menu ⋮.",
+            "Tapez l’opération sur le clavier. Le résultat s’affiche pendant la saisie. Pour utiliser un nombre d’une autre appli, sélectionnez-le et touchez « Calculer avec FloatCalc+ ». Appuyez longuement sur le résultat pour le copier.",
             "Passez au convertisseur d’unités ou de devises dans la même fenêtre. Les taux de change viennent de la Banque centrale européenne, sont actualisés chaque jour et continuent de fonctionner hors ligne."
           ]
         },
         {
           "h": "Ce que vous obtenez",
           "p": [
-            "En plus de la calculatrice, FloatCalc+ convertit entre plus de 30 devises et dans toutes les catégories d’unités — longueur, poids, température, surface, volume, vitesse et temps — et propose 8 thèmes de couleur."
+            "En plus de la calculatrice, FloatCalc+ convertit entre plus de 30 devises et entre unités de longueur, poids, température, surface, volume, vitesse et temps, et propose 8 thèmes de couleur. Vous pouvez choisir le nombre de décimales affichées. Certaines devises, catégories d’unités et certains thèmes ainsi que l’historique complet font partie de Pro, qui supprime aussi les publicités."
           ]
         }
       ],
@@ -555,89 +561,92 @@
     },
     "crypto-price-ticker-over-other-apps-android": {
       "app": "floatcrypto",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Voir les cours crypto en utilisant d’autres applis sur Android",
-      "desc": "Gardez un bandeau de cours crypto en direct à l’écran pendant que vous regardez des vidéos, lisez ou discutez, et soyez prévenu quand une crypto franchit votre prix cible.",
-      "intro": "Les applis des plateformes d’échange affichent les cours dans l’appli ou dans un widget de l’écran d’accueil : pour consulter le marché, il faut quitter ce que vous êtes en train de faire. Un bandeau flottant garde les cours que vous suivez à l’écran, au-dessus de toute appli.",
+      "desc": "Gardez un bandeau de cours crypto à l’écran pendant que vous regardez des vidéos, lisez ou discutez, et soyez prévenu quand une crypto franchit votre prix cible.",
+      "intro": "Un widget d’écran d’accueil disparaît dès que vous ouvrez une autre appli : pour consulter le marché, il faut quitter ce que vous êtes en train de faire. Un bandeau flottant garde les cours que vous suivez à l’écran, au-dessus de toute appli. Certaines applis de plateformes d’échange en ont un intégré. Ce guide montre comment faire sans appli de plateforme.",
       "sections": [
         {
           "h": "Configurer un bandeau flottant avec FloatCrypto+",
           "p": [
-            "FloatCrypto+ (notre appli) fait flotter un bandeau de cours au-dessus de toutes les applis — YouTube, l’actualité, un jeu, une conversation. Déplacez-le où vous voulez, redimensionnez-le et baissez son opacité pour qu’il ne masque pas ce que vous lisez."
+            "FloatCrypto+ (notre appli) fait flotter un bandeau de cours au-dessus de toutes les applis, comme YouTube, l’actualité, un jeu ou une conversation. Déplacez-le où vous voulez, changez la taille de son texte et baissez son opacité pour qu’il ne masque pas ce que vous lisez. Il peut afficher le cours, la variation sur 24 heures ou les deux."
           ],
           "steps": [
             "Installez FloatCrypto+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
-            "Ajoutez les cryptos que vous suivez à votre liste de suivi et réorganisez-les par glisser-déposer.",
-            "Activez le bandeau flottant et placez-le où vous voulez.",
+            "Ajoutez les cryptos que vous suivez à votre liste de suivi et réorganisez-les par glisser-déposer. L’or, le pétrole et des tokens d’actions américaines sont dans la même liste.",
+            "Activez « Afficher les cours des cryptos à l'écran » et faites glisser le bandeau où vous voulez.",
             "Créez une alerte de prix haute ou basse depuis le menu ⋮ d’une crypto pour être prévenu quand le marché franchit ce seuil."
           ]
         },
         {
           "h": "Bon à savoir",
           "p": [
-            "Les cours proviennent de Binance, avec une source de secours automatique, et peuvent avoir jusqu’à 10 secondes de retard. Ils sont fournis à titre indicatif, et l’appli n’effectue aucune transaction et ne se connecte à aucun compte de plateforme d’échange. Rien ici ne constitue un conseil en investissement.",
-            "Suivez jusqu’à 10 cryptos, avec des alertes illimitées et des graphiques plus longs."
+            "Les cours proviennent de Binance, avec une source de secours automatique. Ils sont mis à jour toutes les 30 secondes dans la version gratuite et toutes les 10 secondes dans Pro. Ils sont fournis à titre indicatif, et l’appli n’effectue aucune transaction et ne se connecte à aucun compte de plateforme d’échange. Rien ici ne constitue un conseil en investissement.",
+            "La version gratuite suit jusqu’à 5 éléments et comprend 1 alerte de prix et le graphique sur 1 jour. Pro suit jusqu’à 10 éléments et ajoute des alertes illimitées, des graphiques sur 7 jours et 30 jours, et supprime les publicités.",
+            "Il y a aussi deux widgets d’écran d’accueil, l’un pour toute votre liste et l’autre pour un seul cours. L’appli n’a qu’un thème sombre."
           ]
         }
       ],
       "faq": [
         {
           "q": "Puis-je voir les cours crypto par-dessus YouTube ou un jeu ?",
-          "a": "Oui. Le bandeau flotte au-dessus de toutes les applis dès que vous autorisez « Superposition sur d’autres applis »."
+          "a": "Oui. Le bandeau flotte au-dessus des autres applis dès que vous autorisez « Superposition sur d’autres applis »."
         },
         {
           "q": "Les cours sont-ils en temps réel ?",
-          "a": "Ils peuvent avoir jusqu’à 10 secondes de retard et sont fournis à titre indicatif."
+          "a": "Pas tout à fait. Ils sont mis à jour toutes les 30 secondes dans la version gratuite et toutes les 10 secondes dans Pro, et sont fournis à titre indicatif."
         }
       ]
     },
     "make-android-phone-louder": {
       "app": "volumebooster",
-      "updated": "2026-10-23",
+      "updated": "2026-12-30",
       "title": "Augmenter le volume de son téléphone Android",
       "desc": "Votre téléphone est trop faible même au volume maximum ? Vérifiez d’abord ces réglages, puis voyez comment un booster de volume monte le volume de l’appareil et amplifie la plupart des applis en un appui.",
-      "intro": "Si les vidéos, les appels en haut-parleur ou la musique sont trop faibles, commencez par quelques réglages : parfois, le téléphone se limite tout simplement lui-même. Si cela ne suffit pas, un booster de volume peut augmenter davantage la sortie.",
+      "intro": "Si les vidéos, la musique ou les jeux sont trop faibles, commencez par quelques réglages. Parfois, le téléphone ou le casque est tout simplement réglé trop bas. Si cela ne suffit pas, un booster de volume peut augmenter davantage la sortie.",
       "sections": [
         {
           "h": "À vérifier d’abord",
           "p": [
-            "Assurez-vous de monter le volume multimédia et non celui de la sonnerie : appuyez sur une touche de volume pendant la lecture d’une vidéo, ou ouvrez le panneau de volume et montez le curseur multimédia.",
-            "Certains téléphones limitent le volume multimédia. Sur les téléphones Samsung, cherchez « Media volume limiter » dans les réglages du volume. Essayez aussi les effets sonores ou l’égaliseur du téléphone s’il en a un, et vérifiez qu’une coque ne couvre pas le haut-parleur."
+            "Assurez-vous de monter le volume multimédia et non celui de la sonnerie : appuyez sur une touche de volume pendant la lecture d’une vidéo, ou ouvrez le panneau de volume et montez le curseur multimédia. Vérifiez aussi qu’une coque ne couvre pas le haut-parleur.",
+            "Avec un casque ou une enceinte Bluetooth, montez aussi le volume sur cet appareil. Les téléphones Samsung ont une limite pour les casques et les enceintes Bluetooth : Paramètres > Sons et vibrations > Volume > Plus d’options > Limite volume des médias. Elle n’a pas d’effet sur le haut-parleur du téléphone.",
+            "Si votre téléphone a un égaliseur ou des effets sonores comme Dolby Atmos, comparez le son avec et sans."
           ]
         },
         {
           "h": "Augmenter la sortie avec VolumeBooster+",
           "p": [
-            "VolumeBooster+ (notre appli) augmente la sortie du système plutôt que le volume d’une seule appli : vidéos, musique et jeux deviennent plus forts. Une amplification ne fait que s’ajouter au volume de l’appareil ; ses boutons de niveau montent donc d’abord le volume de l’appareil, puis ajoutent l’amplification — et l’écran principal affiche les deux."
+            "VolumeBooster+ (notre appli) augmente la sortie du système plutôt que le volume d’une seule appli : la plupart des vidéos, musiques et jeux deviennent plus forts. Une amplification ne fait que s’ajouter au volume de l’appareil ; ses boutons de niveau montent donc d’abord le volume de l’appareil, puis ajoutent l’amplification, et l’écran principal affiche les deux."
           ],
           "steps": [
             "Installez VolumeBooster+ depuis Google Play et touchez « Commencer » : le volume de l’appareil monte et l’amplification s’active à 150%.",
-            "Lancez un son et choisissez un autre niveau si besoin (100%, 125%, 150% ou Max), ou ajustez finement avec le curseur en surveillant les couleurs Sûr, Prudence et Danger.",
-            "Utilisez les presets d’égaliseur, le booster de basses ou AutoEQ pour votre casque afin d’obtenir un son plus clair, pas seulement plus fort.",
-            "Baissez l’amplification quand vous n’en avez pas besoin : vos oreilles et votre haut-parleur vous remercieront."
+            "Lancez un son et choisissez un autre niveau si besoin, ou ajustez finement avec le curseur en surveillant les couleurs Sûr, Prudence et Danger.",
+            "Utilisez les presets d’égaliseur ou AutoEQ pour votre casque afin d’obtenir un son plus clair, pas seulement plus fort.",
+            "Si rien ne devient plus fort, ouvrez l’aide intégrée. Elle vérifie le volume de votre appareil et peut passer en mode de compatibilité."
           ]
         },
         {
           "h": "Jusqu’où ça monte, et votre audition",
           "p": [
-            "VolumeBooster+ amplifie jusqu’à 225% (+15 dB). La valeur en dB est une estimation, et l’appli n’est pas un dispositif médical : si vous ressentez une douleur aux oreilles ou des acouphènes, baissez le volume."
+            "VolumeBooster+ amplifie jusqu’à 225 % (+15 dB). La plage complète fait partie de Pro ; la version gratuite s’arrête plus bas. Aucune appli ne peut faire jouer un haut-parleur plus fort que son matériel ne le permet : les enregistrements faibles y gagnent donc plus que la musique forte.",
+            "La valeur en dB est une estimation, et l’appli n’est pas un dispositif médical. Si vous ressentez une douleur aux oreilles ou des acouphènes, baissez le volume."
           ]
         }
       ],
       "faq": [
         {
           "q": "Un booster de volume peut-il abîmer mon haut-parleur ou mon audition ?",
-          "a": "Un volume très élevé, oui. Augmentez le niveau progressivement, surveillez les couleurs Sûr/Prudence/Danger, et baissez-le si le son sature ou si vous avez mal aux oreilles."
+          "a": "Un volume très élevé, oui. Augmentez le niveau progressivement, surveillez les couleurs Sûr, Prudence et Danger, et baissez-le si le son sature ou si vous avez mal aux oreilles."
         },
         {
           "q": "Jusqu’où le volume peut-il monter ?",
-          "a": "Jusqu’à 225% (+15 dB), en plus du volume de l’appareil. Le volume réel varie selon l’appareil, le casque et le contenu."
+          "a": "Jusqu’à 225 % (+15 dB) en plus du volume de l’appareil, avec Pro. Le volume réel varie selon l’appareil, le casque et le contenu."
         }
       ]
     },
     "hide-personal-info-in-screenshots-windows": {
       "app": "photocleanerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Masquer ses infos personnelles sur des captures d’écran et PDF sous Windows",
       "desc": "Avant de partager une capture d’écran ou un document scanné depuis votre PC, couvrez numéros de téléphone, numéros de carte, numéros d’identité et visages avec des masques opaques, sans rien envoyer en ligne.",
       "intro": "Les captures d’écran et documents scannés contiennent souvent un numéro de téléphone, une adresse e-mail, un numéro de carte ou d’identité, une adresse postale ou un visage. Avant de les envoyer ou de les publier depuis votre PC, couvrez ces informations pour qu’elles ne puissent pas être récupérées.",
@@ -645,69 +654,69 @@
         {
           "h": "Option 1 : l’Outil Capture d’écran (Snipping Tool)",
           "p": [
-            "Les versions récentes de l’Outil Capture d’écran de Windows 11 peuvent masquer les adresses e-mail et numéros de téléphone d’une capture via « Text actions », et vous pouvez dessiner par-dessus tout le reste. Évitez le surligneur pour cela — il est semi-transparent — et utilisez des traits pleins qui couvrent entièrement chaque élément."
+            "Ouvrez la capture dans l’Outil Capture d’écran et choisissez Actions de texte > Rédaction rapide. Cela masque les adresses e-mail et les numéros de téléphone, et le texte est lu sur votre PC. Couvrez vous-même tout le reste avec une forme ou un stylo opaque. Évitez le surligneur pour cela, car il est semi-transparent."
           ]
         },
         {
           "h": "Option 2 : PhotoCleaner+ for Windows",
           "p": [
-            "PhotoCleaner+ for Windows (notre appli) repère les informations probablement personnelles dans les photos, captures d’écran et PDF — numéros de téléphone, e-mails, numéros de carte, IBAN, numéros de passeport, noms, adresses, plaques d’immatriculation, visages et codes QR — et exporte une copie avec des masques opaques. Tout se passe sur votre PC ; rien n’est envoyé en ligne."
+            "PhotoCleaner+ for Windows (notre appli) repère les informations probablement personnelles dans les photos, captures d’écran et PDF : numéros d’identité, de passeport, de carte et de compte bancaire, numéros de téléphone, e-mails, visages et codes QR. Elle exporte ensuite une copie avec des masques opaques. Le texte est lu avec les langues installées dans Windows : les numéros d’identité, noms et adresses coréens nécessitent donc que la langue coréenne soit installée. Tout se passe sur votre PC ; rien n’est envoyé en ligne."
           ],
           "steps": [
             "Ouvrez un fichier, collez-le avec Ctrl+V, glissez-le dans la fenêtre, ou faites un clic droit dessus dans l’Explorateur de fichiers et choisissez « Clean with PhotoCleaner+ ».",
             "Vérifiez les cadres : cliquez pour en activer ou désactiver un, faites-le glisser pour le déplacer ou le redimensionner, et dessinez les vôtres sur tout ce qui a été oublié.",
-            "Exportez la copie masquée — enregistrer, copier, partager ou enregistrer en PDF. Votre original n’est jamais écrasé, et les copies enregistrées ne contiennent aucune métadonnée."
+            "Cliquez sur Exporter, puis enregistrez, copiez ou partagez la copie masquée. Votre original n’est jamais modifié, et les copies enregistrées ne contiennent aucune donnée EXIF, GPS ni détail de l’appareil photo."
           ]
         },
         {
           "h": "Ce que vous obtenez",
           "p": [
-            "La détection des informations personnelles et l’export des copies masquées sont illimités, et vous pouvez aussi enregistrer en PDF et imprimer. Les exports ne portent aucun filigrane."
+            "Il y a une version gratuite et un Pro payant. La détection des informations personnelles, le masquage dans n’importe quelle couleur, le stylo et les styles pixellisé et flou sont dans la version gratuite. « Enregistrer en PDF », « Imprimer » et la liste de mots à toujours masquer sont dans Pro. Les exports ne portent aucun filigrane."
           ]
         }
       ],
       "faq": [
         {
           "q": "Va-t-il trouver toutes les informations personnelles ?",
-          "a": "Aucun outil ne peut le promettre. La détection est un point de départ : vérifiez toujours les cadres avant d’exporter et couvrez tout ce qui a été oublié."
+          "a": "Aucun outil ne peut le promettre. La détection est un point de départ. Vérifiez toujours les cadres avant d’exporter et couvrez tout ce qui a été oublié."
         },
         {
           "q": "Mes fichiers sont-ils envoyés en ligne ?",
-          "a": "Non. La détection, le masquage et l’export se font sur votre PC, sans compte et sans rien envoyer."
+          "a": "Non. La détection, le masquage et l’export se font sur votre PC, rien n’est envoyé en ligne et vous n’avez pas besoin de compte."
         }
       ]
     },
     "crypto-price-ticker-on-top-windows": {
       "app": "floatcryptowin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Garder un bandeau de cours crypto au-dessus des autres fenêtres sous Windows",
-      "desc": "Suivez vos cryptos pendant que vous travaillez : un fin bandeau de cours au-dessus de toutes les fenêtres, des alertes de prix en notifications sur le bureau et des graphiques d’un double-clic.",
+      "desc": "Suivez vos cryptos pendant que vous travaillez : un fin bandeau de cours au-dessus de toutes les fenêtres, des alertes de prix en notifications sur le bureau et des graphiques de 1 jour à 30 jours.",
       "intro": "Garder un onglet de plateforme d’échange ouvert oblige à y revenir chaque fois que vous voulez voir un cours. Un bandeau flottant garde les cryptos que vous suivez en vue, au-dessus de toutes les fenêtres.",
       "sections": [
         {
           "h": "Configurer FloatCrypto+ for Windows",
           "p": [
-            "FloatCrypto+ for Windows (notre appli) garde un fin bandeau au-dessus de toutes les fenêtres, avec le symbole et la variation sur 24 heures de chaque crypto. Il ne prend jamais le focus : votre curseur reste là où vous tapiez."
+            "FloatCrypto+ for Windows (notre appli) garde un fin bandeau au-dessus de toutes les fenêtres, avec le cours et la variation sur 24 heures de chaque crypto. Vous pouvez aussi n’afficher que l’un des deux. Il ne prend jamais le focus : votre curseur reste là où vous tapiez."
           ],
           "steps": [
             "Installez FloatCrypto+ depuis le Microsoft Store ; elle se loge dans la zone de notification.",
-            "Choisissez vos cryptos parmi les paires Binance et réorganisez-les par glisser-déposer.",
-            "Placez le bandeau où vous voulez et réglez son opacité et la taille du texte — ou réduisez-le en une bulle contre le bord de l’écran.",
-            "Fixez un objectif au-dessus ou en dessous du cours actuel pour recevoir une notification sur le bureau quand le marché le franchit. Double-cliquez sur une crypto pour voir son graphique."
+            "Choisissez vos cryptos parmi les paires Binance, ou l’or, le pétrole et des tokens d’actions américaines, et réorganisez-les par glisser-déposer.",
+            "Appuyez sur Ctrl+Alt+B pour afficher le bandeau et placez-le où vous voulez. Réglez son opacité et la taille du texte, ou repliez-le en petite icône contre le bord de l’écran.",
+            "Fixez un objectif au-dessus ou en dessous du cours actuel pour recevoir une notification sur le bureau quand le marché le franchit. Double-cliquez sur une crypto dans la liste de suivi pour voir son graphique."
           ]
         },
         {
           "h": "Bon à savoir",
           "p": [
-            "Survolez l’icône de la zone de notification pour un tableau complet des cours, et masquez le bandeau avec Ctrl+Alt+T. Les cours proviennent des données de marché publiques de Binance, avec bascule automatique, et peuvent avoir jusqu’à 10 secondes de retard ; l’appli n’effectue aucune transaction et ne se connecte à aucun compte de plateforme d’échange, et rien dans l’appli ne constitue un conseil en investissement.",
-            "Suivez jusqu’à 10 cryptos, avec des alertes illimitées et des graphiques plus longs."
+            "Survolez l’icône de la zone de notification pour un tableau des cours, et affichez ou masquez le bandeau avec Ctrl+Alt+B. Vous pouvez changer les raccourcis dans Paramètres. Les cours proviennent des données de marché publiques de Binance, avec une source de secours automatique, et sont mis à jour toutes les 30 secondes dans la version gratuite et toutes les 10 secondes dans Pro. Ils sont fournis à titre indicatif ; l’appli n’effectue aucune transaction et ne se connecte à aucun compte de plateforme d’échange, et rien dans l’appli ne constitue un conseil en investissement.",
+            "La version gratuite suit jusqu’à 5 éléments et comprend 1 alerte de prix et le graphique sur 1 jour. Pro suit jusqu’à 10 éléments et ajoute des alertes illimitées et des graphiques sur 7 jours et 30 jours. L’appli n’a qu’un thème sombre et n’affiche aucune publicité."
           ]
         }
       ],
       "faq": [
         {
           "q": "Le bandeau gêne-t-il mon travail ?",
-          "a": "Non. Il ne prend jamais le focus ; vous pouvez baisser son opacité, le réduire en bulle ou le masquer avec Ctrl+Alt+T."
+          "a": "Il ne prend jamais le focus. S’il masque quelque chose, baissez son opacité, repliez-le en petite icône ou masquez-le avec Ctrl+Alt+B."
         },
         {
           "q": "Faut-il mon compte de plateforme d’échange ?",
@@ -717,7 +726,7 @@
     },
     "floating-stopwatch-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-30",
+      "updated": "2026-12-30",
       "title": "Garder un chronomètre affiché à l’écran sur un PC Windows",
       "desc": "Gardez un chronomètre en marche visible par-dessus votre jeu, votre navigateur ou votre document : avec l’option « Keep on top » de l’appli Horloge, ou avec des chronomètres qui flottent en petites cartes au-dessus de toutes les fenêtres.",
       "intro": "Chronométrer un speedrun, une séance de sport, une tâche ou une réunion est plus simple quand le chronomètre reste en vue au lieu de se cacher derrière la fenêtre que vous utilisez. Windows propose une solution intégrée, et une appli de minuteurs flottants en offre davantage.",
@@ -759,7 +768,7 @@
         },
         {
           "q": "Puis-je faire tourner plusieurs chronomètres à la fois ?",
-          "a": "Avec FloatTimer+, vous pouvez en créer autant que vous voulez, chacun avec son propre décompte, et les faire tous flotter à la fois."
+          "a": "Avec FloatTimer+, vous pouvez en créer autant que vous voulez, chacun avec son propre décompte. La version gratuite en fait flotter un à la fois pendant que les autres continuent de tourner ; Pro en fait flotter plusieurs simultanément."
         }
       ]
     },
@@ -832,7 +841,7 @@
     },
     "force-screen-rotation-per-app-android": {
       "app": "rotate",
-      "updated": "2026-11-03",
+      "updated": "2026-12-30",
       "title": "Forcer la rotation de l’écran par appli sur Android (sans root)",
       "desc": "La rotation automatique d’Android est un seul interrupteur pour tout le téléphone, et certaines applis refusent de pivoter. Voici comment garder les vidéos en paysage et la messagerie en portrait, appli par appli, sans root.",
       "intro": "Android n’a qu’un seul réglage de rotation pour tout le téléphone. Certaines applis restent en portrait même avec la rotation automatique activée, d’autres pivotent dès que vous vous allongez. Si vous voulez les vidéos et les jeux en paysage, mais la messagerie et la lecture en portrait, il vous faut une règle pour chaque appli.",
@@ -841,19 +850,19 @@
           "h": "Ce qu’Android sait faire tout seul",
           "p": [
             "La rotation automatique, dans les réglages rapides, fait pivoter l’écran avec le téléphone, pour toutes les applis à la fois. Quand elle est désactivée, l’écran ne bouge plus ; sur de nombreux téléphones, un petit bouton de rotation apparaît alors dans la barre de navigation quand vous tournez le téléphone, pour pivoter juste cette fois.",
-            "Ce qu’Android ne sait pas faire, c’est mémoriser une orientation différente pour chaque appli, et une appli conçue uniquement pour le portrait reste en portrait, quel que soit le réglage."
+            "Android lui-même n’a aucun réglage qui mémorise une orientation différente pour chaque appli. Sur les téléphones Samsung Galaxy, une routine de Modes et routines peut changer l’orientation de l’écran à l’ouverture d’une appli. Sur les téléphones, une appli conçue uniquement pour le portrait reste en portrait même avec la rotation automatique activée."
           ]
         },
         {
           "h": "Tablettes et grands écrans sous Android 16",
           "p": [
-            "Sous Android 16, les grands écrans comme les tablettes ignorent la demande de rotation habituelle des applis — celle-là même qu’une appli de rotation utilise normalement pour imposer une orientation. Rotate+ le détecte et passe automatiquement par le réglage de rotation du système, si bien qu’il continue de fonctionner."
+            "À partir d’Android 16, les grands écrans comme les tablettes et les pliables dépliés ignorent la demande de rotation habituelle des applis — celle-là même qu’une appli de rotation utilise normalement pour imposer une orientation. Rotate+ le détecte et passe automatiquement par le réglage de rotation du système, si bien qu’il continue de fonctionner. Beaucoup d’applis qui restaient en portrait tournent maintenant d’elles-mêmes sur ces écrans, mais les jeux peuvent encore garder leur propre orientation."
           ]
         },
         {
           "h": "Configurer avec Rotate+",
           "p": [
-            "Rotate+ (notre appli) impose l’orientation de l’écran à tout le téléphone ou à chaque appli, en un geste et sans root."
+            "Rotate+ (notre appli) impose l’orientation de l’écran à tout le téléphone ou à chaque appli, en un geste et sans root. La version gratuite comprend une règle d’appli ; Pro n’a pas de limite."
           ],
           "steps": [
             "Installez Rotate+ depuis Google Play, ouvrez-la et autorisez « Superposition sur d’autres applis » quand on vous le demande.",
@@ -865,21 +874,21 @@
         {
           "h": "Quand une appli remet l’écran dans l’autre sens",
           "p": [
-            "Certaines applis redéfinissent leur propre orientation. « Garder l’orientation » rétablit votre choix, et arrête d’insister si une appli s’obstine : pas de boucle.",
-            "Pour une fois seulement, « Pivoter une fois » tourne uniquement l’appli actuelle dans l’autre orientation et s’arrête tout seul quand vous changez d’appli ou éteignez l’écran. Deux vignettes de réglages rapides, des widgets d’écran d’accueil et des raccourcis d’appli le gardent à portée de doigt."
+            "Certaines applis redéfinissent leur propre orientation. « Garder l'orientation » rétablit votre choix, et arrête d’insister si une appli s’obstine : pas de boucle. Si l’écran ne tourne pas du tout sur votre appareil, Rotate+ vous le signale et un bouton Changer modifie la méthode de rotation.",
+            "Pour une fois seulement, « Pivoter cette appli » tourne uniquement l’appli actuelle dans l’autre orientation et s’arrête tout seul quand vous changez d’appli ou éteignez l’écran. Dans Pro, deux tuiles des réglages rapides, des widgets d’écran d’accueil et des raccourcis d’appli gardent les commandes à portée de doigt."
           ]
         },
         {
           "h": "Conditions et bouton flottant",
           "p": [
-            "Rotate+ propose aussi autant de règles par appli que nécessaire, des conditions qui changent l’orientation automatiquement (pendant la charge, avec un casque, un appareil Bluetooth, un support voiture ou bureau, pendant un appel ou à certaines heures), et un bouton de rotation flottant au-dessus des autres applis."
+            "Pro ajoute aussi autant de règles par appli que nécessaire, des règles par catégorie pour tous les jeux ou toutes les applis vidéo, des conditions qui changent l’orientation automatiquement (pendant la charge, avec un casque, un appareil Bluetooth, un support voiture ou bureau, pendant un appel, à certaines heures, ou quand un pliable est plié ou déplié), et un bouton de rotation flottant au-dessus des autres applis."
           ]
         }
       ],
       "faq": [
         {
           "q": "Peut-on forcer le paysage dans une appli qui ne prend en charge que le portrait ?",
-          "a": "En général, oui — c’est précisément le rôle de Rotate+. Il maintient l’orientation choisie avec une fenêtre invisible de 1 pixel, sans root. Si l’appli remet l’écran dans l’autre sens, « Garder l’orientation » rétablit votre choix ; si elle s’obstine, Rotate+ arrête d’insister pour que l’écran ne tourne pas en boucle."
+          "a": "En général, oui — c’est précisément le rôle de Rotate+. Il maintient l’orientation choisie avec une fenêtre invisible de 1 pixel, sans root. L’appli peut paraître étirée ou coupée si elle a été conçue uniquement pour le portrait. Si l’appli remet l’écran dans l’autre sens, « Garder l'orientation » rétablit votre choix ; si elle s’obstine, Rotate+ arrête d’insister pour que l’écran ne tourne pas en boucle."
         },
         {
           "q": "Faut-il le root ?",
@@ -887,7 +896,7 @@
         },
         {
           "q": "Pourquoi Rotate+ demande-t-il l’accessibilité ?",
-          "a": "Uniquement pour savoir quelle appli est à l’écran (pour les règles par appli) et pour garder l’orientation choisie avec une fenêtre invisible de 1 pixel. Rotate+ ne lit jamais le contenu de l’écran, les textes ni les mots de passe. Vous pouvez utiliser l’accès aux données d’utilisation à la place, et rien n’est envoyé nulle part."
+          "a": "Uniquement pour savoir quelle appli est à l’écran (pour les règles par appli) et pour garder l’orientation choisie avec une fenêtre invisible de 1 pixel. Rotate+ ne lit jamais le contenu de l’écran, les textes ni les mots de passe. Vous pouvez utiliser « Accès utilisation » à la place."
         },
         {
           "q": "Est-ce que cela fonctionne sur tous les écrans ?",
@@ -897,7 +906,7 @@
     },
     "teleprompter-over-camera-app-android": {
       "app": "floatprompter",
-      "updated": "2026-11-12",
+      "updated": "2026-12-30",
       "title": "Utiliser un prompteur par-dessus l’appli Appareil photo sur Android",
       "desc": "Lisez votre texte en regardant l’objectif. Comment faire flotter un prompteur au-dessus de l’appareil photo ou d’une appli de live sur Android, le placer pour garder le contact visuel et le faire défiler à la bonne vitesse.",
       "intro": "Quand vous vous filmez avec un téléphone, votre regard glisse vers une note posée à côté, et cela se voit. Un prompteur garde votre texte juste à côté de l’objectif. Sur Android, vous pouvez en faire flotter un au-dessus de l’appli photo que vous utilisez déjà, ou d’une appli de live, au lieu d’acheter un appareil dédié.",
@@ -932,20 +941,20 @@
           "h": "Trouver la bonne vitesse",
           "p": [
             "Sous le chiffre de vitesse, FloatPrompter+ indique le temps nécessaire pour lire le reste du texte à la vitesse actuelle. Réglez-la pour que ce temps corresponde à la durée voulue de votre vidéo.",
-            "Touchez le texte pour mettre en pause et faites-le glisser pour revenir en arrière ou avancer. Quand vous n’avez pas besoin de la fenêtre, repliez-la en petite bulle."
+            "Touchez le texte pour mettre en pause et faites-le glisser pour revenir en arrière ou avancer. Quand vous n’avez pas besoin de la fenêtre, touchez ⌄ pour la replier en petite icône ou en puce de titre, ou pour masquer seulement la barre de titre."
           ]
         },
         {
           "h": "Filmer dans l’appli, ou laisser suivre votre voix",
           "p": [
-            "Vous pouvez aussi filmer directement dans FloatPrompter+ avec le texte à l’écran : caméra avant ou arrière, 1080p, toucher pour faire la mise au point et régler la luminosité. Les vidéos sont enregistrées dans Movies/FloatPrompter et apparaissent dans votre galerie.",
-            "En plein écran et pendant l’enregistrement dans l’appli, le suivi vocal fait défiler le texte au rythme de votre voix (Android 13 ou plus récent, avec la reconnaissance vocale de votre téléphone). Ce n’est pas possible au-dessus d’une autre appli photo, car Android ne donne le micro qu’à l’appli qui enregistre : utilisez-y le réglage de vitesse."
+            "Vous pouvez aussi filmer directement dans FloatPrompter+ avec le texte à l’écran : caméra avant ou arrière, 1080p en portrait ou en paysage, toucher pour faire la mise au point et régler la luminosité. Les vidéos sont enregistrées dans Movies/FloatPrompter et apparaissent dans votre galerie. Les enregistrements de la version gratuite portent un filigrane. Pro le supprime, peut intégrer des sous-titres à la vidéo et enregistre un fichier de sous-titres (.srt).",
+            "En plein écran et pendant l’enregistrement dans l’appli, le suivi vocal fait défiler le texte au rythme de votre voix (inclus dans Pro ; Android 13 ou plus récent, avec la reconnaissance vocale de votre téléphone). Ce n’est pas possible au-dessus d’une autre appli photo, car Android ne donne le micro qu’à l’appli qui enregistre. Utilisez-y le réglage de vitesse."
           ]
         },
         {
           "h": "Avec une vitre de prompteur ou une télécommande",
           "p": [
-            "Si vous placez le téléphone sous une vitre de prompteur, utilisez le plein écran avec le mode miroir, gauche–droite ou haut–bas. En plein écran, une télécommande ou un clavier Bluetooth peut lancer, mettre en pause, avancer dans le texte et changer la vitesse, sans toucher au téléphone."
+            "Si vous placez le téléphone sous une vitre de prompteur, utilisez le plein écran avec le mode miroir, gauche–droite ou haut–bas. En plein écran et pendant l’enregistrement dans l’appli, une télécommande ou un clavier Bluetooth peut lancer, mettre en pause, avancer dans le texte et changer la vitesse, sans toucher au téléphone."
           ]
         }
       ],
@@ -970,7 +979,7 @@
     },
     "floating-browser-over-other-apps-android": {
       "app": "floatweb",
-      "updated": "2026-12-02",
+      "updated": "2026-12-30",
       "title": "Ouvrir un site web dans une fenêtre flottante par-dessus les autres applis Android",
       "desc": "Gardez un site web ou une vidéo à l’écran pendant que vous utilisez une autre appli. Trois façons de faire flotter une fenêtre de navigateur sur Android : la fenêtre pop-up, le Picture-in-picture et un navigateur flottant.",
       "intro": "Vous discutez et voulez une carte ou une fiche produit à côté de la conversation, ou vous prenez des notes et voulez garder une vidéo de cours à l’écran. Changer d’appli remplace tout l’écran, et vous perdez le fil à chaque fois. Android propose quelques façons de garder une page web flottante au-dessus d’une autre appli. Les voici, de celles qui ne demandent rien à installer jusqu’au navigateur flottant.",
@@ -989,13 +998,13 @@
         {
           "h": "Ce que la fenêtre pop-up ne fait pas",
           "p": [
-            "Elle ne demande rien à installer, mais tout le navigateur entre dans la fenêtre, avec sa barre d’adresse et sa barre d’outils : dans une petite fenêtre, il reste peu de place pour la page. Il n’y a pas de liste de sites à ouvrir d’une touche, et le nom du menu varie un peu selon le modèle et la version de One UI. D’autres téléphones Android proposent plutôt l’écran partagé, qui coupe l’écran en deux au lieu de faire flotter une fenêtre."
+            "Elle ne demande rien à installer, mais tout le navigateur entre dans la fenêtre, avec sa barre d’adresse et sa barre d’outils : dans une petite fenêtre, il reste peu de place pour la page. Il n’y a pas de liste de sites à ouvrir d’une touche, et le nom du menu varie un peu selon le modèle et la version de One UI. D’autres téléphones Android ont l’écran partagé, qui divise l’écran au lieu de faire flotter une fenêtre. Android 17 ajoute les bulles, d’abord sur Pixel : appuyez longuement sur l’icône d’une appli pour l’ouvrir dans une fenêtre flottante. Une bulle se réduit en icône quand vous touchez en dehors."
           ]
         },
         {
           "h": "Option 2 : le Picture-in-picture dans l’appli YouTube",
           "p": [
-            "Si vous voulez seulement garder une vidéo YouTube à l’écran, appuyez sur Accueil pendant la lecture : elle se réduit en une petite fenêtre Picture-in-picture. Cela dépend de votre abonnement et de votre région, et ne concerne que les vidéos YouTube, pas les sites web ni les autres sites vidéo."
+            "Si vous voulez seulement garder une vidéo YouTube à l’écran, appuyez sur Accueil pendant la lecture : elle se réduit en une petite fenêtre Picture-in-picture. S’il ne se passe rien, vérifiez que le Picture-in-picture est autorisé pour YouTube dans les réglages de votre téléphone et activé dans l’appli YouTube. YouTube indique que les contenus musicaux nécessitent un abonnement Premium. Cela ne concerne que les vidéos YouTube, pas les sites web ni les autres sites vidéo."
           ]
         },
         {
@@ -1021,7 +1030,7 @@
           "h": "Regarder seulement la vidéo, ou ouvrir un lien depuis n’importe quelle appli",
           "p": [
             "Sur une page vidéo, choisissez « Vidéo seule » dans le menu ⋮ : seul le lecteur reste dans la fenêtre, la fenêtre s’adapte à la forme de la vidéo et la lecture continue là où elle en était. Vous pouvez toujours redimensionner la fenêtre pendant la lecture.",
-            "Dans une autre appli, partagez un lien et choisissez « Fenêtre flottante » (FloatWeb+). Il s’ouvre dans une fenêtre au-dessus de l’appli où vous êtes ; un lien vidéo s’ouvre directement en vidéo seule. Vous pouvez aussi ouvrir plusieurs sites dans des fenêtres séparées, et placer un site sur votre écran d’accueil avec sa propre icône pour l’ouvrir en fenêtre flottante d’une seule touche. Si vous ne voulez pas que la fenêtre bouge par accident, activez « Verrouiller la fenêtre » dans le menu ⋮."
+            "Dans une autre appli, partagez un lien et choisissez « Fenêtre flottante » (FloatWeb+). Il s’ouvre dans une fenêtre au-dessus de l’appli où vous êtes ; un lien vidéo s’ouvre directement en vidéo seule. Avec Pro, vous pouvez aussi ouvrir plusieurs sites dans des fenêtres séparées ; la version gratuite garde une seule fenêtre ouverte. Vous pouvez placer un site sur votre écran d’accueil avec sa propre icône pour l’ouvrir en fenêtre flottante d’une seule touche. Si vous ne voulez pas que la fenêtre bouge par accident, touchez le cadenas dans la barre de titre."
           ]
         }
       ],
@@ -1040,7 +1049,7 @@
         },
         {
           "q": "FloatWeb+ voit-il les sites que je visite ?",
-          "a": "Non. Il n’y a ni compte ni serveur. Vos sites enregistrés, vos cookies et vos identifiants restent sur votre téléphone."
+          "a": "Non. L’appli ne collecte pas les adresses des sites que vous ouvrez, et vos cookies et identifiants restent sur votre téléphone. Si vous activez la synchronisation, une fonction Pro, vos sites enregistrés et leurs réglages sont conservés dans un dossier privé de l’appli, dans votre propre Google Drive. Les sites que vous ouvrez appliquent leurs propres règles de confidentialité."
         }
       ]
     },
@@ -1724,6 +1733,1823 @@
         {
           "q": "Existe-t-il une règle de lecture gratuite pour Windows ?",
           "a": "Reading Mask est gratuit dans le Microsoft Store, et Dismantle est gratuit pour un usage personnel. ReadFocus+ a une version gratuite et une version Pro payante."
+        }
+      ]
+    },
+    "compare-floating-timer-apps-android": {
+      "app": "floattimer",
+      "updated": "2026-12-30",
+      "title": "Minuteurs flottants pour Android comparés : 7 applis, nombre de minuteurs à la fois et publicités",
+      "desc": "Floating Stopwatch Timer, Floating Timer, Floty, Floating Multi Timer, Floating Clock & Timer Overlay, FloatTimer+ et Over Timer comparés : ce qui flotte, combien à la fois et ce qui est gratuit.",
+      "intro": "Demandez-vous d’abord combien de minuteurs vous voulez voir à l’écran en même temps. Pour en afficher plusieurs à la fois sans payer, regardez Floating Multi Timer Stopwatch, qui en fait flotter jusqu’à 10 et affiche des publicités. Pour un seul minuteur ou chronomètre simple et sans publicité, Floating Timer ou Over Timer suffit. Choisissez FloatTimer+ si vous voulez que vos appuis traversent le minuteur pour atteindre le jeu ou la vidéo en dessous, un compteur à côté de vos minuteurs, ou les mêmes minuteurs sur un PC Windows. Sa version gratuite fait flotter un panneau à la fois.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatTimer+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play, consultées le 30 décembre 2026. « Non précisé » signifie que la fiche n’en parle pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Ce qui flotte",
+              "Combien à la fois",
+              "Publicités",
+              "Version payante"
+            ],
+            "rows": [
+              [
+                "Floating Stopwatch Timer",
+                "1 M+",
+                "Chronomètres, comptes à rebours",
+                "Plusieurs ; limite gratuite non précisée",
+                "Oui",
+                "Achats intégrés"
+              ],
+              [
+                "Floating Timer",
+                "100 k+",
+                "Comptes à rebours, chronomètre",
+                "Jusqu’à 2 ; davantage dans Premium",
+                "Non",
+                "Premium"
+              ],
+              [
+                "Floty",
+                "100 k+",
+                "Minuteur, chronomètre, horloge, Pomodoro",
+                "Un minuteur, un chronomètre et une horloge ; illimité dans Pro",
+                "Oui, supprimées dans Pro",
+                "Pro"
+              ],
+              [
+                "Floating Clock & Timer Overlay",
+                "10 k+",
+                "Horloge, minuteur, chronomètre, Pomodoro",
+                "Plusieurs dans Premium",
+                "Oui",
+                "Premium"
+              ],
+              [
+                "Floating Multi Timer Stopwatch",
+                "10 k+",
+                "Minuteurs, chronomètres, horloges, compteurs",
+                "Jusqu’à 10",
+                "Oui",
+                "Paiement unique, supprime les publicités"
+              ],
+              [
+                "FloatTimer+ (la nôtre)",
+                "1 k+",
+                "Minuteurs, chronomètres, compteurs, horloges",
+                "Un ; plusieurs dans Pro",
+                "Oui, supprimées dans Pro",
+                "Pro"
+              ],
+              [
+                "Over Timer",
+                "1 k+",
+                "Des minuteurs et un chronomètre dans une seule bulle",
+                "Plusieurs tournent ; touchez le bord de la bulle pour passer de l’un à l’autre",
+                "Non",
+                "Aucune"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Plusieurs minuteurs à l’écran gratuitement : Floating Multi Timer Stopwatch.",
+            "Un seul minuteur sans publicité : Over Timer, ou Floating Timer, qui est aussi open source.",
+            "Un minuteur par-dessus un jeu ou une vidéo, sans bloquer vos appuis : FloatTimer+. Avec « Laisser passer les touches » activé, vos appuis atteignent l’appli du dessous. Cela fonctionne pour les minuteurs, les chronomètres, les compteurs et les horloges.",
+            "Un minuteur qui ignore les appuis accidentels : Floty. Son mode Safe Mode, inclus dans Pro, demande un appui long avant de mettre en pause.",
+            "Temps au tour : Over Timer, Floating Multi Timer Stopwatch ou Floating Clock & Timer Overlay.",
+            "Pomodoro avec temps de concentration et de pause : Floty ou Floating Clock & Timer Overlay.",
+            "Compter des répétitions ou des scores : FloatTimer+ ou Floating Multi Timer Stopwatch.",
+            "Les mêmes minuteurs sur un PC Windows : FloatTimer+. Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google, et Pro synchronise aussi vos minuteurs entre les deux."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatTimer+",
+          "p": [
+            "La version gratuite ne fait flotter qu’un panneau à la fois. Vous pouvez quand même créer et lancer autant de minuteurs que vous voulez ; les autres continuent de tourner dans l’appli. Les alertes plein écran, votre propre son d’alerte et la répétition automatique sont des fonctions Pro. Le chronomètre n’enregistre pas les tours, et il n’y a pas de mode Pomodoro qui alterne tout seul concentration et pause. La version gratuite affiche des publicités. FloatTimer+ compte bien moins de téléchargements que Floating Stopwatch Timer, et il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Ce dont tout minuteur flottant a besoin sur Android",
+          "p": [
+            "Toute appli qui flotte par-dessus les autres a besoin de l’autorisation « Superposition sur d’autres applis ». Si le minuteur n’apparaît pas, vérifiez d’abord cette autorisation, dans Paramètres > Applications.",
+            "Laisser passer les appuis a aussi une limite. À partir d’Android 12, ils n’atteignent l’appli du dessous que si le panneau est légèrement transparent, à environ 80 % d’opacité ou moins. Un minuteur qui laisse passer les appuis paraît donc toujours un peu estompé."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatTimer+",
+          "p": [],
+          "steps": [
+            "Installez FloatTimer+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
+            "Ajoutez un minuteur, choisissez une durée prédéfinie comme 5 ou 25 minutes, puis touchez « Enregistrer et démarrer ».",
+            "Ouvrez l’appli que vous voulez utiliser et faites glisser le panneau où vous voulez. Touchez ⌄ sur le panneau pour masquer la barre de titre ou le réduire en icône."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure appli de minuteur flottant pour Android ?",
+          "a": "Tout dépend du nombre de minuteurs qu’il vous faut à l’écran. Floating Multi Timer Stopwatch en fait flotter jusqu’à 10, avec des publicités. Over Timer et Floating Timer n’ont pas de publicité et conviennent pour un minuteur à la fois. FloatTimer+ convient si vous voulez que vos appuis traversent le minuteur, un compteur en plus, ou une version Windows."
+        },
+        {
+          "q": "Comment lancer plusieurs minuteurs à la fois sur mon écran Android tout en utilisant d’autres applis ?",
+          "a": "Floating Multi Timer Stopwatch en fait flotter jusqu’à 10. Floating Timer en affiche jusqu’à 2, et davantage avec Premium. FloatTimer+ en fait flotter plusieurs avec Pro ; dans la version gratuite, un seul est à l’écran pendant que les autres continuent de tourner dans l’appli."
+        },
+        {
+          "q": "Existe-t-il un minuteur flottant pour les jeux Android qui ne bloque pas mes appuis ?",
+          "a": "Oui. FloatTimer+ propose « Laisser passer les touches », qui transmet vos appuis au jeu situé sous le minuteur. Pour déplacer le minuteur, faites glisser la petite poignée en haut. Si vous voulez seulement éviter de le mettre en pause par accident, Floty a un Safe Mode dans sa version Pro."
+        },
+        {
+          "q": "Existe-t-il une appli de minuteur qui fonctionne à la fois sur Android et sur Windows ?",
+          "a": "FloatTimer+ a une appli Android et une appli Windows. Pro fonctionne sur les deux avec le même compte Google et peut synchroniser vos minuteurs. Vous pouvez aussi les transférer avec un fichier de sauvegarde."
+        }
+      ]
+    },
+    "compare-always-on-top-timers-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Minuteurs toujours au premier plan pour Windows comparés : 7 outils, de l’appli Horloge aux cartes flottantes",
+      "desc": "Horloge Windows, Hourglass, SnapTimer, MultiTimer, Hot Alarm Clock, Timing = Everything et FloatTimer+ comparés : ce qui reste au premier plan, combien à la fois et ce qui est gratuit.",
+      "intro": "Essayez d’abord l’appli Horloge fournie avec Windows. Son bouton « Garder au premier plan » place un minuteur ou le chronomètre dans une petite fenêtre au-dessus de tout le reste, et cela ne coûte rien. Si vous voulez plusieurs comptes à rebours à l’écran gratuitement, choisissez Hourglass. Si vous voulez des minuteurs, chronomètres, compteurs et horloges sous forme de petites cartes qui ne prennent pas le focus et peuvent laisser passer les clics, choisissez FloatTimer+. Sa version gratuite fait flotter une carte à la fois.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatTimer+, l’un des outils ci-dessous. Les informations sur les autres viennent de leurs pages Microsoft Store ou Steam et de leurs propres sites web, consultés le 30 décembre 2026. Les pages d’aide de Microsoft que nous avons lues ne parlent pas de « Garder au premier plan » : pour ce bouton, nous avons donc utilisé un guide de Windows Central. L’ordre est alphabétique."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Outil",
+              "Ce qui reste au premier plan",
+              "Combien à la fois",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "FloatTimer+ (la nôtre)",
+                "Minuteurs, chronomètres, compteurs et horloges sous forme de cartes",
+                "Un ; plusieurs dans Pro",
+                "Version gratuite, et Pro payant"
+              ],
+              [
+                "Hot Alarm Clock",
+                "Minuteurs, chronomètres et horloges dans des fenêtres flottantes",
+                "Plusieurs",
+                "Payant, avec un essai de 30 jours"
+              ],
+              [
+                "Hourglass",
+                "Comptes à rebours",
+                "Plusieurs, chacun dans sa propre fenêtre",
+                "Gratuit"
+              ],
+              [
+                "MultiTimer",
+                "Une mini-vue de vos minuteurs en cours et terminés",
+                "Tous dans une seule petite fenêtre",
+                "Téléchargement gratuit"
+              ],
+              [
+                "SnapTimer",
+                "Un compte à rebours, ou un chronomètre",
+                "Un ; au-delà, son site conseille de désactiver le premier plan",
+                "Gratuit"
+              ],
+              [
+                "Timing = Everything",
+                "Chronomètres et comptes à rebours",
+                "Autant que nécessaire",
+                "Payant, sur Steam"
+              ],
+              [
+                "Horloge Windows",
+                "Un minuteur ou le chronomètre",
+                "Une petite fenêtre",
+                "Gratuit, inclus dans Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Un minuteur tout de suite, sans rien installer : Horloge Windows.",
+            "Plusieurs comptes à rebours gratuitement : Hourglass. Tapez « 5 minutes » ou une heure de la journée, puis appuyez sur Entrée.",
+            "Vous tapez du texte ou faites une présentation et le minuteur ne doit pas prendre le focus : FloatTimer+. Cliquer sur une carte laisse votre curseur où il était, et « Clic traversant » transmet les clics à la fenêtre du dessous.",
+            "Plusieurs chronomètres pendant un jeu, chacun avec sa propre touche : Timing = Everything.",
+            "Des étapes qui s’enchaînent l’une après l’autre : MultiTimer.",
+            "Des alarmes, des rappels et une liste de tâches en plus : Hot Alarm Clock.",
+            "Un outil qui se lance depuis une clé USB : SnapTimer, ou la version portable de Hourglass.",
+            "Les mêmes minuteurs sur un téléphone Android : FloatTimer+ a aussi une appli Android. Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google et synchronise vos minuteurs."
+          ]
+        },
+        {
+          "h": "Ce que Windows sait déjà faire",
+          "p": [
+            "Dans l’appli Horloge, ouvrez Minuteur ou Chronomètre, lancez-le et cliquez sur « Garder au premier plan ». Cliquez sur « Retour à l’affichage complet » pour revenir. C’est suffisant pour une réunion ou un examen.",
+            "Vous pouvez aussi épingler un minuteur qui n’a pas sa propre option de premier plan. PowerToys, l’outil gratuit de Microsoft, inclut Always On Top : cliquez sur la fenêtre du minuteur et appuyez sur Win+Ctrl+T. Les mêmes touches la détachent.",
+            "Aucune fenêtre de minuteur ne peut recouvrir un jeu en plein écran exclusif. Passez le jeu en mode sans bordure ou fenêtré et le minuteur réapparaît."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatTimer+",
+          "p": [
+            "La version gratuite ne fait flotter qu’une carte à la fois, alors que Hourglass en affiche plusieurs gratuitement. Vous pouvez quand même créer et lancer autant de minuteurs que vous voulez dans l’appli. La répétition automatique, les alertes plein écran et votre propre son d’alerte sont des fonctions Pro. Le chronomètre n’enregistre pas les tours. Il n’y a pas de minuteur unique qui remplit l’écran pour une salle de classe ; Hourglass et SnapTimer sont plus simples si un compte à rebours vous suffit. Il n’y a pas de version Mac."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatTimer+",
+          "p": [],
+          "steps": [
+            "Installez FloatTimer+ depuis le Microsoft Store. L’appli reste dans la zone de notification.",
+            "Ajoutez un minuteur, un chronomètre, un compteur ou une horloge, et faites-le flotter.",
+            "Faites glisser la carte où vous voulez. Appuyez sur Ctrl+Alt+P pour démarrer ou mettre en pause, et sur Ctrl+Alt+K pour masquer les cartes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Existe-t-il un minuteur pour Windows qui reste toujours au-dessus des autres fenêtres ?",
+          "a": "Oui. L’appli Horloge de Windows a un bouton « Garder au premier plan » pour un minuteur ou le chronomètre. Hourglass, SnapTimer, Hot Alarm Clock et FloatTimer+ peuvent aussi rester au-dessus des autres fenêtres."
+        },
+        {
+          "q": "Quel bon chronomètre toujours au premier plan choisir pour un PC Windows ?",
+          "a": "Pour un seul chronomètre, utilisez celui de l’appli Horloge Windows avec « Garder au premier plan ». Pour en avoir plusieurs avec leurs propres touches, regardez Timing = Everything. FloatTimer+ fait flotter un chronomètre sous forme de petite carte qui ne prend pas le focus au programme que vous utilisez."
+        },
+        {
+          "q": "Comment garder un compte à rebours visible sur mon PC pendant une présentation ou un examen ?",
+          "a": "Si vous seul devez le voir, utilisez Horloge Windows avec « Garder au premier plan », ou une carte FloatTimer+ dans un coin de l’écran. Si toute la salle doit le voir, utilisez un minuteur qui remplit l’écran. Hourglass et Hot Alarm Clock ont un mode plein écran."
+        },
+        {
+          "q": "Les clics peuvent-ils traverser un minuteur qui reste au premier plan ?",
+          "a": "Dans FloatTimer+, oui. Activez « Clic traversant » dans le menu ⋮ de la carte et les clics atteignent la fenêtre du dessous. Pour le désactiver, utilisez le menu ⋮ ou ⌄ de la barre de titre ou de la poignée supérieure de la carte. Hot Alarm Clock ne le permet que pour son horloge analogique transparente, quand vous la verrouillez. Nous n’avons pas trouvé cette option sur les pages des cinq autres outils."
+        }
+      ]
+    },
+    "compare-crypto-ticker-apps-android": {
+      "app": "floatcrypto",
+      "updated": "2026-12-30",
+      "title": "Bandeaux flottants de cours crypto pour Android comparés : 7 applis, superposition, widgets et alertes",
+      "desc": "FloatCrypto+, FloatDot, OKX, Gate, CoinMarketCap, Bitcoin Ticker Widget et Simple Crypto Widget comparés : lesquelles affichent les cours par-dessus les autres applis, et lesquelles exigent une appli de plateforme d’échange.",
+      "intro": "Si vous utilisez déjà OKX ou Gate, essayez d’abord la fenêtre de cours flottante de cette appli : elle est gratuite et affiche les cours de la plateforme elle-même. Si vous voulez un bandeau flottant sans appli de plateforme ni compte, choisissez FloatCrypto+. Si voir le cours sur votre écran d’accueil vous suffit, un widget comme Simple Crypto Widget est plus simple et ne masque rien.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatCrypto+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play et de leurs propres pages d’aide, consultées le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence. Dans toutes ces applis, les cours sont donnés à titre indicatif, et rien ici ne constitue un conseil en investissement."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Flotte par-dessus les autres applis",
+              "Ce que c’est",
+              "Alertes de prix",
+              "Publicités"
+            ],
+            "rows": [
+              [
+                "CoinMarketCap",
+                "10 M+",
+                "Propose un widget de cours flottant pour votre liste de suivi ; son guide ne décrit son usage que dans les autres parties de CoinMarketCap",
+                "Suivi des cours avec actualités et portefeuille",
+                "Oui",
+                "Oui"
+              ],
+              [
+                "Gate",
+                "10 M+",
+                "Oui, à activer dans l’appli",
+                "Appli de plateforme d’échange",
+                "Non précisé",
+                "Non indiqué dans la fiche"
+              ],
+              [
+                "OKX",
+                "10 M+",
+                "Oui, à activer dans l’appli",
+                "Appli de plateforme d’échange",
+                "Non précisé",
+                "Non indiqué dans la fiche"
+              ],
+              [
+                "Bitcoin Ticker Widget",
+                "1 M+",
+                "Non précisé ; widgets d’écran d’accueil et de verrouillage",
+                "Suivi des cours avec graphiques",
+                "Oui",
+                "Oui, supprimées dans Pro"
+              ],
+              [
+                "Simple Crypto Widget",
+                "100 k+",
+                "Non, widget d’écran d’accueil",
+                "Widget uniquement, open source",
+                "Non précisé",
+                "Non indiqué dans la fiche"
+              ],
+              [
+                "FloatCrypto+ (la nôtre)",
+                "500+",
+                "Oui",
+                "Bandeau de cours, sans trading",
+                "Oui",
+                "Oui, dans la version gratuite"
+              ],
+              [
+                "FloatDot",
+                "100+",
+                "Oui, en texte défilant sur un petit point",
+                "Beaucoup de petits outils, dont la crypto",
+                "Pour les actions, l’or et l’argent ; non précisé pour la crypto",
+                "Non indiqué dans la fiche"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Vous tradez sur OKX : son widget flottant peut afficher les paires de votre choix, ainsi que le gain ou la perte de vos positions ouvertes.",
+            "Vous tradez sur Gate : sa fenêtre flottante affiche 3 à 8 marchés par page et peut passer de l’un à l’autre toute seule. Vous pouvez régler la taille du texte et la transparence.",
+            "Vous ne voulez ni appli de plateforme ni inscription : FloatCrypto+. Elle affiche plusieurs cryptos sur une ligne avec le cours, la variation sur 24 heures ou les deux, et propose aussi des widgets d’écran d’accueil.",
+            "L’or, le pétrole et des tokens d’actions américaines à côté de vos cryptos : FloatCrypto+. Les cours des actions viennent de tokens cotés sur Binance, pas de la Bourse elle-même.",
+            "Les cours uniquement sur l’écran d’accueil : Simple Crypto Widget affiche le cours de plus de 80 plateformes d’échange. FloatCrypto+ et Bitcoin Ticker Widget ont aussi des widgets.",
+            "Carnet d’ordres, transactions en direct et portefeuille : Bitcoin Ticker Widget.",
+            "Météo, rappels et actualités dans le même point flottant : FloatDot.",
+            "Le même bandeau sur un PC : FloatCrypto+ a aussi une appli Windows, et Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatCrypto+",
+          "p": [
+            "C’est uniquement un bandeau de cours. Vous ne pouvez ni trader, ni voir vos positions, ni suivre un portefeuille. Les cours sont relevés à intervalles réguliers, toutes les 30 secondes dans la version gratuite et toutes les 10 secondes dans Pro : pour trader vite, utilisez l’appli de votre plateforme. L’appli suit jusqu’à 5 éléments dans la version gratuite et jusqu’à 10 dans Pro. La version gratuite comprend 1 alerte de prix et affiche des publicités. Une crypto qui n’est pas cotée sur Binance peut manquer dans la liste. FloatCrypto+ compte bien moins de téléchargements que les applis des plateformes. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Pourquoi un bandeau flottant peut s’arrêter ou se figer sur Android",
+          "p": [
+            "Toute fenêtre flottante a besoin de l’autorisation « Superposition sur d’autres applis ». Certains téléphones l’appellent « Apparaître au-dessus ». L’appli doit aussi continuer à fonctionner en arrière-plan. Gate et OKX le disent tous deux dans leurs pages d’aide, et OKX conseille de désactiver l’optimisation de la batterie pour l’appli. Ces mêmes réglages valent la peine d’être vérifiés pour toutes les applis de cette page si le cours cesse de se mettre à jour."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatCrypto+",
+          "p": [],
+          "steps": [
+            "Installez FloatCrypto+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
+            "Ajoutez les cryptos que vous suivez et activez « Afficher les cours des cryptos à l'écran ».",
+            "Faites glisser le bandeau où vous voulez. Dans Paramètres, choisissez s’il affiche le cours, la variation en % ou les deux, et réglez la taille du texte et l’opacité."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure appli pour afficher le cours du Bitcoin par-dessus les autres applis sur Android ?",
+          "a": "Si vous utilisez OKX ou Gate, leur propre fenêtre flottante est le choix naturel. Si vous ne voulez ni appli de plateforme ni compte, FloatCrypto+ fait flotter le Bitcoin et d’autres cryptos par-dessus toute appli et propose des alertes de prix."
+        },
+        {
+          "q": "Puis-je voir les cours des cryptos en regardant YouTube ou en jouant ?",
+          "a": "Oui, avec une appli qui flotte par-dessus les autres, comme FloatCrypto+, OKX, Gate ou FloatDot. Un widget d’écran d’accueil disparaît dès que vous ouvrez une autre appli."
+        },
+        {
+          "q": "Puis-je recevoir une alerte sur le cours du Bitcoin sans compte sur une plateforme d’échange ?",
+          "a": "Oui. FloatCrypto+ ne demande aucun compte et vous prévient quand une crypto passe au-dessus ou en dessous de votre objectif. CoinMarketCap et Bitcoin Ticker Widget annoncent aussi des alertes de prix."
+        },
+        {
+          "q": "Les cours de ces applis sont-ils en temps réel ?",
+          "a": "Pas tout à fait. Chaque appli a sa propre source et son propre intervalle de mise à jour : la même crypto peut donc afficher des cours légèrement différents. Considérez-les comme une information et vérifiez sur votre plateforme avant d’agir sur un cours."
+        }
+      ]
+    },
+    "compare-crypto-tickers-windows": {
+      "app": "floatcryptowin",
+      "updated": "2026-12-30",
+      "title": "Bandeaux de cours crypto pour Windows comparés : 6 façons de garder les cours à l’écran",
+      "desc": "BitTab, BTC Widget Pro, Coin & Stock Monitor, Finance Toolbar, FloatCrypto+ et TrenchHQ comparés : où les cours restent à l’écran, alertes, sources des données et ce qui est gratuit.",
+      "intro": "Pour une fine ligne de cours crypto au-dessus de toutes les fenêtres, avec alertes de prix et graphiques, choisissez FloatCrypto+. Pour les tokens on-chain, l’activité des wallets et plusieurs panneaux, choisissez TrenchHQ, gratuit et open source. Si vous voulez les cours directement sur la barre des tâches de Windows 11, utilisez le mod Coin & Stock Monitor. Si vous suivez surtout des actions et voulez une barre défilante sur toute la largeur, regardez Finance Toolbar.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatCrypto+, l’un des outils ci-dessous. Les informations sur les autres viennent de leurs fiches Microsoft Store, de leurs sites officiels et de leurs pages de code source publiées, consultés le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. L’ordre est alphabétique. Dans tous ces outils, les cours sont donnés à titre indicatif, et rien ici ne constitue un conseil en investissement."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Outil",
+              "Où restent les cours",
+              "Ce qu’il suit",
+              "Alertes de prix",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "BitTab",
+                "Une barre en haut ou en bas de l’écran, ou un cadre à placer où vous voulez",
+                "Cryptos de plus de 60 plateformes, prix de NFT",
+                "Oui",
+                "Version gratuite avec publicités et nombre d’éléments limité, et licence Pro annuelle"
+              ],
+              [
+                "BTC Widget Pro",
+                "Un widget de bureau qui peut devenir une fenêtre flottante au-dessus des autres",
+                "Des centaines de paires crypto",
+                "Oui",
+                "Payant"
+              ],
+              [
+                "Coin & Stock Monitor",
+                "À gauche de la barre des tâches de Windows 11",
+                "Jusqu’à 4 cryptos ou actions",
+                "Non précisé",
+                "Gratuit, open source, s’exécute dans Windhawk"
+              ],
+              [
+                "Finance Toolbar",
+                "Une barre défilante ou fixe, à épingler au premier plan",
+                "Actions, devises et cryptos de Yahoo Finance",
+                "Oui",
+                "Payant"
+              ],
+              [
+                "FloatCrypto+ (la nôtre)",
+                "Un bandeau d’une ligne au-dessus de toutes les fenêtres",
+                "Cryptos cotées sur Binance, or, pétrole et tokens d’actions américaines",
+                "Oui",
+                "Version gratuite, et Pro payant"
+              ],
+              [
+                "TrenchHQ",
+                "Des superpositions flottantes ou des panneaux au bord de l’écran",
+                "Cryptos de 13 plateformes, pools on-chain, wallets, flux X",
+                "Non précisé",
+                "Gratuit, open source"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Un petit bandeau qui n’interrompt pas la frappe : FloatCrypto+. Il ne prend jamais le curseur au programme que vous utilisez, et vous pouvez le replier en petite icône au bord de l’écran.",
+            "De nouveaux tokens absents des grandes plateformes : TrenchHQ. Il suit des pools sur Solana, Ethereum, Base, BNB Smart Chain et Robinhood Chain. Certains de ces flux demandent votre propre clé de fournisseur de données.",
+            "Rien de flottant du tout : Coin & Stock Monitor place les cours sur la barre des tâches. Il ne fonctionne que sur la barre des tâches horizontale de l’écran principal.",
+            "Les actions d’abord, la crypto ensuite : Finance Toolbar.",
+            "Les gains et pertes de ce que vous détenez : BitTab, ou Finance Toolbar pour une liste d’actions.",
+            "La même liste de suivi sur votre téléphone : FloatCrypto+ a aussi une appli Android. Pro garde la liste de suivi et les alertes de prix identiques sur les deux, et Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google.",
+            "Un Mac : Finance Toolbar a une version Mac."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatCrypto+",
+          "p": [
+            "Les cours viennent de Binance, avec CoinGecko en secours : vous ne pouvez donc pas choisir une autre plateforme, et une crypto qui n’est pas cotée sur Binance peut manquer dans la liste. FloatCrypto+ ne suit ni les pools on-chain, ni les wallets, ni les NFT, et n’a ni portefeuille ni calcul des gains. Les cours sont relevés toutes les 30 secondes dans la version gratuite et toutes les 10 secondes dans Pro. L’appli suit jusqu’à 5 éléments dans la version gratuite et jusqu’à 10 dans Pro, et la version gratuite comprend 1 alerte de prix et le graphique sur 1 jour. Les clics ne traversent pas le bandeau : faites-le glisser vers un endroit libre. Il n’y a pas de version Mac."
+          ]
+        },
+        {
+          "h": "Windows peut-il le faire tout seul ?",
+          "p": [
+            "Windows n’a pas de bandeau de cours intégré qui reste au-dessus des autres fenêtres. PowerToys, l’outil gratuit de Microsoft, s’en approche : ouvrez le graphique de votre plateforme dans une petite fenêtre de navigateur séparée et appuyez sur Win+Ctrl+T, et cette fenêtre reste au premier plan. Elle prend plus de place qu’un bandeau et n’a pas d’alertes de prix propres, mais vous voyez exactement la page que vous utilisez déjà."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatCrypto+",
+          "p": [],
+          "steps": [
+            "Installez FloatCrypto+ depuis le Microsoft Store et ajoutez les cryptos que vous voulez suivre.",
+            "Appuyez sur Ctrl+Alt+B pour afficher le bandeau, puis faites-le glisser où vous voulez.",
+            "Pour recevoir une alerte de prix, ouvrez le menu ⋮ d’une crypto dans la liste de suivi et fixez un objectif au-dessus ou en dessous du cours actuel."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment garder le cours du Bitcoin toujours au premier plan dans Windows ?",
+          "a": "Utilisez un bandeau qui reste au-dessus des autres fenêtres, comme FloatCrypto+, TrenchHQ ou BTC Widget Pro. Dans FloatCrypto+, ajoutez le Bitcoin et appuyez sur Ctrl+Alt+B pour afficher ou masquer le bandeau."
+        },
+        {
+          "q": "Puis-je afficher les cours des cryptos sur la barre des tâches de Windows 11 ?",
+          "a": "Windows n’a pas de réglage pour cela. Le mod Coin & Stock Monitor pour Windhawk affiche jusqu’à 4 cours à gauche de la barre des tâches. Vous pouvez aussi placer un bandeau FloatCrypto+ ou TrenchHQ juste au-dessus de la barre des tâches."
+        },
+        {
+          "q": "Existe-t-il un bandeau de cours crypto gratuit pour Windows ?",
+          "a": "TrenchHQ et Coin & Stock Monitor sont gratuits et open source. FloatCrypto+ et BitTab ont une version gratuite et un Pro payant. La version Windows de FloatCrypto+ n’a pas de publicité."
+        },
+        {
+          "q": "Ces bandeaux ont-ils besoin de mon compte de plateforme d’échange ?",
+          "a": "FloatCrypto+, TrenchHQ et BitTab indiquent ne demander aucune connexion à une plateforme pour les cours. Ne saisissez jamais le mot de passe d’une plateforme ni la phrase de récupération d’un wallet dans un bandeau de cours."
+        }
+      ]
+    },
+    "compare-photo-redaction-apps-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Applis pour masquer les infos personnelles sur une photo Android comparées : 7 options",
+      "desc": "Google Photos, Blur Face, PrivacyBlur, Pixelate, Redactify, PhotoCleaner+ et Mask Shot comparées : ce que chacune repère toute seule, comment elle le masque et lesquelles ouvrent les PDF.",
+      "intro": "Pour un ou deux éléments dans une capture d’écran, commencez par l’outil Masquer de Google Photos, déjà présent sur beaucoup de téléphones. Pour les visages uniquement, Blur Face ou PrivacyBlur est plus simple qu’une appli de masquage. Si vous envoyez des pièces d’identité, des relevés bancaires ou des PDF et voulez que les numéros soient repérés pour vous, regardez PhotoCleaner+ ou Redactify. Pour le texte et les numéros, préférez un cache uni à un flou, quelle que soit l’appli.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons PhotoCleaner+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play et de la page d’aide de Google, consultées le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Repère tout seul",
+              "Façons de masquer",
+              "PDF",
+              "Publicités",
+              "Version payante"
+            ],
+            "rows": [
+              [
+                "Google Photos",
+                "10 Md+",
+                "Non précisé",
+                "Outil Masquer dans Annoter, pour flouter ou supprimer",
+                "Non précisé",
+                "Non",
+                "Non précisé"
+              ],
+              [
+                "Blur Face (Double Ape)",
+                "1 M+",
+                "Visages",
+                "Flou, pixellisation, emoji",
+                "Non précisé",
+                "Oui",
+                "Achats intégrés"
+              ],
+              [
+                "PrivacyBlur",
+                "1 M+",
+                "Visages",
+                "Flou, pixellisation",
+                "Non précisé",
+                "Non",
+                "Achats intégrés"
+              ],
+              [
+                "Pixelate",
+                "50 k+",
+                "Visages, blocs de texte",
+                "Pixellisation, flou, noircissement et autres filtres",
+                "Non précisé",
+                "Oui, supprimées dans Pro",
+                "Pro, paiement unique"
+              ],
+              [
+                "Redactify",
+                "1 k+",
+                "Visages, texte comme les numéros de carte et de téléphone",
+                "Bandes noires, flou, pixellisation",
+                "Oui, plusieurs pages",
+                "Non",
+                "Achats intégrés"
+              ],
+              [
+                "PhotoCleaner+ (la nôtre)",
+                "100+",
+                "Numéros d’identité, de carte, de compte et de téléphone, e-mails, visages, codes QR",
+                "Cache uni de n’importe quelle couleur, pixellisation, flou",
+                "Oui, plusieurs pages ; l’enregistrement en PDF est dans Pro",
+                "Oui, dans la version gratuite",
+                "Pro"
+              ],
+              [
+                "Mask Shot",
+                "50+",
+                "E-mails, liens, numéros de carte, clés API et jetons",
+                "Flou, pixellisation, noircissement",
+                "Non précisé",
+                "Non",
+                "Premium"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Une capture d’écran, tout de suite : Google Photos. Ouvrez la photo, puis touchez Modifier > Annoter > Masquer. Sur certains téléphones, c’est sous Modifier > Outils > Annoter.",
+            "Les visages d’une photo de groupe : Blur Face repère tous les visages, peut les couvrir d’emoji et traite plusieurs photos à la fois. PrivacyBlur fait le même travail de base sans publicité.",
+            "Une pièce d’identité, un relevé bancaire ou une conversation contenant des numéros : PhotoCleaner+ ou Redactify. Les deux suggèrent quoi couvrir, et vous vérifiez le résultat.",
+            "Un PDF de plusieurs pages : Redactify ou PhotoCleaner+. Ce sont les deux de cette liste qui annoncent ouvrir les PDF.",
+            "Une capture d’écran de code ou d’un outil de développement : Mask Shot, qui cherche les clés API et les jetons d’accès.",
+            "Les données de localisation aussi : PhotoCleaner+ et Redactify indiquent que les copies enregistrées ne contiennent ni GPS ni détails de l’appareil photo. PhotoCleaner+ peut aussi supprimer uniquement ces informations, sans rien couvrir.",
+            "Un téléphone et un PC : PhotoCleaner+ a une version Windows, et Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google."
+          ]
+        },
+        {
+          "h": "Pourquoi un cache uni est plus sûr qu’un flou pour le texte",
+          "p": [
+            "Flouter et pixelliser mélangent les couleurs des lettres : le résultat dépend donc encore de ce qui était écrit. La société de sécurité Bishop Fox a publié un outil gratuit, Unredacter, qui devine une lettre à la fois, pixellise sa proposition et la compare à l’image. Son conseil : des bandes noires sur tout le texte, et rien d’autre. Cela ne veut pas dire que toute photo floutée est lisible, mais un cache uni ne laisse cette chance à personne.",
+            "Un surligneur ou un marqueur peut aussi être transparent même s’il paraît noir. 9to5Mac l’a montré avec le marqueur de l’iPhone : éclaircir l’image a fait réapparaître le texte. Si vous couvrez quelque chose à la main, utilisez un stylo entièrement opaque ou une forme pleine.",
+            "PhotoCleaner+ propose aussi la pixellisation et le flou, réglés assez fort, mais la même règle s’applique : gardez Uni, le choix par défaut, pour le texte et les numéros d’identité."
+          ]
+        },
+        {
+          "h": "Les points faibles de PhotoCleaner+",
+          "p": [
+            "C’est une appli récente, bien moins téléchargée que la plupart des autres. La version gratuite affiche des publicités, et l’enregistrement en PDF, l’impression et la liste de mots à toujours masquer sont dans Pro. Elle ne repère pas tout : les adresses postales, par exemple, se couvrent mieux à la main. Vous masquez une photo ou un PDF à la fois, il n’y a pas de caches emoji, et elle ne traite pas les vidéos. Le texte d’un PDF enregistré ne peut plus être sélectionné ni recherché, car chaque page devient une image. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "Installez PhotoCleaner+ depuis Google Play et touchez « Ouvrir un fichier », ou partagez-lui une photo ou un PDF depuis votre galerie.",
+            "Vérifiez les caches suggérés. Déplacez-les, redimensionnez-les ou supprimez-les, et couvrez tout ce qui a été oublié avec Cadre ou Stylo.",
+            "Touchez Exporter, regardez le résultat, puis enregistrez ou partagez la copie. Votre original reste tel quel."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure appli pour noircir des informations personnelles sur une photo avec Android ?",
+          "a": "Pour faire vite, utilisez Masquer dans Google Photos. Si vous voulez que les numéros de carte, d’identité et de téléphone soient repérés pour vous, ou si vous devez couvrir un PDF, utilisez PhotoCleaner+ ou Redactify. Pour le texte, choisissez un cache uni, pas un flou."
+        },
+        {
+          "q": "Quelqu’un peut-il enlever le flou de ma capture d’écran ?",
+          "a": "Parfois, pour du texte. Bishop Fox a montré que des lettres pixellisées peuvent être retrouvées quand la police et la taille sont connues. Ce n’est pas facile avec toutes les images, mais un cache uni évite le risque. Google indique que lorsque vous partagez une photo masquée dans Google Photos, les autres ne peuvent ni annuler la modification ni révéler les pixels cachés."
+        },
+        {
+          "q": "Quelles applis masquent les infos personnelles sans envoyer mes photos en ligne ?",
+          "a": "PhotoCleaner+, Redactify, Mask Shot et Blur Face indiquent dans leurs fiches que les photos sont traitées sur le téléphone et ne sont pas envoyées en ligne. PrivacyBlur le dit pour sa détection des visages. Si vous sauvegardez dans Google Photos, l’original peut rester dans votre compte : vérifiez donc quelle copie vous partagez."
+        },
+        {
+          "q": "Comment masquer le numéro de ma pièce d’identité avant d’en envoyer une photo ?",
+          "a": "Ouvrez la photo dans une appli de masquage, placez un cadre uni sur le numéro, zoomez pour vérifier les bords et envoyez la nouvelle copie au lieu de l’original. PhotoCleaner+ suggère un cadre pour le numéro d’identité, et vous pouvez ajouter les vôtres sur votre visage ou votre adresse. Demandez d’abord quelles parties le destinataire a besoin de voir."
+        }
+      ]
+    },
+    "compare-redaction-tools-windows": {
+      "app": "photocleanerwin",
+      "updated": "2026-12-30",
+      "title": "Outils pour masquer des infos sur une capture d’écran ou un PDF sous Windows comparés : 7 options",
+      "desc": "Greenshot, PDF24 Creator, PDFgear, PhotoCleaner+, ShareX, Snagit et Outil Capture d’écran comparés : ce que chacun repère tout seul, s’il gère les PDF et combien il coûte.",
+      "intro": "Pour les e-mails et numéros de téléphone d’une capture, l’Outil Capture d’écran fait déjà le travail avec « Rédaction rapide ». Si vous faites des captures toute la journée, utilisez un logiciel de capture : ShareX ou Greenshot est gratuit, et Snagit repère tout seul les données sensibles. Pour les PDF dont le reste du texte doit rester interrogeable, commencez par PDFgear. Si vous avez à la fois des photos, des scans et des PDF et voulez que numéros, visages et codes QR soient repérés sur votre PC, PhotoCleaner+ convient.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons PhotoCleaner+, l’un des outils ci-dessous. Les informations sur les autres viennent de leurs sites officiels et de leurs pages d’aide, consultés le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. L’ordre est alphabétique. Adobe Acrobat Pro est aussi souvent recommandé pour les PDF. Il n’est pas dans le tableau, car nous n’avons pas pu ouvrir la page d’aide d’Adobe pour le vérifier."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Outil",
+              "Fonctionne sur",
+              "Repère tout seul",
+              "Façons de masquer",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "Greenshot",
+                "Captures d’écran",
+                "Non précisé",
+                "Flou, pixellisation",
+                "Gratuit, open source"
+              ],
+              [
+                "PDF24 Creator",
+                "PDF",
+                "Toutes les occurrences d’un mot que vous cherchez",
+                "Cadres ; la page est transformée en image",
+                "Gratuit"
+              ],
+              [
+                "PDFgear",
+                "PDF",
+                "Les mots que vous cherchez",
+                "Noir ou une autre couleur ; le contenu est supprimé",
+                "Gratuit"
+              ],
+              [
+                "PhotoCleaner+ (la nôtre)",
+                "Photos, captures d’écran, PDF",
+                "Numéros d’identité, de carte, de compte et de téléphone, e-mails, visages, codes QR",
+                "Cache uni de n’importe quelle couleur, pixellisation, flou",
+                "Version gratuite, et Pro payant"
+              ],
+              [
+                "ShareX",
+                "Captures d’écran",
+                "Non précisé",
+                "Flou, pixellisation, gomme intelligente, formes pleines",
+                "Gratuit, open source"
+              ],
+              [
+                "Snagit",
+                "Captures d’écran, images",
+                "E-mails, numéros de téléphone et de carte, visages, adresses, dates et plus",
+                "Formes unies, flou, pixellisation",
+                "Abonnement, avec un essai de 15 jours"
+              ],
+              [
+                "Outil Capture d’écran",
+                "Captures d’écran",
+                "E-mails et numéros de téléphone",
+                "Rédaction rapide ; vous pouvez aussi dessiner des formes",
+                "Intégré à Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Une capture rapide avec un e-mail ou un numéro de téléphone : l’Outil Capture d’écran. Choisissez Actions de texte > Rédaction rapide, puis couvrez le reste vous-même.",
+            "Beaucoup de captures pour des guides ou de l’assistance : Snagit si vous voulez que les données soient repérées pour vous, ShareX ou Greenshot si vous voulez un outil gratuit.",
+            "Un PDF que vous voulez garder comme vrai document : PDFgear. Il indique supprimer du fichier le texte ou les images marqués, au lieu de seulement les couvrir.",
+            "Un mot qui revient souvent dans un PDF : PDF24 Creator ou PDFgear, qui peuvent le rechercher.",
+            "Pièces d’identité, scans, photos et PDF au même endroit : PhotoCleaner+. Vous pouvez aussi faire un clic droit sur un fichier dans l’Explorateur de fichiers et choisir « Nettoyer avec PhotoCleaner+ ».",
+            "Un téléphone aussi : PhotoCleaner+ a une appli Android, et Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google. PDFgear a aussi une appli Android."
+          ]
+        },
+        {
+          "h": "Deux façons dont un texte masqué réapparaît",
+          "p": [
+            "Une forme noire dessinée sur le texte d’un PDF peut laisser ce texte dans le fichier. N’importe qui pourrait alors le sélectionner, le copier ou le rechercher. Utilisez un véritable outil de masquage, puis testez le fichier enregistré : recherchez le mot caché, et copiez la zone dans le Bloc-notes.",
+            "Un texte flouté ou pixellisé peut parfois être retrouvé. La société de sécurité Bishop Fox a publié un outil gratuit, Unredacter, qui devine les lettres pixellisées une par une, et elle recommande uniquement les bandes noires. TechSmith, l’éditeur de Snagit, prévient aussi que certains outils peuvent inverser le flou et la pixellisation, et recommande ses formes unies. Dans ShareX, le rectangle plein est le choix opaque."
+          ]
+        },
+        {
+          "h": "Les points faibles de PhotoCleaner+",
+          "p": [
+            "PhotoCleaner+ ne fait pas de captures d’écran. Vous capturez avec un autre outil et collez avec Ctrl+V. L’enregistrement en PDF, l’impression et la liste de mots à toujours masquer sont dans Pro ; la version gratuite enregistre les pages sous forme d’images. Le texte d’un PDF enregistré ne peut plus être sélectionné ni recherché, car chaque page devient une image. L’appli ne peut pas ouvrir les PDF protégés par mot de passe. Elle lit le texte avec les langues installées dans Windows : une langue manquante signifie du texte oublié, et elle ne repère pas tout. Il n’y a pas de version Mac."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "Installez PhotoCleaner+ depuis le Microsoft Store et ouvrez une photo ou un PDF, déposez-le sur la fenêtre, ou collez une capture d’écran avec Ctrl+V.",
+            "Vérifiez les caches suggérés. Cliquez sur l’un d’eux pour l’activer ou le désactiver, et couvrez tout ce qui a été oublié.",
+            "Cliquez sur Exporter, regardez le résultat, puis enregistrez, copiez ou partagez la copie. Votre original n’est pas modifié."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment noircir du texte sur une capture d’écran dans Windows ?",
+          "a": "Dans l’Outil Capture d’écran, ouvrez la capture et choisissez Actions de texte > Rédaction rapide pour masquer les e-mails et les numéros de téléphone. Pour les noms, numéros de carte ou visages, couvrez-les avec une forme pleine dans ShareX, ou utilisez Snagit ou PhotoCleaner+, qui les cherchent. Zoomez avant de partager."
+        },
+        {
+          "q": "Comment masquer du texte dans un PDF gratuitement et hors ligne sous Windows ?",
+          "a": "PDFgear et PDF24 Creator sont tous deux gratuits et indiquent que les fichiers restent sur votre PC. PDFgear supprime le contenu marqué. PDF24 transforme les pages masquées en images. Le site web PDF24 fonctionne autrement : là, un serveur en Allemagne crée le fichier final."
+        },
+        {
+          "q": "L’Outil Capture d’écran peut-il tout masquer ?",
+          "a": "Non. Microsoft indique que « Rédaction rapide » masque les adresses e-mail et les numéros de téléphone. Les noms, adresses, numéros de carte et visages doivent être couverts à la main, ou avec un outil qui les cherche. Aucun outil ne repère tout : vérifiez donc toujours l’image vous-même."
+        },
+        {
+          "q": "Existe-t-il un outil de masquage qui fonctionne à la fois sur Windows et Android ?",
+          "a": "PhotoCleaner+ est conçue pour masquer les infos personnelles sur les deux, dans les photos, captures d’écran et PDF. Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google."
+        }
+      ]
+    },
+    "compare-floating-browsers-android": {
+      "app": "floatweb",
+      "updated": "2026-12-30",
+      "title": "Navigateurs flottants pour Android comparés : 7 applis et ce que votre téléphone fait déjà",
+      "desc": "Floating Apps, Overlays, Float Browser, Overlay Web, FloatWeb+, Orbit et Floating Browser comparés, avec la fenêtre pop-up Samsung et les bulles d’Android 17 : fenêtres, publicités et versions payantes.",
+      "intro": "Si vous n’avez besoin d’une page web par-dessus une autre appli que de temps en temps, essayez ce que votre téléphone propose déjà : la fenêtre pop-up sur Samsung Galaxy, ou les bulles sur Android 17. Si vous rouvrez sans cesse les mêmes sites et voulez retrouver chacun à sa place et à sa taille, FloatWeb+ convient. Si vous touchez surtout des liens dans des conversations pour les lire plus tard, regardez Orbit. Si vous voulez aussi une calculatrice, des notes ou des widgets flottants, Floating Apps ou Overlays fait plus qu’un navigateur.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatWeb+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play, et celles sur Samsung et Android des pages de Samsung et de Google, toutes consultées le 30 décembre 2026. « Non précisé » signifie que la fiche n’en parle pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Plusieurs pages à la fois",
+              "Se replie en",
+              "Fenêtre transparente",
+              "Publicités",
+              "Version payante"
+            ],
+            "rows": [
+              [
+                "Floating Apps",
+                "10 M+",
+                "Oui, plusieurs fenêtres flottantes",
+                "Réduite, forme non précisée",
+                "Oui",
+                "Oui",
+                "Oui, existe aussi en appli payante séparée"
+              ],
+              [
+                "Overlays",
+                "1 M+",
+                "Oui, plusieurs fenêtres flottantes",
+                "Bulle",
+                "Oui",
+                "Oui",
+                "Pro"
+              ],
+              [
+                "Float Browser",
+                "500 k+",
+                "Non précisé",
+                "Le bord gauche ou droit de l’écran",
+                "Non précisé",
+                "Oui",
+                "Aucune indiquée"
+              ],
+              [
+                "Overlay Web",
+                "100 k+",
+                "Non précisé",
+                "Non précisé",
+                "Non précisé",
+                "Oui",
+                "Achats intégrés"
+              ],
+              [
+                "FloatWeb+ (la nôtre)",
+                "1 k+",
+                "Une fenêtre dans la version gratuite, davantage avec Pro",
+                "Icône ou puce de titre",
+                "Oui",
+                "Oui, mais jamais dans la fenêtre flottante",
+                "Pro"
+              ],
+              [
+                "Orbit",
+                "1 k+",
+                "Oui, plusieurs liens dans une bulle",
+                "Bulle",
+                "Non précisé",
+                "Oui",
+                "Premium et Pro"
+              ],
+              [
+                "Floating Browser - Multitask",
+                "500+",
+                "Oui, plusieurs bulles",
+                "Bulle",
+                "Oui, de 50 % à 100 %",
+                "Oui",
+                "Aucune indiquée"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Les mêmes quelques sites chaque jour : FloatWeb+. Chaque site enregistré se rouvre là où vous l’aviez laissé, et vous pouvez placer un site sur l’écran d’accueil avec sa propre icône.",
+            "Un wiki, une carte ou un guide par-dessus un jeu : FloatWeb+ ou Floating Browser - Multitask. Les deux replient la page quand vous avez besoin de tout l’écran.",
+            "Des liens de conversations à lire plus tard : Orbit. Il peut ouvrir les liens discrètement dans une bulle pendant que vous restez dans la conversation. Sa fiche indique qu’il confie les connexions, paiements et téléchargements à votre navigateur principal.",
+            "Plus qu’un navigateur : Floating Apps comprend plus de 41 petites applis, comme des notes, une calculatrice et un lecteur de PDF. Overlays ajoute des widgets flottants, des raccourcis et des déclencheurs automatiques.",
+            "Des appuis qui traversent la fenêtre jusqu’à l’appli du dessous : Overlays (click through) ou FloatWeb+ (« Laisser passer les touches »).",
+            "La même liste de sites sur un PC Windows : FloatWeb+ a une version Windows. La synchronisation de la liste est une fonction Pro.",
+            "Rien à installer : la fenêtre pop-up Samsung, l’écran partagé ou les bulles d’Android 17, décrits ci-dessous."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatWeb+",
+          "p": [
+            "La version gratuite garde une seule fenêtre flottante ouverte et enregistre jusqu’à 5 sites. Il n’y a ni onglets dans une fenêtre ni mode lecture, et l’appli n’a pas vocation à remplacer votre navigateur principal. Dans la version gratuite, les écrans de l’appli elle-même affichent des publicités ; Pro les supprime. FloatWeb+ compte bien moins de téléchargements que Floating Apps ou Overlays. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Ce que votre téléphone sait faire sans appli",
+          "p": [
+            "Samsung Galaxy : ouvrez les applis récentes, touchez l’icône de votre navigateur et choisissez « Ouvrir dans l’affichage contextuel ». Vous pouvez déplacer et redimensionner la fenêtre, ou la réduire en icône flottante. Samsung indique que cela ne fonctionne pas sur l’écran externe des Galaxy Z Fold et Z Flip.",
+            "Écran partagé : deux applis se partagent l’écran, donc rien ne flotte et chacune n’en a qu’une partie. Sur les téléphones Pixel, ouvrez les applis récentes, touchez l’icône de l’appli et choisissez « Écran partagé ». Toutes les applis ne le prennent pas en charge.",
+            "Bulles d’Android 17 : appuyez longuement sur l’icône d’une appli et choisissez l’option de bulle. L’appli s’ouvre dans une fenêtre flottante, et vous pouvez en avoir jusqu’à cinq. Quand vous touchez en dehors, elle se réduit en icône : la page ne reste donc pas ouverte pendant que vous utilisez l’appli du dessous. Google indique que la fonction est arrivée d’abord sur Pixel, les autres téléphones suivant au cours de 2026.",
+            "Dans les trois cas, tout le navigateur entre dans la fenêtre, avec sa barre d’adresse et ses boutons. Un navigateur flottant laisse plus de place à la page et mémorise vos sites."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatWeb+",
+          "p": [],
+          "steps": [
+            "Installez FloatWeb+ depuis Google Play et touchez « Ajouter un site » pour saisir une adresse web.",
+            "Touchez le site et autorisez « Superposition sur d’autres applis » quand on vous le demande. Le site s’ouvre dans une fenêtre flottante.",
+            "Faites glisser la barre de titre pour la déplacer et le coin pour la redimensionner. Touchez ⌄ pour masquer la barre de titre ou réduire la fenêtre en icône ou en puce de titre."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quel est le meilleur navigateur flottant pour Android ?",
+          "a": "Tout dépend de ce que vous ouvrez. Pour les sites où vous revenez chaque jour, FloatWeb+ garde une liste et mémorise chaque fenêtre. Pour les liens à lire plus tard, Orbit les rassemble dans une bulle. Pour un ensemble d’outils flottants dont un navigateur, regardez Floating Apps ou Overlays."
+        },
+        {
+          "q": "Comment garder un site web ouvert par-dessus les autres applis sur Android ?",
+          "a": "Utilisez un navigateur flottant comme FloatWeb+ ou, sur un Samsung Galaxy, ouvrez votre navigateur en fenêtre pop-up depuis les applis récentes. Un navigateur flottant a besoin de l’autorisation « Superposition sur d’autres applis ». Les bulles d’Android 17 font aussi flotter une appli, mais elles se replient quand vous touchez en dehors."
+        },
+        {
+          "q": "Existe-t-il un navigateur flottant qui fonctionne à la fois sur Android et sur Windows ?",
+          "a": "FloatWeb+ a une appli Android et une appli Windows. Avec Pro, vos sites enregistrés se synchronisent entre les deux via votre propre Google Drive. Les connexions aux sites et la position des fenêtres restent sur chaque appareil."
+        },
+        {
+          "q": "Pourquoi mon navigateur flottant n’apparaît-il pas par-dessus les autres applis ?",
+          "a": "En général, l’autorisation « Superposition sur d’autres applis » est désactivée. Activez-la pour l’appli dans les Paramètres de votre téléphone. Certains téléphones Android Go avec peu de mémoire ne l’autorisent pas du tout, et les navigateurs flottants n’y fonctionnent pas."
+        }
+      ]
+    },
+    "compare-always-on-top-browsers-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Garder une page web toujours au premier plan dans Windows : 7 façons comparées",
+      "desc": "PowerToys, Picture-in-picture du navigateur, FloatWeb+, Flōt, Overlay Browser, Transparent Browser et WindowTop comparés : ce qui reste au premier plan, opacité, clics traversants et prix.",
+      "intro": "Si vous voulez garder au premier plan le navigateur que vous utilisez déjà, installez Microsoft PowerToys et appuyez sur Win+Ctrl+T. C’est gratuit. Si vous voulez seulement regarder une vidéo, le bouton Picture-in-picture de votre navigateur suffit et ne demande aucune installation. Si vous voulez certains sites dans leurs propres petites fenêtres, transparentes ou laissant passer les clics, choisissez FloatWeb+. Pour un wiki par-dessus un jeu, Overlay Browser est fait pour cela.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatWeb+, l’un des outils ci-dessous. Les informations sur les autres viennent des pages d’aide de Microsoft, des fiches Microsoft Store et du site web ou de la page GitHub de chaque outil, consultés le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. L’ordre est alphabétique."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Outil",
+              "Ce qui reste au premier plan",
+              "Transparence",
+              "Laisse passer les clics",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "Picture-in-picture du navigateur (Chrome, Edge, Firefox, Opera)",
+                "Seulement la vidéo",
+                "Non précisé",
+                "Non précisé",
+                "Gratuit, déjà dans le navigateur"
+              ],
+              [
+                "FloatWeb+ (la nôtre)",
+                "N’importe quel site dans sa propre fenêtre, quand vous activez « Toujours au premier plan »",
+                "Oui, jusqu’à 30 %",
+                "Oui",
+                "Version gratuite, et Pro payant"
+              ],
+              [
+                "Flōt",
+                "Un site web",
+                "Oui",
+                "Oui",
+                "Open source"
+              ],
+              [
+                "Overlay Browser",
+                "Des sites en onglets, avec une liste par jeu",
+                "Oui",
+                "Non précisé",
+                "Gratuit, open source"
+              ],
+              [
+                "PowerToys Always On Top",
+                "N’importe quelle fenêtre, y compris votre propre navigateur",
+                "Non précisé",
+                "Non précisé",
+                "Gratuit, de Microsoft"
+              ],
+              [
+                "Transparent Browser",
+                "Des sites en onglets",
+                "Oui, jusqu’à 10 %",
+                "Non précisé",
+                "Gratuit avec publicités, et Pro payant"
+              ],
+              [
+                "WindowTop",
+                "N’importe quelle fenêtre, y compris votre propre navigateur",
+                "Oui",
+                "Oui",
+                "Gratuit pour un usage personnel depuis son site web, et Pro payant"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Votre navigateur habituel avec ses onglets, mots de passe et extensions : PowerToys, ou WindowTop si vous voulez aussi une fenêtre transparente.",
+            "Une vidéo pendant que vous travaillez : Picture-in-picture. Dans Edge, survolez la vidéo et cliquez sur l’icône. Dans Chrome, cliquez sur l’icône de commande multimédia en haut à droite et choisissez « Accéder au mode Picture-in-picture ».",
+            "Plusieurs sites, chacun dans sa petite fenêtre : FloatWeb+. Chacune se rouvre avec sa dernière position, sa taille et son opacité, et peut être repliée en icône ou en puce de titre. Pour en avoir plusieurs ouvertes à la fois, il faut Pro.",
+            "Une page posée sur votre document pendant que vous tapez : FloatWeb+, Flōt ou WindowTop. Les trois peuvent être transparents et laisser passer les clics.",
+            "Un wiki ou une carte par-dessus un jeu : Overlay Browser s’affiche et se masque avec une touche et garde une liste de sites distincte pour chaque jeu.",
+            "La même liste de sites sur votre téléphone : FloatWeb+ a aussi une appli Android. La synchronisation de la liste est une fonction Pro."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatWeb+",
+          "p": [
+            "FloatWeb+ ne garde au premier plan que des sites web, pas d’autres programmes. C’est un navigateur séparé : vous vous reconnectez donc aux sites, et les favoris, mots de passe enregistrés et extensions de votre navigateur habituel n’y sont pas. Une fenêtre n’a pas d’onglets. La version gratuite garde une seule fenêtre ouverte et enregistre jusqu’à 5 sites. Il n’y a pas de version Mac."
+          ]
+        },
+        {
+          "h": "Deux choses à savoir d’abord",
+          "p": [
+            "Les jeux en plein écran peuvent tout recouvrir. La fiche d’Overlay Browser elle-même indique que les jeux en plein écran exclusif peuvent cacher n’importe quelle fenêtre, et conseille de régler le jeu en mode fenêtré sans bordure.",
+            "Les guides plus anciens conseillent souvent Glass Browser, un navigateur transparent gratuit sur GitHub. La dernière modification qui y figure date de juillet 2018. L’auteur de Flōt demande de ne pas y saisir de mots de passe et de ne pas l’utiliser pour la banque, car il désactive certaines protections web. Pour les sites où vous vous connectez, utilisez un autre outil."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatWeb+",
+          "p": [],
+          "steps": [
+            "Installez FloatWeb+ depuis le Microsoft Store, tapez l’adresse d’un site et cliquez sur Ajouter.",
+            "Cliquez sur le site. Il s’ouvre dans sa propre fenêtre.",
+            "Cliquez sur ⋮ et choisissez « Toujours au premier plan ». Opacité et « Clic traversant » sont dans le même menu, et ⌄ masque la barre de titre ou replie la fenêtre."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment garder une fenêtre de navigateur toujours au premier plan dans Windows 11 ?",
+          "a": "Installez Microsoft PowerToys, cliquez sur la fenêtre du navigateur et appuyez sur Win+Ctrl+T. Appuyez de nouveau pour détacher la fenêtre. Si vous voulez un seul site dans une petite fenêtre plutôt que tout le navigateur, utilisez un navigateur flottant comme FloatWeb+."
+        },
+        {
+          "q": "Existe-t-il un navigateur transparent pour Windows qui laisse passer les clics ?",
+          "a": "FloatWeb+ et Flōt proposent tous deux une fenêtre web transparente avec un mode qui laisse passer les clics. WindowTop fait de même pour le navigateur que vous utilisez déjà. Dans FloatWeb+, vous désactivez ce mode depuis la barre de titre de la fenêtre ou la zone de notification."
+        },
+        {
+          "q": "Comment garder un chat IA ou un tableau de bord visible pendant que je travaille ?",
+          "a": "Picture-in-picture est conçu pour les vidéos : utilisez donc un outil qui garde toute la page au premier plan. PowerToys épingle la fenêtre de votre navigateur. FloatWeb+ ouvre la page dans sa propre petite fenêtre et la remet au même endroit la fois suivante."
+        },
+        {
+          "q": "Puis-je afficher un site web par-dessus un jeu en plein écran ?",
+          "a": "Souvent, si le jeu tourne en mode fenêtré sans bordure. En plein écran exclusif, le jeu peut recouvrir toutes les autres fenêtres. Overlay Browser est fait pour les jeux, et il a la même limite. Sa fiche conseille le mode fenêtré sans bordure."
+        }
+      ]
+    },
+    "compare-autostart-apps-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Applis qui ouvrent d’autres applis au démarrage d’Android : 7 comparées pour téléphones, autoradios et bornes",
+      "desc": "AutoStart App Manager, AutoStart+, Boot Apps, Fully Kiosk, MacroDroid, OnStartApps et Tasker comparées : ouvrir des applis après un redémarrage ou au réveil de l’écran, mode kiosque, publicités et prix.",
+      "intro": "Si vous voulez que plusieurs applis s’ouvrent après chaque redémarrage sans payer, commencez par AutoStart App Manager : sa fiche indique que les lancements au démarrage sont gratuits, sans limite du nombre d’applis. Pour un autoradio qui se met en veille au lieu de redémarrer, choisissez AutoStart+, dont le Mode voiture est fait précisément pour cela. Pour une tablette murale qui ne doit afficher qu’une appli et rien d’autre, utilisez Fully Kiosk Browser. Si ouvrir une appli n’est qu’une étape d’une routine plus longue, utilisez MacroDroid ou Tasker.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons AutoStart+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play et de leurs propres pages d’aide, consultées le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence, et par ordre alphabétique à nombre égal."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Ce qui peut ouvrir les applis",
+              "Plusieurs applis dans l’ordre",
+              "Publicités",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "MacroDroid",
+                "10 M+",
+                "Démarrage, écran allumé, Bluetooth, heure et bien d’autres déclencheurs",
+                "Oui, vous créez les étapes",
+                "Oui, supprimées dans Pro",
+                "Gratuit jusqu’à 5 macros, Pro en paiement unique"
+              ],
+              [
+                "Tasker",
+                "1 M+",
+                "Démarrage et bien d’autres événements",
+                "Oui, vous créez les étapes",
+                "Non",
+                "Payant, avec un essai de 7 jours"
+              ],
+              [
+                "Fully Kiosk Browser",
+                "500 k+",
+                "Démarrage",
+                "Une appli principale en Single App Mode ; au-delà, c’est expérimental",
+                "Non",
+                "Gratuit, avec une licence PLUS payante pour les fonctions de kiosque"
+              ],
+              [
+                "AutoStart App Manager",
+                "100 k+",
+                "Démarrage, premier déverrouillage, heure définie, charge, Wi-Fi",
+                "Oui",
+                "Oui, supprimées dans Premium",
+                "Le démarrage est gratuit ; les autres déclencheurs demandent Premium"
+              ],
+              [
+                "Boot Apps",
+                "100 k+",
+                "Démarrage",
+                "Oui",
+                "Oui",
+                "Gratuit"
+              ],
+              [
+                "AutoStart+ (la nôtre)",
+                "10 k+",
+                "Démarrage ; réveil de l’écran avec le Mode voiture",
+                "Oui, dans Pro",
+                "Oui, dans la version gratuite",
+                "Version gratuite pour 1 appli, et Pro payant"
+              ],
+              [
+                "OnStartApps",
+                "10 k+",
+                "Démarrage, écran allumé, déverrouillage",
+                "Non précisé",
+                "Non",
+                "Gratuit"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Un téléphone ou une tablette, beaucoup d’applis, sans payer : AutoStart App Manager ou Boot Apps. Les deux affichent des publicités.",
+            "Un autoradio qui se met en veille quand vous coupez le moteur : AutoStart+. Le Mode voiture ouvre vos applis quand l’écran se réveille après avoir été éteint 3 minutes ou plus : une courte extinction ne les relance donc pas. OnStartApps peut aussi ouvrir des applis quand l’écran s’allume.",
+            "Un appareil lent qui a besoin de temps après le démarrage : AutoStart App Manager peut attendre entre les applis. AutoStart+ le peut aussi dans Pro, et MacroDroid et Tasker ont une étape d’attente.",
+            "Un tableau de bord domotique ou une tablette de magasin qui doit rester sur une appli : Fully Kiosk Browser. Il peut devenir l’appli d’accueil et verrouiller l’écran sur une seule appli avec un code PIN.",
+            "Un boîtier Android TV : AutoStart App Manager ou OnStartApps. Les deux fiches mentionnent Android TV. AutoStart+ est conçue pour les téléphones, les tablettes et les autoradios.",
+            "Ouvrir une appli quand le Bluetooth se connecte ou quand vous arrivez quelque part : MacroDroid ou Tasker."
+          ]
+        },
+        {
+          "h": "Les points faibles d’AutoStart+",
+          "p": [
+            "La version gratuite ouvre une appli après un redémarrage, alors qu’AutoStart App Manager et Boot Apps en ouvrent plusieurs gratuitement. Le délai de lancement et la bannière de lancement demandent Pro. AutoStart+ n’a pas de déclencheur pour une heure définie, la charge, le Wi-Fi ou le Bluetooth. L’appli ne verrouille pas une tablette sur une seule appli et n’est pas conçue pour Android TV. La version gratuite affiche des publicités ; Pro les supprime."
+          ]
+        },
+        {
+          "h": "Ce qu’Android autorise, quelle que soit l’appli choisie",
+          "p": [
+            "Depuis Android 10, une appli en arrière-plan ne peut pas ouvrir un écran d’elle-même. « Superposition sur d’autres applis » est l’une des exceptions, et c’est pourquoi la plupart des applis de démarrage la demandent. OnStartApps utilise à la place le service d’Accessibilité.",
+            "Sur un appareil avec code PIN, schéma ou mot de passe, ce type d’applis commence à agir après le premier déverrouillage, pas sur l’écran de verrouillage. Pour une tablette de tableau de bord ou de borne, régler le verrouillage de l’écran sur Aucun supprime cette attente. Ne le faites que là où n’importe qui peut utiliser la tablette sans risque.",
+            "Certaines marques ajoutent leur propre blocage. Sur les téléphones Xiaomi, OPPO, vivo et HUAWEI, vous devrez peut-être aussi autoriser l’appli de démarrage dans l’écran Démarrage automatique du téléphone. Aucune appli ne peut promettre le même résultat sur tous les appareils : redémarrez une fois et vérifiez.",
+            "L’appli d’accueil est un cas à part : le système l’ouvre de lui-même. C’est pourquoi les applis de kiosque demandent à devenir l’appli d’accueil, et c’est la meilleure méthode quand une tablette doit toujours revenir au même écran."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec AutoStart+",
+          "p": [],
+          "steps": [
+            "Installez AutoStart+ depuis Google Play et choisissez l’appli que vous voulez ouvrir.",
+            "Autorisez « Superposition sur d’autres applis ». Sur un autoradio qui se met en veille, activez aussi le Mode voiture.",
+            "Touchez « Tester maintenant » pour essayer sans redémarrer. Redémarrez ensuite une fois et déverrouillez l’appareil pour vérifier le résultat réel."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure appli pour ouvrir automatiquement des applis après un redémarrage sur Android ?",
+          "a": "Tout dépend de l’appareil. Pour plusieurs applis sur un téléphone, gratuitement, essayez AutoStart App Manager. Pour un autoradio qui se met en veille au lieu de redémarrer, AutoStart+ a un Mode voiture. Pour une tablette verrouillée sur une appli, utilisez Fully Kiosk Browser."
+        },
+        {
+          "q": "Android peut-il ouvrir une appli au démarrage sans rien installer ?",
+          "a": "Android n’a pas de réglage général pour cela. Certains autoradios ont leur propre liste de démarrage automatique : regardez donc d’abord dans leurs réglages. Sinon, il vous faut une appli de démarrage, ou un lanceur ou une appli de kiosque que vous définissez comme appli d’accueil."
+        },
+        {
+          "q": "Pourquoi mon appli de navigation ne s’ouvre-t-elle pas quand je démarre la voiture ?",
+          "a": "Votre autoradio sort peut-être de veille au lieu de redémarrer, et une appli qui ne réagit qu’au démarrage ne fait alors rien. Utilisez-en une qui réagit à l’allumage de l’écran, comme AutoStart+ avec le Mode voiture ou OnStartApps."
+        },
+        {
+          "q": "Comment faire pour qu’une tablette murale ouvre mon tableau de bord après une coupure de courant ?",
+          "a": "La tablette doit d’abord s’allumer toute seule, et cela dépend de l’appareil. Ensuite, Fully Kiosk Browser peut démarrer avec la tablette et afficher un tableau de bord web. Si votre tableau de bord est une appli normale, utilisez le Single App Mode de Fully ou une appli de démarrage, et réglez le verrouillage de l’écran sur Aucun si c’est sans risque."
+        }
+      ]
+    },
+    "compare-screen-rotation-apps-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Applis de rotation d’écran pour Android comparées : 6 applis, règles par appli et tablettes Android 16",
+      "desc": "Rotate+, Rotation, Rotation Control, Screen Orientation Control et Screen Orientation & Rotation comparées : lesquelles règlent l’orientation par appli, lesquelles marchent sur les tablettes Android 16 et ce qui est gratuit.",
+      "intro": "Si vous voulez des règles pour beaucoup d’applis sans payer, choisissez Screen Orientation & Rotation : elle est gratuite avec publicités et n’a pas de version payante. Pour une tablette Android 16 ou un pliable déplié, prenez une appli qui explique comment elle y fonctionne : Rotate+ ou Screen Orientation & Rotation. Choisissez Rotate+ si vous voulez aussi une règle pour toute une catégorie, comme les jeux, ou une orientation différente à certaines heures ou quand un pliable est plié. Sur un téléphone Samsung Galaxy, regardez les Routines intégrées avant d’installer quoi que ce soit.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons Rotate+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play, consultées le 30 décembre 2026. « Non précisé » signifie que la fiche n’en parle pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence, et par ordre alphabétique à nombre égal. Deux des applis portent presque le même nom : nous ajoutons donc celui de l’éditeur."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Orientation par appli",
+              "Tablettes Android 16",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "Rotation Control (org.crape)",
+                "10 M+",
+                "Aucune mentionnée dans la fiche",
+                "Non précisé ; dernière mise à jour en octobre 2023",
+                "Gratuit"
+              ],
+              [
+                "Rotation Control: Auto Rotate (snowlife01)",
+                "1 M+",
+                "Oui, et par catégorie",
+                "Non précisé",
+                "Essai de 2 jours, puis paiement unique"
+              ],
+              [
+                "Rotation: Orientation Manager",
+                "1 M+",
+                "Oui",
+                "Non précisé",
+                "Gratuit avec publicités, et Premium payant"
+              ],
+              [
+                "Screen Orientation Control",
+                "1 M+",
+                "Oui",
+                "Ses réglages peuvent ne pas s’appliquer sur certaines d’entre elles",
+                "Gratuit avec publicités"
+              ],
+              [
+                "Screen Orientation & Rotation",
+                "100 k+",
+                "Oui",
+                "Les quatre modes de verrouillage fonctionnent, via le réglage du système",
+                "Gratuit avec publicités"
+              ],
+              [
+                "Rotate+ (la nôtre)",
+                "5 k+",
+                "Oui, et par catégorie dans Pro",
+                "Fonctionne, via le réglage du système",
+                "Version gratuite avec publicités et 1 règle d’appli, et Pro payant"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Des orientations différentes pour beaucoup d’applis, gratuitement : Screen Orientation & Rotation ou Screen Orientation Control.",
+            "Une tablette ou un pliable sous Android 16 ou plus récent : Rotate+ ou Screen Orientation & Rotation.",
+            "Une seule règle pour tous les jeux ou toutes les applis vidéo, y compris celles que vous installerez plus tard : Rotate+ dans Pro, ou Rotation Control: Auto Rotate.",
+            "Pas d’autorisation d’accessibilité : Screen Orientation & Rotation ne l’utilise pas. Rotate+ peut utiliser « Accès utilisation » à la place.",
+            "L’écran de verrouillage aussi : Rotation Control: Auto Rotate et Rotation peuvent le régler avec l’autorisation d’accessibilité. Rotate+ le propose en option.",
+            "Lire au lit : toutes les applis du tableau peuvent verrouiller le portrait. Toutes sauf Rotation Control (org.crape) et Rotation annoncent aussi des modes prévus pour la position allongée sur le côté.",
+            "La rotation comme étape d’une routine plus large : MacroDroid a une action Force Screen Rotation et peut l’exécuter à l’ouverture d’une appli."
+          ]
+        },
+        {
+          "h": "Les points faibles de Rotate+",
+          "p": [
+            "La version gratuite comprend une règle d’appli. Les règles supplémentaires, les règles par catégorie, les conditions, le bouton flottant, ainsi que les tuiles des réglages rapides, les widgets et les raccourcis d’appli font partie de Pro. Screen Orientation & Rotation propose des règles par appli, une tuile, un widget et une commande flottante sans version payante. Rotate+ est aussi plus récente et bien moins téléchargée que les autres. La version gratuite affiche des publicités ; Pro les supprime."
+          ]
+        },
+        {
+          "h": "Ce qu’aucune appli de rotation ne peut promettre",
+          "p": [
+            "La plupart de ces applis fonctionnent en plaçant une minuscule fenêtre invisible qui demande une orientation à Android. Une appli conçue uniquement pour le portrait peut alors paraître étirée, coupée ou difficile à utiliser en paysage. Cela vient de l’appli elle-même, pas de l’appli de rotation.",
+            "À partir d’Android 16, les écrans d’au moins 600dp sur leur côté le plus court, c’est-à-dire la plupart des tablettes et des pliables dépliés, ignorent les demandes d’orientation des applis mises à jour pour Android 16. Une appli de rotation doit alors modifier le réglage de rotation du système. La plupart des téléphones ne sont pas concernés.",
+            "Cela a aussi un bon côté. Sur ces tablettes, les applis à jour qui restaient en portrait remplissent maintenant l’écran en paysage d’elles-mêmes : la rotation automatique peut donc suffire. Les jeux font exception et peuvent garder leur propre orientation. Les éditeurs d’applis peuvent aussi s’en dispenser pour l’instant.",
+            "Certains écrans du système gardent leur propre orientation, quel que soit votre choix."
+          ]
+        },
+        {
+          "h": "Essayez d’abord ces options intégrées",
+          "p": [
+            "Réglages rapides : désactivez la rotation automatique et tournez le téléphone. Sur beaucoup de téléphones, un petit bouton de rotation apparaît, et une touche tourne l’écran pour cette fois seulement.",
+            "Samsung Galaxy : dans Modes et routines, créez une routine avec l’ouverture d’une appli comme condition et Affichage > Orientation de l’écran comme action. Des guides de BGR et d’Android Police la décrivent. Nous n’avons pas vérifié si elle peut tourner une appli conçue uniquement pour le portrait.",
+            "Tablettes et pliables avec un menu de format d’affichage des applis : certains appareils sous Android 14 ou plus récent permettent de mettre une appli en plein écran dans les paramètres. Cela change la forme de l’appli, pas le sens de l’écran, mais peut supprimer les bandes noires sur les côtés."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec Rotate+",
+          "p": [],
+          "steps": [
+            "Installez Rotate+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
+            "Touchez Paysage, Portrait ou un autre mode. Il s’applique aussitôt à tout le téléphone.",
+            "Pour une seule appli, ajoutez une règle dans « Règles par appli », autorisez « Accès utilisation » ou Accessibilité quand on vous le demande, puis ouvrez cette appli pour vérifier."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment forcer le mode paysage dans une appli qui ne fonctionne qu’en portrait ?",
+          "a": "Utilisez une appli de rotation qui prend le pas sur l’orientation de l’appli, comme Rotate+, Screen Orientation Control ou Screen Orientation & Rotation, et réglez cette appli sur paysage. Cela fonctionne avec la plupart des applis, mais la mise en page peut paraître bancale, car l’appli n’a pas été conçue pour cela."
+        },
+        {
+          "q": "Pourquoi mon appli de rotation ne fonctionne-t-elle plus sur ma tablette depuis Android 16 ?",
+          "a": "Les grands écrans sous Android 16 ou plus récent ignorent la demande qu’utilisent la plupart des applis de rotation. Vérifiez si la vôtre a un mode qui passe par le réglage de rotation du système. Rotate+ y passe toute seule, et Screen Orientation & Rotation indique que ses quatre modes de verrouillage fonctionnent ainsi."
+        },
+        {
+          "q": "Quelle est la meilleure appli gratuite pour régler la rotation de l’écran appli par appli ?",
+          "a": "Pour beaucoup d’applis sans rien payer, essayez Screen Orientation & Rotation ou Screen Orientation Control. Les deux sont gratuites avec publicités. Rotate+ est gratuite pour une règle d’appli et demande Pro au-delà."
+        },
+        {
+          "q": "Puis-je garder un autoradio Android en mode paysage ?",
+          "a": "En général, oui. Réglez tout l’appareil sur paysage avec une appli de rotation et laissez-la démarrer avec l’autoradio. Si une appli s’ouvre encore de travers, ajoutez une règle pour elle. Les autoradios sont très différents les uns des autres : testez avec les applis que vous utilisez, à l’arrêt."
+        }
+      ]
+    },
+    "compare-volume-booster-apps-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Boosters de volume pour Android comparés : 8 applis et ce qu’elles peuvent vraiment faire",
+      "desc": "Volume Booster GOODEV, EZ Booster, Music Volume EQ, Flat Equalizer, Precise Volume, Wavelet, VolumeBooster+ et Amplificateur de son de Google comparés : boost, limiteur, égaliseur et publicités.",
+      "intro": "Si le problème vient de vidéos trop faibles ou d’un petit haut-parleur de téléphone, choisissez une appli faite pour amplifier. Volume Booster GOODEV reste simple, et VolumeBooster+ ajoute un limiteur et une couleur qui vous avertit quand le niveau devient élevé. Si vous voulez surtout un meilleur son au casque, un égaliseur comme Wavelet ou Music Volume EQ convient mieux. Si les paroles sont difficiles à suivre au casque, essayez d’abord Amplificateur de son, gratuit, de Google. Aucune appli ne peut faire jouer un haut-parleur plus fort que son matériel ne le permet.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons VolumeBooster+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play, consultées le 30 décembre 2026. « Non précisé » signifie que la fiche n’en parle pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Conçue pour",
+              "Maximum annoncé",
+              "Limiteur",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "Amplificateur de son (Google)",
+                "100 M+",
+                "Voix et médias plus clairs, casque nécessaire",
+                "Non précisé",
+                "Non précisé",
+                "Gratuit, sans publicité"
+              ],
+              [
+                "Volume Booster GOODEV",
+                "50 M+",
+                "Une amplification simple pour haut-parleur ou casque",
+                "Non précisé",
+                "Non précisé",
+                "Gratuit, avec publicités"
+              ],
+              [
+                "Volume Booster - Sound Booster (EZ Booster)",
+                "50 M+",
+                "Amplification par niveaux en une touche et commandes de musique",
+                "200%",
+                "Non précisé",
+                "Gratuit avec publicités, achats intégrés"
+              ],
+              [
+                "Music Volume EQ",
+                "50 M+",
+                "Égaliseur 10 bandes avec effet de loudness",
+                "Non précisé",
+                "Oui",
+                "Gratuit avec publicités, Premium par abonnement ou paiement unique"
+              ],
+              [
+                "Flat Equalizer",
+                "10 M+",
+                "Égaliseur 10 bandes avec curseur de volume",
+                "Non précisé",
+                "Non précisé",
+                "Gratuit avec publicités, achats intégrés"
+              ],
+              [
+                "Precise Volume 2.0",
+                "5 M+",
+                "Paliers de volume plus fins, égaliseur et automatisation",
+                "Non précisé",
+                "Oui",
+                "Gratuit avec publicités, Pro sans abonnement"
+              ],
+              [
+                "Wavelet",
+                "5 M+",
+                "Correction du casque et égaliseur",
+                "Aucune amplification du volume dans la fiche",
+                "Oui",
+                "Gratuit sans publicité, achats intégrés"
+              ],
+              [
+                "VolumeBooster+ (la nôtre)",
+                "10 k+",
+                "Amplification avec limiteur et couleurs de sécurité",
+                "225 % (+15 dB), plage complète dans Pro",
+                "Oui, toujours actif",
+                "Gratuit avec publicités, Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Simplement plus fort, avec le moins de réglages possible : Volume Booster GOODEV. Sa fiche dit aussi clairement que des utilisateurs ont signalé des haut-parleurs et écouteurs détruits : montez-le donc lentement.",
+            "Plus fort, avec un avertissement avant que ce soit trop fort : VolumeBooster+. Une touche monte le volume de votre appareil puis ajoute l’amplification, et le niveau est signalé Sûr, Prudence ou Danger.",
+            "Régler l’amplification pendant qu’une vidéo ou un jeu est ouvert : VolumeBooster+ a un panneau flottant. EZ Booster a un widget et des commandes dans la notification.",
+            "Un meilleur son au casque, pas seulement plus fort : Wavelet, avec plus de 5 000 profils AutoEq, ou Music Volume EQ et Flat Equalizer pour un égaliseur 10 bandes.",
+            "Un préréglage sonore différent pour chaque appli : Music Volume EQ Premium, ou l’automatisation par appli de Precise Volume Pro.",
+            "L’écart entre deux niveaux de volume est trop grand : Precise Volume.",
+            "Les paroles sont difficiles à suivre au casque : Amplificateur de son. Il peut réduire le bruit et renforcer les sons faibles, et il nécessite un casque."
+          ]
+        },
+        {
+          "h": "Ce qu’un booster de volume peut et ne peut pas faire",
+          "p": [
+            "Un booster renforce le signal audio avant qu’il n’atteigne le haut-parleur. Il n’ajoute pas de puissance au haut-parleur lui-même. Les enregistrements faibles, les podcasts et les dialogues y gagnent le plus, car ils laissent de la marge.",
+            "Un son déjà fort y gagne peu. L’effet de loudness d’Android compresse tout ce qui dépasserait le maximum : une musique forte peut donc paraître plate, voire saturer. Un limiteur garde les crêtes sous contrôle, mais il ne peut pas créer plus de volume que le téléphone ne peut en produire.",
+            "Les pourcentages ne forment pas une échelle commune. 225 % dans une appli n’est pas forcément plus fort que 200 % dans une autre."
+          ]
+        },
+        {
+          "h": "Protégez votre haut-parleur et votre audition",
+          "p": [
+            "Si vous entendez des grésillements ou de la distorsion, baissez le niveau aussitôt. Cela peut vouloir dire que le haut-parleur est trop sollicité.",
+            "L’Organisation mondiale de la Santé indique que l’on peut écouter à 80 dB jusqu’à 40 heures par semaine, mais à 90 dB seulement pendant environ quatre heures. Elle conseille aussi de ne pas dépasser 60 % du volume maximal de l’appareil. Avec un booster et un casque, utilisez la plus petite amplification qui suffit et faites des pauses."
+          ]
+        },
+        {
+          "h": "Les points faibles de VolumeBooster+",
+          "p": [
+            "VolumeBooster+ compte bien moins de téléchargements que les autres applis de cette page. La version gratuite affiche des publicités, et la plage complète de 225 % et tous les profils de casque AutoEQ font partie de Pro. L’égaliseur a 5 bandes, contre 10 pour Music Volume EQ, Flat Equalizer et Precise Volume. Wavelet annonce davantage de profils de casque. Il n’y a pas de préréglage distinct pour chaque appli. Sur les téléphones qui ont besoin du mode de compatibilité, certaines applis vidéo et certains navigateurs ne deviennent pas plus forts. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec VolumeBooster+",
+          "p": [],
+          "steps": [
+            "Installez VolumeBooster+ depuis Google Play et touchez « Commencer ». Le volume de votre appareil monte et l’amplification s’active à 150 %.",
+            "Lancez la vidéo ou le morceau trop faible, et choisissez un niveau plus bas ou plus haut en surveillant les couleurs Sûr, Prudence et Danger.",
+            "Si ce n’est pas plus fort, ouvrez l’aide intégrée. Elle vérifie le volume de votre appareil et peut passer en mode de compatibilité."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quel est le meilleur booster de volume pour Android ?",
+          "a": "Tout dépend du problème. Pour une amplification toute simple, Volume Booster GOODEV est facile à utiliser et très répandu. Pour une amplification avec limiteur, couleurs de sécurité et panneau flottant, choisissez VolumeBooster+. Pour la qualité du son au casque, choisissez Wavelet ou Music Volume EQ."
+        },
+        {
+          "q": "Un booster de volume peut-il abîmer le haut-parleur de mon téléphone ou mon audition ?",
+          "a": "Oui, un son très fort peut nuire aux deux. Montez le niveau par petits paliers, baissez-le dès que le son sature, et évitez les longues écoutes à fort volume au casque. Un limiteur aide contre la distorsion, mais il ne rend pas un niveau élevé sans danger pour vos oreilles."
+        },
+        {
+          "q": "Comment augmenter le son de mon téléphone Android sans appli ?",
+          "a": "Montez le volume multimédia pendant une lecture, et vérifiez que rien ne couvre le haut-parleur. Avec un casque Bluetooth, montez aussi le volume sur le casque. Sur un téléphone Samsung avec un casque, vérifiez Paramètres > Sons et vibrations > Volume > Plus d’options > Limite volume des médias."
+        },
+        {
+          "q": "Les boosters de volume rendent-ils les appels plus forts ?",
+          "a": "N’y comptez pas. Ces applis sont faites pour la musique, les vidéos et les jeux, et la fiche de GOODEV indique qu’elle n’est pas prévue pour les appels. Montez plutôt le volume de l’appel avec les touches de volume pendant la communication."
+        }
+      ]
+    },
+    "compare-floating-calculator-apps-android": {
+      "app": "floatcalc",
+      "updated": "2026-12-30",
+      "title": "Calculatrices flottantes pour Android comparées : 8 applis, convertisseurs, publicités et options intégrées",
+      "desc": "FloatCalc+, MiniCalculator, QuickCalc, FloatCalculator, Floating Apps et trois autres comparées : lesquelles convertissent les devises, lesquelles sont sans publicité, et quand la fenêtre pop-up de votre téléphone suffit.",
+      "intro": "Les huit applis gardent toutes une calculatrice par-dessus l’appli que vous utilisez. Pour convertir des prix et des unités dans la même fenêtre, choisissez FloatCalc+ ou FloatCalculator. Pour une calculatrice entièrement gratuite et sans publicité, choisissez Floating Calculator: Popup. Pour les fonctions scientifiques, choisissez QuickCalc, et pour composer votre propre clavier, MiniCalculator. Si vous n’en avez besoin que de temps en temps, essayez d’abord la fenêtre pop-up sur un téléphone Samsung ou les bulles d’applis sur Android 17. Aucun des deux ne demande d’appli supplémentaire.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatCalc+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play, consultées le 30 décembre 2026. « Non précisé » signifie que la fiche n’en parle pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Ce qui la distingue",
+              "Convertisseurs",
+              "Publicités",
+              "Version payante"
+            ],
+            "rows": [
+              [
+                "Floating Apps (multitasking)",
+                "10 M+",
+                "Une calculatrice parmi 41 mini-applis flottantes",
+                "Non précisé",
+                "Oui",
+                "Version complète séparée"
+              ],
+              [
+                "Calculator - Floating Widget",
+                "1 M+",
+                "Touches taxe, remise et mémoire, historique, widget flottant",
+                "Non précisé",
+                "Oui",
+                "Module complémentaire qui supprime les publicités"
+              ],
+              [
+                "Floating Calculator (AptApps)",
+                "100 k+",
+                "Petite et simple, redimensionnable ; dernière mise à jour en 2019",
+                "Non précisé",
+                "Non",
+                "Aucune"
+              ],
+              [
+                "MiniCalculator: Floating Popup",
+                "10 k+",
+                "Clavier à composer soi-même, mode bande, pincer pour redimensionner",
+                "Unités, 8 catégories",
+                "Oui",
+                "Achats intégrés"
+              ],
+              [
+                "FloatCalc+ (la nôtre)",
+                "1 k+",
+                "Calculatrice, unités et devises dans une seule fenêtre ; part d’un nombre que vous sélectionnez",
+                "Unités et plus de 30 devises",
+                "Oui, dans la version gratuite",
+                "Pro, par abonnement ou paiement unique"
+              ],
+              [
+                "Floating Calculator: Popup (Ounce Works)",
+                "1 k+",
+                "Compare le prix unitaire de 2 à 4 produits",
+                "Non précisé",
+                "Non",
+                "Aucune, toutes les fonctions sont gratuites"
+              ],
+              [
+                "QuickCalc: Floating Calculator",
+                "500+",
+                "Calculatrices de base, d’achats et scientifique, plusieurs ouvertes à la fois",
+                "Non précisé",
+                "Oui, mais pas sur la calculatrice flottante",
+                "Aucune"
+              ],
+              [
+                "FloatCalculator (Morrowware)",
+                "100+",
+                "Calculatrice avec convertisseurs, historique et notes",
+                "Unités, devises et fuseaux horaires",
+                "Non",
+                "Pro, par abonnement ou paiement unique"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Des prix dans une autre devise pendant vos achats ou réservations : FloatCalc+ ou FloatCalculator. Dans FloatCalculator, la version gratuite utilise des paires prédéfinies et Pro vous laisse choisir. Dans FloatCalc+, certaines devises et catégories d’unités font partie de Pro.",
+            "Un nombre est déjà à l’écran : FloatCalc+. Sélectionnez le nombre dans une autre appli, touchez « Calculer avec FloatCalc+ », et la calculatrice s’ouvre avec lui.",
+            "Quel paquet est le moins cher : Floating Calculator: Popup compare jusqu’à quatre produits par prix unitaire.",
+            "Aucune publicité : Floating Calculator: Popup, FloatCalculator ou la calculatrice d’AptApps.",
+            "Sinus, logarithmes et puissances : QuickCalc.",
+            "Vos propres couleurs, photo de fond et disposition des touches : MiniCalculator, ou QuickCalc pour les touches.",
+            "Des notes, un navigateur et un lecteur de PDF en fenêtres flottantes aussi : Floating Apps."
+          ]
+        },
+        {
+          "h": "Essayez d’abord la solution intégrée",
+          "p": [
+            "Samsung Galaxy : ouvrez les applis récentes, touchez l’icône de l’appli Calculatrice et choisissez « Ouvrir dans l’affichage contextuel ». Vous pouvez déplacer et redimensionner la fenêtre.",
+            "Android 17 : appuyez longuement sur l’icône de la Calculatrice et choisissez l’option pour l’ouvrir en bulle. Google indique que la mise à jour arrive à des dates différentes selon les appareils. Une bulle se replie en petite icône quand vous touchez en dehors : il faut donc la rouvrir pour chaque calcul.",
+            "Une calculatrice flottante vaut la peine d’être installée si vous faites beaucoup d’allers-retours, car sa fenêtre reste ouverte pendant que vous faites défiler et touchez l’appli du dessous."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatCalc+",
+          "p": [
+            "La version gratuite affiche des publicités, et certaines devises, catégories d’unités, certains thèmes et l’historique complet font partie de Pro. Il n’y a ni fonctions scientifiques comme le sinus ou le logarithme, ni comparaison de prix unitaires, et une seule calculatrice s’affiche à la fois. Les taux de change sont les taux de référence quotidiens de la Banque centrale européenne, pas les taux du marché en direct. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatCalc+",
+          "p": [],
+          "steps": [
+            "Installez FloatCalc+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
+            "Activez la calculatrice flottante dans l’appli, ou depuis le bloc des réglages rapides ou le widget d’écran d’accueil, et faites-la glisser là où elle ne masque rien d’utile.",
+            "Touchez ⌄ pour la replier en icône, ou en puce de titre qui affiche le résultat en cours, quand vous avez besoin de place."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure calculatrice flottante pour Android ?",
+          "a": "Choisissez selon ce que vous calculez. FloatCalc+ et FloatCalculator réunissent convertisseurs d’unités et de devises dans la même appli, Floating Calculator: Popup est gratuite sans publicité et compare les prix, et QuickCalc a des fonctions scientifiques."
+        },
+        {
+          "q": "Puis-je garder une calculatrice par-dessus les autres applis sur un téléphone Samsung sans rien installer ?",
+          "a": "Oui. Ouvrez la Calculatrice, allez dans les applis récentes, touchez son icône et choisissez « Ouvrir dans l’affichage contextuel ». La fenêtre peut être déplacée et redimensionnée. N’installez une appli que si vous voulez des convertisseurs, un historique ou une fenêtre qui s’ouvre à partir du texte sélectionné."
+        },
+        {
+          "q": "Existe-t-il une calculatrice flottante sans publicité ?",
+          "a": "Oui. Google Play n’affiche aucune mention de publicité pour Floating Calculator: Popup, FloatCalculator et la calculatrice d’AptApps. QuickCalc a des publicités mais indique qu’aucune n’apparaît sur la calculatrice flottante. FloatCalc+ supprime les publicités dans Pro."
+        },
+        {
+          "q": "Pourquoi ma calculatrice flottante n’apparaît-elle pas par-dessus une appli ?",
+          "a": "Vérifiez d’abord l’autorisation « Superposition sur d’autres applis » dans les réglages de votre téléphone. Si elle fonctionne dans d’autres applis, celle où vous êtes masque peut-être les superpositions. Depuis Android 12, une appli peut le faire sur ses propres écrans par sécurité, par exemple là où vous saisissez un paiement."
+        }
+      ]
+    },
+    "compare-teleprompter-apps-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Applis de téléprompteur pour Android comparées : 8 applis, fenêtre flottante, enregistrement et défilement vocal",
+      "desc": "Elegant Teleprompter, BIGVU, Teleprompter for Video, Nano, Floaty, FloatPrompter+ et d’autres comparées : lesquelles flottent par-dessus votre appli photo, lesquelles filment et lesquelles défilent à la voix.",
+      "intro": "Décidez d’abord quelle caméra vous allez utiliser. Pour garder l’appli photo de votre téléphone, TikTok ou une appli de direct, il vous faut un téléprompteur flottant : Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty et FloatPrompter+ le sont tous. Si vous voulez filmer, sous-titrer et monter au même endroit, BIGVU ou Teleprompter for Video convient mieux. Pour un texte qui défile quand vous parlez, regardez Teleprompter.com, Teleprompter: Vlog & Scripts ou FloatPrompter+, et lisez d’abord la remarque sur le micro ci-dessous.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons FloatPrompter+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play et, pour Teleprompter.com, de son site web, consultés le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Flotte par-dessus les autres applis",
+              "Enregistre des vidéos",
+              "Défile à la voix",
+              "Publicités",
+              "Version payante"
+            ],
+            "rows": [
+              [
+                "Elegant Teleprompter",
+                "5 M+",
+                "Oui",
+                "Non précisé",
+                "Non précisé",
+                "Oui",
+                "Appli pro séparée"
+              ],
+              [
+                "BIGVU",
+                "5 M+",
+                "« Floating teleprompter », sans mention des autres applis",
+                "Oui, avec sous-titres et montage",
+                "Citée, sans détails",
+                "Non",
+                "Achats intégrés"
+              ],
+              [
+                "Teleprompter for Video",
+                "1 M+",
+                "Oui, dans Premium",
+                "Oui, avec sous-titres et montage",
+                "Non précisé",
+                "Non",
+                "Abonnement"
+              ],
+              [
+                "Teleprompter: Vlog & Scripts",
+                "1 M+",
+                "Oui",
+                "Oui, en Full HD",
+                "Oui, démarre et s’arrête selon votre voix",
+                "Non",
+                "Achats intégrés"
+              ],
+              [
+                "Teleprompter.com",
+                "500 k+",
+                "Non précisé",
+                "Oui",
+                "Oui",
+                "Non",
+                "Abonnement Pro"
+              ],
+              [
+                "Nano Teleprompter",
+                "50 k+",
+                "Oui",
+                "Utilise votre propre appli photo",
+                "Non précisé",
+                "Non",
+                "Paiement unique, pas de version gratuite"
+              ],
+              [
+                "Floaty",
+                "1 k+",
+                "Oui",
+                "Utilise votre propre appli photo",
+                "Non précisé",
+                "Non",
+                "Abonnement ou achat unique"
+              ],
+              [
+                "FloatPrompter+ (la nôtre)",
+                "500+",
+                "Oui",
+                "Oui, en 1080p",
+                "Oui, dans Pro, sous Android 13 ou plus récent",
+                "Oui, mais pas sur l’écran du prompteur ni d’enregistrement",
+                "Pro, par abonnement ou paiement unique"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Votre propre appli photo avec tous ses réglages : Nano Teleprompter, Floaty, FloatPrompter+ ou Elegant Teleprompter. Faites flotter le texte et filmez comme d’habitude.",
+            "Diffusion en direct : n’importe laquelle des applis flottantes. Placez la fenêtre par-dessus l’appli de direct, juste sous l’objectif.",
+            "Sous-titres et montage après l’enregistrement : BIGVU ou Teleprompter for Video. FloatPrompter+ peut ajouter des sous-titres à ses propres enregistrements dans Pro, mais n’a pas d’éditeur.",
+            "Des textes écrits sur un PC : Nano Teleprompter se synchronise dans les deux sens avec Google Drive. Teleprompter: Vlog & Scripts et Teleprompter.com se synchronisent entre vos appareils.",
+            "Des notes PDF, Word ou PowerPoint : FloatPrompter+ importe les trois. Elegant Teleprompter n’ouvre que les fichiers .txt dans sa version gratuite.",
+            "De longs textes sans payer : vérifiez d’abord la limite. Teleprompter for Video est gratuit pour des textes jusqu’à 750 caractères et Floaty jusqu’à 1 001. FloatPrompter+ n’a pas de limite de longueur dans la version gratuite.",
+            "Vitre de prompteur : Elegant Teleprompter, Teleprompter for Video, Teleprompter: Vlog & Scripts, Teleprompter.com, Nano Teleprompter et FloatPrompter+ peuvent tous afficher le texte en miroir."
+          ]
+        },
+        {
+          "h": "Pourquoi le défilement vocal peut s’arrêter par-dessus une autre appli photo",
+          "p": [
+            "Android ne laisse pas deux applis ordinaires utiliser le micro en même temps, et une appli qui enregistre une vidéo est prioritaire. Pendant que votre appli photo filme, un téléprompteur qui flotte par-dessus n’entend en général que du silence. C’est une règle d’Android, pas le défaut d’une appli.",
+            "Si vous voulez que le texte suive votre voix, filmez dans l’appli de téléprompteur. Si vous voulez garder votre propre appli photo, utilisez une vitesse de défilement constante. Quoi que promette une fiche du Store, faites un court enregistrement d’essai avec votre propre téléphone avant une prise importante."
+          ]
+        },
+        {
+          "h": "Les points faibles de FloatPrompter+",
+          "p": [
+            "C’est l’appli la moins téléchargée de cette page. Le Suivi vocal fait partie de Pro et fonctionne en plein écran et pendant l’enregistrement dans l’appli, pas par-dessus d’autres applis photo. Les vidéos enregistrées avec la version gratuite portent un filigrane. L’enregistrement dans l’appli se limite au 1080p, et il n’y a ni éditeur vidéo ni synchronisation entre appareils, seulement un fichier de sauvegarde. Les anciens fichiers .doc et les PDF scannés ne peuvent pas être importés. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Installez FloatPrompter+ depuis Google Play et autorisez « Afficher par-dessus les autres applis ».",
+            "Écrivez ou collez votre texte, ou importez un fichier PDF, Word, PowerPoint ou texte.",
+            "Touchez Flotter, ouvrez votre appli photo, faites glisser la fenêtre juste sous l’objectif et lancez la lecture."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure appli de téléprompteur Android qui fonctionne par-dessus l’appli photo ?",
+          "a": "Parmi ces huit applis, Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty et FloatPrompter+ flottent par-dessus les autres applis, et Teleprompter for Video le fait dans Premium. Choisissez Nano pour la synchronisation avec Google Drive, Floaty pour une petite appli sans publicité, et FloatPrompter+ pour l’import de fichiers et le choix entre flotter et filmer dans l’appli."
+        },
+        {
+          "q": "Existe-t-il un téléprompteur qui défile quand je parle ?",
+          "a": "Oui. Teleprompter.com, Teleprompter: Vlog & Scripts et FloatPrompter+ le proposent. Dans FloatPrompter+, cela s’appelle « Suivi vocal ». Il faut Android 13 ou plus récent, et cela fonctionne en plein écran ou quand vous filmez dans l’appli."
+        },
+        {
+          "q": "Puis-je utiliser un téléprompteur pendant un direct sur TikTok ou Instagram ?",
+          "a": "Oui, avec une appli qui flotte par-dessus les autres. Les spectateurs voient ce que voit la caméra, pas la fenêtre sur votre écran. C’est différent si vous partagez ou enregistrez l’écran lui-même."
+        },
+        {
+          "q": "Existe-t-il un téléprompteur gratuit pour les longs textes ?",
+          "a": "FloatPrompter+ n’a pas de limite de longueur dans sa version gratuite, qui affiche des publicités en dehors du prompteur. Elegant Teleprompter est aussi gratuit avec publicités, et sa fiche ne mentionne aucune limite de longueur. Teleprompter for Video et Floaty limitent la longueur des textes gratuits."
         }
       ]
     }

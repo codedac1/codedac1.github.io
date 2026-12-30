@@ -63,8 +63,8 @@
   "headline": "Come aprire un'app automaticamente dopo il riavvio su Android (senza root)",
   "description": "Android non ha un'impostazione che avvia un'app all'accensione del telefono. Ecco come far aprire da sole le tue app dopo un riavvio, senza root, e come provarlo senza riavviare.",
   "inLanguage": "it",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/it/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Serve il root per avviare automaticamente le app su Android?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. AutoStart+ funziona senza root; ha bisogno solo del permesso «Mostra sopra altre app»."
+        "text": "No. AutoStart+ funziona senza root; ha bisogno del permesso «Mostra sopra altre app». Sui telefoni Xiaomi, OPPO, vivo e HUAWEI, consentila anche nella schermata «Avvio automatico» del telefono. AutoStart+ ti porta lì."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Perché ogni mattina trovo le app chiuse sul mio telefono Galaxy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Potrebbe essere il riavvio automatico di Samsung, che riavvia il telefono di notte. Puoi disattivarlo in Impostazioni > Manutenzione dispositivo > Ottimizzazione automatica, oppure lasciarlo attivo e fare in modo che AutoStart+ riapra le tue app dopo ogni riavvio."
+        "text": "Potrebbe essere il riavvio automatico di Samsung, che riavvia il telefono mentre dormi. Puoi disattivarlo in Impostazioni > Assistenza dispositivo > Ottimizzazione automatica > Riavvio automatico, oppure lasciarlo attivo e fare in modo che AutoStart+ riapra le tue app dopo ogni riavvio."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/it/guides/">Guide</a>
       </nav>
       <h1>Come aprire un'app automaticamente dopo il riavvio su Android (senza root)</h1>
-      <p class="guide-meta">Aggiornato <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Aggiornato <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Da Android 10 le app non possono più aprire schermate da sole quando sono in background. Un'app che deve aprirne altre dopo un riavvio ha quindi bisogno del permesso «Mostra sopra altre app», e può avviarle solo dopo che il telefono è stato sbloccato per la prima volta.</p>
 
         <h2>Prima di iniziare: cosa sta riavviando il telefono?</h2>
-        <p>Se ogni mattina trovi le app chiuse, la causa potrebbe essere il riavvio automatico dei telefoni Samsung Galaxy, che riavvia il telefono di notte. Disattivarlo può bastare: vai in Impostazioni &gt; Manutenzione dispositivo &gt; Ottimizzazione automatica e disattiva «Restart when needed» («Auto restart» in alcune versioni). I nomi dei menu variano a seconda della versione di One UI, e il riavvio aiuta il telefono a restare fluido, quindi disattivarlo non è sempre la scelta giusta.</p>
+        <p>Se ogni mattina trovi le app chiuse, la causa potrebbe essere il riavvio automatico dei telefoni Samsung Galaxy, che riavvia il telefono mentre non lo usi. Disattivarlo può bastare: vai in Impostazioni &gt; Assistenza dispositivo &gt; Ottimizzazione automatica &gt; Riavvio automatico e disattiva «Riavvia se necessario» e «Riavvia in base al programma». I nomi dei menu variano a seconda del modello e della versione del software. Samsung dice che il telefono può comunque riavviarsi ogni tanto anche con entrambe le opzioni disattivate, e il riavvio aiuta il telefono a restare fluido, quindi disattivarlo non è sempre la scelta giusta.</p>
         <p>Se in auto ti servono navigatore o musica, verifica prima se la tua auto supporta Android Auto: collega il telefono e queste app compaiono sullo schermo dell'auto. Se l'auto non è compatibile, o tieni il telefono su un supporto, la strada giusta è un'app di avvio automatico.</p>
 
         <h2>Configurazione con AutoStart+</h2>
-        <p>AutoStart+ (la nostra app) apre le app che scegli dopo ogni riavvio, appena sblocchi il telefono. Non serve il root.</p>
+        <p>AutoStart+ (la nostra app) apre le app che scegli dopo ogni riavvio, appena sblocchi il telefono. Non serve il root. La versione gratuita apre una sola app; Pro ne apre quante ne vuoi.</p>
         <ol class="guide-steps">
           <li>Installa AutoStart+ da Google Play e aprila.</li>
-          <li>Tocca «Aggiungi app» e scegli le app da aprire dopo un riavvio. Trascina le righe per decidere quale si apre per prima.</li>
+          <li>Scegli le app da aprire dopo un riavvio. Puoi aggiungerne altre in seguito con il pulsante +. Trascina le righe per decidere quale si apre per prima.</li>
           <li>Consenti «Mostra sopra altre app» quando ti viene chiesto: senza questo permesso Android blocca l'avvio.</li>
           <li>Tocca «Prova ora» per vedere cosa succederà, senza riavviare il telefono.</li>
           <li>Riavvia il telefono e sbloccalo: le tue app si aprono nell'ordine che hai impostato.</li>
         </ol>
 
         <h2>Autoradio e dispositivi che vanno in standby</h2>
-        <p>Molte autoradio Android non si riavviano davvero: vanno in standby quando l'auto è spenta. AutoStart+ ha una «Modalità auto» che riapre le tue app ogni volta che lo schermo si riattiva.</p>
+        <p>Molte autoradio Android non si riavviano davvero: vanno in standby quando l'auto è spenta. Attiva «Modalità auto» in AutoStart+ e le tue app si riaprono quando lo schermo si riattiva dopo essere rimasto spento per 3 minuti o più. Su un telefono che porti con te lasciala disattivata.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Domande</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Serve il root per avviare automaticamente le app su Android?</p><p class="faq-a">No. AutoStart+ funziona senza root; ha bisogno solo del permesso «Mostra sopra altre app».</p></div>
+        <div class="faq-item"><p class="faq-q">Serve il root per avviare automaticamente le app su Android?</p><p class="faq-a">No. AutoStart+ funziona senza root; ha bisogno del permesso «Mostra sopra altre app». Sui telefoni Xiaomi, OPPO, vivo e HUAWEI, consentila anche nella schermata «Avvio automatico» del telefono. AutoStart+ ti porta lì.</p></div>
         <div class="faq-item"><p class="faq-q">Perché le mie app non si aprono prima che sblocchi il telefono?</p><p class="faq-a">Android non permette alle app di aprirne altre finché il telefono non è stato sbloccato una volta dopo il riavvio. Le tue app si aprono subito dopo lo sblocco.</p></div>
-        <div class="faq-item"><p class="faq-q">Perché ogni mattina trovo le app chiuse sul mio telefono Galaxy?</p><p class="faq-a">Potrebbe essere il riavvio automatico di Samsung, che riavvia il telefono di notte. Puoi disattivarlo in Impostazioni &gt; Manutenzione dispositivo &gt; Ottimizzazione automatica, oppure lasciarlo attivo e fare in modo che AutoStart+ riapra le tue app dopo ogni riavvio.</p></div>
+        <div class="faq-item"><p class="faq-q">Perché ogni mattina trovo le app chiuse sul mio telefono Galaxy?</p><p class="faq-a">Potrebbe essere il riavvio automatico di Samsung, che riavvia il telefono mentre dormi. Puoi disattivarlo in Impostazioni &gt; Assistenza dispositivo &gt; Ottimizzazione automatica &gt; Riavvio automatico, oppure lasciarlo attivo e fare in modo che AutoStart+ riapra le tue app dopo ogni riavvio.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/it/guides/compare-clipboard-managers-android.html">Gestori degli appunti per Android a confronto: 6 app, limiti gratuiti e sincronizzazione con il PC</a></li>
         <li><a href="/it/guides/compare-reading-ruler-apps-android.html">App con righello di lettura per Android a confronto: 5 app, overlay, pubblicità e versioni a pagamento</a></li>
         <li><a href="/it/guides/compare-reading-rulers-windows.html">Righelli di lettura per Windows a confronto: 7 strumenti che funzionano sopra qualsiasi programma</a></li>
+        <li><a href="/it/guides/compare-floating-timer-apps-android.html">App con timer flottante per Android a confronto: 7 app, quanti timer insieme e pubblicità</a></li>
+        <li><a href="/it/guides/compare-always-on-top-timers-windows.html">Timer sempre in primo piano per Windows a confronto: 7 strumenti, dall'app Orologio alle schede flottanti</a></li>
+        <li><a href="/it/guides/compare-crypto-ticker-apps-android.html">Ticker flottanti dei prezzi crypto per Android a confronto: 7 app, overlay, widget e avvisi</a></li>
+        <li><a href="/it/guides/compare-crypto-tickers-windows.html">Ticker dei prezzi crypto per Windows a confronto: 6 modi per tenere i prezzi sullo schermo</a></li>
+        <li><a href="/it/guides/compare-photo-redaction-apps-android.html">App per nascondere i dati personali nelle foto su Android a confronto: 7 opzioni</a></li>
+        <li><a href="/it/guides/compare-redaction-tools-windows.html">Strumenti per oscurare screenshot e PDF su Windows a confronto: 7 opzioni</a></li>
+        <li><a href="/it/guides/compare-floating-browsers-android.html">Browser flottanti per Android a confronto: 7 app e cosa sa già fare il tuo telefono</a></li>
+        <li><a href="/it/guides/compare-always-on-top-browsers-windows.html">Come tenere una pagina web sempre in primo piano su Windows: 7 modi a confronto</a></li>
+        <li><a href="/it/guides/compare-autostart-apps-android.html">App che aprono altre app all'avvio su Android: 7 a confronto per telefoni, autoradio e chioschi</a></li>
+        <li><a href="/it/guides/compare-screen-rotation-apps-android.html">App per la rotazione dello schermo su Android a confronto: 6 app, regole per app e tablet con Android 16</a></li>
+        <li><a href="/it/guides/compare-volume-booster-apps-android.html">App per aumentare il volume su Android a confronto: 8 app e cosa possono fare davvero</a></li>
+        <li><a href="/it/guides/compare-floating-calculator-apps-android.html">App con calcolatrice fluttuante per Android a confronto: 8 app, convertitori, pubblicità e opzioni integrate</a></li>
+        <li><a href="/it/guides/compare-teleprompter-apps-android.html">App teleprompter per Android a confronto: 8 app, finestre flottanti, registrazione e scorrimento vocale</a></li>
       </ul>
     </div>
   </section>

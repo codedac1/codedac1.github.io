@@ -63,7 +63,7 @@
     },
     "open-app-automatically-after-reboot-android": {
       "app": "autostart",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Cara membuka aplikasi otomatis setelah restart di Android (tanpa root)",
       "desc": "Android tidak punya pengaturan untuk membuka aplikasi saat ponsel menyala. Berikut cara membuat aplikasi terbuka sendiri setelah restart, tanpa root — dan cara mengujinya tanpa menyalakan ulang.",
       "intro": "Android tidak punya pengaturan yang membuka aplikasi saat ponsel menyala. Jika Anda membuka aplikasi yang sama setiap kali restart — aplikasi navigasi di mobil, launcher di tablet kios, aplikasi musik di head unit — aplikasi auto start bisa melakukannya untuk Anda.",
@@ -77,18 +77,18 @@
         {
           "h": "Sebelum mulai: apa yang membuat ponsel Anda restart?",
           "p": [
-            "Jika aplikasi Anda tertutup setiap pagi, penyebabnya mungkin fitur restart otomatis di ponsel Samsung Galaxy, yang menyalakan ulang ponsel pada malam hari. Mematikannya mungkin sudah cukup: buka Settings > Device care > Automatic optimization dan matikan “Restart when needed” (“Auto restart” di beberapa versi). Nama menu berbeda-beda menurut versi One UI, dan restart memang membantu ponsel tetap lancar, jadi mematikannya tidak selalu pilihan yang tepat.",
+            "Jika aplikasi Anda tertutup setiap pagi, penyebabnya mungkin fitur restart otomatis di ponsel Samsung Galaxy, yang menyalakan ulang ponsel saat Anda tidak memakainya. Mematikannya mungkin sudah cukup: buka Settings > Device care > Auto optimization > Auto restart dan matikan “Restart when needed” serta “Restart on schedule”. Nama menu berbeda-beda menurut model dan versi perangkat lunak. Samsung mengatakan ponsel terkadang masih bisa restart meski keduanya dimatikan, dan restart memang membantu ponsel tetap lancar, jadi mematikannya tidak selalu pilihan yang tepat.",
             "Jika Anda perlu navigasi atau musik di mobil, periksa dulu apakah mobil Anda mendukung Android Auto: sambungkan ponsel, dan keduanya muncul di layar mobil. Jika mobil tidak mendukungnya, atau Anda menaruh ponsel di dudukan, aplikasi auto start adalah pilihannya."
           ]
         },
         {
           "h": "Atur dengan AutoStart+",
           "p": [
-            "AutoStart+ (aplikasi kami) membuka aplikasi pilihan Anda setelah setiap restart, begitu ponsel dibuka kuncinya. Tidak perlu root."
+            "AutoStart+ (aplikasi kami) membuka aplikasi pilihan Anda setelah setiap restart, begitu ponsel dibuka kuncinya. Tidak perlu root. Versi gratis membuka satu aplikasi; Pro membuka sebanyak yang Anda mau."
           ],
           "steps": [
             "Pasang AutoStart+ dari Google Play dan buka.",
-            "Ketuk Tambah aplikasi dan pilih aplikasi yang ingin dibuka setelah restart. Seret barisnya untuk menentukan mana yang terbuka lebih dulu.",
+            "Pilih aplikasi yang ingin dibuka setelah restart. Anda bisa menambahkan lagi nanti dengan tombol +. Seret barisnya untuk menentukan mana yang terbuka lebih dulu.",
             "Izinkan “Tampilkan di atas aplikasi lain” saat diminta — tanpa izin ini Android memblokir peluncuran.",
             "Ketuk Tes sekarang untuk melihat apa yang akan terjadi, tanpa menyalakan ulang ponsel.",
             "Nyalakan ulang ponsel dan buka kuncinya: aplikasi Anda terbuka sesuai urutan yang Anda atur."
@@ -97,14 +97,14 @@
         {
           "h": "Head unit mobil dan perangkat yang tidur",
           "p": [
-            "Banyak head unit Android sebenarnya tidak restart — mereka tidur saat mobil dimatikan. AutoStart+ punya Mode mobil yang membuka aplikasi Anda lagi setiap kali layar menyala."
+            "Banyak head unit Android sebenarnya tidak restart — mereka tidur saat mobil dimatikan. Aktifkan “Mode mobil” di AutoStart+ dan aplikasi Anda terbuka lagi saat layar menyala setelah mati selama 3 menit atau lebih. Biarkan nonaktif di ponsel yang Anda bawa sehari-hari."
           ]
         }
       ],
       "faq": [
         {
           "q": "Apakah perlu root untuk auto start aplikasi di Android?",
-          "a": "Tidak. AutoStart+ bekerja tanpa root; hanya perlu izin “Tampilkan di atas aplikasi lain”."
+          "a": "Tidak. AutoStart+ bekerja tanpa root; aplikasi ini memerlukan izin “Tampilkan di atas aplikasi lain”. Di ponsel Xiaomi, OPPO, vivo, dan HUAWEI, izinkan juga di layar Autostart ponsel. AutoStart+ akan membawa Anda ke sana."
         },
         {
           "q": "Mengapa aplikasi saya tidak terbuka sebelum ponsel dibuka kuncinya?",
@@ -112,7 +112,7 @@
         },
         {
           "q": "Mengapa aplikasi saya tertutup setiap pagi di ponsel Galaxy?",
-          "a": "Restart otomatis Samsung mungkin menyalakan ulang ponsel pada malam hari. Anda bisa mematikannya di Settings > Device care > Automatic optimization, atau tetap menyalakannya dan biarkan AutoStart+ membuka aplikasi Anda lagi setelah setiap restart."
+          "a": "Restart otomatis Samsung mungkin menyalakan ulang ponsel saat Anda tidur. Anda bisa mematikannya di Settings > Device care > Auto optimization > Auto restart, atau tetap menyalakannya dan biarkan AutoStart+ membuka aplikasi Anda lagi setelah setiap restart."
         }
       ]
     },
@@ -179,7 +179,7 @@
     },
     "floating-timer-over-other-apps-android": {
       "app": "floattimer",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Cara menampilkan timer di layar saat memakai aplikasi lain di Android",
       "desc": "Timer di aplikasi Jam hilang saat Anda berpindah aplikasi. Berikut cara membuat hitung mundur, stopwatch, atau penghitung tetap mengambang di atas aplikasi apa pun.",
       "intro": "Timer di aplikasi Jam berjalan di latar belakang, tetapi tidak terlihat saat Anda berada di aplikasi lain — Anda harus menarik notifikasi atau kembali ke aplikasinya. Untuk belajar sambil menonton kuliah, mengatur waktu presentasi, atau bermain game, akan membantu jika waktunya terus tampil di layar.",
@@ -211,7 +211,7 @@
         {
           "h": "Lebih dari satu sekaligus",
           "p": [
-            "Anda bisa membuat timer, penghitung, dan stopwatch sebanyak yang Anda mau, menampilkan sebanyak yang Anda mau sekaligus, dan semuanya tetap berjalan."
+            "Anda bisa membuat timer, penghitung, dan stopwatch sebanyak yang Anda mau, dan semuanya tetap berjalan. Versi gratis menampilkan satu dalam satu waktu di atas aplikasi lain; Pro menampilkan beberapa sekaligus."
           ]
         }
       ],
@@ -232,44 +232,48 @@
     },
     "hide-personal-info-in-screenshots": {
       "app": "photocleaner",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cara menyembunyikan info pribadi di screenshot sebelum dibagikan",
-      "desc": "Blur, pena tipis, atau stabilo bisa membuat teks tetap terbaca. Berikut cara menutup nomor telepon, nomor kartu, dan wajah agar tidak bisa dipulihkan — di ponsel Anda, tanpa mengunggah apa pun.",
+      "desc": "Blur, pena tipis, atau stabilo bisa membuat teks tetap terbaca. Berikut cara menutup nomor telepon, nomor kartu, dan wajah dengan benar di ponsel Anda, tanpa mengunggah apa pun.",
       "intro": "Screenshot dan foto dokumen sering memuat lebih banyak dari yang ingin Anda bagikan: nomor telepon, nomor identitas atau kartu, alamat, wajah, kode QR. Sebelum mengunggah atau mengirimnya, tutup informasi itu dengan benar.",
       "sections": [
         {
           "h": "Yang perlu dihindari",
           "p": [
-            "Stabilo semi-transparan atau goresan pena tipis bisa membuat teks tetap terbaca begitu kontrasnya dinaikkan, dan blur atau mosaik pada teks kecil terkadang bisa ditebak. Gunakan kotak padat yang tidak tembus pandang untuk menutup apa pun yang pribadi, dan bagikan salinannya, bukan aslinya."
+            "Stabilo semi-transparan atau goresan pena tipis bisa membuat teks tetap terbaca begitu kecerahan atau kontrasnya diubah, dan teks yang dimosaik atau diblur terkadang bisa ditebak. Gunakan kotak padat yang tidak tembus pandang untuk menutup apa pun yang pribadi, dan bagikan salinannya, bukan aslinya."
           ]
         },
         {
-          "h": "Opsi 1: editor foto di ponsel Anda",
+          "h": "Opsi 1: Google Foto atau editor foto di ponsel Anda",
           "p": [
-            "Sebagian besar aplikasi galeri punya alat markup atau menggambar. Jika Anda memakainya, pilih bentuk padat atau pena yang sepenuhnya tidak tembus pandang, tutup setiap item sepenuhnya, dan perbesar untuk memeriksa tepinya sebelum menyimpan."
+            "Di Google Foto, buka foto lalu ketuk Edit > Markup > Redact (di sebagian ponsel, Edit > Tools > Markup). Google mengatakan bahwa orang yang menerima foto itu tidak bisa membatalkan editan atau membuka piksel yang tersembunyi. Di aplikasi galeri lain, pilih bentuk terisi atau pena yang sepenuhnya tidak tembus pandang, tutup setiap item sepenuhnya, dan perbesar untuk memeriksa tepinya sebelum menyimpan."
           ]
         },
         {
           "h": "Opsi 2: PhotoCleaner+",
           "p": [
-            "PhotoCleaner+ (aplikasi kami) dibuat untuk tugas ini. Aplikasi ini menyarankan informasi yang kemungkinan pribadi, Anda memeriksa setiap kotak, lalu aplikasi mengekspor salinan dengan masker padat — semuanya berjalan di ponsel Anda, tidak ada yang diunggah."
+            "PhotoCleaner+ (aplikasi kami) dibuat untuk tugas ini. Aplikasi ini menyarankan informasi yang kemungkinan pribadi, Anda memeriksa setiap kotak, lalu aplikasi mengekspor salinan dengan masker padat. Mosaik dan buram juga tersedia, tetapi “Solid” paling aman untuk teks dan nomor identitas. Semuanya berjalan di ponsel Anda, tidak ada yang diunggah."
           ],
           "steps": [
             "Buka foto, screenshot, atau PDF di PhotoCleaner+.",
-            "Periksa kotak yang disarankan — nomor telepon, email, nomor kartu, dan teks serupa — dan tambahkan kotak Anda sendiri dengan menggambar.",
+            "Periksa kotak yang disarankan (nomor identitas, kartu, rekening, dan telepon, email, wajah, kode QR) dan tambahkan milik Anda sendiri dengan “Kotak” atau “Pena”. Tutup alamat jalan secara manual.",
             "Pindahkan, ubah ukuran, atau hapus kotak sampai semua yang pribadi tertutup.",
-            "Ekspor salinan yang sudah dimasker dan bagikan itu. Foto asli Anda tidak berubah, dan salinan yang disimpan tidak membawa data EXIF atau GPS."
+            "Ketuk “Ekspor”, lalu simpan atau bagikan salinan yang sudah dimasker. Foto asli Anda tidak berubah, dan salinan yang disimpan tidak membawa data EXIF atau GPS."
           ]
         }
       ],
       "faq": [
         {
           "q": "Apakah blur cukup untuk menyembunyikan nomor telepon?",
-          "a": "Tidak selalu. Blur ringan pada teks kecil terkadang bisa dibaca atau ditebak. Masker padat yang tidak tembus pandang adalah pilihan yang aman."
+          "a": "Tidak selalu. Teks yang diblur atau dimosaik terkadang bisa dibaca atau ditebak. Masker padat yang tidak tembus pandang adalah pilihan yang aman."
         },
         {
           "q": "Apakah PhotoCleaner+ mengunggah foto saya?",
           "a": "Tidak. Deteksi dan penyamaran berjalan di ponsel Anda, dan foto serta dokumen Anda tidak pernah diunggah."
+        },
+        {
+          "q": "Bisakah saya menghapus lokasinya saja dari foto?",
+          "a": "Bisa. Di PhotoCleaner+, ketuk “Hapus info lokasi & kamera” dan pilih foto Anda. Aplikasi menyimpan salinan bersih tanpa lokasi GPS, tanggal pengambilan, atau model kamera, dan foto asli Anda tetap seperti semula."
         }
       ]
     },
@@ -383,7 +387,7 @@
     },
     "timer-always-on-top-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cara membuat timer selalu di atas jendela lain di Windows",
       "desc": "Biarkan hitung mundur tetap terlihat saat Anda bekerja di jendela lain — dengan “Keep on top” di aplikasi Jam, atau dengan timer yang mengambang sebagai kartu kecil di atas semuanya.",
       "intro": "Mengatur waktu presentasi, sesi fokus, atau panggilan lebih mudah jika waktunya terus terlihat. Windows punya satu cara bawaan, dan aplikasi timer mengambang menambahkan lebih banyak pilihan.",
@@ -409,7 +413,7 @@
         {
           "h": "Yang Anda dapatkan",
           "p": [
-            "Anda bisa membuat timer, penghitung, dan stopwatch sebanyak yang Anda mau dan menampilkan kartu mengambang sebanyak yang Anda mau sekaligus, dengan timer berulang dan peringatan khusus."
+            "Anda bisa membuat timer, penghitung, dan stopwatch sebanyak yang Anda mau. Versi gratis menampilkan satu kartu mengambang dalam satu waktu; Pro menampilkan beberapa sekaligus serta menambahkan timer berulang dan peringatan khusus."
           ]
         }
       ],
@@ -512,33 +516,35 @@
     },
     "floating-calculator-over-other-apps-android": {
       "app": "floatcalc",
-      "updated": "2026-10-24",
+      "updated": "2026-12-30",
       "title": "Cara memakai kalkulator di atas aplikasi lain di Android",
       "desc": "Hitung diskon atau konversi harga tanpa meninggalkan layar belanja, perbankan, atau browser: kalkulator mengambang yang tetap di atas aplikasi apa pun, dengan konverter satuan dan mata uang.",
       "intro": "Mengecek harga di aplikasi belanja, membagi tagihan di chat, mengonversi mata uang saat memesan — berpindah ke aplikasi Kalkulator lalu kembali membuat Anda kehilangan posisi dan harus mengingat angka di kepala. Kalkulator mengambang tetap tampil di layar di atas aplikasi yang sedang Anda pakai.",
       "sections": [
         {
-          "h": "Opsi 1: layar terpisah",
+          "h": "Opsi 1: jendela yang sudah ada di ponsel Anda",
           "p": [
-            "Android bisa menampilkan dua aplikasi sekaligus dalam layar terpisah. Buka layar aplikasi terbaru, pilih layar terpisah untuk satu aplikasi, lalu pilih Kalkulator untuk separuh lainnya. Cara ini berhasil, tetapi setiap aplikasi hanya mendapat separuh layar."
+            "Layar terpisah: buka layar aplikasi terbaru, pilih layar terpisah untuk satu aplikasi, lalu pilih Kalkulator untuk separuh lainnya. Cara ini berhasil, tetapi setiap aplikasi hanya mendapat separuh layar.",
+            "Tampilan pop-up di Samsung Galaxy: buka Aplikasi terbaru, ketuk ikon Kalkulator, lalu pilih “Open in pop-up view”.",
+            "Gelembung aplikasi di Android 17: sentuh lama ikon Kalkulator dan pilih opsi untuk membukanya sebagai gelembung. Gelembung terlipat menjadi ikon kecil saat Anda mengetuk di luarnya."
           ]
         },
         {
           "h": "Opsi 2: kalkulator mengambang",
           "p": [
-            "FloatCalc+ (aplikasi kami) adalah jendela kalkulator yang mengambang di atas aplikasi apa pun. Kalkulator, konverter satuan, dan konverter mata uang berbagi satu jendela dan satu keypad; seret ke mana saja, dan perkecil menjadi ikon di tepi layar saat Anda butuh ruang."
+            "FloatCalc+ (aplikasi kami) adalah jendela kalkulator yang mengambang di atas aplikasi apa pun dan tetap terbuka saat Anda memakai aplikasi di bawahnya. Kalkulator, konverter satuan, dan konverter mata uang berbagi satu jendela dan satu keypad. Seret ke mana saja, dan lipat menjadi ikon di tepi layar atau chip judul yang menampilkan hasil saat Anda butuh ruang."
           ],
           "steps": [
             "Pasang FloatCalc+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
             "Buka kalkulator mengambang dari aplikasi, ubin Setelan Cepat, atau widget layar utama, lalu seret ke tempat yang tidak menutupi apa yang Anda butuhkan.",
-            "Ketik perhitungannya di keypad — hasilnya muncul saat Anda mengetik. Untuk memakai angka dari aplikasi lain, pilih angkanya lalu ketuk “Hitung dengan FloatCalc+”; salin hasilnya dari menu ⋮.",
+            "Ketik perhitungannya di keypad. Hasilnya muncul saat Anda mengetik. Untuk memakai angka dari aplikasi lain, pilih angkanya lalu ketuk “Hitung dengan FloatCalc+”. Tekan lama hasilnya untuk menyalin.",
             "Beralih ke konverter satuan atau mata uang di jendela yang sama. Kurs berasal dari Bank Sentral Eropa, diperbarui setiap hari, dan tetap berfungsi saat offline."
           ]
         },
         {
           "h": "Yang Anda dapatkan",
           "p": [
-            "Selain kalkulator, FloatCalc+ mengonversi antara 30+ mata uang dan di semua kategori satuan — panjang, berat, suhu, luas, volume, kecepatan, dan waktu — serta dilengkapi 8 tema warna."
+            "Selain kalkulator, FloatCalc+ mengonversi antara 30+ mata uang serta satuan panjang, berat, suhu, luas, volume, kecepatan, dan waktu, dan dilengkapi 8 tema warna. Anda bisa memilih jumlah angka desimal yang ditampilkan pada hasil. Beberapa mata uang, kategori satuan, dan tema serta riwayat lengkap adalah bagian dari Pro, yang juga menghilangkan iklan."
           ]
         }
       ],
@@ -555,159 +561,162 @@
     },
     "crypto-price-ticker-over-other-apps-android": {
       "app": "floatcrypto",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cara melihat harga kripto sambil memakai aplikasi lain di Android",
-      "desc": "Biarkan ticker kripto langsung tetap di layar saat Anda menonton video, membaca, atau mengobrol, dan dapatkan notifikasi saat koin melewati harga target Anda.",
-      "intro": "Aplikasi bursa kripto menampilkan harga di dalam aplikasi atau di widget layar utama, jadi mengecek pasar berarti meninggalkan apa pun yang sedang Anda lakukan. Ticker mengambang menjaga harga yang Anda ikuti tetap di layar di atas aplikasi apa pun.",
+      "desc": "Biarkan ticker kripto tetap di layar saat Anda menonton video, membaca, atau mengobrol, dan dapatkan notifikasi saat koin melewati harga target Anda.",
+      "intro": "Widget layar utama hilang begitu Anda membuka aplikasi lain, jadi mengecek pasar berarti meninggalkan apa pun yang sedang Anda lakukan. Ticker mengambang menjaga harga yang Anda ikuti tetap di layar di atas aplikasi apa pun. Beberapa aplikasi bursa sudah memilikinya. Panduan ini menunjukkan cara melakukannya tanpa aplikasi bursa.",
       "sections": [
         {
           "h": "Atur ticker mengambang dengan FloatCrypto+",
           "p": [
-            "FloatCrypto+ (aplikasi kami) menampilkan ticker harga yang mengambang di atas semua aplikasi — YouTube, berita, game, chat. Seret ke mana saja, ubah ukurannya, dan turunkan opasitasnya agar tidak menutupi yang sedang Anda baca."
+            "FloatCrypto+ (aplikasi kami) menampilkan ticker harga yang mengambang di atas semua aplikasi, seperti YouTube, berita, game, atau chat. Seret ke mana saja, ubah ukuran teksnya, dan turunkan opasitasnya agar tidak menutupi yang sedang Anda baca. Ticker bisa menampilkan harga, perubahan 24 jam, atau keduanya."
           ],
           "steps": [
             "Pasang FloatCrypto+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
-            "Tambahkan koin yang Anda ikuti ke daftar pantauan dan seret untuk mengatur urutannya.",
-            "Aktifkan ticker mengambang dan letakkan di tempat yang Anda suka.",
+            "Tambahkan koin yang Anda ikuti ke daftar pantauan dan seret untuk mengatur urutannya. Emas, minyak, dan token saham AS ada di daftar yang sama.",
+            "Aktifkan “Tampilkan harga koin di layar” dan seret ticker ke tempat yang Anda suka.",
             "Tetapkan alarm harga batas atas atau bawah dari menu ⋮ sebuah koin agar diberi tahu saat pasar melewatinya."
           ]
         },
         {
           "h": "Perlu diketahui",
           "p": [
-            "Harga berasal dari Binance dengan sumber cadangan otomatis dan bisa tertunda hingga 10 detik. Harga hanya sebagai referensi, dan aplikasi ini tidak melakukan trading atau terhubung ke akun bursa. Tidak ada isi di sini yang merupakan saran investasi.",
-            "Pantau hingga 10 koin dengan alarm tanpa batas dan grafik yang lebih panjang."
+            "Harga berasal dari Binance, dengan sumber cadangan otomatis. Harga diperbarui setiap 30 detik di versi gratis dan setiap 10 detik di Pro. Harga hanya sebagai informasi, dan aplikasi ini tidak melakukan trading atau terhubung ke akun bursa. Tidak ada isi di sini yang merupakan saran investasi.",
+            "Versi gratis memantau hingga 5 item dan punya 1 peringatan harga serta grafik 1 hari. Pro memantau hingga 10 item dan menambahkan peringatan tanpa batas, grafik 7 hari dan 30 hari, serta tanpa iklan.",
+            "Ada juga dua widget layar utama, satu untuk seluruh daftar Anda dan satu untuk satu harga. Aplikasi ini hanya punya tema gelap."
           ]
         }
       ],
       "faq": [
         {
           "q": "Bisakah saya melihat harga kripto di atas YouTube atau game?",
-          "a": "Bisa. Ticker mengambang di atas semua aplikasi setelah Anda mengizinkan “Tampilkan di atas aplikasi lain”."
+          "a": "Bisa. Ticker mengambang di atas aplikasi lain setelah Anda mengizinkan “Tampilkan di atas aplikasi lain”."
         },
         {
           "q": "Apakah harganya real-time?",
-          "a": "Harga bisa tertunda hingga 10 detik dan hanya sebagai referensi."
+          "a": "Tidak persis. Harga diperbarui setiap 30 detik di versi gratis dan setiap 10 detik di Pro, dan hanya sebagai informasi."
         }
       ]
     },
     "make-android-phone-louder": {
       "app": "volumebooster",
-      "updated": "2026-10-23",
+      "updated": "2026-12-30",
       "title": "Cara membuat suara HP Android lebih keras",
       "desc": "Ponsel terlalu pelan meski volume sudah penuh? Periksa pengaturan ini dulu, lalu lihat cara penguat volume menaikkan volume perangkat dan menguatkan sebagian besar aplikasi dengan sekali ketuk.",
-      "intro": "Jika video, panggilan dengan speaker, atau musik terlalu pelan, mulailah dari beberapa pengaturan — terkadang ponsel hanya membatasi dirinya sendiri. Jika itu belum cukup, penguat volume bisa menaikkan keluarannya lebih jauh.",
+      "intro": "Jika video, musik, atau game terlalu pelan, mulailah dari beberapa pengaturan. Terkadang volume ponsel atau headphone memang hanya diatur terlalu rendah. Jika itu belum cukup, penguat volume bisa menaikkan keluarannya lebih jauh.",
       "sections": [
         {
           "h": "Periksa ini dulu",
           "p": [
-            "Pastikan Anda menaikkan volume media, bukan nada dering: tekan tombol volume saat video sedang diputar, atau buka panel volume dan naikkan penggeser media.",
-            "Beberapa ponsel punya batas volume media. Di ponsel Samsung, cari “Media volume limiter” di pengaturan volume. Coba juga efek suara atau equalizer bawaan ponsel jika ada, dan periksa apakah casing menutupi speaker."
+            "Pastikan Anda menaikkan volume media, bukan nada dering: tekan tombol volume saat video sedang diputar, atau buka panel volume dan naikkan penggeser media. Periksa juga apakah casing menutupi speaker.",
+            "Dengan headphone atau speaker Bluetooth, naikkan juga volume di perangkat itu. Ponsel Samsung punya batas untuk headphone dan speaker Bluetooth: Pengaturan > Suara dan getaran > Volume > Opsi lainnya > Batas volume media. Batas ini tidak memengaruhi speaker ponsel itu sendiri.",
+            "Jika ponsel Anda punya equalizer atau efek suara seperti Dolby Atmos, bandingkan suaranya saat aktif dan nonaktif."
           ]
         },
         {
           "h": "Naikkan keluaran dengan VolumeBooster+",
           "p": [
-            "VolumeBooster+ (aplikasi kami) menaikkan keluaran sistem, bukan volume satu aplikasi, sehingga video, musik, dan game menjadi lebih keras. Boost hanya ditambahkan di atas volume perangkat, jadi tombol level menaikkan volume perangkat lebih dulu lalu menambahkan boost — dan layar utama menampilkan keduanya."
+            "VolumeBooster+ (aplikasi kami) menaikkan keluaran sistem, bukan volume satu aplikasi, sehingga sebagian besar video, musik, dan game menjadi lebih keras. Boost hanya ditambahkan di atas volume perangkat, jadi tombol level menaikkan volume perangkat lebih dulu lalu menambahkan boost, dan layar utama menampilkan keduanya."
           ],
           "steps": [
             "Pasang VolumeBooster+ dari Google Play dan ketuk Mulai: volume perangkat naik dan boost menyala di 150%.",
-            "Putar sesuatu dan pilih level lain jika perlu — 100%, 125%, 150%, atau Maks — atau atur lebih halus dengan penggeser sambil memperhatikan warna Aman, Hati-hati, dan Bahaya.",
-            "Gunakan preset equalizer, penguat bass, atau AutoEQ untuk headphone Anda agar suaranya lebih jernih, bukan hanya lebih keras.",
-            "Turunkan penguatan saat tidak diperlukan — telinga dan speaker Anda akan berterima kasih."
+            "Putar sesuatu dan pilih level lain jika perlu, atau atur lebih halus dengan penggeser sambil memperhatikan warna Aman, Hati-hati, dan Bahaya.",
+            "Gunakan preset equalizer atau AutoEQ untuk headphone Anda agar suaranya lebih jernih, bukan hanya lebih keras.",
+            "Jika tidak ada yang menjadi lebih keras, buka bantuan bawaan. Bantuan ini memeriksa volume perangkat dan bisa beralih ke mode kompatibilitas."
           ]
         },
         {
           "h": "Seberapa keras, serta pendengaran Anda",
           "p": [
-            "VolumeBooster+ menguatkan hingga 225% (+15 dB). Nilai dB adalah perkiraan, dan aplikasi ini bukan alat medis — jika Anda merasakan nyeri telinga atau dengingan, turunkan volume."
+            "VolumeBooster+ menguatkan hingga 225% (+15 dB). Rentang penuh adalah bagian dari Pro; versi gratis berhenti di level yang lebih rendah. Tidak ada aplikasi yang bisa membuat speaker lebih keras daripada batas perangkat kerasnya, jadi rekaman yang pelan lebih terbantu daripada musik yang keras.",
+            "Nilai dB adalah perkiraan, dan aplikasi ini bukan alat medis. Jika Anda merasakan nyeri telinga atau dengingan, turunkan volume."
           ]
         }
       ],
       "faq": [
         {
           "q": "Bisakah penguat volume merusak speaker atau pendengaran saya?",
-          "a": "Volume yang sangat tinggi bisa. Naikkan level secara bertahap, perhatikan warna Aman/Hati-hati/Bahaya, dan turunkan jika suara pecah atau telinga Anda sakit."
+          "a": "Volume yang sangat tinggi bisa. Naikkan level secara bertahap, perhatikan warna Aman, Hati-hati, dan Bahaya, dan turunkan jika suara pecah atau telinga Anda sakit."
         },
         {
           "q": "Seberapa keras suaranya bisa dinaikkan?",
-          "a": "Hingga 225% (+15 dB) di atas volume perangkat Anda. Kenyaringan sebenarnya bergantung pada perangkat, headphone, dan konten."
+          "a": "Hingga 225% (+15 dB) di atas volume perangkat Anda dengan Pro. Kenyaringan sebenarnya bergantung pada perangkat, headphone, dan konten."
         }
       ]
     },
     "hide-personal-info-in-screenshots-windows": {
       "app": "photocleanerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cara menyembunyikan info pribadi di screenshot dan PDF di Windows",
-      "desc": "Sebelum membagikan screenshot atau dokumen hasil pindai dari PC Anda, tutup nomor telepon, nomor kartu, nomor identitas, dan wajah dengan masker padat — tanpa mengunggah apa pun.",
+      "desc": "Sebelum membagikan screenshot atau dokumen hasil pindai dari PC Anda, tutup nomor telepon, nomor kartu, nomor identitas, dan wajah dengan masker padat, tanpa mengunggah apa pun.",
       "intro": "Screenshot dan dokumen hasil pindai sering memuat nomor telepon, email, nomor kartu atau identitas, alamat, atau wajah. Sebelum mengirim atau mengunggahnya dari PC Anda, tutup informasi itu agar tidak bisa dipulihkan.",
       "sections": [
         {
           "h": "Opsi 1: Snipping Tool",
           "p": [
-            "Versi terbaru Snipping Tool di Windows 11 bisa menyembunyikan alamat email dan nomor telepon di screenshot melalui “Text actions”, dan Anda bisa menggambar di atas apa pun yang lain. Hindari stabilo untuk ini — stabilo semi-transparan — dan gunakan goresan padat yang menutupi setiap item sepenuhnya."
+            "Buka screenshot di Snipping Tool dan pilih “Text actions” > “Quick redact”. Fitur ini menyembunyikan alamat email dan nomor telepon, dan teksnya dibaca di PC Anda. Tutup yang lain sendiri dengan bentuk atau pena padat. Hindari stabilo untuk ini, karena stabilo semi-transparan."
           ]
         },
         {
           "h": "Opsi 2: PhotoCleaner+ for Windows",
           "p": [
-            "PhotoCleaner+ for Windows (aplikasi kami) menemukan info yang kemungkinan pribadi di foto, screenshot, dan PDF — nomor telepon, email, nomor kartu, IBAN, nomor paspor, nama, alamat, pelat nomor, wajah, dan kode QR — lalu mengekspor salinan dengan masker padat. Semuanya berjalan di PC Anda; tidak ada yang diunggah."
+            "PhotoCleaner+ for Windows (aplikasi kami) menemukan info yang kemungkinan pribadi di foto, screenshot, dan PDF: nomor identitas, paspor, kartu, dan rekening bank, nomor telepon, email, wajah, dan kode QR. Lalu aplikasi mengekspor salinan dengan masker padat. Teks dibaca dengan bahasa yang terpasang di Windows, jadi nomor identitas, nama, dan alamat Korea memerlukan bahasa Korea yang terpasang. Semuanya berjalan di PC Anda; tidak ada yang diunggah."
           ],
           "steps": [
             "Buka file, tempel dengan Ctrl+V, seret ke jendela, atau klik kanan file di File Explorer dan pilih “Clean with PhotoCleaner+”.",
             "Periksa kotaknya: klik untuk mengaktifkan atau menonaktifkan, seret untuk memindahkan atau mengubah ukuran, dan gambar kotak Anda sendiri di atas apa pun yang terlewat.",
-            "Ekspor salinan yang sudah dimasker — simpan, salin, bagikan, atau simpan sebagai PDF. File asli Anda tidak pernah ditimpa, dan salinan yang disimpan tidak membawa metadata."
+            "Klik “Ekspor”, lalu simpan, salin, atau bagikan salinan yang sudah dimasker. File asli Anda tidak pernah diubah, dan salinan yang disimpan tidak membawa EXIF, GPS, atau detail kamera."
           ]
         },
         {
           "h": "Yang Anda dapatkan",
           "p": [
-            "Menemukan info pribadi dan mengekspor salinan bermasker tanpa batas, dan Anda juga bisa menyimpan sebagai PDF dan mencetak. Hasil ekspor tidak memiliki watermark."
+            "Ada versi gratis dan Pro berbayar. Menemukan info pribadi, menutup dengan warna apa pun, pena, serta gaya mosaik dan buram ada di versi gratis. “Simpan PDF”, “Cetak”, dan daftar kata yang selalu disembunyikan ada di Pro. Hasil ekspor tidak memiliki watermark."
           ]
         }
       ],
       "faq": [
         {
           "q": "Apakah semua info pribadi akan ditemukan?",
-          "a": "Tidak ada alat yang bisa menjanjikan itu. Deteksi hanyalah titik awal — selalu periksa kotaknya sebelum mengekspor dan tutup apa pun yang terlewat."
+          "a": "Tidak ada alat yang bisa menjanjikan itu. Deteksi hanyalah titik awal. Selalu periksa kotaknya sebelum mengekspor dan tutup apa pun yang terlewat."
         },
         {
           "q": "Apakah file saya diunggah?",
-          "a": "Tidak. Deteksi, penyamaran, dan ekspor berjalan di PC Anda, tanpa akun dan tanpa ada yang diunggah."
+          "a": "Tidak. Deteksi, penyamaran, dan ekspor berjalan di PC Anda, tidak ada yang diunggah, dan Anda tidak memerlukan akun."
         }
       ]
     },
     "crypto-price-ticker-on-top-windows": {
       "app": "floatcryptowin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cara menampilkan ticker kripto langsung di atas jendela lain di Windows",
-      "desc": "Pantau koin yang Anda ikuti sambil bekerja: ticker harga ramping di atas setiap jendela, peringatan harga sebagai notifikasi desktop, dan grafik cukup dengan klik dua kali.",
+      "desc": "Pantau koin yang Anda ikuti sambil bekerja: ticker harga ramping di atas setiap jendela, peringatan harga sebagai notifikasi desktop, dan grafik 1 hari hingga 30 hari.",
       "intro": "Membiarkan tab bursa kripto terbuka berarti harus berpindah ke sana setiap kali ingin melihat harga. Ticker mengambang menjaga koin yang Anda ikuti tetap terlihat di atas setiap jendela.",
       "sections": [
         {
           "h": "Atur FloatCrypto+ for Windows",
           "p": [
-            "FloatCrypto+ for Windows (aplikasi kami) menjaga ticker ramping tetap di atas setiap jendela, menampilkan simbol dan perubahan 24 jam setiap koin. Ticker tidak pernah mengambil fokus, jadi kursor Anda tetap di tempat Anda mengetik."
+            "FloatCrypto+ for Windows (aplikasi kami) menjaga ticker ramping tetap di atas setiap jendela, menampilkan harga dan perubahan 24 jam setiap koin. Anda juga bisa menampilkan salah satunya saja. Ticker tidak pernah mengambil fokus, jadi kursor Anda tetap di tempat Anda mengetik."
           ],
           "steps": [
             "Pasang FloatCrypto+ dari Microsoft Store; aplikasi tinggal di baki sistem.",
-            "Pilih koin dari pasangan Binance dan seret untuk mengatur urutannya.",
-            "Letakkan ticker di mana saja, lalu atur opasitas dan ukuran teksnya — atau ciutkan menjadi gelembung di tepi layar.",
-            "Tetapkan target di atas atau di bawah harga saat ini untuk mendapat notifikasi desktop saat pasar melewatinya. Klik dua kali sebuah koin untuk melihat grafiknya."
+            "Pilih koin dari pasangan Binance, atau emas, minyak, dan token saham AS, lalu seret untuk mengatur urutannya.",
+            "Tekan Ctrl+Alt+B untuk menampilkan ticker dan letakkan di mana saja. Atur opasitas dan ukuran teksnya, atau lipat menjadi ikon kecil di tepi layar.",
+            "Tetapkan target di atas atau di bawah harga saat ini untuk mendapat notifikasi desktop saat pasar melewatinya. Klik dua kali sebuah koin di daftar pantauan untuk melihat grafiknya."
           ]
         },
         {
           "h": "Perlu diketahui",
           "p": [
-            "Arahkan kursor ke ikon baki untuk tabel harga lengkap, dan sembunyikan ticker dengan Ctrl+Alt+T. Harga berasal dari data pasar publik Binance dengan peralihan otomatis dan bisa tertunda hingga 10 detik; aplikasi ini tidak melakukan trading atau terhubung ke akun bursa, dan tidak ada isinya yang merupakan saran investasi.",
-            "Pantau hingga 10 koin dengan peringatan tanpa batas dan grafik yang lebih panjang."
+            "Arahkan kursor ke ikon baki untuk melihat tabel harga, dan tampilkan atau sembunyikan ticker dengan Ctrl+Alt+B. Anda bisa mengubah pintasan ini di Pengaturan. Harga berasal dari data pasar publik Binance dengan sumber cadangan otomatis, dan diperbarui setiap 30 detik di versi gratis dan setiap 10 detik di Pro. Harga hanya sebagai informasi; aplikasi ini tidak melakukan trading atau terhubung ke akun bursa, dan tidak ada isinya yang merupakan saran investasi.",
+            "Versi gratis memantau hingga 5 item dan punya 1 peringatan harga serta grafik 1 hari. Pro memantau hingga 10 item dan menambahkan peringatan tanpa batas serta grafik 7 hari dan 30 hari. Aplikasi ini hanya punya tema gelap dan tidak menampilkan iklan."
           ]
         }
       ],
       "faq": [
         {
           "q": "Apakah ticker akan mengganggu pekerjaan saya?",
-          "a": "Tidak. Ticker tidak pernah mengambil fokus; Anda bisa menurunkan opasitasnya, menciutkannya menjadi gelembung, atau menyembunyikannya dengan Ctrl+Alt+T."
+          "a": "Ticker tidak pernah mengambil fokus. Jika menutupi sesuatu, turunkan opasitasnya, lipat menjadi ikon kecil, atau sembunyikan dengan Ctrl+Alt+B."
         },
         {
           "q": "Apakah aplikasi ini memerlukan akun bursa saya?",
@@ -717,7 +726,7 @@
     },
     "floating-stopwatch-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-30",
+      "updated": "2026-12-30",
       "title": "Cara menampilkan stopwatch di layar terus di PC Windows",
       "desc": "Biarkan stopwatch yang berjalan tetap terlihat di atas game, browser, atau dokumen Anda — dengan “Keep on top” di aplikasi Jam, atau dengan stopwatch yang mengambang sebagai kartu kecil di atas semua jendela.",
       "intro": "Mengukur waktu speedrun, latihan, tugas, atau rapat lebih mudah jika stopwatch tetap terlihat, bukan tersembunyi di balik jendela yang sedang Anda pakai. Windows punya satu cara bawaan, dan aplikasi timer mengambang menambahkan lebih banyak pilihan.",
@@ -759,7 +768,7 @@
         },
         {
           "q": "Bisakah saya menjalankan lebih dari satu stopwatch sekaligus?",
-          "a": "Dengan FloatTimer+ Anda bisa membuat sebanyak yang Anda mau, masing-masing berjalan sendiri, dan menampilkan semuanya sekaligus."
+          "a": "Dengan FloatTimer+ Anda bisa membuat sebanyak yang Anda mau, masing-masing berjalan sendiri. Versi gratis menampilkan satu dalam satu waktu sementara yang lain tetap berjalan; Pro menampilkan beberapa sekaligus."
         }
       ]
     },
@@ -832,7 +841,7 @@
     },
     "force-screen-rotation-per-app-android": {
       "app": "rotate",
-      "updated": "2026-11-03",
+      "updated": "2026-12-30",
       "title": "Cara memaksa rotasi layar per aplikasi di Android (tanpa root)",
       "desc": "Putar otomatis di Android hanya satu sakelar untuk seluruh ponsel, dan ada aplikasi yang tidak mau berputar. Berikut cara membuat video tetap lanskap dan chat tetap potret, per aplikasi, tanpa root.",
       "intro": "Android hanya punya satu setelan rotasi untuk seluruh ponsel. Ada aplikasi yang tetap potret meski putar otomatis aktif, dan ada yang langsung berputar begitu Anda berbaring. Jika Anda ingin video dan game tampil lanskap tetapi chat dan membaca tampil potret, Anda perlu aturan untuk tiap aplikasi.",
@@ -841,19 +850,19 @@
           "h": "Yang bisa dilakukan Android sendiri",
           "p": [
             "“Putar otomatis” di setelan cepat memutar layar mengikuti ponsel, untuk semua aplikasi sekaligus. Jika dimatikan, layar tetap di posisinya; di banyak ponsel, tombol putar kecil lalu muncul di bilah navigasi saat Anda memutar ponsel, sehingga Anda bisa memutarnya sekali itu saja.",
-            "Yang tidak bisa dilakukan Android adalah mengingat orientasi yang berbeda untuk tiap aplikasi, dan aplikasi yang dibuat khusus potret tetap potret apa pun setelannya."
+            "Android sendiri tidak punya setelan yang mengingat orientasi berbeda untuk tiap aplikasi. Di ponsel Samsung Galaxy, rutinitas di Mode dan Rutinitas bisa mengubah orientasi layar saat aplikasi dibuka. Di ponsel, aplikasi yang dibuat khusus potret tetap potret meski putar otomatis aktif."
           ]
         },
         {
           "h": "Tablet Android 16 dan layar besar",
           "p": [
-            "Di Android 16, layar besar seperti tablet mengabaikan permintaan rotasi biasa dari aplikasi — permintaan yang sama yang biasanya dipakai aplikasi rotasi untuk memaksa orientasi. Rotate+ mendeteksinya dan otomatis beralih ke setelan rotasi sistem, sehingga tetap berfungsi di sana."
+            "Di Android 16 dan yang lebih baru, layar besar seperti tablet dan ponsel lipat yang dibuka mengabaikan permintaan rotasi biasa dari aplikasi — permintaan yang sama yang biasanya dipakai aplikasi rotasi untuk memaksa orientasi. Rotate+ mendeteksinya dan otomatis beralih ke setelan rotasi sistem, sehingga tetap berfungsi di sana. Banyak aplikasi yang dulu tetap potret kini berputar sendiri di layar ini, tetapi game masih bisa mempertahankan orientasinya sendiri."
           ]
         },
         {
           "h": "Atur dengan Rotate+",
           "p": [
-            "Rotate+ (aplikasi kami) memaksa orientasi layar untuk seluruh ponsel atau tiap aplikasi, dengan sekali ketuk dan tanpa root."
+            "Rotate+ (aplikasi kami) memaksa orientasi layar untuk seluruh ponsel atau tiap aplikasi, dengan sekali ketuk dan tanpa root. Versi gratis mencakup satu aturan aplikasi; Pro tidak punya batas."
           ],
           "steps": [
             "Pasang Rotate+ dari Google Play, buka, lalu izinkan “Tampilkan di atas aplikasi lain” saat diminta.",
@@ -865,21 +874,21 @@
         {
           "h": "Saat aplikasi memutar layar kembali",
           "p": [
-            "Beberapa aplikasi mengatur orientasinya sendiri lagi. “Pertahankan orientasi” mengembalikan pilihan Anda, dan berhenti mencoba jika aplikasi terus melawan, sehingga layar tidak berputar terus.",
-            "Untuk sesekali, “Putar sekali” hanya memutar aplikasi yang terbuka ke orientasi sebaliknya dan lepas sendiri saat Anda berganti aplikasi atau mematikan layar. Dua ubin setelan cepat, widget layar utama, dan pintasan aplikasi membuatnya cukup sekali ketuk."
+            "Beberapa aplikasi mengatur orientasinya sendiri lagi. “Pertahankan orientasi” mengembalikan pilihan Anda, dan berhenti mencoba jika aplikasi terus melawan, sehingga layar tidak berputar terus. Jika layar sama sekali tidak berputar di perangkat Anda, Rotate+ memberi tahu Anda dan tombol “Ganti” mengubah metode rotasinya.",
+            "Untuk sesekali, “Putar aplikasi ini” hanya memutar aplikasi yang terbuka ke orientasi sebaliknya dan lepas sendiri saat Anda berganti aplikasi atau mematikan layar. Di Pro, dua kotak Setelan Cepat, widget layar utama, dan pintasan aplikasi membuat kontrolnya cukup sekali ketuk."
           ]
         },
         {
           "h": "Kondisi dan tombol mengambang",
           "p": [
-            "Rotate+ juga mendukung aturan per aplikasi sebanyak yang Anda butuhkan, kondisi yang mengubah orientasi otomatis (saat mengisi daya, memakai headphone, perangkat Bluetooth, dok mobil atau meja, saat menelepon, atau pada jam tertentu), dan tombol putar mengambang di atas aplikasi lain."
+            "Pro juga menambahkan aturan per aplikasi sebanyak yang Anda butuhkan, aturan kategori untuk semua game atau aplikasi video, kondisi yang mengubah orientasi otomatis (saat mengisi daya, memakai headphone, perangkat Bluetooth, dok mobil atau meja, saat menelepon, pada jam tertentu, atau saat ponsel lipat ditutup atau dibuka), dan tombol putar mengambang di atas aplikasi lain."
           ]
         }
       ],
       "faq": [
         {
           "q": "Bisakah saya memaksa lanskap di aplikasi yang hanya mendukung potret?",
-          "a": "Biasanya bisa — justru untuk itulah Rotate+ dibuat. Rotate+ mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel, tanpa root. Jika aplikasi memutar layar kembali, “Pertahankan orientasi” mengembalikan pilihan Anda; jika aplikasi terus melawan, Rotate+ berhenti mencoba agar layar tidak berputar terus."
+          "a": "Biasanya bisa — justru untuk itulah Rotate+ dibuat. Rotate+ mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel, tanpa root. Aplikasi mungkin tampak melar atau terpotong jika dibuat khusus potret. Jika aplikasi memutar layar kembali, “Pertahankan orientasi” mengembalikan pilihan Anda; jika aplikasi terus melawan, Rotate+ berhenti mencoba agar layar tidak berputar terus."
         },
         {
           "q": "Apakah perlu root?",
@@ -887,7 +896,7 @@
         },
         {
           "q": "Mengapa Rotate+ meminta aksesibilitas?",
-          "a": "Hanya untuk mengetahui aplikasi yang sedang tampil (untuk aturan per aplikasi) dan untuk mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel. Rotate+ tidak pernah membaca isi layar, teks, atau kata sandi. Anda bisa memakai akses penggunaan sebagai gantinya, dan tidak ada yang dikirim ke mana pun."
+          "a": "Hanya untuk mengetahui aplikasi yang sedang tampil (untuk aturan per aplikasi) dan untuk mempertahankan orientasi pilihan Anda dengan jendela tak terlihat berukuran 1 piksel. Rotate+ tidak pernah membaca isi layar, teks, atau kata sandi. Anda bisa memakai “Akses penggunaan” sebagai gantinya."
         },
         {
           "q": "Apakah berfungsi di semua layar?",
@@ -897,7 +906,7 @@
     },
     "teleprompter-over-camera-app-android": {
       "app": "floatprompter",
-      "updated": "2026-11-12",
+      "updated": "2026-12-30",
       "title": "Cara memakai teleprompter di atas aplikasi kamera di Android",
       "desc": "Baca naskah sambil menatap lensa. Cara memunculkan teleprompter di atas aplikasi kamera atau live streaming di Android, menaruhnya agar tetap kontak mata, dan menjaga kecepatannya pas.",
       "intro": "Saat merekam diri sendiri dengan ponsel, mata Anda melirik catatan di samping dan penonton langsung menyadarinya. Teleprompter menaruh naskah tepat di sebelah lensa. Di Android, Anda bisa memunculkannya di atas aplikasi kamera yang biasa Anda pakai, atau di atas aplikasi live streaming, tanpa membeli alat terpisah.",
@@ -932,20 +941,20 @@
           "h": "Atur kecepatan yang pas",
           "p": [
             "Di bawah angka kecepatan, FloatPrompter+ menampilkan berapa lama sisa naskah akan terbaca pada kecepatan saat ini. Atur agar waktu itu sesuai dengan durasi video yang Anda inginkan.",
-            "Ketuk teks untuk menjeda dan seret untuk mundur atau melompat ke depan. Saat tidak memerlukan jendela, lipat menjadi gelembung kecil."
+            "Ketuk teks untuk menjeda dan seret untuk mundur atau melompat ke depan. Saat tidak memerlukan jendela, ketuk ⌄ untuk melipatnya menjadi ikon kecil atau chip judul, atau untuk menyembunyikan bilah judulnya saja."
           ]
         },
         {
           "h": "Rekam di aplikasi, atau biarkan mengikuti suara Anda",
           "p": [
-            "Anda juga bisa merekam langsung di FloatPrompter+ dengan naskah di layar: kamera depan atau belakang, 1080p, ketuk untuk fokus dan atur kecerahan. Video disimpan ke Movies/FloatPrompter dan muncul di galeri.",
-            "Di layar penuh dan saat merekam di aplikasi, Ikuti suara menggulir naskah mengikuti ucapan Anda (Android 13 atau lebih baru, memakai pengenalan suara ponsel). Fitur ini tidak tersedia di atas aplikasi kamera lain, karena Android hanya memberikan mikrofon ke aplikasi yang sedang merekam — di sana, pakai pengatur kecepatan."
+            "Anda juga bisa merekam langsung di FloatPrompter+ dengan naskah di layar: kamera depan atau belakang, 1080p dalam potret atau lanskap, ketuk untuk fokus dan atur kecerahan. Video disimpan ke Movies/FloatPrompter dan muncul di galeri. Rekaman di versi gratis memuat watermark. Pro menghilangkannya, bisa menambahkan teks di video, dan menyimpan file teks (.srt).",
+            "Di layar penuh dan saat merekam di aplikasi, “Ikuti suara” menggulir naskah mengikuti ucapan Anda (bagian dari Pro; Android 13 atau lebih baru, memakai pengenalan suara ponsel). Fitur ini tidak tersedia di atas aplikasi kamera lain, karena Android hanya memberikan mikrofon ke aplikasi yang sedang merekam. Di sana, pakai pengatur kecepatan."
           ]
         },
         {
           "h": "Memakai kaca teleprompter atau remote",
           "p": [
-            "Jika ponsel diletakkan di bawah kaca teleprompter, pakai layar penuh dengan Mode cermin, kiri–kanan atau atas–bawah. Di layar penuh, remote Bluetooth atau keyboard bisa memutar, menjeda, berpindah dalam naskah dan mengubah kecepatan, jadi Anda tidak perlu menyentuh ponsel."
+            "Jika ponsel diletakkan di bawah kaca teleprompter, pakai layar penuh dengan Mode cermin, kiri–kanan atau atas–bawah. Di layar penuh dan saat merekam di aplikasi, remote Bluetooth atau keyboard bisa memutar, menjeda, berpindah dalam naskah, dan mengubah kecepatan, jadi Anda tidak perlu menyentuh ponsel."
           ]
         }
       ],
@@ -970,7 +979,7 @@
     },
     "floating-browser-over-other-apps-android": {
       "app": "floatweb",
-      "updated": "2026-12-02",
+      "updated": "2026-12-30",
       "title": "Cara membuka situs web di jendela mengambang di atas aplikasi lain di Android",
       "desc": "Biarkan situs web atau video tetap di layar saat Anda memakai aplikasi lain. Tiga cara membuat jendela browser mengambang di Android: tampilan pop-up, gambar-dalam-gambar, dan browser mengambang.",
       "intro": "Anda sedang mengobrol dan ingin peta atau halaman produk di samping percakapan, atau Anda sedang mencatat dan ingin video kuliah tetap di layar. Berpindah aplikasi mengganti seluruh layar, dan setiap kali Anda kehilangan posisi terakhir. Android punya beberapa cara agar halaman web tetap mengambang di atas aplikasi lain. Berikut caranya, dari yang tidak perlu memasang apa pun sampai browser mengambang.",
@@ -989,13 +998,13 @@
         {
           "h": "Yang tidak bisa dilakukan tampilan pop-up",
           "p": [
-            "Tidak perlu memasang apa pun, tetapi seluruh browser masuk ke jendela, lengkap dengan bilah alamat dan bilah alatnya, sehingga jendela kecil hanya menyisakan sedikit ruang untuk halaman. Tidak ada daftar situs yang bisa dibuka sekali ketuk, dan nama menunya sedikit berbeda antarmodel dan versi One UI. Ponsel Android lain mungkin menawarkan layar terpisah sebagai gantinya, yang membagi layar jadi dua alih-alih membuat jendela mengambang."
+            "Tidak perlu memasang apa pun, tetapi seluruh browser masuk ke jendela, lengkap dengan bilah alamat dan bilah alatnya, sehingga jendela kecil hanya menyisakan sedikit ruang untuk halaman. Tidak ada daftar situs yang bisa dibuka sekali ketuk, dan nama menunya sedikit berbeda antarmodel dan versi One UI. Ponsel Android lain punya layar terpisah, yang membagi layar alih-alih membuat jendela mengambang. Android 17 menambahkan gelembung, di Pixel lebih dulu: tekan lama ikon aplikasi untuk membuka aplikasi di jendela mengambang. Gelembung mengecil menjadi ikon saat Anda mengetuk di luarnya."
           ]
         },
         {
           "h": "Cara 2: gambar-dalam-gambar di aplikasi YouTube",
           "p": [
-            "Jika Anda hanya ingin satu video YouTube di layar, tekan Beranda saat video diputar dan video akan mengecil menjadi jendela gambar-dalam-gambar kecil. Bisa atau tidaknya bergantung pada paket dan wilayah Anda, dan cara ini hanya untuk video YouTube, bukan situs web atau situs video lain."
+            "Jika Anda hanya ingin satu video YouTube di layar, tekan Beranda saat video diputar dan video akan mengecil menjadi jendela gambar-dalam-gambar kecil. Jika tidak terjadi apa-apa, pastikan gambar-dalam-gambar diizinkan untuk YouTube di setelan ponsel dan diaktifkan di aplikasi YouTube. YouTube mengatakan konten musik memerlukan langganan Premium. Cara ini hanya untuk video YouTube, bukan situs web atau situs video lain."
           ]
         },
         {
@@ -1021,7 +1030,7 @@
           "h": "Tonton videonya saja, atau buka tautan dari aplikasi apa pun",
           "p": [
             "Di halaman video, pilih “Video saja” di menu ⋮: hanya pemutar yang tersisa di jendela, jendela menyesuaikan bentuk video, dan pemutaran berlanjut dari posisi sebelumnya. Anda tetap bisa mengubah ukuran jendela saat video diputar.",
-            "Di aplikasi lain, bagikan tautan dan pilih “Jendela mengambang” (FloatWeb+). Tautan terbuka di jendela di atas aplikasi yang sedang Anda pakai; tautan video langsung terbuka dalam mode video saja. Anda juga bisa membuka beberapa situs di jendela terpisah, dan menaruh situs di layar utama dengan ikonnya sendiri agar bisa dibuka mengambang sekali ketuk. Jika tidak ingin jendela bergeser tanpa sengaja, aktifkan “Kunci jendela” di menu ⋮."
+            "Di aplikasi lain, bagikan tautan dan pilih “Jendela mengambang” (FloatWeb+). Tautan terbuka di jendela di atas aplikasi yang sedang Anda pakai; tautan video langsung terbuka dalam mode video saja. Dengan Pro, Anda juga bisa membuka beberapa situs di jendela terpisah; versi gratis membuka satu jendela. Anda bisa menaruh situs di layar utama dengan ikonnya sendiri agar bisa dibuka mengambang sekali ketuk. Jika tidak ingin jendela bergeser tanpa sengaja, ketuk gembok di bilah judul."
           ]
         }
       ],
@@ -1040,7 +1049,7 @@
         },
         {
           "q": "Apakah FloatWeb+ melihat situs yang saya kunjungi?",
-          "a": "Tidak. Tidak ada akun dan tidak ada server. Situs yang Anda simpan, cookie, dan data login tetap di ponsel Anda."
+          "a": "Tidak. Aplikasi tidak mengumpulkan alamat situs yang Anda buka, dan cookie serta data login tetap di ponsel Anda. Jika Anda mengaktifkan sinkronisasi, yang merupakan fitur Pro, situs yang Anda simpan beserta setelannya disimpan di folder aplikasi privat di Google Drive Anda sendiri. Situs web yang Anda buka mengikuti kebijakan privasinya masing-masing."
         }
       ]
     },
@@ -1724,6 +1733,1823 @@
         {
           "q": "Apakah ada penggaris baca gratis untuk Windows?",
           "a": "Reading Mask gratis di Microsoft Store, dan Dismantle gratis untuk penggunaan pribadi. ReadFocus+ punya versi gratis dan Pro berbayar."
+        }
+      ]
+    },
+    "compare-floating-timer-apps-android": {
+      "app": "floattimer",
+      "updated": "2026-12-30",
+      "title": "Perbandingan aplikasi timer mengambang Android: 7 aplikasi, jumlah timer sekaligus, dan iklan",
+      "desc": "Perbandingan Floating Stopwatch Timer, Floating Timer, Floty, Floating Multi Timer, Floating Clock & Timer Overlay, FloatTimer+, dan Over Timer: apa yang mengambang, berapa banyak sekaligus, dan apa yang gratis.",
+      "intro": "Tentukan dulu berapa timer yang Anda perlukan di layar pada saat bersamaan. Untuk beberapa timer sekaligus tanpa membayar, lihat Floating Multi Timer Stopwatch, yang bisa menampilkan hingga 10 dan memuat iklan. Untuk satu timer atau stopwatch sederhana tanpa iklan, Floating Timer atau Over Timer sudah cukup. Pilih FloatTimer+ jika Anda ingin ketukan menembus timer ke game atau video di bawahnya, penghitung angka di samping timer, atau timer yang sama di PC Windows. Versi gratisnya menampilkan satu panel mengambang dalam satu waktu.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatTimer+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halamannya tidak menjelaskan hal itu. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Yang bisa mengambang",
+              "Berapa banyak sekaligus",
+              "Iklan",
+              "Versi berbayar"
+            ],
+            "rows": [
+              [
+                "Floating Stopwatch Timer",
+                "1 jt+",
+                "Stopwatch, hitung mundur",
+                "Beberapa; batas versi gratis tidak disebutkan",
+                "Ya",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "Floating Timer",
+                "100 rb+",
+                "Hitung mundur, stopwatch",
+                "Hingga 2; lebih banyak di Premium",
+                "Tidak",
+                "Premium"
+              ],
+              [
+                "Floty",
+                "100 rb+",
+                "Timer, stopwatch, jam, Pomodoro",
+                "Satu timer, satu stopwatch, dan satu jam; tanpa batas di Pro",
+                "Ada, hilang di Pro",
+                "Pro"
+              ],
+              [
+                "Floating Clock & Timer Overlay",
+                "10 rb+",
+                "Jam, timer, stopwatch, Pomodoro",
+                "Beberapa di Premium",
+                "Ya",
+                "Premium"
+              ],
+              [
+                "Floating Multi Timer Stopwatch",
+                "10 rb+",
+                "Timer, stopwatch, jam, penghitung",
+                "Hingga 10",
+                "Ya",
+                "Sekali bayar, menghilangkan iklan"
+              ],
+              [
+                "FloatTimer+ (aplikasi kami)",
+                "1 rb+",
+                "Timer, stopwatch, penghitung, jam",
+                "Satu; beberapa di Pro",
+                "Ada, hilang di Pro",
+                "Pro"
+              ],
+              [
+                "Over Timer",
+                "1 rb+",
+                "Timer dan satu stopwatch dalam satu gelembung",
+                "Beberapa berjalan bersamaan; ketuk tepi gelembung untuk berganti",
+                "Tidak",
+                "Tidak ada"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Beberapa timer di layar secara gratis: Floating Multi Timer Stopwatch.",
+            "Satu timer tanpa iklan: Over Timer, atau Floating Timer yang juga open source.",
+            "Timer di atas game atau video yang tidak boleh menghalangi ketukan: FloatTimer+. Jika “Teruskan sentuhan” aktif, ketukan sampai ke aplikasi di bawahnya. Fitur ini berfungsi untuk timer, stopwatch, penghitung, dan jam.",
+            "Timer yang mengabaikan ketukan tak sengaja: Floty. Safe Mode-nya, bagian dari Pro, meminta tekan lama sebelum timer dijeda.",
+            "Waktu putaran (lap): Over Timer, Floating Multi Timer Stopwatch, atau Floating Clock & Timer Overlay.",
+            "Pomodoro dengan waktu fokus dan istirahat: Floty atau Floating Clock & Timer Overlay.",
+            "Menghitung repetisi atau skor: FloatTimer+ atau Floating Multi Timer Stopwatch.",
+            "Timer yang sama di PC Windows: FloatTimer+. Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama, dan Pro juga menyinkronkan timer Anda di antara keduanya."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatTimer+",
+          "p": [
+            "Versi gratis hanya menampilkan satu panel mengambang dalam satu waktu. Anda tetap bisa membuat dan menjalankan timer sebanyak yang Anda mau; yang lain terus menghitung di dalam aplikasi. Peringatan layar penuh, suara peringatan milik Anda sendiri, dan pengulangan otomatis adalah fitur Pro. Stopwatch tidak mencatat waktu putaran, dan tidak ada mode Pomodoro yang otomatis berganti antara fokus dan istirahat. Versi gratis menampilkan iklan. Unduhannya jauh lebih sedikit daripada Floating Stopwatch Timer, dan tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Yang dibutuhkan semua timer mengambang dari Android",
+          "p": [
+            "Setiap aplikasi yang mengambang di atas aplikasi lain memerlukan izin “Tampilkan di atas aplikasi lain”. Jika timer tidak muncul, periksa izin itu dulu di Setelan > Aplikasi.",
+            "Meneruskan ketukan juga ada batasnya. Di Android 12 dan yang lebih baru, ketukan sampai ke aplikasi di bawahnya hanya jika panel sedikit tembus pandang, dengan opasitas sekitar 80% atau kurang. Karena itu, timer yang meneruskan ketukan selalu tampak sedikit pudar."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatTimer+",
+          "p": [],
+          "steps": [
+            "Pasang FloatTimer+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
+            "Tambahkan timer, pilih preset seperti 5 atau 25 menit, lalu ketuk “Simpan dan mulai”.",
+            "Buka aplikasi yang ingin Anda pakai dan seret panel ke tempat yang Anda suka. Ketuk ⌄ di panel untuk menyembunyikan bilah judul atau menciutkannya jadi ikon."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi timer mengambang terbaik untuk Android?",
+          "a": "Tergantung berapa banyak yang Anda perlukan di layar. Floating Multi Timer Stopwatch menampilkan hingga 10 dengan iklan. Over Timer dan Floating Timer tidak punya iklan dan cocok untuk satu timer dalam satu waktu. FloatTimer+ cocok jika Anda ingin ketukan menembus timer, butuh penghitung juga, atau ingin versi Windows."
+        },
+        {
+          "q": "Bagaimana cara menjalankan beberapa timer sekaligus di layar Android sambil memakai aplikasi lain?",
+          "a": "Floating Multi Timer Stopwatch menampilkan hingga 10. Floating Timer menampilkan hingga 2, dan lebih banyak dengan Premium. FloatTimer+ menampilkan beberapa sekaligus dengan Pro; di versi gratis, satu tampil di layar sementara yang lain tetap berjalan di aplikasi."
+        },
+        {
+          "q": "Apakah ada timer mengambang untuk game Android yang tidak menghalangi ketukan saya?",
+          "a": "Ada. FloatTimer+ punya “Teruskan sentuhan”, yang meneruskan ketukan ke game di bawah timer. Untuk memindahkan timer, seret pegangan kecil di bagian atasnya. Jika Anda hanya ingin timer tidak terjeda tanpa sengaja, Floty punya Safe Mode di versi Pro-nya."
+        },
+        {
+          "q": "Apakah ada aplikasi timer yang bisa dipakai di Android dan Windows?",
+          "a": "FloatTimer+ punya aplikasi Android dan aplikasi Windows. Pro berlaku di keduanya dengan akun Google yang sama dan bisa menyinkronkan timer Anda. Anda juga bisa memindahkannya dengan file cadangan."
+        }
+      ]
+    },
+    "compare-always-on-top-timers-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Perbandingan timer yang selalu di atas untuk Windows: 7 alat, dari aplikasi Jam hingga kartu mengambang",
+      "desc": "Perbandingan Jam Windows, Hourglass, SnapTimer, MultiTimer, Hot Alarm Clock, Timing = Everything, dan FloatTimer+: apa yang tetap di atas, berapa banyak sekaligus, dan apa yang gratis.",
+      "intro": "Coba dulu aplikasi Jam bawaan Windows. Tombol “Keep on top” menempatkan satu timer atau stopwatch di jendela kecil di atas semuanya, dan tidak perlu biaya. Jika Anda ingin beberapa hitung mundur di layar secara gratis, pilih Hourglass. Jika Anda ingin timer, stopwatch, penghitung, dan jam berupa kartu kecil yang tidak mengambil fokus dan bisa ditembus klik, pilih FloatTimer+. Versi gratisnya menampilkan satu kartu mengambang dalam satu waktu.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatTimer+, salah satu alat di bawah. Informasi tentang alat lain berasal dari halaman Microsoft Store atau Steam dan situs web masing-masing, diperiksa pada 30 Desember 2026. Halaman bantuan Microsoft yang kami baca tidak menyebutkan “Keep on top”, jadi untuk tombol itu kami memakai panduan dari Windows Central. Urutannya menurut abjad."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Alat",
+              "Yang tetap di atas",
+              "Berapa banyak sekaligus",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "FloatTimer+ (aplikasi kami)",
+                "Timer, stopwatch, penghitung, dan jam berupa kartu",
+                "Satu; beberapa di Pro",
+                "Versi gratis, dan Pro berbayar"
+              ],
+              [
+                "Hot Alarm Clock",
+                "Timer, stopwatch, dan jam di jendela mengambang",
+                "Beberapa",
+                "Berbayar, dengan uji coba 30 hari"
+              ],
+              [
+                "Hourglass",
+                "Timer hitung mundur",
+                "Beberapa, masing-masing di jendelanya sendiri",
+                "Gratis"
+              ],
+              [
+                "MultiTimer",
+                "Tampilan mini berisi timer Anda yang aktif dan yang sudah selesai",
+                "Semua dalam satu jendela kecil",
+                "Gratis diunduh"
+              ],
+              [
+                "SnapTimer",
+                "Hitung mundur, atau stopwatch",
+                "Satu; situsnya menyarankan mematikan mode selalu di atas jika ingin lebih",
+                "Gratis"
+              ],
+              [
+                "Timing = Everything",
+                "Stopwatch dan hitung mundur",
+                "Sebanyak yang Anda butuhkan",
+                "Berbayar, di Steam"
+              ],
+              [
+                "Jam Windows",
+                "Satu timer atau stopwatch",
+                "Satu jendela kecil",
+                "Gratis, bagian dari Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Satu timer sekarang juga, tanpa memasang apa pun: Jam Windows.",
+            "Beberapa hitung mundur secara gratis: Hourglass. Ketik “5 minutes” atau jam tertentu, lalu tekan Enter.",
+            "Anda sedang mengetik atau presentasi dan timer tidak boleh mengambil fokus: FloatTimer+. Mengeklik kartu tidak memindahkan kursor Anda, dan “Klik tembus” meneruskan klik ke jendela di bawahnya.",
+            "Beberapa stopwatch saat bermain game, masing-masing dengan tombolnya sendiri: Timing = Everything.",
+            "Langkah-langkah yang mulai berurutan: MultiTimer.",
+            "Perlu alarm, pengingat, dan daftar tugas juga: Hot Alarm Clock.",
+            "Alat yang bisa dijalankan dari USB: SnapTimer, atau versi portabel Hourglass.",
+            "Timer yang sama di ponsel Android: FloatTimer+ juga punya aplikasi Android. Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama dan menyinkronkan timer Anda."
+          ]
+        },
+        {
+          "h": "Yang sudah bisa dilakukan Windows",
+          "p": [
+            "Di aplikasi Jam, buka Timer atau Stopwatch, mulai, lalu klik “Keep on top”. Klik “Back to full view” untuk kembali. Ini cukup untuk satu rapat atau satu ujian.",
+            "Anda juga bisa menyematkan timer yang tidak punya opsi selalu di atas. PowerToys, alat gratis dari Microsoft, punya “Always On Top”: klik jendela timer dan tekan Win+Ctrl+T. Tombol yang sama melepas sematannya.",
+            "Tidak ada jendela timer yang bisa tampil di atas game dalam mode layar penuh eksklusif. Ubah game ke mode tanpa bingkai (borderless) atau mode jendela, dan timer akan terlihat lagi."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatTimer+",
+          "p": [
+            "Versi gratis hanya menampilkan satu kartu mengambang dalam satu waktu, sedangkan Hourglass menampilkan beberapa secara gratis. Anda tetap bisa membuat dan menjalankan timer sebanyak yang Anda mau di aplikasi. Pengulangan otomatis, peringatan layar penuh, dan suara peringatan milik Anda sendiri adalah fitur Pro. Stopwatch tidak mencatat waktu putaran. Tidak ada timer tunggal yang memenuhi layar untuk ruang kelas; Hourglass dan SnapTimer lebih sederhana jika Anda hanya butuh hitung mundur. Tidak ada versi Mac."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatTimer+",
+          "p": [],
+          "steps": [
+            "Pasang FloatTimer+ dari Microsoft Store. Aplikasi tinggal di baki sistem.",
+            "Tambahkan timer, stopwatch, penghitung, atau jam, lalu tampilkan mengambang.",
+            "Seret kartu ke tempat yang Anda mau. Tekan Ctrl+Alt+P untuk memulai atau menjeda, dan Ctrl+Alt+K untuk menyembunyikan kartu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apakah ada timer Windows yang selalu tampil di atas jendela lain?",
+          "a": "Ada. Aplikasi Jam di Windows punya tombol “Keep on top” untuk satu timer atau stopwatch. Hourglass, SnapTimer, Hot Alarm Clock, dan FloatTimer+ juga bisa tetap di atas jendela lain."
+        },
+        {
+          "q": "Apa stopwatch yang bagus dan selalu di atas untuk PC Windows?",
+          "a": "Untuk satu stopwatch, pakai Stopwatch di Jam Windows dengan “Keep on top”. Untuk beberapa stopwatch dengan tombol masing-masing, lihat Timing = Everything. FloatTimer+ menampilkan stopwatch sebagai kartu kecil yang tidak mengambil fokus dari program yang sedang Anda pakai."
+        },
+        {
+          "q": "Bagaimana agar hitung mundur tetap terlihat di PC saat presentasi atau ujian?",
+          "a": "Jika hanya Anda yang perlu melihatnya, pakai Jam Windows dengan “Keep on top”, atau kartu FloatTimer+ di sudut layar. Jika seluruh ruangan perlu melihatnya, pakai timer yang memenuhi layar. Hourglass dan Hot Alarm Clock punya mode layar penuh."
+        },
+        {
+          "q": "Bisakah klik menembus timer yang selalu di atas?",
+          "a": "Di FloatTimer+, bisa. Aktifkan “Klik tembus” di menu ⋮ kartu dan klik akan sampai ke jendela di bawahnya. Untuk mematikannya, pakai menu ⋮ atau ⌄ di bilah judul atau pegangan atas kartu. Hot Alarm Clock hanya bisa melakukannya untuk jam analog transparannya, saat Anda menguncinya. Kami tidak menemukan opsi ini di halaman kelima alat lainnya."
+        }
+      ]
+    },
+    "compare-crypto-ticker-apps-android": {
+      "app": "floatcrypto",
+      "updated": "2026-12-30",
+      "title": "Perbandingan ticker harga kripto mengambang untuk Android: 7 aplikasi, overlay, widget, dan peringatan harga",
+      "desc": "Perbandingan FloatCrypto+, FloatDot, OKX, Gate, CoinMarketCap, Bitcoin Ticker Widget, dan Simple Crypto Widget: mana yang menampilkan harga di atas aplikasi lain, dan mana yang memerlukan aplikasi bursa.",
+      "intro": "Jika Anda sudah memakai OKX atau Gate, coba dulu jendela harga mengambang di dalam aplikasi itu: gratis dan menampilkan harga bursa itu sendiri. Jika Anda ingin ticker mengambang tanpa aplikasi bursa atau akun, pilih FloatCrypto+. Jika melihat harga di layar utama sudah cukup, widget layar utama seperti Simple Crypto Widget lebih sederhana dan tidak menutupi apa pun.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatCrypto+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play dan halaman bantuan masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami. Harga di semua aplikasi ini hanya sebagai informasi, dan tidak ada isi di sini yang merupakan saran investasi."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Mengambang di atas aplikasi lain",
+              "Jenis aplikasi",
+              "Peringatan harga",
+              "Iklan"
+            ],
+            "rows": [
+              [
+                "CoinMarketCap",
+                "10 jt+",
+                "Punya widget harga mengambang untuk daftar pantauan; panduannya hanya menjelaskan pemakaian di bagian lain CoinMarketCap",
+                "Pelacak harga dengan berita dan portofolio",
+                "Ya",
+                "Ya"
+              ],
+              [
+                "Gate",
+                "10 jt+",
+                "Ya, diaktifkan di dalam aplikasi",
+                "Aplikasi bursa",
+                "Tidak disebutkan",
+                "Tidak tercantum di halaman toko"
+              ],
+              [
+                "OKX",
+                "10 jt+",
+                "Ya, diaktifkan di dalam aplikasi",
+                "Aplikasi bursa",
+                "Tidak disebutkan",
+                "Tidak tercantum di halaman toko"
+              ],
+              [
+                "Bitcoin Ticker Widget",
+                "1 jt+",
+                "Tidak disebutkan; widget layar utama dan layar kunci",
+                "Pelacak harga dengan grafik",
+                "Ya",
+                "Ada, hilang di Pro"
+              ],
+              [
+                "Simple Crypto Widget",
+                "100 rb+",
+                "Tidak, widget layar utama",
+                "Hanya widget, open source",
+                "Tidak disebutkan",
+                "Tidak tercantum di halaman toko"
+              ],
+              [
+                "FloatCrypto+ (aplikasi kami)",
+                "500+",
+                "Ya",
+                "Ticker harga, tanpa trading",
+                "Ya",
+                "Ya, di versi gratis"
+              ],
+              [
+                "FloatDot",
+                "100+",
+                "Ya, sebagai teks bergulir pada titik kecil",
+                "Banyak alat kecil, kripto salah satunya",
+                "Untuk saham, emas, dan perak; tidak disebutkan untuk kripto",
+                "Tidak tercantum di halaman toko"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Anda trading di OKX: widget mengambangnya bisa menampilkan pasangan yang Anda pilih, juga laba atau rugi posisi yang sedang terbuka.",
+            "Anda trading di Gate: jendela mengambangnya menampilkan 3 sampai 8 pasar per halaman dan bisa berganti halaman sendiri. Anda bisa mengatur ukuran font dan transparansinya.",
+            "Anda tidak mau aplikasi bursa dan tidak mau mendaftar: FloatCrypto+. Aplikasi ini menampilkan beberapa koin dalam satu baris dengan harga, perubahan 24 jam, atau keduanya, dan juga punya widget layar utama.",
+            "Emas, minyak, dan token saham AS di samping koin Anda: FloatCrypto+. Harga sahamnya berasal dari token di Binance, bukan dari bursa saham itu sendiri.",
+            "Harga di layar utama saja: Simple Crypto Widget menampilkan harga dari lebih dari 80 bursa. FloatCrypto+ dan Bitcoin Ticker Widget juga punya widget.",
+            "Buku order, transaksi langsung, dan portofolio: Bitcoin Ticker Widget.",
+            "Cuaca, pengingat, dan berita di titik mengambang yang sama: FloatDot.",
+            "Ticker yang sama di PC: FloatCrypto+ juga punya aplikasi Windows, dan Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatCrypto+",
+          "p": [
+            "Aplikasi ini hanya ticker harga. Anda tidak bisa trading, melihat posisi, atau melacak portofolio. Harga diperiksa secara berkala, setiap 30 detik di versi gratis dan setiap 10 detik di Pro, jadi untuk trading cepat pakailah aplikasi bursa Anda sendiri. Aplikasi ini memantau hingga 5 item di versi gratis dan hingga 10 di Pro. Versi gratis punya 1 peringatan harga dan menampilkan iklan. Koin yang tidak diperdagangkan di Binance mungkin tidak ada di daftar. Unduhannya jauh lebih sedikit daripada aplikasi bursa. Tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Mengapa ticker mengambang bisa berhenti atau macet di Android",
+          "p": [
+            "Setiap jendela mengambang memerlukan izin “Tampilkan di atas aplikasi lain”. Di sebagian ponsel namanya “Muncul di atas”. Aplikasi juga harus tetap berjalan di latar belakang. Gate dan OKX sama-sama menyebutkan hal ini di halaman bantuannya, dan OKX menyarankan untuk mematikan pengoptimalan baterai bagi aplikasinya. Setelan yang sama patut diperiksa untuk aplikasi mana pun di sini jika harga berhenti diperbarui."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatCrypto+",
+          "p": [],
+          "steps": [
+            "Pasang FloatCrypto+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
+            "Tambahkan koin yang Anda ikuti dan aktifkan “Tampilkan harga koin di layar”.",
+            "Seret ticker ke tempat yang Anda mau. Di Pengaturan, pilih apakah ticker menampilkan harga, perubahan %, atau keduanya, lalu atur ukuran teks dan opasitasnya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi terbaik untuk menampilkan harga Bitcoin di atas aplikasi lain di Android?",
+          "a": "Jika Anda memakai OKX atau Gate, jendela mengambang bawaannya adalah pilihan yang wajar. Jika Anda tidak ingin aplikasi bursa atau akun, FloatCrypto+ menampilkan Bitcoin dan koin lain di atas aplikasi apa pun dan punya peringatan harga."
+        },
+        {
+          "q": "Bisakah saya melihat harga kripto sambil menonton YouTube atau bermain game?",
+          "a": "Bisa, dengan aplikasi yang mengambang di atas aplikasi lain, seperti FloatCrypto+, OKX, Gate, atau FloatDot. Widget layar utama langsung tertutup begitu Anda membuka aplikasi lain."
+        },
+        {
+          "q": "Bisakah saya mendapat peringatan harga Bitcoin tanpa akun bursa?",
+          "a": "Bisa. FloatCrypto+ tidak memerlukan akun dan memberi tahu Anda saat koin naik di atas atau turun di bawah target Anda. CoinMarketCap dan Bitcoin Ticker Widget juga mencantumkan peringatan harga."
+        },
+        {
+          "q": "Apakah harga di aplikasi-aplikasi ini real-time?",
+          "a": "Tidak persis. Setiap aplikasi memakai sumber dan interval pembaruan sendiri, jadi koin yang sama bisa menampilkan harga yang sedikit berbeda. Anggap harga itu sebagai informasi dan periksa bursa Anda sebelum mengambil tindakan berdasarkan harga."
+        }
+      ]
+    },
+    "compare-crypto-tickers-windows": {
+      "app": "floatcryptowin",
+      "updated": "2026-12-30",
+      "title": "Perbandingan ticker harga kripto untuk Windows: 6 cara menjaga harga tetap di layar",
+      "desc": "Perbandingan BitTab, BTC Widget Pro, Coin & Stock Monitor, Finance Toolbar, FloatCrypto+, dan TrenchHQ: di mana harga tampil di layar, peringatan, sumber data, dan apa yang gratis.",
+      "intro": "Untuk satu baris ramping berisi harga koin di atas setiap jendela, dengan peringatan harga dan grafik, pilih FloatCrypto+. Untuk token on-chain, aktivitas wallet, dan beberapa panel, pilih TrenchHQ yang gratis dan open source. Jika Anda ingin harga tampil di bilah tugas Windows 11 itu sendiri, pakai mod Coin & Stock Monitor. Jika Anda lebih banyak mengikuti saham dan ingin bilah bergulir selebar layar, lihat Finance Toolbar.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatCrypto+, salah satu alat di bawah. Informasi tentang alat lain berasal dari halaman Microsoft Store, situs web resmi, dan halaman kode sumber yang dipublikasikan, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya menurut abjad. Harga di semua alat ini hanya sebagai informasi, dan tidak ada isi di sini yang merupakan saran investasi."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Alat",
+              "Di mana harga tampil",
+              "Yang dipantau",
+              "Peringatan harga",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "BitTab",
+                "Bilah di bagian atas atau bawah layar, atau kotak yang bisa diletakkan di mana saja",
+                "Koin dari 60+ bursa, harga NFT",
+                "Ya",
+                "Versi gratis dengan iklan dan batas jumlah item, serta lisensi Pro tahunan"
+              ],
+              [
+                "BTC Widget Pro",
+                "Widget desktop yang bisa menjadi jendela mengambang di atas jendela lain",
+                "Ratusan pasangan kripto",
+                "Ya",
+                "Berbayar"
+              ],
+              [
+                "Coin & Stock Monitor",
+                "Di sisi kiri bilah tugas Windows 11",
+                "Hingga 4 koin atau saham",
+                "Tidak disebutkan",
+                "Gratis, open source, berjalan di Windhawk"
+              ],
+              [
+                "Finance Toolbar",
+                "Bilah bergulir atau tetap yang bisa disematkan di atas",
+                "Saham, mata uang, dan kripto dari Yahoo Finance",
+                "Ya",
+                "Berbayar"
+              ],
+              [
+                "FloatCrypto+ (aplikasi kami)",
+                "Ticker satu baris di atas setiap jendela",
+                "Koin di Binance, emas, minyak, dan token saham AS",
+                "Ya",
+                "Versi gratis, dan Pro berbayar"
+              ],
+              [
+                "TrenchHQ",
+                "Overlay mengambang atau panel di tepi layar",
+                "Koin di 13 bursa, pool on-chain, wallet, feed X",
+                "Tidak disebutkan",
+                "Gratis, open source"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Ticker kecil yang tidak mengganggu saat mengetik: FloatCrypto+. Ticker ini tidak pernah mengambil kursor dari program yang sedang Anda pakai, dan bisa dilipat menjadi ikon kecil di tepi layar.",
+            "Token baru yang belum ada di bursa besar: TrenchHQ. Alat ini memantau pool di Solana, Ethereum, Base, BNB Smart Chain, dan Robinhood Chain. Sebagian feed ini memerlukan kunci penyedia data milik Anda sendiri.",
+            "Tidak mau ada yang mengambang sama sekali: Coin & Stock Monitor menampilkan harga di bilah tugas. Mod ini hanya berfungsi di bilah tugas horizontal pada monitor utama.",
+            "Saham dulu, kripto kemudian: Finance Toolbar.",
+            "Laba dan rugi aset yang Anda pegang: BitTab, atau Finance Toolbar untuk daftar saham.",
+            "Daftar pantauan yang sama di ponsel: FloatCrypto+ juga punya aplikasi Android. Pro menjaga daftar pantauan dan peringatan harga tetap sama di keduanya, dan Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama.",
+            "Memakai Mac: Finance Toolbar punya versi Mac."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatCrypto+",
+          "p": [
+            "Harga berasal dari Binance, dengan CoinGecko sebagai cadangan, jadi Anda tidak bisa memilih bursa lain, dan koin yang tidak diperdagangkan di Binance mungkin tidak ada di daftar. Aplikasi ini tidak memantau pool on-chain, wallet, atau NFT, dan tidak punya portofolio atau perhitungan laba. Harga diperiksa setiap 30 detik di versi gratis dan setiap 10 detik di Pro. Aplikasi ini memantau hingga 5 item di versi gratis dan hingga 10 di Pro, dan versi gratis punya 1 peringatan harga serta grafik 1 hari. Klik tidak menembus ticker, jadi seret ticker ke tempat yang kosong. Tidak ada versi Mac."
+          ]
+        },
+        {
+          "h": "Bisakah Windows melakukannya sendiri?",
+          "p": [
+            "Windows tidak punya ticker harga bawaan yang tetap di atas jendela lain. PowerToys, alat gratis dari Microsoft, cukup mendekati: buka grafik bursa Anda di jendela browser kecil tersendiri dan tekan Win+Ctrl+T, lalu jendela itu tetap di atas. Cara ini memakan tempat lebih banyak daripada ticker dan tidak punya peringatan harga sendiri, tetapi Anda melihat halaman yang persis biasa Anda pakai."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatCrypto+",
+          "p": [],
+          "steps": [
+            "Pasang FloatCrypto+ dari Microsoft Store dan tambahkan koin yang ingin Anda ikuti.",
+            "Tekan Ctrl+Alt+B untuk menampilkan ticker, lalu seret ke tempat yang Anda suka.",
+            "Untuk mendapat peringatan harga, buka menu ⋮ koin di daftar pantauan dan tetapkan target di atas atau di bawah harga saat ini."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana agar harga Bitcoin selalu tampil di atas di Windows?",
+          "a": "Pakai ticker yang tetap di atas jendela lain, seperti FloatCrypto+, TrenchHQ, atau BTC Widget Pro. Di FloatCrypto+, tambahkan Bitcoin dan tekan Ctrl+Alt+B untuk menampilkan atau menyembunyikan ticker."
+        },
+        {
+          "q": "Bisakah harga kripto ditampilkan di bilah tugas Windows 11?",
+          "a": "Windows tidak punya pengaturan untuk ini. Mod Coin & Stock Monitor untuk Windhawk menampilkan hingga 4 harga di sisi kiri bilah tugas. Anda juga bisa meletakkan ticker FloatCrypto+ atau TrenchHQ tepat di atas bilah tugas."
+        },
+        {
+          "q": "Apakah ada ticker kripto gratis untuk Windows?",
+          "a": "TrenchHQ dan Coin & Stock Monitor gratis dan open source. FloatCrypto+ dan BitTab punya versi gratis dan Pro berbayar. FloatCrypto+ versi Windows tidak menampilkan iklan."
+        },
+        {
+          "q": "Apakah ticker ini memerlukan akun bursa saya?",
+          "a": "FloatCrypto+, TrenchHQ, dan BitTab menyatakan tidak memerlukan login bursa untuk menampilkan harga. Jangan pernah memasukkan kata sandi bursa atau frasa pemulihan wallet ke ticker harga."
+        }
+      ]
+    },
+    "compare-photo-redaction-apps-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Perbandingan aplikasi untuk menyembunyikan info pribadi di foto di Android: 7 pilihan",
+      "desc": "Perbandingan Google Foto, Blur Face, PrivacyBlur, Pixelate, Redactify, PhotoCleaner+, dan Mask Shot: apa yang ditemukan otomatis, cara menutupinya, dan mana yang bisa membuka PDF.",
+      "intro": "Untuk satu atau dua hal di screenshot, mulailah dengan alat Redact di Google Foto, yang sudah ada di banyak ponsel. Untuk wajah saja, Blur Face atau PrivacyBlur lebih sederhana daripada aplikasi redaksi. Jika Anda mengirim kartu identitas, rekening koran, atau PDF dan ingin nomornya ditemukan otomatis, lihat PhotoCleaner+ atau Redactify. Untuk teks dan angka, pilih penutup padat, bukan blur, apa pun aplikasinya.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat PhotoCleaner+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing dan halaman bantuan Google sendiri, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Yang ditemukan otomatis",
+              "Cara menutupi",
+              "PDF",
+              "Iklan",
+              "Versi berbayar"
+            ],
+            "rows": [
+              [
+                "Google Foto",
+                "10 miliar+",
+                "Tidak disebutkan",
+                "Alat Redact di Markup, untuk memburamkan atau menghapus",
+                "Tidak disebutkan",
+                "Tidak",
+                "Tidak disebutkan"
+              ],
+              [
+                "Blur Face (Double Ape)",
+                "1 jt+",
+                "Wajah",
+                "Blur, mosaik, emoji",
+                "Tidak disebutkan",
+                "Ya",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "PrivacyBlur",
+                "1 jt+",
+                "Wajah",
+                "Blur, mosaik",
+                "Tidak disebutkan",
+                "Tidak",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "Pixelate",
+                "50 rb+",
+                "Wajah, blok teks",
+                "Mosaik, blur, penghitaman, dan filter lain",
+                "Tidak disebutkan",
+                "Ada, hilang di Pro",
+                "Pro, sekali bayar"
+              ],
+              [
+                "Redactify",
+                "1 rb+",
+                "Wajah, teks seperti nomor kartu dan nomor telepon",
+                "Bilah hitam, blur, mosaik",
+                "Ya, beberapa halaman",
+                "Tidak",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "PhotoCleaner+ (aplikasi kami)",
+                "100+",
+                "Nomor identitas, kartu, rekening, dan telepon, email, wajah, kode QR",
+                "Penutup padat warna apa pun, mosaik, blur",
+                "Ya, beberapa halaman; menyimpan sebagai PDF ada di Pro",
+                "Ya, di versi gratis",
+                "Pro"
+              ],
+              [
+                "Mask Shot",
+                "50+",
+                "Email, tautan, nomor kartu, kunci API, dan token",
+                "Blur, mosaik, penghitaman",
+                "Tidak disebutkan",
+                "Tidak",
+                "Premium"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Satu screenshot, sekarang juga: Google Foto. Buka foto, ketuk Edit > Markup > Redact. Di sebagian ponsel letaknya di Edit > Tools > Markup.",
+            "Wajah di foto bersama: Blur Face menemukan setiap wajah, bisa menutupinya dengan emoji, dan mengedit beberapa foto sekaligus. PrivacyBlur melakukan tugas dasar yang sama tanpa iklan.",
+            "Kartu identitas, rekening koran, atau chat yang berisi nomor: PhotoCleaner+ atau Redactify. Keduanya menyarankan apa yang perlu ditutup, dan Anda memeriksa hasilnya.",
+            "PDF dengan beberapa halaman: Redactify atau PhotoCleaner+. Hanya keduanya di daftar ini yang menyatakan bisa membuka PDF.",
+            "Screenshot kode atau alat developer: Mask Shot, yang mencari kunci API dan token akses.",
+            "Data lokasi juga: PhotoCleaner+ dan Redactify menyatakan bahwa salinan yang disimpan tidak memuat GPS dan detail kamera. PhotoCleaner+ juga bisa menghapus informasi itu saja, tanpa menutupi apa pun.",
+            "Ponsel dan PC: PhotoCleaner+ punya versi Windows, dan Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama."
+          ]
+        },
+        {
+          "h": "Mengapa penutup padat lebih aman daripada blur untuk teks",
+          "p": [
+            "Blur dan mosaik mencampur warna huruf, jadi hasilnya tetap bergantung pada apa yang tertulis. Perusahaan keamanan Bishop Fox merilis alat gratis bernama Unredacter yang menebak satu huruf demi satu huruf, membuat mosaik dari tebakan itu, lalu membandingkannya dengan gambar. Sarannya adalah memakai bilah hitam di seluruh teks, bukan yang lain. Ini tidak berarti setiap foto yang diblur bisa dibaca, tetapi penutup padat tidak memberi siapa pun kesempatan itu.",
+            "Stabilo atau spidol juga bisa tembus pandang meski tampak hitam. 9to5Mac menunjukkannya dengan spidol di iPhone: mencerahkan gambar memunculkan kembali teksnya. Jika Anda menutup sesuatu secara manual, pakai pena yang sepenuhnya tidak tembus pandang atau bentuk yang terisi penuh.",
+            "PhotoCleaner+ juga punya mosaik dan buram, dan keduanya dibuat kuat, tetapi aturan yang sama berlaku: tetap pakai “Solid”, yang merupakan setelan bawaan, untuk teks dan nomor identitas."
+          ]
+        },
+        {
+          "h": "Kekurangan PhotoCleaner+",
+          "p": [
+            "Ini aplikasi baru dengan unduhan yang jauh lebih sedikit daripada kebanyakan aplikasi lain di sini. Versi gratis menampilkan iklan, sedangkan menyimpan sebagai PDF, mencetak, dan daftar kata yang selalu disembunyikan ada di Pro. Aplikasi ini tidak menemukan semuanya: alamat jalan, misalnya, sebaiknya ditutup secara manual. Anda menutup satu foto atau satu PDF dalam satu waktu, tidak ada penutup emoji, dan aplikasi ini tidak mengedit video. Teks di PDF yang disimpan tidak bisa lagi dipilih atau dicari, karena setiap halaman menjadi gambar. Tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "Pasang PhotoCleaner+ dari Google Play dan ketuk “Buka file”, atau bagikan foto atau PDF ke aplikasi ini dari galeri Anda.",
+            "Periksa masker yang disarankan. Pindahkan, ubah ukuran, atau hapus, lalu tutup apa pun yang terlewat dengan “Kotak” atau “Pena”.",
+            "Ketuk “Ekspor”, lihat hasilnya, lalu simpan atau bagikan salinannya. File asli Anda tetap seperti semula."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi terbaik untuk menghitamkan informasi pribadi di foto di Android?",
+          "a": "Untuk yang cepat, pakai Redact di Google Foto. Jika Anda ingin nomor kartu, identitas, dan telepon ditemukan otomatis, atau perlu menutup bagian PDF, pakai PhotoCleaner+ atau Redactify. Untuk teks, pilih penutup padat, bukan blur."
+        },
+        {
+          "q": "Bisakah seseorang menghilangkan blur dari screenshot saya?",
+          "a": "Terkadang bisa, untuk teks. Bishop Fox telah menunjukkan bahwa huruf yang dimosaik bisa ditebak jika font dan ukurannya diketahui. Tidak mudah untuk setiap gambar, tetapi penutup padat menghindari risikonya. Google mengatakan bahwa saat Anda membagikan foto yang sudah disunting dengan Redact di Google Foto, orang lain tidak bisa membatalkan editan atau membuka piksel yang tersembunyi."
+        },
+        {
+          "q": "Aplikasi mana yang menyembunyikan info pribadi tanpa mengunggah foto saya?",
+          "a": "PhotoCleaner+, Redactify, Mask Shot, dan Blur Face menyatakan di halamannya bahwa foto diproses di ponsel dan tidak diunggah. PrivacyBlur menyatakan hal ini tentang deteksi wajahnya. Jika Anda mencadangkan ke Google Foto, foto aslinya mungkin masih ada di akun Anda, jadi periksa salinan mana yang Anda bagikan."
+        },
+        {
+          "q": "Bagaimana cara menutup nomor di kartu identitas sebelum mengirim fotonya?",
+          "a": "Buka foto di aplikasi redaksi, letakkan kotak padat di atas nomornya, perbesar untuk memeriksa tepinya, lalu kirim salinan baru, bukan aslinya. PhotoCleaner+ menyarankan kotak untuk nomor identitas, dan Anda bisa menambahkan kotak sendiri di atas wajah atau alamat. Tanyakan dulu bagian mana yang perlu dilihat pihak lain."
+        }
+      ]
+    },
+    "compare-redaction-tools-windows": {
+      "app": "photocleanerwin",
+      "updated": "2026-12-30",
+      "title": "Perbandingan alat untuk menutupi info di screenshot dan PDF di Windows: 7 pilihan",
+      "desc": "Perbandingan Greenshot, PDF24 Creator, PDFgear, PhotoCleaner+, ShareX, Snagit, dan Snipping Tool: apa yang ditemukan otomatis, apakah bisa menangani PDF, dan berapa biayanya.",
+      "intro": "Untuk email dan nomor telepon di screenshot, Snipping Tool sudah bisa melakukannya dengan “Quick redact”. Jika Anda membuat screenshot sepanjang hari, pakai program tangkapan layar: ShareX atau Greenshot gratis, dan Snagit menemukan data sensitif secara otomatis. Untuk PDF yang sisa teksnya harus tetap bisa dicari, mulailah dengan PDFgear. Jika Anda punya foto, hasil pindai, dan PDF sekaligus dan ingin nomor, wajah, dan kode QR ditemukan di PC Anda, PhotoCleaner+ cocok.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat PhotoCleaner+, salah satu alat di bawah. Informasi tentang alat lain berasal dari situs web resmi dan halaman bantuan masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya menurut abjad. Adobe Acrobat Pro juga sering direkomendasikan untuk PDF. Alat itu tidak ada di tabel karena kami tidak bisa membuka halaman bantuan Adobe untuk memeriksanya."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Alat",
+              "Bisa dipakai untuk",
+              "Yang ditemukan otomatis",
+              "Cara menutupi",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "Greenshot",
+                "Screenshot",
+                "Tidak disebutkan",
+                "Blur, mosaik",
+                "Gratis, open source"
+              ],
+              [
+                "PDF24 Creator",
+                "PDF",
+                "Setiap kemunculan kata yang Anda cari",
+                "Kotak; halaman diubah menjadi gambar",
+                "Gratis"
+              ],
+              [
+                "PDFgear",
+                "PDF",
+                "Kata yang Anda cari",
+                "Hitam atau warna lain; isinya dihapus",
+                "Gratis"
+              ],
+              [
+                "PhotoCleaner+ (aplikasi kami)",
+                "Foto, screenshot, PDF",
+                "Nomor identitas, kartu, rekening, dan telepon, email, wajah, kode QR",
+                "Penutup padat warna apa pun, mosaik, blur",
+                "Versi gratis, dan Pro berbayar"
+              ],
+              [
+                "ShareX",
+                "Screenshot",
+                "Tidak disebutkan",
+                "Blur, mosaik, penghapus pintar, bentuk terisi",
+                "Gratis, open source"
+              ],
+              [
+                "Snagit",
+                "Screenshot, gambar",
+                "Email, nomor telepon dan kartu, wajah, alamat, tanggal, dan lainnya",
+                "Bentuk padat, blur, mosaik",
+                "Langganan, dengan uji coba 15 hari"
+              ],
+              [
+                "Snipping Tool",
+                "Screenshot",
+                "Email dan nomor telepon",
+                "Quick redact; Anda juga bisa menggambar bentuk",
+                "Bawaan Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Screenshot cepat yang memuat email atau nomor telepon: Snipping Tool. Pilih “Text actions” > “Quick redact”, lalu tutup sisanya sendiri.",
+            "Banyak screenshot untuk panduan atau pekerjaan dukungan: Snagit jika Anda ingin datanya ditemukan otomatis, ShareX atau Greenshot jika Anda ingin alat gratis.",
+            "PDF yang ingin tetap menjadi dokumen sungguhan: PDFgear. Alat ini menyatakan menghapus teks atau gambar yang ditandai dari file, bukan hanya menutupinya.",
+            "Satu kata yang muncul berkali-kali di PDF: PDF24 Creator atau PDFgear, yang bisa mencarinya.",
+            "Kartu identitas, hasil pindai, foto, dan PDF di satu tempat: PhotoCleaner+. Anda juga bisa klik kanan file di File Explorer dan memilih “Bersihkan dengan PhotoCleaner+”.",
+            "Di ponsel juga: PhotoCleaner+ punya aplikasi Android, dan Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama. PDFgear juga punya aplikasi Android."
+          ]
+        },
+        {
+          "h": "Dua cara teks tersembunyi bisa muncul kembali",
+          "p": [
+            "Bentuk hitam yang digambar di atas teks di PDF bisa meninggalkan teksnya di dalam file. Siapa pun mungkin bisa memilih, menyalin, atau mencarinya. Pakai alat redaksi yang sesungguhnya, lalu uji file yang disimpan: cari kata yang disembunyikan, dan salin area itu ke Notepad.",
+            "Teks yang diblur atau dimosaik terkadang bisa ditebak. Perusahaan keamanan Bishop Fox merilis alat gratis, Unredacter, yang menebak huruf yang dimosaik satu per satu, dan menyarankan bilah hitam saja. TechSmith, pembuat Snagit, juga memperingatkan bahwa beberapa alat bisa membalikkan blur dan mosaik, dan menyarankan bentuk padat miliknya. Di ShareX, persegi panjang terisi adalah pilihan yang padat."
+          ]
+        },
+        {
+          "h": "Kekurangan PhotoCleaner+",
+          "p": [
+            "Aplikasi ini tidak membuat screenshot. Anda menangkap layar dengan alat lain dan menempelkannya dengan Ctrl+V. Menyimpan sebagai PDF, mencetak, dan daftar kata yang selalu disembunyikan ada di Pro; versi gratis menyimpan halaman sebagai gambar. Teks di PDF yang disimpan tidak bisa lagi dipilih atau dicari, karena setiap halaman menjadi gambar. Aplikasi ini tidak bisa membuka PDF yang dilindungi kata sandi. Teks dibaca dengan bahasa yang terpasang di Windows, jadi bahasa yang belum terpasang berarti ada teks yang terlewat, dan aplikasi ini tidak menemukan semuanya. Tidak ada versi Mac."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "Pasang PhotoCleaner+ dari Microsoft Store lalu buka foto atau PDF, seret ke jendelanya, atau tempel screenshot dengan Ctrl+V.",
+            "Periksa masker yang disarankan. Klik masker untuk mengaktifkan atau mematikannya, dan tutup apa pun yang terlewat.",
+            "Klik “Ekspor”, lihat hasilnya, lalu simpan, salin, atau bagikan salinannya. File asli Anda tidak berubah."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana cara menghitamkan teks di screenshot di Windows?",
+          "a": "Di Snipping Tool, buka screenshot dan pilih “Text actions” > “Quick redact” untuk menyembunyikan email dan nomor telepon. Untuk nama, nomor kartu, atau wajah, tutup dengan bentuk terisi di ShareX, atau pakai Snagit atau PhotoCleaner+ yang mencarinya untuk Anda. Perbesar dulu sebelum membagikan."
+        },
+        {
+          "q": "Apa cara gratis untuk menutupi isi PDF secara offline di Windows?",
+          "a": "PDFgear dan PDF24 Creator sama-sama gratis dan menyatakan bahwa file tetap di PC Anda. PDFgear menghapus isi yang ditandai. PDF24 mengubah halaman yang ditutupi menjadi gambar. Situs web PDF24 bekerja dengan cara lain: di sana, server di Jerman yang membuat file akhirnya."
+        },
+        {
+          "q": "Bisakah Snipping Tool menutupi semuanya?",
+          "a": "Tidak. Microsoft mengatakan “Quick redact” menyembunyikan alamat email dan nomor telepon. Nama, alamat, nomor kartu, dan wajah perlu ditutup secara manual, atau dengan alat yang mencarinya. Tidak ada alat yang menemukan semuanya, jadi selalu periksa gambarnya sendiri."
+        },
+        {
+          "q": "Apakah ada alat penutup info pribadi yang bisa dipakai di Windows dan Android?",
+          "a": "PhotoCleaner+ dibuat untuk menyembunyikan info pribadi di keduanya, di foto, screenshot, dan PDF. Pro yang dibeli di salah satunya berlaku di yang lain dengan akun Google yang sama."
+        }
+      ]
+    },
+    "compare-floating-browsers-android": {
+      "app": "floatweb",
+      "updated": "2026-12-30",
+      "title": "Perbandingan browser mengambang untuk Android: 7 aplikasi dan yang sudah bisa dilakukan ponsel Anda",
+      "desc": "Perbandingan Floating Apps, Overlays, Float Browser, Overlay Web, FloatWeb+, Orbit, dan Floating Browser, plus tampilan pop-up Samsung dan gelembung Android 17: jendela, iklan, dan versi berbayar.",
+      "intro": "Jika Anda hanya sesekali butuh halaman web di atas aplikasi lain, coba yang sudah ada di ponsel: tampilan pop-up di Samsung Galaxy, atau gelembung di Android 17. Jika Anda berulang kali membuka situs yang sama dan ingin masing-masing kembali di tempat dan ukurannya sendiri, FloatWeb+ cocok. Jika Anda lebih sering mengetuk tautan di chat dan ingin membacanya nanti, lihat Orbit. Jika Anda juga ingin kalkulator, catatan, atau widget mengambang, Floating Apps atau Overlays bisa lebih dari sekadar browser.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatWeb+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing, sedangkan informasi tentang Samsung dan Android berasal dari halaman Samsung dan Google sendiri, semuanya diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halamannya tidak menjelaskan hal itu. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Beberapa halaman sekaligus",
+              "Dilipat menjadi",
+              "Jendela tembus pandang",
+              "Iklan",
+              "Versi berbayar"
+            ],
+            "rows": [
+              [
+                "Floating Apps",
+                "10 jt+",
+                "Ya, beberapa jendela mengambang",
+                "Diciutkan, bentuknya tidak disebutkan",
+                "Ya",
+                "Ya",
+                "Ya, juga sebagai aplikasi berbayar terpisah"
+              ],
+              [
+                "Overlays",
+                "1 jt+",
+                "Ya, beberapa jendela mengambang",
+                "Gelembung",
+                "Ya",
+                "Ya",
+                "Pro"
+              ],
+              [
+                "Float Browser",
+                "500 rb+",
+                "Tidak disebutkan",
+                "Tepi kiri atau kanan layar",
+                "Tidak disebutkan",
+                "Ya",
+                "Tidak ditampilkan"
+              ],
+              [
+                "Overlay Web",
+                "100 rb+",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Ya",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "FloatWeb+ (aplikasi kami)",
+                "1 rb+",
+                "Satu jendela di versi gratis, lebih banyak dengan Pro",
+                "Ikon atau chip judul",
+                "Ya",
+                "Ya, tetapi tidak pernah di jendela mengambang",
+                "Pro"
+              ],
+              [
+                "Orbit",
+                "1 rb+",
+                "Ya, beberapa tautan dalam satu gelembung",
+                "Gelembung",
+                "Tidak disebutkan",
+                "Ya",
+                "Premium dan Pro"
+              ],
+              [
+                "Floating Browser - Multitask",
+                "500+",
+                "Ya, beberapa gelembung",
+                "Gelembung",
+                "Ya, 50% hingga 100%",
+                "Ya",
+                "Tidak ditampilkan"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Beberapa situs yang sama setiap hari: FloatWeb+. Setiap situs yang disimpan terbuka lagi di tempat terakhirnya, dan Anda bisa menaruh situs di layar utama dengan ikonnya sendiri.",
+            "Wiki, peta, atau panduan di atas game: FloatWeb+ atau Floating Browser - Multitask. Keduanya melipat halaman saat Anda membutuhkan seluruh layar.",
+            "Tautan dari chat untuk dibaca nanti: Orbit. Aplikasi ini bisa membuka tautan diam-diam di gelembung sementara Anda tetap di chat. Halamannya menyebutkan bahwa login, pembayaran, dan unduhan diserahkan ke browser utama Anda.",
+            "Lebih dari sekadar browser: Floating Apps dilengkapi lebih dari 41 aplikasi kecil, seperti catatan, kalkulator, dan penampil PDF. Overlays menambahkan widget mengambang, pintasan, dan pemicu otomatis.",
+            "Ketukan yang menembus jendela ke aplikasi di bawahnya: Overlays (click through) atau FloatWeb+ (“Teruskan sentuhan”).",
+            "Daftar situs yang sama di PC Windows: FloatWeb+ punya versi Windows. Sinkronisasi daftar adalah fitur Pro.",
+            "Tanpa memasang apa pun: tampilan pop-up Samsung, layar terpisah, atau gelembung Android 17, dijelaskan di bawah."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatWeb+",
+          "p": [
+            "Versi gratis membuka satu jendela mengambang dan menyimpan hingga 5 situs. Tidak ada tab di dalam jendela dan tidak ada mode baca, dan aplikasi ini tidak dimaksudkan untuk menggantikan browser utama Anda. Layar aplikasi itu sendiri menampilkan iklan di versi gratis; Pro menghilangkannya. Unduhannya jauh lebih sedikit daripada Floating Apps atau Overlays. Tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Yang bisa dilakukan ponsel Anda tanpa aplikasi",
+          "p": [
+            "Samsung Galaxy: buka Aplikasi terbaru, ketuk ikon browser Anda, lalu pilih “Open in pop-up view”. Anda bisa memindahkan dan mengubah ukuran jendela, atau menciutkannya menjadi ikon mengambang. Samsung mengatakan fitur ini tidak berfungsi di layar depan Galaxy Z Fold dan Z Flip.",
+            "Layar terpisah: dua aplikasi berbagi layar, jadi tidak ada yang mengambang dan masing-masing hanya mendapat sebagian. Di ponsel Pixel, buka aplikasi terbaru, ketuk ikon aplikasi, lalu pilih “Layar terpisah”. Tidak semua aplikasi mendukungnya.",
+            "Gelembung Android 17: tekan lama ikon aplikasi dan pilih opsi gelembung. Aplikasi terbuka di jendela mengambang, dan Anda bisa punya hingga lima. Saat Anda mengetuk di luarnya, jendela mengecil menjadi ikon, jadi halaman tidak tetap terbuka saat Anda memakai aplikasi di bawahnya. Google mengatakan fitur ini hadir di Pixel lebih dulu, lalu ponsel lain menyusul sepanjang 2026.",
+            "Pada ketiga cara ini, seluruh browser masuk ke jendela, lengkap dengan bilah alamat dan tombolnya. Browser mengambang menyisakan lebih banyak ruang untuk halaman dan mengingat situs Anda."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatWeb+",
+          "p": [],
+          "steps": [
+            "Pasang FloatWeb+ dari Google Play dan ketuk “Tambah situs” untuk memasukkan alamat web.",
+            "Ketuk situsnya dan izinkan “Tampilkan di atas aplikasi lain” saat diminta. Situs terbuka di jendela mengambang.",
+            "Seret bilah judul untuk memindahkan jendela dan sudutnya untuk mengubah ukuran. Ketuk ⌄ untuk menyembunyikan bilah judul atau menciutkan jendela menjadi ikon atau chip judul."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa browser mengambang terbaik untuk Android?",
+          "a": "Tergantung apa yang Anda buka. Untuk situs yang Anda kunjungi setiap hari, FloatWeb+ menyimpan daftarnya dan mengingat setiap jendela. Untuk tautan yang ingin dibaca nanti, Orbit mengumpulkannya di gelembung. Untuk sekumpulan alat mengambang yang di dalamnya ada browser, lihat Floating Apps atau Overlays."
+        },
+        {
+          "q": "Bagaimana cara membiarkan situs web tetap terbuka di atas aplikasi lain di Android?",
+          "a": "Pakai browser mengambang seperti FloatWeb+, atau di Samsung Galaxy buka browser Anda dalam tampilan pop-up dari Aplikasi terbaru. Browser mengambang memerlukan izin “Tampilkan di atas aplikasi lain”. Gelembung Android 17 juga membuat aplikasi mengambang, tetapi terlipat saat Anda mengetuk di luarnya."
+        },
+        {
+          "q": "Apakah ada browser mengambang yang bisa dipakai di Android dan Windows?",
+          "a": "FloatWeb+ punya aplikasi Android dan aplikasi Windows. Dengan Pro, situs yang Anda simpan disinkronkan di antara keduanya melalui Google Drive Anda sendiri. Login dan posisi jendela tetap di masing-masing perangkat."
+        },
+        {
+          "q": "Mengapa browser mengambang saya tidak muncul di atas aplikasi lain?",
+          "a": "Biasanya izin “Tampilkan di atas aplikasi lain” belum aktif. Aktifkan untuk aplikasi itu di Setelan ponsel Anda. Beberapa ponsel Android Go dengan memori kecil sama sekali tidak mengizinkannya, dan browser mengambang tidak berfungsi di sana."
+        }
+      ]
+    },
+    "compare-always-on-top-browsers-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Cara membuat halaman web selalu di atas di Windows: perbandingan 7 cara",
+      "desc": "Perbandingan PowerToys, gambar-dalam-gambar di browser, FloatWeb+, Flōt, Overlay Browser, Transparent Browser, dan WindowTop: apa yang tetap di atas, opasitas, klik tembus, dan biaya.",
+      "intro": "Jika Anda ingin browser yang sudah Anda pakai tetap di atas, pasang Microsoft PowerToys dan tekan Win+Ctrl+T. Gratis. Jika Anda hanya ingin menonton video, tombol gambar-dalam-gambar di browser sudah cukup dan tidak perlu memasang apa pun. Jika Anda ingin situs tertentu di jendela kecilnya sendiri, tembus pandang atau bisa ditembus klik, pilih FloatWeb+. Untuk wiki di atas game, Overlay Browser memang dibuat untuk itu.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatWeb+, salah satu alat di bawah. Informasi tentang alat lain berasal dari halaman bantuan Microsoft, halaman Microsoft Store, dan situs web atau halaman GitHub masing-masing alat, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya menurut abjad."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Alat",
+              "Yang tetap di atas",
+              "Tembus pandang",
+              "Klik tembus ke bawah",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "Gambar-dalam-gambar di browser (Chrome, Edge, Firefox, Opera)",
+                "Hanya videonya",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Gratis, sudah ada di browser"
+              ],
+              [
+                "FloatWeb+ (aplikasi kami)",
+                "Situs web apa pun di jendelanya sendiri, jika “Selalu di atas” diaktifkan",
+                "Ya, bisa diturunkan sampai 30%",
+                "Ya",
+                "Versi gratis, dan Pro berbayar"
+              ],
+              [
+                "Flōt",
+                "Satu situs web",
+                "Ya",
+                "Ya",
+                "Open source"
+              ],
+              [
+                "Overlay Browser",
+                "Situs web dalam tab, dengan daftar untuk setiap game",
+                "Ya",
+                "Tidak disebutkan",
+                "Gratis, open source"
+              ],
+              [
+                "PowerToys Always On Top",
+                "Jendela apa pun, termasuk browser Anda sendiri",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Gratis, dari Microsoft"
+              ],
+              [
+                "Transparent Browser",
+                "Situs web dalam tab",
+                "Ya, bisa diturunkan sampai 10%",
+                "Tidak disebutkan",
+                "Gratis dengan iklan, dan Pro berbayar"
+              ],
+              [
+                "WindowTop",
+                "Jendela apa pun, termasuk browser Anda sendiri",
+                "Ya",
+                "Ya",
+                "Gratis untuk penggunaan pribadi dari situs webnya, dan Pro berbayar"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Browser Anda yang biasa dengan tab, kata sandi, dan ekstensinya: PowerToys, atau WindowTop jika Anda juga ingin jendelanya tembus pandang.",
+            "Satu video sambil bekerja: gambar-dalam-gambar. Di Edge, arahkan kursor ke video dan klik ikonnya. Di Chrome, klik ikon kontrol media di kanan atas dan pilih “Enter picture-in-picture”.",
+            "Beberapa situs, masing-masing di jendela kecilnya sendiri: FloatWeb+. Setiap jendela terbuka lagi dengan posisi, ukuran, dan opasitas terakhirnya, dan bisa dilipat menjadi ikon atau chip judul. Membuka lebih dari satu sekaligus memerlukan Pro.",
+            "Halaman yang menumpang di atas dokumen saat Anda mengetik: FloatWeb+, Flōt, atau WindowTop. Ketiganya bisa tembus pandang dan meneruskan klik.",
+            "Wiki atau peta di atas game: Overlay Browser bisa ditampilkan dan disembunyikan dengan satu tombol, dan menyimpan daftar situs terpisah untuk setiap game.",
+            "Daftar situs yang sama di ponsel: FloatWeb+ juga punya aplikasi Android. Sinkronisasi daftar adalah fitur Pro."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatWeb+",
+          "p": [
+            "Aplikasi ini hanya menjaga situs web tetap di atas, bukan program lain. Ini browser terpisah, jadi Anda perlu login lagi ke situs, dan bookmark, kata sandi tersimpan, serta ekstensi dari browser biasa Anda tidak ada di sana. Jendelanya tidak punya tab. Versi gratis membuka satu jendela dan menyimpan hingga 5 situs. Tidak ada versi Mac."
+          ]
+        },
+        {
+          "h": "Dua hal yang perlu diketahui dulu",
+          "p": [
+            "Game layar penuh bisa menutupi semuanya. Halaman Overlay Browser sendiri menyebutkan bahwa game dalam mode layar penuh eksklusif bisa menyembunyikan jendela apa pun, dan menyarankan mengatur game ke mode jendela tanpa bingkai (borderless).",
+            "Panduan lama sering menyarankan Glass Browser, browser tembus pandang gratis di GitHub. Perubahan terbaru yang tercatat di sana berasal dari Juli 2018. Pembuat Flōt meminta pengguna tidak mengetik kata sandi di dalamnya atau memakainya untuk perbankan, karena Flōt mematikan sebagian perlindungan web. Untuk situs yang memerlukan login, pakai alat lain."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatWeb+",
+          "p": [],
+          "steps": [
+            "Pasang FloatWeb+ dari Microsoft Store, ketik alamat situs web, dan klik “Tambah”.",
+            "Klik situsnya. Situs terbuka di jendelanya sendiri.",
+            "Klik ⋮ dan pilih “Selalu di atas”. “Opasitas” dan “Klik tembus” ada di menu yang sama, dan ⌄ menyembunyikan bilah judul atau melipat jendela."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana agar jendela browser selalu di atas di Windows 11?",
+          "a": "Pasang Microsoft PowerToys, klik jendela browser, dan tekan Win+Ctrl+T. Tekan lagi untuk melepas sematan jendela. Jika Anda ingin satu situs di jendela kecil, bukan seluruh browser, pakai browser mengambang seperti FloatWeb+."
+        },
+        {
+          "q": "Apakah ada browser transparan untuk Windows yang bisa ditembus klik?",
+          "a": "FloatWeb+ dan Flōt sama-sama menawarkan jendela web tembus pandang dengan mode klik tembus. WindowTop melakukan hal yang sama untuk browser yang sudah Anda pakai. Di FloatWeb+, klik tembus dimatikan dari bilah judul jendela atau baki sistem."
+        },
+        {
+          "q": "Bagaimana agar chat AI atau dasbor tetap terlihat saat saya bekerja?",
+          "a": "Gambar-dalam-gambar dibuat untuk video, jadi pakai alat yang menjaga seluruh halaman tetap di atas. PowerToys menyematkan jendela browser Anda. FloatWeb+ membuka halaman di jendela kecilnya sendiri dan memunculkannya lagi di tempat yang sama lain kali."
+        },
+        {
+          "q": "Bisakah situs web ditampilkan di atas game layar penuh?",
+          "a": "Sering kali bisa, jika game berjalan dalam mode jendela tanpa bingkai (borderless). Dalam mode layar penuh eksklusif, game mungkin menutupi semua jendela lain. Overlay Browser dibuat untuk game, dan batasannya sama. Halamannya menyarankan mode jendela tanpa bingkai."
+        }
+      ]
+    },
+    "compare-autostart-apps-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Aplikasi yang membuka aplikasi lain otomatis saat Android menyala: perbandingan 7 aplikasi untuk ponsel, layar mobil, dan kios",
+      "desc": "Perbandingan AutoStart App Manager, AutoStart+, Boot Apps, Fully Kiosk, MacroDroid, OnStartApps, dan Tasker: membuka aplikasi setelah restart atau saat layar menyala, penggunaan kios, iklan, dan biaya.",
+      "intro": "Jika Anda ingin beberapa aplikasi terbuka setiap kali restart tanpa membayar, mulailah dengan AutoStart App Manager: halamannya menyebutkan bahwa peluncuran saat menyala gratis tanpa batas jumlah aplikasi. Untuk head unit mobil yang tidur alih-alih restart, pilih AutoStart+, yang punya “Mode mobil” khusus untuk itu. Untuk tablet dinding yang hanya boleh menampilkan satu aplikasi, pakai Fully Kiosk Browser. Jika membuka aplikasi hanya satu langkah dari rutinitas yang lebih panjang, pakai MacroDroid atau Tasker.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat AutoStart+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play dan halaman bantuan masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami, dan menurut abjad jika angka unduhannya sama."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Yang bisa memicu pembukaan aplikasi",
+              "Beberapa aplikasi berurutan",
+              "Iklan",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "MacroDroid",
+                "10 jt+",
+                "Saat menyala, layar aktif, Bluetooth, waktu, dan banyak pemicu lain",
+                "Ya, Anda menyusun langkahnya sendiri",
+                "Ada, hilang di Pro",
+                "Gratis hingga 5 makro, Pro sekali bayar"
+              ],
+              [
+                "Tasker",
+                "1 jt+",
+                "Saat menyala dan banyak peristiwa lain",
+                "Ya, Anda menyusun langkahnya sendiri",
+                "Tidak",
+                "Berbayar, dengan uji coba 7 hari"
+              ],
+              [
+                "Fully Kiosk Browser",
+                "500 rb+",
+                "Saat menyala",
+                "Satu aplikasi utama di Single App Mode; lebih dari itu masih eksperimental",
+                "Tidak",
+                "Gratis, dengan lisensi PLUS berbayar untuk fitur kios"
+              ],
+              [
+                "AutoStart App Manager",
+                "100 rb+",
+                "Saat menyala, buka kunci pertama, waktu tertentu, pengisian daya, Wi-Fi",
+                "Ya",
+                "Ada, hilang di Premium",
+                "Saat menyala gratis; pemicu lain memerlukan Premium"
+              ],
+              [
+                "Boot Apps",
+                "100 rb+",
+                "Saat menyala",
+                "Ya",
+                "Ya",
+                "Gratis"
+              ],
+              [
+                "AutoStart+ (aplikasi kami)",
+                "10 rb+",
+                "Saat menyala; layar aktif kembali dengan “Mode mobil”",
+                "Ya, di Pro",
+                "Ya, di versi gratis",
+                "Versi gratis untuk 1 aplikasi, dan Pro berbayar"
+              ],
+              [
+                "OnStartApps",
+                "10 rb+",
+                "Saat menyala, layar aktif, buka kunci",
+                "Tidak disebutkan",
+                "Tidak",
+                "Gratis"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Ponsel atau tablet, banyak aplikasi, tanpa bayar: AutoStart App Manager atau Boot Apps. Keduanya menampilkan iklan.",
+            "Head unit mobil yang tidur saat mesin dimatikan: AutoStart+. “Mode mobil” membuka aplikasi Anda saat layar menyala setelah mati selama 3 menit atau lebih, jadi layar yang mati sebentar tidak membuka aplikasi lagi. OnStartApps juga bisa membuka aplikasi saat layar menyala.",
+            "Perangkat lambat yang butuh waktu setelah menyala: AutoStart App Manager bisa menunggu di antara aplikasi. AutoStart+ juga bisa melakukannya di Pro, dan MacroDroid serta Tasker punya langkah tunggu.",
+            "Dasbor rumah atau tablet toko yang harus tetap di satu aplikasi: Fully Kiosk Browser. Aplikasi ini bisa menjadi aplikasi layar utama dan mengunci layar ke satu aplikasi dengan PIN.",
+            "TV box Android: AutoStart App Manager atau OnStartApps. Halaman keduanya menyebutkan Android TV. AutoStart+ dibuat untuk ponsel, tablet, dan head unit mobil.",
+            "Membuka aplikasi saat Bluetooth terhubung atau saat Anda tiba di suatu tempat: MacroDroid atau Tasker."
+          ]
+        },
+        {
+          "h": "Kekurangan AutoStart+",
+          "p": [
+            "Versi gratis membuka satu aplikasi setelah restart, sedangkan AutoStart App Manager dan Boot Apps membuka beberapa secara gratis. Jeda peluncuran dan banner peluncuran memerlukan Pro. AutoStart+ tidak punya pemicu untuk waktu tertentu, pengisian daya, Wi-Fi, atau Bluetooth. Aplikasi ini tidak mengunci tablet ke satu aplikasi, dan tidak dibuat untuk Android TV. Versi gratis menampilkan iklan; Pro menghilangkannya."
+          ]
+        },
+        {
+          "h": "Yang diizinkan Android, apa pun aplikasi pilihan Anda",
+          "p": [
+            "Sejak Android 10, aplikasi di latar belakang tidak boleh membuka layar sendiri. “Tampilkan di atas aplikasi lain” adalah salah satu pengecualiannya, itulah sebabnya sebagian besar aplikasi auto start memintanya. OnStartApps memakai layanan Aksesibilitas sebagai gantinya.",
+            "Di perangkat dengan PIN, pola, atau sandi, aplikasi seperti ini mulai bekerja setelah buka kunci pertama, bukan di layar kunci. Untuk tablet dasbor atau kios, mengatur kunci layar ke “Tidak ada” menghilangkan penantian itu. Lakukan ini hanya jika aman bagi siapa pun untuk memakai tablet tersebut.",
+            "Beberapa merek menambahkan pemblokiran sendiri. Di ponsel Xiaomi, OPPO, vivo, dan HUAWEI, Anda mungkin juga harus mengizinkan aplikasi auto start di layar Autostart ponsel. Tidak ada aplikasi yang bisa menjanjikan hasil yang sama di setiap perangkat, jadi restart sekali dan periksa.",
+            "Aplikasi layar utama berbeda: sistem membukanya sendiri. Itulah sebabnya aplikasi kios meminta menjadi aplikasi layar utama, dan cara ini lebih baik jika tablet harus selalu kembali ke layar yang sama."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan AutoStart+",
+          "p": [],
+          "steps": [
+            "Pasang AutoStart+ dari Google Play dan pilih aplikasi yang ingin dibuka.",
+            "Izinkan “Tampilkan di atas aplikasi lain”. Di head unit mobil yang tidur, aktifkan juga “Mode mobil”.",
+            "Ketuk “Uji sekarang” untuk mencobanya tanpa restart. Lalu restart sekali dan buka kunci perangkat untuk memeriksa hasil sebenarnya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi terbaik untuk membuka aplikasi otomatis setelah restart di Android?",
+          "a": "Tergantung perangkatnya. Untuk beberapa aplikasi di ponsel secara gratis, coba AutoStart App Manager. Untuk head unit mobil yang tidur alih-alih restart, AutoStart+ punya “Mode mobil”. Untuk tablet yang dikunci ke satu aplikasi, pakai Fully Kiosk Browser."
+        },
+        {
+          "q": "Bisakah Android membuka aplikasi saat menyala tanpa memasang apa pun?",
+          "a": "Android tidak punya setelan umum untuk itu. Beberapa head unit mobil punya daftar autostart sendiri, jadi periksa dulu setelan unitnya. Jika tidak ada, Anda memerlukan aplikasi auto start, atau aplikasi launcher atau kios yang Anda jadikan aplikasi layar utama."
+        },
+        {
+          "q": "Mengapa aplikasi navigasi saya tidak terbuka saat mobil dinyalakan?",
+          "a": "Head unit Anda mungkin bangun dari mode tidur, bukan restart, dan aplikasi yang hanya bereaksi saat perangkat menyala tidak akan melakukan apa-apa. Pakai aplikasi yang bereaksi saat layar menyala, seperti AutoStart+ dengan “Mode mobil” atau OnStartApps."
+        },
+        {
+          "q": "Bagaimana agar tablet dinding membuka dasbor saya setelah listrik padam?",
+          "a": "Tablet harus bisa menyala sendiri dulu, dan itu tergantung perangkatnya. Setelah itu, Fully Kiosk Browser bisa mulai bersama tablet dan menampilkan dasbor web. Jika dasbor Anda berupa aplikasi biasa, pakai Single App Mode di Fully atau aplikasi auto start, dan atur kunci layar ke “Tidak ada” jika aman untuk melakukannya."
+        }
+      ]
+    },
+    "compare-screen-rotation-apps-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Perbandingan aplikasi rotasi layar Android: 6 aplikasi, aturan per aplikasi, dan tablet Android 16",
+      "desc": "Perbandingan Rotate+, Rotation, Rotation Control, Screen Orientation Control, dan Screen Orientation & Rotation: mana yang mengatur orientasi per aplikasi, mana yang berfungsi di tablet Android 16, dan apa yang gratis.",
+      "intro": "Jika Anda ingin aturan untuk banyak aplikasi tanpa membayar, pilih Screen Orientation & Rotation: gratis dengan iklan dan tidak punya versi berbayar. Untuk tablet Android 16 atau ponsel lipat yang dibuka, pilih aplikasi yang menjelaskan cara kerjanya di sana: Rotate+ atau Screen Orientation & Rotation. Pilih Rotate+ jika Anda juga ingin satu aturan untuk seluruh kategori seperti game, atau orientasi yang berbeda pada jam tertentu atau saat ponsel lipat ditutup. Di ponsel Samsung Galaxy, lihat dulu Rutinitas bawaannya sebelum memasang apa pun.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat Rotate+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halamannya tidak menjelaskan hal itu. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami, dan menurut abjad jika angka unduhannya sama. Dua aplikasi punya nama yang hampir sama, jadi kami menambahkan nama pembuatnya."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Orientasi per aplikasi",
+              "Tablet Android 16",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "Rotation Control (org.crape)",
+                "10 jt+",
+                "Tidak disebutkan di halamannya",
+                "Tidak disebutkan; terakhir diperbarui Oktober 2023",
+                "Gratis"
+              ],
+              [
+                "Rotation Control: Auto Rotate (snowlife01)",
+                "1 jt+",
+                "Ya, dan per kategori",
+                "Tidak disebutkan",
+                "Uji coba 2 hari, lalu sekali bayar"
+              ],
+              [
+                "Rotation: Orientation Manager",
+                "1 jt+",
+                "Ya",
+                "Tidak disebutkan",
+                "Gratis dengan iklan, dan Premium berbayar"
+              ],
+              [
+                "Screen Orientation Control",
+                "1 jt+",
+                "Ya",
+                "Setelannya mungkin tidak berlaku di sebagian tablet",
+                "Gratis dengan iklan"
+              ],
+              [
+                "Screen Orientation & Rotation",
+                "100 rb+",
+                "Ya",
+                "Keempat mode kunci berfungsi, melalui setelan sistem",
+                "Gratis dengan iklan"
+              ],
+              [
+                "Rotate+ (aplikasi kami)",
+                "5 rb+",
+                "Ya, dan per kategori di Pro",
+                "Berfungsi, melalui setelan sistem",
+                "Versi gratis dengan iklan dan 1 aturan aplikasi, dan Pro berbayar"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Orientasi berbeda untuk banyak aplikasi, gratis: Screen Orientation & Rotation atau Screen Orientation Control.",
+            "Tablet atau ponsel lipat dengan Android 16 atau lebih baru: Rotate+ atau Screen Orientation & Rotation.",
+            "Satu aturan untuk semua game atau semua aplikasi video, termasuk yang Anda pasang nanti: Rotate+ di Pro, atau Rotation Control: Auto Rotate.",
+            "Tanpa izin aksesibilitas: Screen Orientation & Rotation tidak memakainya. Rotate+ bisa memakai “Akses penggunaan” sebagai gantinya.",
+            "Layar kunci juga: Rotation Control: Auto Rotate dan Rotation bisa mengaturnya dengan izin aksesibilitas. Rotate+ menyediakannya sebagai opsi.",
+            "Membaca di tempat tidur: semua aplikasi di tabel bisa mengunci potret. Semuanya kecuali Rotation Control (org.crape) dan Rotation juga mencantumkan mode khusus untuk berbaring miring.",
+            "Rotasi sebagai satu langkah dari rutinitas yang lebih besar: MacroDroid punya tindakan Force Screen Rotation dan bisa menjalankannya saat aplikasi dibuka."
+          ]
+        },
+        {
+          "h": "Kekurangan Rotate+",
+          "p": [
+            "Versi gratis punya satu aturan aplikasi. Aturan tambahan, aturan kategori, kondisi, tombol mengambang, serta kotak Setelan Cepat, widget, dan pintasan aplikasi adalah bagian dari Pro. Screen Orientation & Rotation menawarkan aturan per aplikasi, kotak setelan cepat, widget, dan kontrol mengambang tanpa versi berbayar. Rotate+ juga lebih baru dan unduhannya jauh lebih sedikit daripada yang lain. Versi gratis menampilkan iklan; Pro menghilangkannya."
+          ]
+        },
+        {
+          "h": "Yang tidak bisa dijanjikan aplikasi rotasi mana pun",
+          "p": [
+            "Sebagian besar aplikasi ini bekerja dengan menempatkan jendela kecil tak terlihat yang meminta orientasi tertentu kepada Android. Aplikasi yang dibuat khusus potret bisa tampak melar, terpotong, atau sulit dipakai dalam lanskap. Penyebabnya aplikasi itu sendiri, bukan aplikasi rotasinya.",
+            "Di Android 16 dan yang lebih baru, layar dengan sisi pendek minimal 600dp, artinya kebanyakan tablet dan ponsel lipat yang dibuka, mengabaikan permintaan orientasi dari aplikasi yang sudah diperbarui untuk Android 16. Di sana, aplikasi rotasi harus mengubah setelan rotasi sistem. Sebagian besar ponsel tidak terpengaruh.",
+            "Ini juga ada sisi baiknya. Di tablet tersebut, aplikasi yang sudah diperbarui dan dulu tetap potret kini memenuhi layar dalam lanskap dengan sendirinya, jadi putar otomatis mungkin sudah cukup. Game adalah pengecualian dan masih bisa mempertahankan orientasinya sendiri. Pembuat aplikasi juga masih bisa memilih tidak ikut untuk saat ini.",
+            "Beberapa layar sistem tetap memakai orientasinya sendiri apa pun pilihan Anda."
+          ]
+        },
+        {
+          "h": "Coba dulu opsi bawaan ini",
+          "p": [
+            "Setelan Cepat: matikan putar otomatis lalu putar ponsel. Di banyak ponsel muncul tombol putar kecil, dan satu ketukan memutar layar untuk kali itu saja.",
+            "Samsung Galaxy: di Mode dan Rutinitas, buat rutinitas dengan aplikasi dibuka sebagai kondisi dan Layar > Orientasi layar sebagai tindakan. Panduan dari BGR dan Android Police menjelaskannya. Kami belum memeriksa apakah cara ini bisa memutar aplikasi yang dibuat khusus potret.",
+            "Tablet dan ponsel lipat dengan menu rasio aspek aplikasi: beberapa perangkat dengan Android 14 atau lebih baru bisa mengatur aplikasi ke layar penuh di setelan. Ini mengubah bentuk aplikasi, bukan arah layar, tetapi bisa menghilangkan bilah hitam di sisi layar."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan Rotate+",
+          "p": [],
+          "steps": [
+            "Pasang Rotate+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
+            "Ketuk “Lanskap”, “Potret”, atau mode lain. Mode langsung berlaku untuk seluruh ponsel.",
+            "Untuk satu aplikasi saja, tambahkan aturan di “Aturan aplikasi”, izinkan “Akses penggunaan” atau “Aksesibilitas” saat diminta, lalu buka aplikasi itu untuk memeriksanya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana cara memaksa lanskap di aplikasi yang hanya bisa potret?",
+          "a": "Pakai aplikasi rotasi yang mengesampingkan orientasi bawaan aplikasi, seperti Rotate+, Screen Orientation Control, atau Screen Orientation & Rotation, lalu atur aplikasi itu ke lanskap. Cara ini berhasil di sebagian besar aplikasi, tetapi tata letaknya mungkin tampak salah karena aplikasi tidak dibuat untuk itu."
+        },
+        {
+          "q": "Mengapa aplikasi rotasi saya berhenti berfungsi di tablet setelah Android 16?",
+          "a": "Layar besar dengan Android 16 atau lebih baru mengabaikan permintaan yang dipakai sebagian besar aplikasi rotasi. Periksa apakah aplikasi Anda punya mode yang memakai setelan rotasi sistem. Rotate+ beralih ke mode itu dengan sendirinya, dan Screen Orientation & Rotation menyatakan keempat mode kuncinya bekerja dengan cara itu."
+        },
+        {
+          "q": "Apa aplikasi gratis terbaik untuk mengatur rotasi layar per aplikasi?",
+          "a": "Untuk banyak aplikasi tanpa biaya, coba Screen Orientation & Rotation atau Screen Orientation Control. Keduanya gratis dengan iklan. Rotate+ gratis untuk satu aturan aplikasi dan memerlukan Pro untuk lebih banyak."
+        },
+        {
+          "q": "Bisakah head unit mobil dibuat tetap lanskap?",
+          "a": "Biasanya bisa. Atur lanskap untuk seluruh perangkat dengan aplikasi rotasi dan biarkan aplikasi itu mulai saat unit menyala. Jika masih ada aplikasi yang terbuka miring, tambahkan aturan untuk aplikasi itu. Head unit sangat beragam, jadi uji dengan aplikasi yang Anda pakai saat mobil terparkir."
+        }
+      ]
+    },
+    "compare-volume-booster-apps-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Perbandingan aplikasi penguat volume Android: 8 aplikasi dan kemampuan sebenarnya",
+      "desc": "Perbandingan Volume Booster GOODEV, EZ Booster, Music Volume EQ, Flat Equalizer, Precise Volume, Wavelet, VolumeBooster+, dan Sound Amplifier dari Google: penguatan, limiter, equalizer, dan iklan.",
+      "intro": "Jika masalahnya video yang pelan atau speaker ponsel yang lemah, pilih aplikasi yang dibuat untuk menguatkan suara. Volume Booster GOODEV sangat sederhana, sedangkan VolumeBooster+ menambahkan limiter dan warna yang memperingatkan Anda saat levelnya tinggi. Jika Anda lebih menginginkan suara yang lebih bagus di headphone, equalizer seperti Wavelet atau Music Volume EQ lebih cocok. Jika ucapan sulit diikuti lewat headphone, coba dulu Sound Amplifier dari Google yang gratis. Tidak ada aplikasi yang bisa membuat speaker lebih keras daripada batas perangkat kerasnya.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat VolumeBooster+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halamannya tidak menjelaskan hal itu. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Dibuat untuk",
+              "Maksimum yang disebutkan",
+              "Limiter",
+              "Biaya"
+            ],
+            "rows": [
+              [
+                "Sound Amplifier (Google)",
+                "100 jt+",
+                "Ucapan dan media yang lebih jelas, perlu headphone",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Gratis, tanpa iklan"
+              ],
+              [
+                "Volume Booster GOODEV",
+                "50 jt+",
+                "Penguatan sederhana untuk speaker atau headphone",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Gratis, dengan iklan"
+              ],
+              [
+                "Volume Booster - Sound Booster (EZ Booster)",
+                "50 jt+",
+                "Penguatan dengan level sekali ketuk dan kontrol musik",
+                "200%",
+                "Tidak disebutkan",
+                "Gratis dengan iklan, ada pembelian dalam aplikasi"
+              ],
+              [
+                "Music Volume EQ",
+                "50 jt+",
+                "Equalizer 10 band dengan efek kenyaringan",
+                "Tidak disebutkan",
+                "Ya",
+                "Gratis dengan iklan, Premium lewat langganan atau sekali bayar"
+              ],
+              [
+                "Flat Equalizer",
+                "10 jt+",
+                "Equalizer 10 band dengan penggeser volume",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Gratis dengan iklan, ada pembelian dalam aplikasi"
+              ],
+              [
+                "Precise Volume 2.0",
+                "5 jt+",
+                "Langkah volume lebih halus, equalizer, dan otomatisasi",
+                "Tidak disebutkan",
+                "Ya",
+                "Gratis dengan iklan, Pro tanpa langganan"
+              ],
+              [
+                "Wavelet",
+                "5 jt+",
+                "Koreksi headphone dan equalizer",
+                "Penguatan volume tidak disebutkan di halamannya",
+                "Ya",
+                "Gratis tanpa iklan, ada pembelian dalam aplikasi"
+              ],
+              [
+                "VolumeBooster+ (aplikasi kami)",
+                "10 rb+",
+                "Penguatan dengan limiter dan warna keamanan",
+                "225% (+15 dB), rentang penuh di Pro",
+                "Ya, selalu aktif",
+                "Gratis dengan iklan, Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Hanya lebih keras, dengan kontrol sesedikit mungkin: Volume Booster GOODEV. Halamannya juga menyebutkan dengan jelas bahwa beberapa pengguna melaporkan speaker dan earphone yang rusak, jadi naikkan perlahan.",
+            "Lebih keras, dengan peringatan sebelum terlalu keras: VolumeBooster+. Satu ketukan menaikkan volume perangkat lalu menambahkan boost, dan levelnya ditandai Aman, Hati-hati, atau Bahaya.",
+            "Mengatur penguatan saat video atau game terbuka: VolumeBooster+ punya panel mengambang. EZ Booster punya widget dan kontrol di notifikasi.",
+            "Suara headphone yang lebih bagus, bukan sekadar lebih keras: Wavelet, dengan lebih dari 5.000 profil AutoEq, atau Music Volume EQ dan Flat Equalizer untuk equalizer 10 band.",
+            "Preset suara berbeda untuk setiap aplikasi: Music Volume EQ Premium, atau otomatisasi aplikasi di Precise Volume Pro.",
+            "Jarak antara dua level volume terlalu besar: Precise Volume.",
+            "Ucapan sulit diikuti di headphone: Sound Amplifier. Aplikasi ini bisa mengurangi derau dan menguatkan suara yang pelan, dan memerlukan headphone."
+          ]
+        },
+        {
+          "h": "Yang bisa dan tidak bisa dilakukan penguat volume",
+          "p": [
+            "Penguat volume membuat sinyal audio lebih kuat sebelum sampai ke speaker. Aplikasi tidak menambah daya speaker itu sendiri. Rekaman yang pelan, podcast, dan dialog paling terbantu, karena masih punya ruang untuk naik.",
+            "Suara yang sudah keras hanya bertambah sedikit. Efek kenyaringan bawaan Android mengompresi apa pun yang akan melewati batas maksimum, jadi musik yang keras bisa terdengar datar atau bahkan pecah. Limiter menjaga puncak suara tetap terkendali, tetapi tidak bisa menghasilkan suara yang lebih keras daripada kemampuan ponsel.",
+            "Persentasenya bukan skala yang sama. 225% di satu aplikasi belum tentu lebih keras daripada 200% di aplikasi lain."
+          ]
+        },
+        {
+          "h": "Jaga speaker dan pendengaran Anda",
+          "p": [
+            "Jika Anda mendengar suara kresek atau pecah, segera turunkan levelnya. Itu bisa berarti speaker dipaksa terlalu keras.",
+            "Organisasi Kesehatan Dunia (WHO) mengatakan Anda bisa mendengarkan pada 80 dB hingga 40 jam seminggu, tetapi pada 90 dB hanya sekitar empat jam. WHO juga menyarankan menjaga volume perangkat tidak lebih dari 60% dari maksimum. Dengan penguat volume dan headphone, pakai penguatan terkecil yang sudah cukup dan beristirahatlah sesekali."
+          ]
+        },
+        {
+          "h": "Kekurangan VolumeBooster+",
+          "p": [
+            "Unduhannya jauh lebih sedikit daripada aplikasi lain di sini. Versi gratis menampilkan iklan, sedangkan rentang penuh 225% dan semua profil headphone AutoEQ adalah bagian dari Pro. Equalizer-nya punya 5 band, sedangkan Music Volume EQ, Flat Equalizer, dan Precise Volume punya 10. Wavelet mencantumkan lebih banyak profil headphone. Tidak ada preset terpisah untuk setiap aplikasi. Di ponsel yang memerlukan mode kompatibilitas, beberapa aplikasi video dan browser tidak menjadi lebih keras. Tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan VolumeBooster+",
+          "p": [],
+          "steps": [
+            "Pasang VolumeBooster+ dari Google Play dan ketuk “Mulai”. Volume perangkat naik dan boost aktif pada 150%.",
+            "Putar video atau lagu yang tadinya terlalu pelan, lalu pilih level yang lebih rendah atau lebih tinggi sambil memperhatikan warna Aman, Hati-hati, dan Bahaya.",
+            "Jika tidak lebih keras, buka bantuan bawaan. Bantuan ini memeriksa volume perangkat dan bisa beralih ke mode kompatibilitas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi penguat volume terbaik untuk Android?",
+          "a": "Tergantung masalahnya. Untuk penguatan biasa, Volume Booster GOODEV sederhana dan banyak dipakai. Untuk penguatan dengan limiter, warna keamanan, dan panel mengambang, pilih VolumeBooster+. Untuk kualitas suara headphone, pilih Wavelet atau Music Volume EQ."
+        },
+        {
+          "q": "Bisakah penguat volume merusak speaker ponsel atau pendengaran saya?",
+          "a": "Bisa, suara yang sangat keras dapat merusak keduanya. Naikkan level sedikit demi sedikit, turunkan begitu suara pecah, dan hindari mendengarkan lama dengan volume tinggi di headphone. Limiter membantu mencegah suara pecah, tetapi tidak membuat level yang keras aman untuk telinga Anda."
+        },
+        {
+          "q": "Bagaimana cara membuat ponsel Android lebih keras tanpa aplikasi?",
+          "a": "Naikkan volume media saat ada yang diputar, dan pastikan tidak ada yang menutupi speaker. Dengan headphone Bluetooth, naikkan juga volume di headphone-nya. Di ponsel Samsung dengan headphone, periksa Pengaturan > Suara dan getaran > Volume > Opsi lainnya > Batas volume media."
+        },
+        {
+          "q": "Apakah penguat volume membuat panggilan telepon lebih keras?",
+          "a": "Jangan mengandalkannya. Aplikasi-aplikasi ini dibuat untuk musik, video, dan game, dan halaman GOODEV menyebutkan bahwa aplikasinya bukan untuk panggilan. Sebagai gantinya, naikkan volume panggilan dengan tombol volume saat menelepon."
+        }
+      ]
+    },
+    "compare-floating-calculator-apps-android": {
+      "app": "floatcalc",
+      "updated": "2026-12-30",
+      "title": "Perbandingan aplikasi kalkulator mengambang Android: 8 aplikasi, konverter, iklan, dan opsi bawaan",
+      "desc": "Perbandingan FloatCalc+, MiniCalculator, QuickCalc, FloatCalculator, Floating Apps, dan tiga lainnya: mana yang mengonversi mata uang, mana yang tanpa iklan, dan kapan jendela pop-up bawaan ponsel sudah cukup.",
+      "intro": "Kedelapan aplikasi ini menjaga kalkulator tetap di atas aplikasi yang sedang Anda pakai. Untuk mengonversi harga dan satuan di jendela yang sama, pilih FloatCalc+ atau FloatCalculator. Untuk kalkulator yang sepenuhnya gratis tanpa iklan, pilih Floating Calculator: Popup. Untuk fungsi ilmiah, pilih QuickCalc, dan untuk merancang keypad sendiri, MiniCalculator. Jika Anda hanya sesekali membutuhkannya, coba dulu tampilan pop-up di ponsel Samsung atau gelembung aplikasi di Android 17. Keduanya tidak memerlukan aplikasi tambahan.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatCalc+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halamannya tidak menjelaskan hal itu. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Yang menonjol",
+              "Konverter",
+              "Iklan",
+              "Versi berbayar"
+            ],
+            "rows": [
+              [
+                "Floating Apps (multitasking)",
+                "10 jt+",
+                "Kalkulator di antara 41 aplikasi mini mengambang",
+                "Tidak disebutkan",
+                "Ya",
+                "Versi lengkap terpisah"
+              ],
+              [
+                "Calculator - Floating Widget",
+                "1 jt+",
+                "Tombol pajak, diskon, dan memori, riwayat, widget mengambang",
+                "Tidak disebutkan",
+                "Ya",
+                "Plug-in yang menghilangkan iklan"
+              ],
+              [
+                "Floating Calculator (AptApps)",
+                "100 rb+",
+                "Kecil dan sederhana, ukurannya bisa diubah; terakhir diperbarui pada 2019",
+                "Tidak disebutkan",
+                "Tidak",
+                "Tidak ada"
+              ],
+              [
+                "MiniCalculator: Floating Popup",
+                "10 rb+",
+                "Rancang keypad sendiri, mode pita hitung, cubit untuk mengubah ukuran",
+                "Satuan, 8 kategori",
+                "Ya",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "FloatCalc+ (aplikasi kami)",
+                "1 rb+",
+                "Kalkulator, satuan, dan mata uang dalam satu jendela; bisa mulai dari angka yang Anda pilih",
+                "Satuan dan 30+ mata uang",
+                "Ya, di versi gratis",
+                "Pro, lewat langganan atau sekali bayar"
+              ],
+              [
+                "Floating Calculator: Popup (Ounce Works)",
+                "1 rb+",
+                "Membandingkan harga satuan 2 sampai 4 produk",
+                "Tidak disebutkan",
+                "Tidak",
+                "Tidak ada, semua fitur gratis"
+              ],
+              [
+                "QuickCalc: Floating Calculator",
+                "500+",
+                "Kalkulator dasar, belanja, dan ilmiah, beberapa terbuka sekaligus",
+                "Tidak disebutkan",
+                "Ada, tetapi tidak di kalkulator mengambang",
+                "Tidak ada"
+              ],
+              [
+                "FloatCalculator (Morrowware)",
+                "100+",
+                "Kalkulator dengan konverter, riwayat, dan catatan",
+                "Satuan, mata uang, dan zona waktu",
+                "Tidak",
+                "Pro, lewat langganan atau sekali bayar"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Harga dalam mata uang lain saat Anda belanja atau memesan: FloatCalc+ atau FloatCalculator. Di FloatCalculator, versi gratis memakai pasangan yang sudah ditentukan dan Pro membebaskan Anda memilih. Di FloatCalc+, beberapa mata uang dan kategori satuan adalah bagian dari Pro.",
+            "Angkanya sudah ada di layar: FloatCalc+. Pilih angka di aplikasi lain, ketuk “Hitung dengan FloatCalc+”, dan kalkulator terbuka dengan angka itu.",
+            "Kemasan mana yang lebih murah: Floating Calculator: Popup membandingkan hingga empat produk berdasarkan harga satuan.",
+            "Tanpa iklan sama sekali: Floating Calculator: Popup, FloatCalculator, atau kalkulator AptApps.",
+            "Sinus, logaritma, dan pangkat: QuickCalc.",
+            "Warna, latar foto, dan susunan tombol sendiri: MiniCalculator, atau QuickCalc untuk tombolnya.",
+            "Catatan, browser, dan penampil PDF di jendela mengambang juga: Floating Apps."
+          ]
+        },
+        {
+          "h": "Coba dulu cara bawaan",
+          "p": [
+            "Samsung Galaxy: buka Aplikasi terbaru, ketuk ikon aplikasi Kalkulator, lalu pilih “Open in pop-up view”. Anda bisa memindahkan dan mengubah ukuran jendelanya.",
+            "Android 17: sentuh lama ikon Kalkulator dan pilih opsi untuk membukanya sebagai gelembung. Google mengatakan pembaruan ini tiba di setiap perangkat pada waktu yang berbeda. Gelembung terlipat menjadi ikon kecil saat Anda mengetuk di luarnya, jadi Anda membukanya lagi untuk setiap perhitungan.",
+            "Aplikasi kalkulator mengambang layak dipasang jika Anda sering bolak-balik, karena jendelanya tetap terbuka saat Anda menggulir dan mengetuk di aplikasi di bawahnya."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatCalc+",
+          "p": [
+            "Versi gratis menampilkan iklan, dan beberapa mata uang, kategori satuan, tema, serta riwayat lengkap adalah bagian dari Pro. Aplikasi ini tidak punya fungsi ilmiah seperti sinus atau logaritma, tidak punya perbandingan harga satuan, dan menampilkan satu kalkulator dalam satu waktu. Kurs yang dipakai adalah kurs referensi harian Bank Sentral Eropa, bukan kurs pasar langsung. Tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatCalc+",
+          "p": [],
+          "steps": [
+            "Pasang FloatCalc+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
+            "Aktifkan kalkulator mengambang di aplikasi, atau dari ubin Setelan Cepat atau widget layar utama, lalu seret ke tempat yang tidak menutupi apa pun yang Anda butuhkan.",
+            "Saat butuh ruang, ketuk ⌄ untuk melipatnya menjadi ikon, atau menjadi chip judul yang menampilkan hasil saat ini."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi kalkulator mengambang terbaik untuk Android?",
+          "a": "Pilih menurut apa yang Anda hitung. FloatCalc+ dan FloatCalculator menyatukan konverter satuan dan mata uang dalam satu aplikasi, Floating Calculator: Popup gratis tanpa iklan dan membandingkan harga, dan QuickCalc punya fungsi ilmiah."
+        },
+        {
+          "q": "Bisakah kalkulator tetap di atas aplikasi lain di ponsel Samsung tanpa memasang apa pun?",
+          "a": "Bisa. Buka Kalkulator, masuk ke Aplikasi terbaru, ketuk ikonnya, lalu pilih “Open in pop-up view”. Jendelanya bisa dipindahkan dan diubah ukurannya. Pasang aplikasi hanya jika Anda ingin konverter, riwayat, atau jendela yang terbuka dari teks yang Anda pilih."
+        },
+        {
+          "q": "Apakah ada kalkulator mengambang tanpa iklan?",
+          "a": "Ada. Google Play tidak menampilkan label iklan untuk Floating Calculator: Popup, FloatCalculator, dan kalkulator AptApps. QuickCalc punya iklan, tetapi menyatakan tidak ada yang muncul di kalkulator mengambangnya. FloatCalc+ menghilangkan iklan di Pro."
+        },
+        {
+          "q": "Mengapa kalkulator mengambang saya tidak muncul di atas sebuah aplikasi?",
+          "a": "Periksa dulu izin “Tampilkan di atas aplikasi lain” di setelan ponsel. Jika berfungsi di aplikasi lain, aplikasi yang sedang Anda buka mungkin menyembunyikan overlay. Sejak Android 12, aplikasi bisa melakukannya di layarnya sendiri demi keamanan, misalnya saat Anda memasukkan pembayaran."
+        }
+      ]
+    },
+    "compare-teleprompter-apps-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Perbandingan aplikasi teleprompter Android: 8 aplikasi, jendela mengambang, perekaman, dan gulir dengan suara",
+      "desc": "Perbandingan Elegant Teleprompter, BIGVU, Teleprompter for Video, Nano, Floaty, FloatPrompter+, dan lainnya: mana yang mengambang di atas aplikasi kamera, mana yang merekam video, dan mana yang bergulir dengan suara.",
+      "intro": "Tentukan dulu kamera mana yang akan Anda pakai. Untuk tetap memakai aplikasi kamera bawaan ponsel, TikTok, atau aplikasi live streaming, Anda memerlukan teleprompter yang mengambang: Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty, dan FloatPrompter+ semuanya bisa. Jika Anda ingin merekam, memberi teks, dan mengedit di satu tempat, BIGVU atau Teleprompter for Video lebih cocok. Untuk teks yang bergulir saat Anda bicara, lihat Teleprompter.com, Teleprompter: Vlog & Scripts, atau FloatPrompter+, dan baca dulu catatan tentang mikrofon di bawah.",
+      "sections": [
+        {
+          "h": "Siapa yang menulis ini",
+          "p": [
+            "Kami membuat FloatPrompter+, salah satu aplikasi di bawah. Informasi tentang aplikasi lain berasal dari halaman Google Play masing-masing dan, untuk Teleprompter.com, dari situs webnya, diperiksa pada 30 Desember 2026. “Tidak disebutkan” berarti halaman-halaman itu tidak menjelaskannya. Urutannya berdasarkan jumlah unduhan, bukan pilihan kami."
+          ]
+        },
+        {
+          "h": "Sekilas perbandingan",
+          "p": [],
+          "table": {
+            "head": [
+              "Aplikasi",
+              "Unduhan",
+              "Mengambang di atas aplikasi lain",
+              "Merekam video",
+              "Bergulir dengan suara",
+              "Iklan",
+              "Versi berbayar"
+            ],
+            "rows": [
+              [
+                "Elegant Teleprompter",
+                "5 jt+",
+                "Ya",
+                "Tidak disebutkan",
+                "Tidak disebutkan",
+                "Ya",
+                "Aplikasi pro terpisah"
+              ],
+              [
+                "BIGVU",
+                "5 jt+",
+                "“Teleprompter mengambang”, aplikasi lain tidak disebutkan",
+                "Ya, dengan teks video dan pengeditan",
+                "Disebutkan, tanpa detail",
+                "Tidak",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "Teleprompter for Video",
+                "1 jt+",
+                "Ya, di Premium",
+                "Ya, dengan teks video dan pengeditan",
+                "Tidak disebutkan",
+                "Tidak",
+                "Langganan"
+              ],
+              [
+                "Teleprompter: Vlog & Scripts",
+                "1 jt+",
+                "Ya",
+                "Ya, full HD",
+                "Ya, mulai dan berhenti mengikuti ucapan Anda",
+                "Tidak",
+                "Pembelian dalam aplikasi"
+              ],
+              [
+                "Teleprompter.com",
+                "500 rb+",
+                "Tidak disebutkan",
+                "Ya",
+                "Ya",
+                "Tidak",
+                "Langganan Pro"
+              ],
+              [
+                "Nano Teleprompter",
+                "50 rb+",
+                "Ya",
+                "Memakai aplikasi kamera Anda sendiri",
+                "Tidak disebutkan",
+                "Tidak",
+                "Sekali bayar, tanpa versi gratis"
+              ],
+              [
+                "Floaty",
+                "1 rb+",
+                "Ya",
+                "Memakai aplikasi kamera Anda sendiri",
+                "Tidak disebutkan",
+                "Tidak",
+                "Langganan atau sekali bayar"
+              ],
+              [
+                "FloatPrompter+ (aplikasi kami)",
+                "500+",
+                "Ya",
+                "Ya, 1080p",
+                "Ya, di Pro, di Android 13 atau lebih baru",
+                "Ada, tetapi tidak di layar prompter atau perekaman",
+                "Pro, lewat langganan atau sekali bayar"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Mana yang cocok untuk Anda",
+          "p": [
+            "Aplikasi kamera Anda sendiri dengan semua setelannya: Nano Teleprompter, Floaty, FloatPrompter+, atau Elegant Teleprompter. Tampilkan naskah mengambang dan rekam seperti biasa.",
+            "Live streaming: aplikasi mana pun yang bisa mengambang. Letakkan jendela di atas aplikasi streaming, tepat di bawah lensa.",
+            "Teks video dan pengeditan setelah merekam: BIGVU atau Teleprompter for Video. FloatPrompter+ bisa menambahkan teks ke rekamannya sendiri di Pro, tetapi tidak punya editor.",
+            "Naskah yang ditulis di PC: Nano Teleprompter menyinkronkan dua arah dengan Google Drive. Teleprompter: Vlog & Scripts dan Teleprompter.com menyinkronkan antarperangkat Anda.",
+            "Catatan PDF, Word, atau PowerPoint: FloatPrompter+ mengimpor ketiganya. Elegant Teleprompter hanya membuka file .txt di versi gratisnya.",
+            "Naskah panjang tanpa membayar: periksa dulu batasnya. Teleprompter for Video gratis untuk naskah hingga 750 karakter dan Floaty hingga 1.001. FloatPrompter+ tidak membatasi panjang naskah di versi gratis.",
+            "Kaca teleprompter: Elegant Teleprompter, Teleprompter for Video, Teleprompter: Vlog & Scripts, Teleprompter.com, Nano Teleprompter, dan FloatPrompter+ semuanya bisa mencerminkan teks."
+          ]
+        },
+        {
+          "h": "Mengapa gulir dengan suara bisa berhenti di atas aplikasi kamera lain",
+          "p": [
+            "Android tidak mengizinkan dua aplikasi biasa memakai mikrofon pada saat yang sama, dan aplikasi yang sedang merekam video mendapat prioritas. Saat aplikasi kamera Anda merekam, teleprompter yang mengambang di atasnya biasanya hanya mendengar keheningan. Ini aturan Android, bukan kesalahan satu aplikasi.",
+            "Jika Anda ingin teks mengikuti suara Anda, rekam di dalam aplikasi teleprompter. Jika Anda ingin tetap memakai aplikasi kamera sendiri, pakai kecepatan gulir yang tetap. Apa pun yang dijanjikan halaman toko, buat rekaman uji singkat dengan ponsel Anda sendiri sebelum pengambilan yang penting."
+          ]
+        },
+        {
+          "h": "Kekurangan FloatPrompter+",
+          "p": [
+            "Unduhannya paling sedikit di antara aplikasi di sini. “Ikuti suara” adalah bagian dari Pro dan berfungsi di layar penuh dan saat merekam di aplikasi, bukan di atas aplikasi kamera lain. Video yang direkam di versi gratis memuat watermark. Perekaman di aplikasi terbatas pada 1080p, dan tidak ada editor video maupun sinkronisasi antarperangkat, hanya file cadangan. File .doc lama dan PDF hasil pindai tidak bisa diimpor. Tidak ada versi iPhone."
+          ]
+        },
+        {
+          "h": "Cara memulai dengan FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Pasang FloatPrompter+ dari Google Play dan izinkan “Tampilkan di atas aplikasi lain”.",
+            "Tulis atau tempel naskah Anda, atau impor file PDF, Word, PowerPoint, atau teks.",
+            "Ketuk “Mengambang”, buka aplikasi kamera, seret jendela tepat di bawah lensa, lalu tekan putar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa aplikasi teleprompter Android terbaik yang bisa dipakai di atas aplikasi kamera?",
+          "a": "Dari kedelapan aplikasi ini, Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty, dan FloatPrompter+ mengambang di atas aplikasi lain, dan Teleprompter for Video bisa melakukannya di Premium. Pilih Nano untuk sinkronisasi Google Drive, Floaty untuk aplikasi kecil tanpa iklan, dan FloatPrompter+ untuk impor file serta pilihan antara mengambang dan merekam di aplikasi."
+        },
+        {
+          "q": "Apakah ada aplikasi teleprompter yang bergulir saat saya bicara?",
+          "a": "Ada. Teleprompter.com, Teleprompter: Vlog & Scripts, dan FloatPrompter+ menawarkannya. Di FloatPrompter+ namanya “Ikuti suara”. Fitur ini memerlukan Android 13 atau lebih baru dan berfungsi di layar penuh atau saat Anda merekam di dalam aplikasi."
+        },
+        {
+          "q": "Bisakah saya memakai teleprompter saat live streaming di TikTok atau Instagram?",
+          "a": "Bisa, dengan aplikasi yang mengambang di atas aplikasi lain. Penonton melihat apa yang dilihat kamera, bukan jendela di layar Anda. Lain halnya jika Anda membagikan atau merekam layarnya sendiri."
+        },
+        {
+          "q": "Apakah ada aplikasi teleprompter gratis untuk naskah panjang?",
+          "a": "FloatPrompter+ tidak membatasi panjang naskah di versi gratisnya, yang menampilkan iklan di luar prompter. Elegant Teleprompter juga gratis dengan iklan, dan halamannya tidak menyebutkan batas panjang. Teleprompter for Video dan Floaty membatasi panjang naskah gratis."
         }
       ]
     }

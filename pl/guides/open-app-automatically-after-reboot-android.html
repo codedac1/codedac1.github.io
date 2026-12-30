@@ -63,8 +63,8 @@
   "headline": "Jak automatycznie otworzyć aplikację po restarcie Androida (bez roota)",
   "description": "Android nie ma ustawienia, które uruchamia aplikację po włączeniu telefonu. Zobacz, jak sprawić, by aplikacje otwierały się same po restarcie, bez roota — i jak to sprawdzić bez restartowania.",
   "inLanguage": "pl",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/pl/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Czy do automatycznego uruchamiania aplikacji na Androidzie potrzebny jest root?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. AutoStart+ działa bez roota; potrzebuje tylko uprawnienia „Wyświetlanie nad innymi aplikacjami”."
+        "text": "Nie. AutoStart+ działa bez roota; potrzebuje uprawnienia „Wyświetlanie nad innymi aplikacjami”. Na telefonach Xiaomi, OPPO, vivo i HUAWEI zezwól też na jej działanie na ekranie „Autostart” telefonu. AutoStart+ cię tam przeniesie."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Dlaczego co rano aplikacje na moim telefonie Galaxy są zamknięte?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Automatyczny restart Samsunga może w nocy uruchamiać telefon ponownie. Możesz go wyłączyć w Ustawieniach > „Device care” > „Automatic optimization” albo go zostawić i pozwolić, by AutoStart+ ponownie otwierał twoje aplikacje po każdym restarcie."
+        "text": "Automatyczny restart Samsunga może uruchamiać telefon ponownie, gdy śpisz. Możesz go wyłączyć w Ustawieniach > „Device care” > „Auto optimization” > „Auto restart” albo go zostawić i pozwolić, by AutoStart+ ponownie otwierał twoje aplikacje po każdym restarcie."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/pl/guides/">Poradniki</a>
       </nav>
       <h1>Jak automatycznie otworzyć aplikację po restarcie Androida (bez roota)</h1>
-      <p class="guide-meta">Aktualizacja <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Aktualizacja <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Od Androida 10 aplikacje nie mogą samodzielnie otwierać ekranów z tła. Dlatego aplikacja, która ma otwierać inne po restarcie, potrzebuje uprawnienia „Wyświetlanie nad innymi aplikacjami” i może je uruchomić dopiero po pierwszym odblokowaniu telefonu.</p>
 
         <h2>Zanim zaczniesz: co restartuje twój telefon?</h2>
-        <p>Jeśli co rano twoje aplikacje są zamknięte, przyczyną może być automatyczny restart w telefonach Samsung Galaxy, który w nocy uruchamia telefon ponownie. Być może wystarczy go wyłączyć: przejdź do: Ustawienia &gt; „Device care” &gt; „Automatic optimization” i wyłącz „Restart when needed” (w niektórych wersjach „Auto restart”). Nazwy w menu różnią się w zależności od wersji One UI, a restart pomaga utrzymać płynne działanie telefonu, więc wyłączenie go nie zawsze jest dobrym wyborem.</p>
+        <p>Jeśli co rano twoje aplikacje są zamknięte, przyczyną może być automatyczny restart w telefonach Samsung Galaxy, który uruchamia telefon ponownie, gdy z niego nie korzystasz. Być może wystarczy go wyłączyć: przejdź do: Ustawienia &gt; „Device care” &gt; „Auto optimization” &gt; „Auto restart” i wyłącz „Restart when needed” oraz „Restart on schedule”. Nazwy w menu różnią się w zależności od modelu i wersji oprogramowania. Samsung podaje, że nawet po wyłączeniu obu opcji telefon może się czasem uruchomić ponownie, a restart pomaga utrzymać płynne działanie telefonu, więc wyłączenie go nie zawsze jest dobrym wyborem.</p>
         <p>Jeśli w samochodzie potrzebujesz nawigacji albo muzyki, najpierw sprawdź, czy auto obsługuje Android Auto: podłącz telefon, a pojawią się one na ekranie samochodu. Jeśli auto go nie obsługuje albo trzymasz telefon w uchwycie, najlepszym wyjściem jest aplikacja do automatycznego uruchamiania.</p>
 
         <h2>Skonfiguruj to w AutoStart+</h2>
-        <p>AutoStart+ (nasza aplikacja) otwiera wybrane przez ciebie aplikacje po każdym restarcie, gdy tylko odblokujesz telefon. Nie wymaga roota.</p>
+        <p>AutoStart+ (nasza aplikacja) otwiera wybrane przez ciebie aplikacje po każdym restarcie, gdy tylko odblokujesz telefon. Nie wymaga roota. Wersja bezpłatna otwiera jedną aplikację; Pro otwiera ich tyle, ile chcesz.</p>
         <ol class="guide-steps">
           <li>Zainstaluj AutoStart+ z Google Play i otwórz go.</li>
-          <li>Dotknij „Dodaj aplikacje” i wybierz aplikacje, które mają się otwierać po restarcie. Przeciągnij wiersze, aby ustalić, która otworzy się pierwsza.</li>
+          <li>Wybierz aplikacje, które mają się otwierać po restarcie. Kolejne możesz dodać później przyciskiem +. Przeciągnij wiersze, aby ustalić, która otworzy się pierwsza.</li>
           <li>Gdy pojawi się prośba, zezwól na „Wyświetlanie nad innymi aplikacjami” — bez tego Android zablokuje uruchomienie.</li>
           <li>Dotknij „Przetestuj teraz”, aby zobaczyć, co się stanie, bez restartowania telefonu.</li>
           <li>Zrestartuj telefon i odblokuj go: aplikacje otworzą się w ustalonej kolejności.</li>
         </ol>
 
         <h2>Radioodtwarzacze samochodowe i urządzenia, które usypiają</h2>
-        <p>Wiele radioodtwarzaczy samochodowych z Androidem tak naprawdę się nie restartuje — po wyłączeniu auta przechodzą w uśpienie. AutoStart+ ma „Tryb samochodowy”, który ponownie otwiera aplikacje za każdym razem, gdy ekran się wybudza.</p>
+        <p>Wiele radioodtwarzaczy samochodowych z Androidem tak naprawdę się nie restartuje — po wyłączeniu auta przechodzą w uśpienie. Włącz w AutoStart+ „Tryb samochodowy”, a aplikacje otworzą się ponownie, gdy ekran wybudzi się po co najmniej 3 minutach wyłączenia. Na telefonie, który nosisz przy sobie, zostaw go wyłączonym.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Pytania</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Czy do automatycznego uruchamiania aplikacji na Androidzie potrzebny jest root?</p><p class="faq-a">Nie. AutoStart+ działa bez roota; potrzebuje tylko uprawnienia „Wyświetlanie nad innymi aplikacjami”.</p></div>
+        <div class="faq-item"><p class="faq-q">Czy do automatycznego uruchamiania aplikacji na Androidzie potrzebny jest root?</p><p class="faq-a">Nie. AutoStart+ działa bez roota; potrzebuje uprawnienia „Wyświetlanie nad innymi aplikacjami”. Na telefonach Xiaomi, OPPO, vivo i HUAWEI zezwól też na jej działanie na ekranie „Autostart” telefonu. AutoStart+ cię tam przeniesie.</p></div>
         <div class="faq-item"><p class="faq-q">Dlaczego aplikacje nie otwierają się przed odblokowaniem telefonu?</p><p class="faq-a">Android nie pozwala aplikacjom otwierać innych, dopóki telefon nie zostanie raz odblokowany po restarcie. Aplikacje otwierają się zaraz po odblokowaniu.</p></div>
-        <div class="faq-item"><p class="faq-q">Dlaczego co rano aplikacje na moim telefonie Galaxy są zamknięte?</p><p class="faq-a">Automatyczny restart Samsunga może w nocy uruchamiać telefon ponownie. Możesz go wyłączyć w Ustawieniach &gt; „Device care” &gt; „Automatic optimization” albo go zostawić i pozwolić, by AutoStart+ ponownie otwierał twoje aplikacje po każdym restarcie.</p></div>
+        <div class="faq-item"><p class="faq-q">Dlaczego co rano aplikacje na moim telefonie Galaxy są zamknięte?</p><p class="faq-a">Automatyczny restart Samsunga może uruchamiać telefon ponownie, gdy śpisz. Możesz go wyłączyć w Ustawieniach &gt; „Device care” &gt; „Auto optimization” &gt; „Auto restart” albo go zostawić i pozwolić, by AutoStart+ ponownie otwierał twoje aplikacje po każdym restarcie.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/pl/guides/compare-clipboard-managers-android.html">Menedżery schowka na Androida: porównanie 6 aplikacji, darmowe limity i synchronizacja z komputerem</a></li>
         <li><a href="/pl/guides/compare-reading-ruler-apps-android.html">Linijki do czytania na Androida: porównanie 5 aplikacji, nakładki, reklamy i wersje płatne</a></li>
         <li><a href="/pl/guides/compare-reading-rulers-windows.html">Linijki do czytania w Windows: porównanie 7 narzędzi, które działają nad każdym programem</a></li>
+        <li><a href="/pl/guides/compare-floating-timer-apps-android.html">Pływające minutniki na Androida: porównanie 7 aplikacji, ile naraz na ekranie i reklamy</a></li>
+        <li><a href="/pl/guides/compare-always-on-top-timers-windows.html">Minutniki zawsze na wierzchu w Windows: porównanie 7 narzędzi, od aplikacji Zegar po pływające karteczki</a></li>
+        <li><a href="/pl/guides/compare-crypto-ticker-apps-android.html">Pływające kursy kryptowalut na Androida: porównanie 7 aplikacji, nakładki, widżety i alerty</a></li>
+        <li><a href="/pl/guides/compare-crypto-tickers-windows.html">Paski kursów kryptowalut do Windows: porównanie 6 sposobów na kursy zawsze na ekranie</a></li>
+        <li><a href="/pl/guides/compare-photo-redaction-apps-android.html">Aplikacje do ukrywania danych osobowych na zdjęciach na Androida: porównanie 7 opcji</a></li>
+        <li><a href="/pl/guides/compare-redaction-tools-windows.html">Narzędzia do zamazywania danych na zrzutach ekranu i w PDF w Windows: porównanie 7 opcji</a></li>
+        <li><a href="/pl/guides/compare-floating-browsers-android.html">Pływające przeglądarki na Androida: porównanie 7 aplikacji i tego, co telefon już potrafi</a></li>
+        <li><a href="/pl/guides/compare-always-on-top-browsers-windows.html">Jak utrzymać stronę internetową zawsze na wierzchu w Windows: porównanie 7 sposobów</a></li>
+        <li><a href="/pl/guides/compare-autostart-apps-android.html">Aplikacje uruchamiające inne aplikacje przy starcie Androida: porównanie 7 na telefon, radio samochodowe i kiosk</a></li>
+        <li><a href="/pl/guides/compare-screen-rotation-apps-android.html">Aplikacje do obracania ekranu na Androida: porównanie 6 aplikacji, reguły dla aplikacji i tablety z Androidem 16</a></li>
+        <li><a href="/pl/guides/compare-volume-booster-apps-android.html">Wzmacniacze głośności na Androida: porównanie 8 aplikacji i tego, co naprawdę potrafią</a></li>
+        <li><a href="/pl/guides/compare-floating-calculator-apps-android.html">Pływające kalkulatory na Androida: porównanie 8 aplikacji, przeliczniki, reklamy i wbudowane opcje</a></li>
+        <li><a href="/pl/guides/compare-teleprompter-apps-android.html">Telepromptery na Androida: porównanie 8 aplikacji, pływające okna, nagrywanie i przewijanie głosem</a></li>
       </ul>
     </div>
   </section>

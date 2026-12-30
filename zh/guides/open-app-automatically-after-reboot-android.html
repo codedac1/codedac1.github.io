@@ -63,8 +63,8 @@
   "headline": "安卓如何设置重启后自动打开应用（无需 root）",
   "description": "安卓没有在开机时启动应用的设置。本文介绍如何在无需 root 的情况下让应用在重启后自动打开，以及如何不重启就进行测试。",
   "inLanguage": "zh-Hans",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/zh/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "在安卓上自动启动应用需要 root 吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不需要。AutoStart+ 无需 root 即可使用，只需要“显示在其他应用的上层”权限。"
+        "text": "不需要。AutoStart+ 无需 root 即可使用，它需要“显示在其他应用的上层”权限。在小米、OPPO、vivo 和华为手机上，还要在手机的“自启动”页面允许它。AutoStart+ 会带你前往该页面。"
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "为什么我的 Galaxy 手机每天早上应用都被关掉了？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "可能是 Samsung 的自动重启在夜间重启了手机。你可以在 设置 > 设备维护 > 自动优化 中关闭它，也可以保持开启，让 AutoStart+ 在每次重启后重新打开你的应用。"
+        "text": "可能是 Samsung 的自动重启在你睡觉时重启了手机。你可以在 设置 > 设备维护 > 自动优化 > 自动重启 中关闭它，也可以保持开启，让 AutoStart+ 在每次重启后重新打开你的应用。"
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/zh/guides/">指南</a>
       </nav>
       <h1>安卓如何设置重启后自动打开应用（无需 root）</h1>
-      <p class="guide-meta">更新于 <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">更新于 <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>从 Android 10 开始，应用不能自行从后台打开界面。因此，要在重启后打开其他应用的应用需要“显示在其他应用的上层”权限，而且只能在手机重启后首次解锁之后才能启动它们。</p>
 
         <h2>开始之前：是什么在重启你的手机？</h2>
-        <p>如果每天早上应用都被关掉了，原因可能是 Samsung Galaxy 手机的自动重启功能，它会在夜间重启手机。有时只要关掉它就行：进入 设置 &gt; 设备维护 &gt; 自动优化，关闭“Restart when needed”（部分版本为“Auto restart”）。菜单名称因 One UI 版本而异；而且重启确实有助于手机保持流畅，所以关掉它并不总是正确的选择。</p>
+        <p>如果每天早上应用都被关掉了，原因可能是 Samsung Galaxy 手机的自动重启功能，它会在你不使用手机时重启手机。有时只要关掉它就行：进入 设置 &gt; 设备维护 &gt; 自动优化 &gt; 自动重启，关闭“Restart when needed”和“Restart on schedule”。菜单名称因机型和软件版本而异。Samsung 表示，即使两项都关闭，手机有时仍可能重启；而且重启确实有助于手机保持流畅，所以关掉它并不总是正确的选择。</p>
         <p>如果你是要在车上用导航或听音乐，先确认你的车是否支持 Android Auto：连接手机后，这些应用就会显示在车机屏幕上。如果车不支持，或者你把手机放在支架上使用，那就用自启动应用。</p>
 
         <h2>用 AutoStart+ 设置</h2>
-        <p>AutoStart+（我们的应用）会在每次重启后、你一解锁手机就打开你选定的应用。无需 root。</p>
+        <p>AutoStart+（我们的应用）会在每次重启后、你一解锁手机就打开你选定的应用。无需 root。免费版打开一个应用；Pro 想打开多少个都可以。</p>
         <ol class="guide-steps">
           <li>从 Google Play 安装 AutoStart+ 并打开。</li>
-          <li>点按“添加应用”，选择重启后要打开的应用。拖动各行来决定先打开哪一个。</li>
+          <li>选择重启后要打开的应用。以后可以用 + 按钮添加更多。拖动各行来决定先打开哪一个。</li>
           <li>出现提示时允许“显示在其他应用的上层”——否则安卓会阻止启动。</li>
           <li>点按“立即测试”，无需重启手机即可查看会发生什么。</li>
           <li>重启手机并解锁：应用会按你设定的顺序打开。</li>
         </ol>
 
         <h2>车机和会休眠的设备</h2>
-        <p>很多安卓车机其实并不会真正重启——熄火后只是进入休眠。AutoStart+ 有“车载模式”，每次屏幕唤醒时都会重新打开你的应用。</p>
+        <p>很多安卓车机其实并不会真正重启——熄火后只是进入休眠。在 AutoStart+ 中开启“车载模式”，屏幕关闭 3 分钟或更久后再次唤醒时，就会重新打开你的应用。随身携带的手机请保持关闭。</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">常见问题</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">在安卓上自动启动应用需要 root 吗？</p><p class="faq-a">不需要。AutoStart+ 无需 root 即可使用，只需要“显示在其他应用的上层”权限。</p></div>
+        <div class="faq-item"><p class="faq-q">在安卓上自动启动应用需要 root 吗？</p><p class="faq-a">不需要。AutoStart+ 无需 root 即可使用，它需要“显示在其他应用的上层”权限。在小米、OPPO、vivo 和华为手机上，还要在手机的“自启动”页面允许它。AutoStart+ 会带你前往该页面。</p></div>
         <div class="faq-item"><p class="faq-q">为什么解锁手机之前应用不会打开？</p><p class="faq-a">安卓不允许应用在重启后、手机首次解锁之前打开其他应用。一解锁，你的应用就会立刻打开。</p></div>
-        <div class="faq-item"><p class="faq-q">为什么我的 Galaxy 手机每天早上应用都被关掉了？</p><p class="faq-a">可能是 Samsung 的自动重启在夜间重启了手机。你可以在 设置 &gt; 设备维护 &gt; 自动优化 中关闭它，也可以保持开启，让 AutoStart+ 在每次重启后重新打开你的应用。</p></div>
+        <div class="faq-item"><p class="faq-q">为什么我的 Galaxy 手机每天早上应用都被关掉了？</p><p class="faq-a">可能是 Samsung 的自动重启在你睡觉时重启了手机。你可以在 设置 &gt; 设备维护 &gt; 自动优化 &gt; 自动重启 中关闭它，也可以保持开启，让 AutoStart+ 在每次重启后重新打开你的应用。</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/zh/guides/compare-clipboard-managers-android.html">安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步</a></li>
         <li><a href="/zh/guides/compare-reading-ruler-apps-android.html">安卓阅读标尺应用对比：5 款应用的悬浮显示、广告与付费版</a></li>
         <li><a href="/zh/guides/compare-reading-rulers-windows.html">Windows 阅读标尺对比：7 款可在任意程序上使用的工具</a></li>
+        <li><a href="/zh/guides/compare-floating-timer-apps-android.html">安卓悬浮计时器应用对比：7 款应用的同时悬浮数量与广告</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-timers-windows.html">Windows 置顶计时器对比：7 款工具，从时钟应用到悬浮卡片</a></li>
+        <li><a href="/zh/guides/compare-crypto-ticker-apps-android.html">安卓悬浮加密货币行情应用对比：7 款应用的悬浮窗、小组件与价格提醒</a></li>
+        <li><a href="/zh/guides/compare-crypto-tickers-windows.html">Windows 加密货币行情工具对比：让价格一直显示在屏幕上的 6 种方法</a></li>
+        <li><a href="/zh/guides/compare-photo-redaction-apps-android.html">安卓照片打码、遮住个人信息的应用对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-redaction-tools-windows.html">Windows 截图和 PDF 打码工具对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-floating-browsers-android.html">安卓悬浮浏览器对比：7 款应用，以及手机自带的功能</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-browsers-windows.html">Windows 如何让网页始终置顶：7 种方法对比</a></li>
+        <li><a href="/zh/guides/compare-autostart-apps-android.html">安卓开机自动打开应用的工具对比：适合手机、车机和展示终端的 7 款应用</a></li>
+        <li><a href="/zh/guides/compare-screen-rotation-apps-android.html">安卓屏幕旋转应用对比：6 款应用的按应用规则与 Android 16 平板支持</a></li>
+        <li><a href="/zh/guides/compare-volume-booster-apps-android.html">安卓音量增强应用对比：8 款应用，以及它们真正能做到什么</a></li>
+        <li><a href="/zh/guides/compare-floating-calculator-apps-android.html">安卓悬浮计算器应用对比：8 款应用的换算、广告与系统自带功能</a></li>
+        <li><a href="/zh/guides/compare-teleprompter-apps-android.html">安卓提词器应用对比：8 款应用的悬浮窗、录制与语音滚动</a></li>
       </ul>
     </div>
   </section>

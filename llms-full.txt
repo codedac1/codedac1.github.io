@@ -541,30 +541,30 @@ Since Android 10, apps are not allowed to open screens from the background on th
 
 ### Before you start: what is restarting your phone?
 
-If your apps are closed every morning, the cause may be the auto restart on Samsung Galaxy phones, which reboots the phone at night. Turning it off can be all you need: go to Settings > Device care > Automatic optimization and turn off "Restart when needed" ("Auto restart" on some versions). Menu names vary by One UI version, and restarting does help keep the phone running smoothly, so turning it off isn't always the right call.
+If your apps are closed every morning, the cause may be the auto restart on Samsung Galaxy phones, which restarts the phone while you are not using it. Turning it off can be all you need: go to Settings > Device care > Auto optimization > Auto restart and turn off "Restart when needed" and "Restart on schedule". Menu names vary by model and software version. Samsung says the phone may still restart sometimes with both off, and restarting does help keep the phone running smoothly, so turning it off isn't always the right call.
 
 If you need navigation or music in the car, first check whether your car supports Android Auto: connect the phone and they appear on the car's screen. If the car doesn't support it, or you keep the phone in a mount, an auto-start app is the way to go.
 
 ### Set it up with AutoStart+
 
-AutoStart+ (our app) opens the apps you pick after every restart, as soon as you unlock the phone. It needs no root.
+AutoStart+ (our app) opens the apps you pick after every restart, as soon as you unlock the phone. It needs no root. The free version opens one app; Pro opens as many as you like.
 
 1. Install AutoStart+ from Google Play and open it.
-2. Tap Add apps and choose the apps you want to open after a reboot. Drag the rows to set which one opens first.
+2. Choose the apps you want to open after a reboot. You can add more later with the + button. Drag the rows to set which one opens first.
 3. Allow "Display over other apps" when asked — without it Android blocks the launch.
 4. Tap Test it now to see what will happen, without restarting the phone.
 5. Restart the phone and unlock it: your apps open in the order you set.
 
 ### Car head units and devices that sleep
 
-Many Android head units don't really reboot — they go to sleep when the car is off. AutoStart+ has a Car Mode that opens your apps again every time the screen wakes up.
+Many Android head units don't really reboot — they go to sleep when the car is off. Turn on Car mode in AutoStart+ and your apps open again when the screen wakes after being off for 3 minutes or more. Leave it off on a phone you carry.
 
 - Q: Do I need root to auto start apps on Android?
-  A: No. AutoStart+ works without root; it only needs the "Display over other apps" permission.
+  A: No. AutoStart+ works without root; it needs the "Display over other apps" permission. On Xiaomi, OPPO, vivo and HUAWEI phones, also allow it on the phone's Autostart screen. AutoStart+ takes you there.
 - Q: Why don't my apps open before I unlock the phone?
   A: Android does not let apps open others until the phone has been unlocked once after a reboot. Your apps open right after you unlock.
 - Q: Why are my apps closed every morning on my Galaxy phone?
-  A: Samsung's auto restart may be rebooting the phone at night. You can turn it off in Settings > Device care > Automatic optimization, or keep it and let AutoStart+ open your apps again after each restart.
+  A: Samsung's auto restart may be restarting the phone while you sleep. You can turn it off in Settings > Device care > Auto optimization > Auto restart, or keep it and let AutoStart+ open your apps again after each restart.
 
 Page: https://codedac.com/guides/open-app-automatically-after-reboot-android.html
 
@@ -635,7 +635,7 @@ FloatTimer+ (our app) floats timers, stopwatches and tally counters over any app
 
 ### More than one at a time
 
-You can make as many timers, counters and stopwatches as you like, float as many as you want at once, and they all keep running.
+You can make as many timers, counters and stopwatches as you like, and they all keep running. The free version floats one at a time over other apps; Pro floats several at once.
 
 - Q: Can I see a timer over YouTube or a game?
   A: Yes. A floating timer stays on top of any app, including videos and games, once you allow "Display over other apps".
@@ -652,25 +652,27 @@ Screenshots and photos of documents often carry more than you meant to share: a 
 
 ### What to avoid
 
-A semi-transparent highlighter or thin pen strokes can leave text readable once someone raises the contrast, and blur or mosaic on small text can sometimes be guessed. Use a solid, opaque box over anything private, and share a copy rather than the original.
+A semi-transparent highlighter or thin pen strokes can leave text readable once someone changes the brightness or contrast, and pixelated or blurred text can sometimes be worked out. Use a solid, opaque box over anything private, and share a copy rather than the original.
 
-### Option 1: your phone's photo editor
+### Option 1: Google Photos or your phone's photo editor
 
-Most gallery apps have a markup or drawing tool. If you use it, pick a solid shape or a fully opaque pen, cover each item completely, and zoom in to check the edges before you save.
+In Google Photos, open the photo and tap Edit > Markup > Redact (on some phones, Edit > Tools > Markup). Google says that people you share the redacted photo with cannot undo the edit or uncover the hidden pixels. In another gallery app, pick a filled shape or a fully opaque pen, cover each item completely, and zoom in to check the edges before you save.
 
 ### Option 2: PhotoCleaner+
 
-PhotoCleaner+ (our app) is made for this job. It suggests likely personal information, you review each box, and it exports a copy with solid masks — everything runs on your phone, nothing is uploaded.
+PhotoCleaner+ (our app) is made for this job. It suggests likely personal information, you review each box, and it exports a copy with solid masks. Pixelate and blur are there too, but Solid is safest for text and ID numbers. Everything runs on your phone, nothing is uploaded.
 
 1. Open a photo, screenshot or PDF in PhotoCleaner+.
-2. Check the suggested boxes — phone numbers, emails, card numbers and similar text — and add your own by drawing.
+2. Check the suggested boxes (ID, card, account and phone numbers, emails, faces, QR codes) and add your own with Box or Pen. Cover street addresses by hand.
 3. Move, resize or delete boxes until everything private is covered.
-4. Export the masked copy and share that. Your original is not changed, and saved copies carry no EXIF or GPS data.
+4. Tap Export, then save or share the masked copy. Your original is not changed, and saved copies carry no EXIF or GPS data.
 
 - Q: Is blurring enough to hide a phone number?
-  A: Not always. Light blur on small text can sometimes be read or guessed. A solid, opaque mask is the safe choice.
+  A: Not always. Blurred or pixelated text can sometimes be read or worked out. A solid, opaque mask is the safe choice.
 - Q: Does PhotoCleaner+ upload my photos?
   A: No. Detection and masking run on your phone, and your photos and documents are never uploaded.
+- Q: Can I remove only the location from a photo?
+  A: Yes. In PhotoCleaner+, tap Remove location & camera info and choose your photos. It saves clean copies without GPS location, date taken or camera model, and your originals stay as they are.
 
 Page: https://codedac.com/guides/hide-personal-info-in-screenshots.html
 
@@ -771,7 +773,7 @@ FloatTimer+ for Windows (our app) floats timers, counters and stopwatches above 
 
 ### What you get
 
-You can make as many timers, counters and stopwatches as you like and float as many cards as you want at once, with repeating timers and custom alerts.
+You can make as many timers, counters and stopwatches as you like. The free version floats one card at a time; Pro floats several at once and adds repeating timers and custom alerts.
 
 - Q: Does Windows have an always-on-top timer?
   A: The Clock app's Keep on top shows one timer in a small window above others. For several timers, counters or stopwatches at once, use a floating-timer app.
@@ -840,22 +842,26 @@ Page: https://codedac.com/guides/reading-ruler-windows.html
 
 Checking a price in a shopping app, splitting a bill in a chat, converting a currency while booking — switching to the Calculator app and back means losing your place and remembering numbers in your head. A floating calculator stays on screen over the app you are using.
 
-### Option 1: split screen
+### Option 1: the windows your phone already has
 
-Android can show two apps at once in split screen. Open the recent apps screen, choose split screen for one app and pick the Calculator for the other half. It works, but each app gets only half of the screen.
+Split screen: open the recent apps screen, choose split screen for one app and pick the Calculator for the other half. It works, but each app gets only half of the screen.
+
+Pop-up view on Samsung Galaxy: open Recents, tap the Calculator's icon and choose Open in pop-up view.
+
+App bubbles on Android 17: touch and hold the Calculator icon and choose the option to open it as a bubble. It folds into a small icon when you tap outside it.
 
 ### Option 2: a floating calculator
 
-FloatCalc+ (our app) is a calculator window that floats over any app. The calculator, unit converter and currency converter share one window and one keypad; drag it anywhere, and shrink it to an icon at the screen edge when you need the space.
+FloatCalc+ (our app) is a calculator window that floats over any app and stays open while you use the app underneath. The calculator, unit converter and currency converter share one window and one keypad. Drag it anywhere, and fold it into an icon at the screen edge or a title chip that shows the result when you need the space.
 
 1. Install FloatCalc+ from Google Play and allow "Display over other apps".
 2. Open the floating calculator from the app, the Quick Settings tile or the home screen widget, and drag it where it doesn't cover what you need.
-3. Type the expression on the keypad — the result appears as you type. To use a number from another app, select it and tap “Calculate with FloatCalc+”; copy the answer from the ⋮ menu.
+3. Type the expression on the keypad. The result appears as you type. To use a number from another app, select it and tap “Calculate with FloatCalc+”. Long-press the result to copy it.
 4. Switch to the unit or currency converter in the same window. Exchange rates come from the European Central Bank, refresh daily and keep working offline.
 
 ### What you get
 
-Besides the calculator, FloatCalc+ converts between 30+ currencies and across every unit category — length, weight, temperature, area, volume, speed and time — and comes with 8 color themes.
+Besides the calculator, FloatCalc+ converts between 30+ currencies and across length, weight, temperature, area, volume, speed and time, and comes with 8 color themes. You can choose how many decimal places results show. Some currencies, unit categories and themes and the full history are part of Pro, which also removes ads.
 
 - Q: Can I use a calculator without leaving my app?
   A: Yes. A floating calculator such as FloatCalc+ stays on top of other apps once you allow "Display over other apps".
@@ -866,57 +872,63 @@ Page: https://codedac.com/guides/floating-calculator-over-other-apps-android.htm
 
 ## How to see crypto prices while using other apps on Android
 
-Exchange apps show prices inside the app or in a home-screen widget, so checking the market means leaving whatever you are doing. A floating ticker keeps the prices you follow on screen over any app.
+A home screen widget disappears as soon as you open another app, so checking the market means leaving whatever you are doing. A floating ticker keeps the prices you follow on screen over any app. Some exchange apps have one built in. This guide shows how to do it without an exchange app.
 
 ### Set up a floating ticker with FloatCrypto+
 
-FloatCrypto+ (our app) floats a price ticker over every app — YouTube, news, a game, a chat. Drag it anywhere, resize it and lower its opacity so it doesn't cover what you are reading.
+FloatCrypto+ (our app) floats a price ticker over every app, such as YouTube, news, a game or a chat. Drag it anywhere, change its text size and lower its opacity so it doesn't cover what you are reading. It can show the price, the 24-hour change or both.
 
 1. Install FloatCrypto+ from Google Play and allow "Display over other apps".
-2. Add the coins you follow to your watchlist and drag them into your order.
-3. Turn on the floating ticker and place it where you like.
+2. Add the coins you follow to your watchlist and drag them into your order. Gold, oil and US stock tokens are in the same list.
+3. Turn on "Show coin prices on screen" and drag the ticker where you like.
 4. Set an upper or lower price alert from a coin's ⋮ menu to be notified when the market crosses it.
 
 ### Good to know
 
-Prices come from Binance with an automatic fallback source and may be delayed by up to 10 seconds. They are for reference only, and the app does not trade or connect to an exchange account. Nothing here is investment advice.
+Prices come from Binance, with an automatic backup source. They are updated every 30 seconds in the free version and every 10 seconds in Pro. They are for information only, and the app does not trade or connect to an exchange account. Nothing here is investment advice.
 
-Follow up to 10 coins with unlimited alerts and longer charts.
+The free version follows up to 5 items and has 1 price alert and the 1-day chart. Pro follows up to 10 items and adds unlimited alerts, 7-day and 30-day charts and no ads.
+
+There are also two home screen widgets, one for your whole list and one for a single price. The app has a dark theme only.
 
 - Q: Can I see crypto prices over YouTube or a game?
-  A: Yes. The ticker floats on top of every app once you allow "Display over other apps".
+  A: Yes. The ticker floats on top of other apps once you allow "Display over other apps".
 - Q: Are the prices real-time?
-  A: They may be delayed by up to 10 seconds and are for reference only.
+  A: Not exactly. They are updated every 30 seconds in the free version and every 10 seconds in Pro, and are for information only.
 
 Page: https://codedac.com/guides/crypto-price-ticker-over-other-apps-android.html
 
 ## How to make your Android phone louder
 
-If videos, calls on speaker or music are too quiet, start with a few settings — sometimes the phone is simply limiting itself. If that isn't enough, a volume booster can raise the output further.
+If videos, music or games are too quiet, start with a few settings. Sometimes the phone or the headphones are simply set too low. If that isn't enough, a volume booster can raise the output further.
 
 ### Check these first
 
-Make sure you are turning up the media volume, not the ringtone: press a volume button while a video is playing, or open the volume panel and raise the media slider.
+Make sure you are turning up the media volume, not the ringtone: press a volume button while a video is playing, or open the volume panel and raise the media slider. Also check whether a case is covering the speaker.
 
-Some phones have a media volume limit. On Samsung phones, look for Media volume limiter in the volume settings. Also try the phone's own sound effects or equalizer if it has one, and check whether a case is covering the speaker.
+With headphones or a Bluetooth speaker, turn up the volume on that device too. Samsung phones have a limit for headphones and Bluetooth speakers: Settings > Sounds and vibration > Volume > More options > Media volume limit. It does not affect the phone's own speaker.
+
+If your phone has an equalizer or sound effects such as Dolby Atmos, compare the sound with them on and off.
 
 ### Raise the output with VolumeBooster+
 
-VolumeBooster+ (our app) raises the system output rather than one app's volume, so videos, music and games get louder. A boost only adds on top of your device volume, so its level buttons turn the device volume up first and then add the boost — and the main screen shows both.
+VolumeBooster+ (our app) raises the system output rather than one app's volume, so most videos, music and games get louder. A boost only adds on top of your device volume, so its level buttons turn the device volume up first and then add the boost, and the main screen shows both.
 
-1. Install VolumeBooster+ from Google Play and tap Start: your device volume goes up and the boost turns on at 150%.
-2. Play something and pick another level if you need it — 100%, 125%, 150% or Max — or fine-tune with the slider, watching the Safe, Caution and Danger colors.
-3. Use the equalizer presets, bass booster or AutoEQ for your headphones to make it clearer, not just louder.
-4. Turn the boost down when you don't need it — your ears and speaker will thank you.
+1. Install VolumeBooster+ from Google Play and tap Get started: your device volume goes up and the boost turns on at 150%.
+2. Play something and pick another level if you need it, or fine-tune with the slider, watching the Safe, Caution and Danger colors.
+3. Use the equalizer presets or AutoEQ for your headphones to make it clearer, not just louder.
+4. If nothing gets louder, open the built-in help. It checks your device volume and can switch to compatibility mode.
 
 ### How loud it goes, and your hearing
 
-VolumeBooster+ boosts up to 225% (+15 dB). The dB value is an estimate, and the app is not a medical device — if you notice ear pain or ringing, lower the volume.
+VolumeBooster+ boosts up to 225% (+15 dB). The full range is part of Pro; the free version stops lower. No app can make a speaker play louder than its hardware allows, so quiet recordings gain more than loud music.
+
+The dB value is an estimate, and the app is not a medical device. If you notice ear pain or ringing, lower the volume.
 
 - Q: Can a volume booster damage my speaker or hearing?
-  A: Very high volume can. Raise the level gradually, keep an eye on the Safe/Caution/Danger colors, and lower it if sound distorts or your ears hurt.
+  A: Very high volume can. Raise the level gradually, keep an eye on the Safe, Caution and Danger colors, and lower it if sound distorts or your ears hurt.
 - Q: How much louder can it go?
-  A: Up to 225% (+15 dB) on top of your device volume. Actual loudness varies by device, headphones and content.
+  A: Up to 225% (+15 dB) on top of your device volume with Pro. Actual loudness varies by device, headphones and content.
 
 Page: https://codedac.com/guides/make-android-phone-louder.html
 
@@ -926,24 +938,24 @@ Screenshots and scanned documents often contain a phone number, an email, a card
 
 ### Option 1: Snipping Tool
 
-Recent versions of Snipping Tool on Windows 11 can hide email addresses and phone numbers in a screenshot through Text actions, and you can draw over anything else. Avoid the highlighter for this — it is semi-transparent — and use solid strokes that cover each item completely.
+Open the screenshot in Snipping Tool and choose Text actions > Quick redact. It hides email addresses and phone numbers, and the text is read on your PC. Cover anything else yourself with a shape or a solid pen. Avoid the highlighter for this, because it is semi-transparent.
 
 ### Option 2: PhotoCleaner+ for Windows
 
-PhotoCleaner+ for Windows (our app) finds likely personal info in photos, screenshots and PDFs — phone numbers, emails, card numbers, IBAN, passport numbers, names, addresses, license plates, faces and QR codes — and exports a copy with solid masks. Everything runs on your PC; nothing is uploaded.
+PhotoCleaner+ for Windows (our app) finds likely personal info in photos, screenshots and PDFs: ID, passport, card and bank account numbers, phone numbers, emails, faces and QR codes. It then exports a copy with solid masks. Text is read with the languages installed in Windows, so Korean IDs, names and addresses need the Korean language installed. Everything runs on your PC; nothing is uploaded.
 
 1. Open a file, paste it with Ctrl+V, drag it onto the window, or right-click it in File Explorer and choose Clean with PhotoCleaner+.
 2. Review the boxes: click to turn one on or off, drag to move or resize, and draw your own over anything that was missed.
-3. Export the masked copy — save, copy, share, or save as PDF. Your original is never overwritten, and saved copies carry no metadata.
+3. Click Export, then save, copy or share the masked copy. Your original is never changed, and saved copies carry no EXIF, GPS or camera details.
 
 ### What you get
 
-Finding personal info and exporting masked copies are unlimited, and you can also save as PDF and print. Exports carry no watermark.
+There is a free version and a paid Pro. Finding personal info, masking in any color, the pen, and the pixelate and blur styles are in the free version. Save PDF, Print and the list of words to always hide are in Pro. Exports carry no watermark.
 
 - Q: Will it find every piece of personal info?
-  A: No tool can promise that. Detection is a starting point — always check the boxes before you export and draw over anything that was missed.
+  A: No tool can promise that. Detection is a starting point. Always check the boxes before you export and draw over anything that was missed.
 - Q: Are my files uploaded?
-  A: No. Detection, masking and export run on your PC, with no account and nothing uploaded.
+  A: No. Detection, masking and export run on your PC, nothing is uploaded, and you do not need an account.
 
 Page: https://codedac.com/guides/hide-personal-info-in-screenshots-windows.html
 
@@ -953,21 +965,21 @@ Keeping an exchange tab open means switching to it every time you want a price. 
 
 ### Set up FloatCrypto+ for Windows
 
-FloatCrypto+ for Windows (our app) keeps a slim ticker on top of every window, showing each coin's symbol and 24-hour change. It never takes focus, so your cursor stays where you were typing.
+FloatCrypto+ for Windows (our app) keeps a slim ticker on top of every window, showing each coin's price and 24-hour change. You can also show only one of the two. It never takes focus, so your cursor stays where you were typing.
 
 1. Install FloatCrypto+ from the Microsoft Store; it lives in the system tray.
-2. Pick coins from the Binance pairs and drag them into your order.
-3. Place the ticker anywhere, and adjust its opacity and text size — or collapse it into a bubble at the screen edge.
-4. Set a target above or below the current price to get a desktop notification when the market crosses it. Double-click a coin for its chart.
+2. Pick coins from the Binance pairs, or gold, oil and US stock tokens, and drag them into your order.
+3. Press Ctrl+Alt+B to show the ticker and place it anywhere. Adjust its opacity and text size, or fold it into a small icon at the screen edge.
+4. Set a target above or below the current price to get a desktop notification when the market crosses it. Double-click a coin in the watchlist for its chart.
 
 ### Good to know
 
-Hover the tray icon for a full price table, and hide the ticker with Ctrl+Alt+T. Prices come from Binance's public market data with automatic fallback and may be delayed by up to 10 seconds; the app doesn't trade or connect to an exchange account, and nothing in it is investment advice.
+Hover the tray icon for a price table, and show or hide the ticker with Ctrl+Alt+B. You can change the shortcuts in Settings. Prices come from Binance's public market data with an automatic backup source, and are updated every 30 seconds in the free version and every 10 seconds in Pro. They are for information only; the app doesn't trade or connect to an exchange account, and nothing in it is investment advice.
 
-Follow up to 10 coins with unlimited alerts and longer charts.
+The free version follows up to 5 items and has 1 price alert and the 1-day chart. Pro follows up to 10 items and adds unlimited alerts and 7-day and 30-day charts. The app has a dark theme only and shows no ads.
 
 - Q: Does the ticker get in the way of my work?
-  A: No. It never takes focus; you can lower its opacity, collapse it into a bubble, or hide it with Ctrl+Alt+T.
+  A: It never takes focus. If it covers something, lower its opacity, fold it into a small icon, or hide it with Ctrl+Alt+B.
 - Q: Does it need my exchange account?
   A: No. It reads public market data only and never trades or holds funds.
 
@@ -1001,7 +1013,7 @@ No window can stay on top of a game running in exclusive full-screen mode. Switc
 - Q: Why does my stopwatch disappear when I start a game?
   A: The game is probably in exclusive full-screen mode, which covers every other window. Switch it to borderless or windowed mode in the game's display settings.
 - Q: Can I run more than one stopwatch at a time?
-  A: With FloatTimer+ you can make as many as you like, each timed separately, and float them all at once.
+  A: With FloatTimer+ you can make as many as you like, each timed separately. The free version floats one at a time while the others keep running; Pro floats several at once.
 
 Page: https://codedac.com/guides/floating-stopwatch-windows.html
 
@@ -1058,15 +1070,15 @@ Android has one rotation setting for the whole phone. Some apps stay in portrait
 
 Auto-rotate in Quick Settings turns the screen with the phone, for every app at once. With it off, the screen stays put; on many phones a small rotate button then appears in the navigation bar when you turn the phone, so you can rotate just that once.
 
-What Android cannot do is remember a different orientation for each app, and an app made for portrait only stays in portrait whatever the setting says.
+Android itself has no setting that remembers a different orientation for each app. On Samsung Galaxy phones, a routine in Modes and Routines can change the screen orientation when an app opens. On phones, an app made for portrait only stays in portrait even with auto-rotate on.
 
 ### Android 16 tablets and large screens
 
-On Android 16, large screens such as tablets ignore the usual app rotation request — the same request a rotation app normally uses to force an orientation. Rotate+ detects this and switches to the system rotation setting automatically, so it keeps working there.
+On Android 16 and later, large screens such as tablets and unfolded foldables ignore the usual app rotation request — the same request a rotation app normally uses to force an orientation. Rotate+ detects this and switches to the system rotation setting automatically, so it keeps working there. Many apps that used to stay in portrait now turn by themselves on these screens, but games can still keep their own orientation.
 
 ### Set it up with Rotate+
 
-Rotate+ (our app) forces the screen orientation for the whole phone or for each app, with one tap and no root.
+Rotate+ (our app) forces the screen orientation for the whole phone or for each app, with one tap and no root. The free version includes one app rule; Pro has no limit.
 
 1. Install Rotate+ from Google Play, open it and allow "Display over other apps" when asked.
 2. Tap a mode — Auto, Portrait, Landscape, Upside down, Reverse landscape or Lock current. It applies right away to the whole phone.
@@ -1075,20 +1087,20 @@ Rotate+ (our app) forces the screen orientation for the whole phone or for each 
 
 ### When an app turns the screen back
 
-Some apps set their own orientation again. Keep orientation puts your choice back, and stops trying if an app keeps fighting, so nothing loops.
+Some apps set their own orientation again. Keep orientation puts your choice back, and stops trying if an app keeps fighting, so nothing loops. If the screen does not turn at all on your device, Rotate+ tells you and a Switch button changes the rotation method.
 
-For a one-off, Rotate once turns just the current app to the other orientation and releases by itself when you switch apps or turn the screen off. Two Quick Settings tiles, home screen widgets and app shortcuts keep it one tap away.
+For a one-off, Rotate this app turns just the current app to the other orientation and releases by itself when you switch apps or turn the screen off. In Pro, two Quick Settings tiles, home screen widgets and app shortcuts keep the controls one tap away.
 
 ### Conditions and a floating button
 
-Rotate+ also takes as many per-app rules as you need, conditions that change the orientation automatically (while charging, with headphones, a Bluetooth device, a car or desk dock, during a call or at set times), and a floating rotate button over other apps.
+Pro also adds as many per-app rules as you need, category rules for all games or video apps, conditions that change the orientation automatically (while charging, with headphones, a Bluetooth device, a car or desk dock, during a call, at set times, or when a foldable is folded or unfolded), and a floating rotate button over other apps.
 
 - Q: Can I force landscape in an app that only supports portrait?
-  A: Usually, yes — that is what Rotate+ is for. It holds your chosen orientation with an invisible 1-pixel window, without root. If the app turns the screen back, Keep orientation puts your choice back; if it keeps fighting, Rotate+ stops trying so the screen does not loop.
+  A: Usually, yes — that is what Rotate+ is for. It holds your chosen orientation with an invisible 1-pixel window, without root. The app may look stretched or cut off if it was made only for portrait. If the app turns the screen back, Keep orientation puts your choice back; if it keeps fighting, Rotate+ stops trying so the screen does not loop.
 - Q: Do I need root?
   A: No. Rotate+ works without root. On Android 16 large screens, which ignore the usual app rotation request, it switches to the system rotation setting automatically.
 - Q: Why does Rotate+ ask for Accessibility?
-  A: Only to know which app is on screen, for per-app rules, and to hold your chosen orientation with an invisible 1-pixel window. Rotate+ never reads screen content, text or passwords. You can use Usage access instead, and nothing is sent anywhere.
+  A: Only to know which app is on screen, for per-app rules, and to hold your chosen orientation with an invisible 1-pixel window. Rotate+ never reads screen content, text or passwords. You can use Usage access instead.
 - Q: Does it work on every screen?
   A: Not quite. A few system screens, such as some settings pages on Samsung phones, may not follow the orientation you chose. It comes back as soon as you leave them.
 
@@ -1123,17 +1135,17 @@ Use a slightly larger text size than feels necessary: you read from further away
 
 Under the speed number, FloatPrompter+ shows how long the rest of the script takes at the current speed. Set it so that time matches the length you want for your video.
 
-Tap the text to pause and drag it to go back or skip ahead. When you do not need the window, fold it into a small bubble.
+Tap the text to pause and drag it to go back or skip ahead. When you do not need the window, tap ⌄ to fold it into a small icon or a title chip, or to hide only the title bar.
 
 ### Record in the app, or let it follow your voice
 
-You can also record inside FloatPrompter+ with the script on screen: front or back camera, 1080p, tap to focus and adjust the brightness. Videos are saved to Movies/FloatPrompter and appear in your gallery.
+You can also record inside FloatPrompter+ with the script on screen: front or back camera, 1080p in portrait or landscape, tap to focus and adjust the brightness. Videos are saved to Movies/FloatPrompter and appear in your gallery. Recordings in the free version carry a watermark. Pro removes it, can put captions in the video and saves a caption file (.srt).
 
-In full screen and in in-app recording, voice follow scrolls the script as you speak (Android 13 or later, using your phone's speech recognition). Over another camera app it is not available, because Android gives the microphone only to the app that is recording — use the speed control there.
+In full screen and in in-app recording, voice follow scrolls the script as you speak (part of Pro; Android 13 or later, using your phone's speech recognition). Over another camera app it is not available, because Android gives the microphone only to the app that is recording. Use the speed control there.
 
 ### Using teleprompter glass or a remote
 
-If you put the phone under teleprompter glass, use full screen with mirror mode, left–right or upside down. In full screen, a Bluetooth remote or keyboard can play, pause, move through the script and change the speed, so you do not have to touch the phone.
+If you put the phone under teleprompter glass, use full screen with mirror mode, left–right or upside down. In full screen and while recording in the app, a Bluetooth remote or keyboard can play, pause, move through the script and change the speed, so you do not have to touch the phone.
 
 - Q: The teleprompter does not appear over my camera app. What should I check?
   A: Android needs the "Display over other apps" permission. Turn it on for FloatPrompter+ in your phone's Settings → Apps, then tap Float again.
@@ -1160,11 +1172,11 @@ Galaxy phones can open most apps, including Chrome or Samsung Internet, in a sma
 
 ### What pop-up view does not do
 
-It needs nothing installed, but the whole browser goes into the window, with its address bar and toolbar, so a small window leaves little room for the page. There is no list of sites to open in one tap, and the menu name differs a little between models and One UI versions. Other Android phones may offer split screen instead, which halves the screen rather than floating a window.
+It needs nothing installed, but the whole browser goes into the window, with its address bar and toolbar, so a small window leaves little room for the page. There is no list of sites to open in one tap, and the menu name differs a little between models and One UI versions. Other Android phones have split screen, which divides the screen rather than floating a window. Android 17 adds bubbles, first on Pixel: long-press an app icon to open the app in a floating window. A bubble shrinks to an icon when you tap outside it.
 
 ### Option 2: picture-in-picture in the YouTube app
 
-If you only want one YouTube video on screen, press Home while it plays and it shrinks into a small picture-in-picture window. Whether this works depends on your plan and region, and it only covers YouTube videos, not websites or other video sites.
+If you only want one YouTube video on screen, press Home while it plays and it shrinks into a small picture-in-picture window. If nothing happens, check that picture-in-picture is allowed for YouTube in your phone's settings and turned on in the YouTube app. YouTube says music content needs a Premium membership. It only covers YouTube videos, not websites or other video sites.
 
 ### Option 3: a floating browser (FloatWeb+)
 
@@ -1185,7 +1197,7 @@ A saved video site opens this way the first time. After that, each saved site co
 
 On a video page, choose "Video only" in the ⋮ menu: only the player stays in the window, the window fits the video's shape, and playback continues where it was. You can still resize the window while it plays.
 
-In another app, share a link and choose "Floating window" (FloatWeb+). It opens in a window over the app you are in; a video link opens straight in video only. You can also open several sites in separate windows, and put a site on your home screen with its own icon to open it floating in one tap. If you do not want the window to move by accident, turn on "Lock window" in the ⋮ menu.
+In another app, share a link and choose "Floating window" (FloatWeb+). It opens in a window over the app you are in; a video link opens straight in video only. With Pro you can also open several sites in separate windows; the free version keeps one window open. You can put a site on your home screen with its own icon to open it floating in one tap. If you do not want the window to move by accident, tap the padlock in the title bar.
 
 - Q: The window does not appear over other apps. What should I check?
   A: Android needs the "Display over other apps" permission. Turn it on for FloatWeb+ in your phone's Settings → Apps, then tap the site again. Some low-memory Android Go phones do not allow apps to draw over other apps, and floating windows do not work there.
@@ -1194,7 +1206,7 @@ In another app, share a link and choose "Floating window" (FloatWeb+). It opens 
 - Q: Can I still use the app underneath?
   A: Yes. Only the window takes touches; the rest of the screen works as usual. Fold the window into an icon or a chip when you need the whole screen.
 - Q: Does FloatWeb+ see the sites I visit?
-  A: No. There is no account and no server. Your saved sites, cookies and logins stay on your phone.
+  A: No. The app does not collect the addresses of the sites you open, and your cookies and logins stay on your phone. If you turn on sync, a Pro feature, your saved sites and their settings are kept in a private app folder in your own Google Drive. The websites you open follow their own privacy policies.
 
 Page: https://codedac.com/guides/floating-browser-over-other-apps-android.html
 
@@ -1528,3 +1540,879 @@ The strip does not follow the mouse or the text cursor. You drag its handle, tur
   A: Reading Mask is free in the Microsoft Store, and Dismantle is free for personal use. ReadFocus+ has a free version and a paid Pro.
 
 Page: https://codedac.com/guides/compare-reading-rulers-windows.html
+
+## Floating timer apps for Android compared: 7 apps, how many at once and ads
+
+First decide how many timers you need on screen at the same time. For several at once without paying, look at Floating Multi Timer Stopwatch, which floats up to 10 and shows ads. For one simple timer or stopwatch with no ads, Floating Timer or Over Timer is enough. Choose FloatTimer+ if you want taps to go through the timer to the game or video underneath, a tally counter next to your timers, or the same timers on a Windows PC. Its free version floats one panel at a time.
+
+### Who wrote this
+
+We make FloatTimer+, one of the apps below. The facts about the other apps come from their Google Play listings, checked on December 30, 2026. "Not stated" means the listing does not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | What it floats | How many at once | Ads | Paid version |
+| --- | --- | --- | --- | --- | --- |
+| Floating Stopwatch Timer | 1M+ | Stopwatches, countdowns | Several; free limit not stated | Yes | In-app purchases |
+| Floating Timer | 100K+ | Countdowns, stopwatch | Up to 2; more in Premium | No | Premium |
+| Floty | 100K+ | Timer, stopwatch, clock, Pomodoro | A timer, a stopwatch and a clock; unlimited in Pro | Yes, removed in Pro | Pro |
+| Floating Clock & Timer Overlay | 10K+ | Clock, timer, stopwatch, Pomodoro | Several in Premium | Yes | Premium |
+| Floating Multi Timer Stopwatch | 10K+ | Timers, stopwatches, clocks, counters | Up to 10 | Yes | One-time, removes ads |
+| FloatTimer+ (ours) | 1K+ | Timers, stopwatches, counters, clocks | One; several in Pro | Yes, removed in Pro | Pro |
+| Over Timer | 1K+ | Timers and a stopwatch in one bubble | Several run; tap the edge of the bubble to switch | No | None |
+
+### Which one fits you
+
+Several timers on screen for free: Floating Multi Timer Stopwatch.
+
+One timer without ads: Over Timer, or Floating Timer, which is also open source.
+
+A timer over a game or video that must not block your taps: FloatTimer+. With Touch pass-through on, taps reach the app underneath. It works for timers, stopwatches, counters and clocks.
+
+A timer that ignores accidental taps: Floty. Its Safe Mode, part of Pro, asks for a long press before it pauses.
+
+Lap times: Over Timer, Floating Multi Timer Stopwatch or Floating Clock & Timer Overlay.
+
+Pomodoro with focus and break times: Floty or Floating Clock & Timer Overlay.
+
+Counting reps or scores: FloatTimer+ or Floating Multi Timer Stopwatch.
+
+The same timers on a Windows PC: FloatTimer+. Pro bought on one works on the other with the same Google account, and Pro also syncs your timers between them.
+
+### Where FloatTimer+ is weaker
+
+The free version floats only one panel at a time. You can still create and run as many timers as you like; the others keep counting in the app. Full-screen alerts, your own alert sound and automatic repeat are Pro features. The stopwatch does not record laps, and there is no Pomodoro mode that switches between focus and break by itself. The free version shows ads. It has far fewer downloads than Floating Stopwatch Timer, and there is no iPhone version.
+
+### What every floating timer needs from Android
+
+Any app that floats over others needs the "Display over other apps" permission. If the timer does not appear, check that permission first, in Settings > Apps.
+
+Letting taps through has a limit too. On Android 12 and later, taps reach the app underneath only if the panel is slightly see-through, at about 80% opacity or less. So a pass-through timer always looks a little faded.
+
+### How to start with FloatTimer+
+
+
+
+1. Install FloatTimer+ from Google Play and allow "Display over other apps".
+2. Add a timer, pick a preset such as 5 or 25 minutes, and tap Save and start.
+3. Open the app you want to use and drag the panel where you like. Tap ⌄ on the panel to hide the title bar or minimize it to an icon.
+
+- Q: What is the best floating timer app for Android?
+  A: It depends on how many you need on screen. Floating Multi Timer Stopwatch floats up to 10 with ads. Over Timer and Floating Timer have no ads and suit one timer at a time. FloatTimer+ fits if you want taps to pass through the timer, a counter as well, or a Windows version.
+- Q: How can I run several timers at once on my Android screen while using other apps?
+  A: Floating Multi Timer Stopwatch floats up to 10. Floating Timer shows up to 2, and more with Premium. FloatTimer+ floats several with Pro; in the free version one is on screen while the others keep running in the app.
+- Q: Is there a floating timer for Android games that does not block my taps?
+  A: Yes. FloatTimer+ has Touch pass-through, which sends taps to the game under the timer. To move the timer, drag the small handle at its top. If you only want to avoid pausing it by accident, Floty has a Safe Mode in its Pro version.
+- Q: Is there a timer app that works on both Android and Windows?
+  A: FloatTimer+ has an Android app and a Windows app. Pro works on both with the same Google account and can sync your timers. You can also move them with a backup file.
+
+Page: https://codedac.com/guides/compare-floating-timer-apps-android.html
+
+## Always-on-top timers for Windows compared: 7 tools, from the Clock app to floating cards
+
+Try the Clock app that comes with Windows first. Its Keep on top button puts one timer or the stopwatch in a small window above everything else, and it costs nothing. If you want several countdowns on screen for free, choose Hourglass. If you want timers, stopwatches, counters and clocks as small cards that do not take focus and can let clicks through, choose FloatTimer+. Its free version floats one card at a time.
+
+### Who wrote this
+
+We make FloatTimer+, one of the tools below. The facts about the others come from their Microsoft Store or Steam pages and their own websites, checked on December 30, 2026. The Microsoft help pages we read do not mention Keep on top, so for that button we used a Windows Central guide. The order is alphabetical.
+
+### At a glance
+
+| Tool | What stays on top | How many at once | Cost |
+| --- | --- | --- | --- |
+| FloatTimer+ (ours) | Timers, stopwatches, counters and clocks as cards | One; several in Pro | Free version, and a paid Pro |
+| Hot Alarm Clock | Timers, stopwatches and clocks in floating windows | Several | Paid, with a 30-day trial |
+| Hourglass | Countdown timers | Several, each in its own window | Free |
+| MultiTimer | A mini view of your active and finished timers | All in one small window | Free to download |
+| SnapTimer | A countdown, or a stopwatch | One; its site advises turning off on-top for more | Free |
+| Timing = Everything | Stopwatches and countdowns | As many as you need | Paid, on Steam |
+| Windows Clock | A timer or the stopwatch | One small window | Free, part of Windows |
+
+### Which one fits you
+
+One timer now, without installing anything: Windows Clock.
+
+Several countdowns for free: Hourglass. Type "5 minutes" or a time of day and press Enter.
+
+You are typing or presenting and the timer must not take focus: FloatTimer+. Clicking a card leaves your cursor where it was, and Click-through sends clicks to the window underneath.
+
+Several stopwatches during a game, each with its own key: Timing = Everything.
+
+Steps that start one after another: MultiTimer.
+
+Alarms, reminders and a to-do list as well: Hot Alarm Clock.
+
+A tool that runs from a USB drive: SnapTimer, or the portable version of Hourglass.
+
+The same timers on an Android phone: FloatTimer+ also has an Android app. Pro bought on one works on the other with the same Google account and syncs your timers.
+
+### What Windows can already do
+
+In the Clock app, open Timer or Stopwatch, start it, and click Keep on top. Click Back to full view to return. This is enough for one meeting or one exam.
+
+You can also pin a timer that has no on-top option of its own. Microsoft's free PowerToys has Always On Top: click the timer window and press Win+Ctrl+T. The same keys unpin it.
+
+No timer window can cover a game in exclusive full-screen mode. Switch the game to borderless or windowed mode and the timer shows again.
+
+### Where FloatTimer+ is weaker
+
+The free version floats only one card at a time, while Hourglass shows several for free. You can still create and run as many timers as you like in the app. Automatic repeat, full-screen alerts and your own alert sound are Pro features. The stopwatch does not record laps. It has no single timer that fills the screen for a classroom; Hourglass and SnapTimer are simpler if a countdown is all you need. There is no Mac version.
+
+### How to start with FloatTimer+
+
+
+
+1. Install FloatTimer+ from the Microsoft Store. It stays in the system tray.
+2. Add a timer, stopwatch, counter or clock, and float it.
+3. Drag the card where you want it. Press Ctrl+Alt+P to start or pause, and Ctrl+Alt+K to hide the cards.
+
+- Q: Is there a timer for Windows that always stays on top of other windows?
+  A: Yes. The Clock app in Windows has a Keep on top button for one timer or the stopwatch. Hourglass, SnapTimer, Hot Alarm Clock and FloatTimer+ can also stay on top of other windows.
+- Q: What is a good always-on-top stopwatch for a Windows PC?
+  A: For one stopwatch, use the Stopwatch in Windows Clock with Keep on top. For several with their own keys, look at Timing = Everything. FloatTimer+ floats a stopwatch as a small card that does not take focus from the program you are using.
+- Q: How do I keep a countdown visible on my PC during a presentation or exam?
+  A: If only you need to see it, use Windows Clock with Keep on top, or a FloatTimer+ card in a corner of the screen. If the whole room should see it, use a timer that fills the screen. Hourglass and Hot Alarm Clock have a full-screen mode.
+- Q: Can clicks go through a timer that stays on top?
+  A: In FloatTimer+, yes. Turn on Click-through in the card's ⋮ menu and clicks reach the window underneath. To turn it off, use the ⋮ or ⌄ menu on the card's title bar or top handle. Hot Alarm Clock can do this only for its transparent analog clock, when you lock it. We did not find the option on the pages of the other five tools.
+
+Page: https://codedac.com/guides/compare-always-on-top-timers-windows.html
+
+## Floating crypto price tickers for Android compared: 7 apps, overlays, widgets and alerts
+
+If you already use OKX or Gate, try the floating price window inside that app first: it is free and shows that exchange's own prices. If you want a floating ticker without an exchange app or an account, choose FloatCrypto+. If seeing the price on your home screen is enough, a home-screen widget such as Simple Crypto Widget is simpler and covers nothing.
+
+### Who wrote this
+
+We make FloatCrypto+, one of the apps below. The facts about the other apps come from their Google Play listings and their own help pages, checked on December 30, 2026. "Not stated" means those pages do not say. The order is by downloads, not by our preference. Prices in all of these apps are for information only, and nothing here is investment advice.
+
+### At a glance
+
+| App | Downloads | Floats over other apps | What it is | Price alerts | Ads |
+| --- | --- | --- | --- | --- | --- |
+| CoinMarketCap | 10M+ | Has a floating price widget for your watchlist; its guide only describes using it in other parts of CoinMarketCap | Price tracker with news and portfolio | Yes | Yes |
+| Gate | 10M+ | Yes, turned on inside the app | Exchange app | Not stated | Not shown in the listing |
+| OKX | 10M+ | Yes, turned on inside the app | Exchange app | Not stated | Not shown in the listing |
+| Bitcoin Ticker Widget | 1M+ | Not stated; home and lock screen widgets | Price tracker with charts | Yes | Yes, removed in Pro |
+| Simple Crypto Widget | 100K+ | No, home screen widget | Widget only, open source | Not stated | Not shown in the listing |
+| FloatCrypto+ (ours) | 500+ | Yes | Price ticker, no trading | Yes | Yes, in the free version |
+| FloatDot | 100+ | Yes, as scrolling text on a small dot | Many small tools, crypto is one of them | For stocks, gold and silver; not stated for crypto | Not shown in the listing |
+
+### Which one fits you
+
+You trade on OKX: its floating widget can show the pairs you select, and also the profit or loss of your open positions.
+
+You trade on Gate: its floating window shows 3 to 8 markets per page and can switch between them by itself. You can set the font size and transparency.
+
+You want no exchange app and no sign-up: FloatCrypto+. It shows several coins on one line with the price, the 24-hour change or both, and has home screen widgets too.
+
+Gold, oil and US stock tokens next to your coins: FloatCrypto+. The stock prices come from tokens on Binance, not from the stock exchange itself.
+
+Prices only on the home screen: Simple Crypto Widget shows the price from more than 80 exchanges. FloatCrypto+ and Bitcoin Ticker Widget also have widgets.
+
+Order book, live trades and portfolio: Bitcoin Ticker Widget.
+
+Weather, reminders and news in the same floating dot: FloatDot.
+
+The same ticker on a PC: FloatCrypto+ also has a Windows app, and Pro bought on one works on the other with the same Google account.
+
+### Where FloatCrypto+ is weaker
+
+It is a price ticker only. You cannot trade, see your positions or track a portfolio. Prices are checked at intervals, every 30 seconds in the free version and every 10 seconds in Pro, so for fast trading use your exchange's own app. It follows up to 5 items in the free version and up to 10 in Pro. The free version has 1 price alert and shows ads. A coin that is not traded on Binance may not be in the list. It has far fewer downloads than the exchange apps. There is no iPhone version.
+
+### Why a floating ticker can stop or freeze on Android
+
+Every floating window needs the "Display over other apps" permission. Some phones call it "Appear on top". The app also has to keep running in the background. Both Gate and OKX say this in their help pages, and OKX suggests turning off battery optimization for the app. The same settings are worth checking for any app here if the price stops updating.
+
+### How to start with FloatCrypto+
+
+
+
+1. Install FloatCrypto+ from Google Play and allow "Display over other apps".
+2. Add the coins you follow and turn on "Show coin prices on screen".
+3. Drag the ticker where you want it. In Settings, choose whether it shows the price, the change % or both, and set the text size and opacity.
+
+- Q: What is the best app to show the Bitcoin price on top of other apps on Android?
+  A: If you use OKX or Gate, their own floating window is the natural choice. If you do not want an exchange app or an account, FloatCrypto+ floats Bitcoin and other coins over any app and has price alerts.
+- Q: Can I see crypto prices while watching YouTube or playing a game?
+  A: Yes, with an app that floats over other apps, such as FloatCrypto+, OKX, Gate or FloatDot. A home screen widget is hidden as soon as you open another app.
+- Q: Can I get a Bitcoin price alert without an exchange account?
+  A: Yes. FloatCrypto+ needs no account and notifies you when a coin goes above or below your target. CoinMarketCap and Bitcoin Ticker Widget also list price alerts.
+- Q: Are the prices in these apps real-time?
+  A: Not exactly. Each app uses its own source and update interval, so the same coin can show slightly different prices. Treat them as information and check your exchange before you act on a price.
+
+Page: https://codedac.com/guides/compare-crypto-ticker-apps-android.html
+
+## Crypto price tickers for Windows compared: 6 ways to keep prices on screen
+
+For one slim line of coin prices above every window, with price alerts and charts, choose FloatCrypto+. For on-chain tokens, wallet activity and several panels, choose TrenchHQ, which is free and open source. If you want prices on the Windows 11 taskbar itself, use the Coin & Stock Monitor mod. If you mostly follow stocks and want a full-width scrolling bar, look at Finance Toolbar.
+
+### Who wrote this
+
+We make FloatCrypto+, one of the tools below. The facts about the others come from their Microsoft Store listings, official websites and published source pages, checked on December 30, 2026. "Not stated" means those pages do not say. The order is alphabetical. Prices in all of these tools are for information only, and nothing here is investment advice.
+
+### At a glance
+
+| Tool | Where prices stay | What it follows | Price alerts | Cost |
+| --- | --- | --- | --- | --- |
+| BitTab | A bar at the top or bottom of the screen, or a box you place anywhere | Coins from 60+ exchanges, NFT prices | Yes | Free version with ads and item limits, and a yearly Pro license |
+| BTC Widget Pro | A desktop widget that can become a floating window above other windows | Hundreds of crypto pairs | Yes | Paid |
+| Coin & Stock Monitor | On the left side of the Windows 11 taskbar | Up to 4 coins or stocks | Not stated | Free, open source, runs in Windhawk |
+| Finance Toolbar | A scrolling or fixed bar you can pin on top | Stocks, currencies and crypto from Yahoo Finance | Yes | Paid |
+| FloatCrypto+ (ours) | A one-line ticker above every window | Coins on Binance, gold, oil and US stock tokens | Yes | Free version, and a paid Pro |
+| TrenchHQ | Floating overlays or panels at the screen edges | Coins on 13 exchanges, on-chain pools, wallets, X feeds | Not stated | Free, open source |
+
+### Which one fits you
+
+A small ticker that does not interrupt typing: FloatCrypto+. It never takes the cursor from the program you are using, and you can fold it into a small icon at the screen edge.
+
+New tokens that are not on big exchanges: TrenchHQ. It follows pools on Solana, Ethereum, Base, BNB Smart Chain and Robinhood Chain. Some of these feeds need your own data provider key.
+
+Nothing floating at all: Coin & Stock Monitor puts prices on the taskbar. It works only on the main monitor's horizontal taskbar.
+
+Stocks first, crypto second: Finance Toolbar.
+
+Profit and loss of what you hold: BitTab, or Finance Toolbar for a stock list.
+
+The same watchlist on your phone: FloatCrypto+ also has an Android app. Pro keeps the watchlist and price alerts the same on both, and Pro bought on one works on the other with the same Google account.
+
+A Mac: Finance Toolbar has a Mac version.
+
+### Where FloatCrypto+ is weaker
+
+Prices come from Binance, with CoinGecko as a backup, so you cannot choose another exchange, and a coin that is not traded on Binance may not be in the list. It does not follow on-chain pools, wallets or NFTs, and it has no portfolio or profit calculation. Prices are checked every 30 seconds in the free version and every 10 seconds in Pro. It follows up to 5 items in the free version and up to 10 in Pro, and the free version has 1 price alert and the 1-day chart. Clicks do not pass through the ticker, so drag it to a free spot. There is no Mac version.
+
+### Can Windows do this by itself?
+
+Windows has no built-in price ticker that stays above other windows. Microsoft's free PowerToys gets close: open your exchange's chart in its own small browser window and press Win+Ctrl+T, and that window stays on top. It takes more space than a ticker and has no price alerts of its own, but you see exactly the page you already use.
+
+### How to start with FloatCrypto+
+
+
+
+1. Install FloatCrypto+ from the Microsoft Store and add the coins you want to follow.
+2. Press Ctrl+Alt+B to show the ticker, then drag it where you like.
+3. To get a price alert, open a coin's ⋮ menu in the watchlist and set a target above or below the current price.
+
+- Q: How do I keep the Bitcoin price always on top in Windows?
+  A: Use a ticker that stays above other windows, such as FloatCrypto+, TrenchHQ or BTC Widget Pro. In FloatCrypto+, add Bitcoin and press Ctrl+Alt+B to show or hide the ticker.
+- Q: Can I show crypto prices on the Windows 11 taskbar?
+  A: Windows has no setting for this. The Coin & Stock Monitor mod for Windhawk shows up to 4 prices on the left side of the taskbar. You can also place a FloatCrypto+ or TrenchHQ ticker just above the taskbar.
+- Q: Is there a free crypto ticker for Windows?
+  A: TrenchHQ and Coin & Stock Monitor are free and open source. FloatCrypto+ and BitTab have a free version and a paid Pro. The Windows version of FloatCrypto+ has no ads.
+- Q: Do these tickers need my exchange account?
+  A: FloatCrypto+, TrenchHQ and BitTab say they need no exchange login for prices. Never enter an exchange password or a wallet recovery phrase into a price ticker.
+
+Page: https://codedac.com/guides/compare-crypto-tickers-windows.html
+
+## Apps to hide personal info in photos on Android compared: 7 options
+
+For one or two items in a screenshot, start with the Redact tool in Google Photos, which many phones already have. For faces only, Blur Face or PrivacyBlur is simpler than a redaction app. If you send ID cards, bank statements or PDFs and want the numbers found for you, look at PhotoCleaner+ or Redactify. For text and numbers, choose a solid cover rather than a blur, whichever app you use.
+
+### Who wrote this
+
+We make PhotoCleaner+, one of the apps below. The facts about the other apps come from their Google Play listings and Google's own help page, checked on December 30, 2026. "Not stated" means those pages do not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | Finds by itself | Ways to hide | PDF | Ads | Paid version |
+| --- | --- | --- | --- | --- | --- | --- |
+| Google Photos | 10B+ | Not stated | Redact tool in Markup, to blur or remove | Not stated | No | Not stated |
+| Blur Face (Double Ape) | 1M+ | Faces | Blur, pixelate, emoji | Not stated | Yes | In-app purchases |
+| PrivacyBlur | 1M+ | Faces | Blur, pixelate | Not stated | No | In-app purchases |
+| Pixelate | 50K+ | Faces, blocks of text | Pixelate, blur, blackout and other filters | Not stated | Yes, removed in Pro | Pro, one-time |
+| Redactify | 1K+ | Faces, text such as card and phone numbers | Black bars, blur, pixelate | Yes, several pages | No | In-app purchases |
+| PhotoCleaner+ (ours) | 100+ | ID, card, account and phone numbers, emails, faces, QR codes | Solid cover in any color, pixelate, blur | Yes, several pages; saving as a PDF is in Pro | Yes, in the free version | Pro |
+| Mask Shot | 50+ | Emails, links, card numbers, API keys and tokens | Blur, pixelate, black out | Not stated | No | Premium |
+
+### Which one fits you
+
+One screenshot, right now: Google Photos. Open the photo, tap Edit > Markup > Redact. On some phones it is under Edit > Tools > Markup.
+
+Faces in a group photo: Blur Face finds every face, can cover them with emoji, and edits several photos at once. PrivacyBlur does the same basic job without ads.
+
+An ID card, a bank statement or a chat with numbers in it: PhotoCleaner+ or Redactify. Both suggest what to cover, and you check the result.
+
+A PDF with several pages: Redactify or PhotoCleaner+. They are the two in this list that say they open PDFs.
+
+A screenshot of code or a developer tool: Mask Shot, which looks for API keys and access tokens.
+
+Location data as well: PhotoCleaner+ and Redactify say that saved copies leave out GPS and camera details. PhotoCleaner+ can also remove only that information, without covering anything.
+
+A phone and a PC: PhotoCleaner+ has a Windows version, and Pro bought on one works on the other with the same Google account.
+
+### Why a solid cover is safer than a blur for text
+
+Blurring and pixelating mix the colors of the letters, so the result still depends on what was written. The security company Bishop Fox published a free tool called Unredacter that guesses one letter at a time, pixelates the guess and compares it with the picture. Its advice is to use black bars over the whole text and nothing else. This does not mean every blurred photo can be read, but a solid cover does not give anyone that chance.
+
+A highlighter or marker can also be see-through even when it looks black. 9to5Mac showed this with the marker on the iPhone: lightening the picture brought the text back. If you cover something by hand, use a fully opaque pen or a filled shape.
+
+PhotoCleaner+ has pixelate and blur too, and they are set strong, but the same rule applies: keep Solid, the default, for text and ID numbers.
+
+### Where PhotoCleaner+ is weaker
+
+It is a new app with far fewer downloads than most of the others. The free version shows ads, and saving as a PDF, printing and the list of words to always hide are in Pro. It does not find everything: street addresses, for example, are best covered by hand. You mask one photo or one PDF at a time, there are no emoji covers, and it does not edit video. Text in a saved PDF can no longer be selected or searched, because each page becomes a picture. There is no iPhone version.
+
+### How to start with PhotoCleaner+
+
+
+
+1. Install PhotoCleaner+ from Google Play and tap Open a file, or share a photo or PDF to it from your gallery.
+2. Check the suggested masks. Move, resize or delete them, and draw over anything that was missed with Box or Pen.
+3. Tap Export, look at the result, then save or share the copy. Your original stays as it is.
+
+- Q: What is the best app to black out personal information in a photo on Android?
+  A: For a quick one, use Redact in Google Photos. If you want card, ID and phone numbers found for you, or need to cover a PDF, use PhotoCleaner+ or Redactify. Choose a solid cover, not a blur, for text.
+- Q: Can someone remove the blur from my screenshot?
+  A: Sometimes, for text. Bishop Fox has shown that pixelated letters can be worked out when the font and size are known. It is not easy with every picture, but a solid cover avoids the risk. Google says that when you share a photo redacted in Google Photos, other people cannot undo the edit or uncover the hidden pixels.
+- Q: Which apps hide personal info without uploading my photos?
+  A: PhotoCleaner+, Redactify, Mask Shot and Blur Face say in their listings that photos are processed on the phone and not uploaded. PrivacyBlur says this about its face detection. If you back up to Google Photos, the original may still be in your account, so check which copy you share.
+- Q: How do I hide the number on my ID card before I send a photo of it?
+  A: Open the photo in a redaction app, put a solid box over the number, zoom in to check the edges, and send the new copy instead of the original. PhotoCleaner+ suggests a box for the ID number, and you can add your own over your face or address. Ask first which parts the other side needs to see.
+
+Page: https://codedac.com/guides/compare-photo-redaction-apps-android.html
+
+## Tools to redact screenshots and PDFs on Windows compared: 7 options
+
+For emails and phone numbers in a screenshot, Snipping Tool already does the job with Quick redact. If you take screenshots all day, use a capture program: ShareX or Greenshot is free, and Snagit finds sensitive data by itself. For PDFs where the rest of the text must stay searchable, start with PDFgear. If you have photos, scans and PDFs together and want numbers, faces and QR codes found on your PC, PhotoCleaner+ fits.
+
+### Who wrote this
+
+We make PhotoCleaner+, one of the tools below. The facts about the others come from their official websites and help pages, checked on December 30, 2026. "Not stated" means those pages do not say. The order is alphabetical. Adobe Acrobat Pro is often recommended for PDFs too. It is not in the table because we could not open Adobe's help page to check it.
+
+### At a glance
+
+| Tool | Works on | Finds by itself | Ways to hide | Cost |
+| --- | --- | --- | --- | --- |
+| Greenshot | Screenshots | Not stated | Blur, pixelize | Free, open source |
+| PDF24 Creator | PDFs | Every match of a word you search for | Boxes; the page is turned into a picture | Free |
+| PDFgear | PDFs | Words you search for | Black or another color; the content is removed | Free |
+| PhotoCleaner+ (ours) | Photos, screenshots, PDFs | ID, card, account and phone numbers, emails, faces, QR codes | Solid cover in any color, pixelate, blur | Free version, and a paid Pro |
+| ShareX | Screenshots | Not stated | Blur, pixelate, smart eraser, filled shapes | Free, open source |
+| Snagit | Screenshots, images | Emails, phone and card numbers, faces, addresses, dates and more | Solid shapes, blur, pixelate | Subscription, with a 15-day trial |
+| Snipping Tool | Screenshots | Emails and phone numbers | Quick redact; you can also draw shapes | Built into Windows |
+
+### Which one fits you
+
+A quick screenshot with an email or phone number: Snipping Tool. Choose Text actions > Quick redact, then cover the rest yourself.
+
+Many screenshots for guides or support work: Snagit if you want data found for you, ShareX or Greenshot if you want a free tool.
+
+A PDF you want to keep as a real document: PDFgear. It says it deletes the marked text or images from the file instead of only covering them.
+
+One word that appears many times in a PDF: PDF24 Creator or PDFgear, which can search for it.
+
+ID cards, scans, photos and PDFs in one place: PhotoCleaner+. You can also right-click a file in File Explorer and choose Clean with PhotoCleaner+.
+
+A phone as well: PhotoCleaner+ has an Android app, and Pro bought on one works on the other with the same Google account. PDFgear also has an Android app.
+
+### Two ways hidden text comes back
+
+A black shape drawn over text in a PDF can leave the text in the file. Anyone may be able to select it, copy it or search for it. Use a real redaction tool, then test the saved file: search for the hidden word, and copy the area into Notepad.
+
+Blurred or pixelated text can sometimes be worked out. The security company Bishop Fox published a free tool, Unredacter, that guesses pixelated letters one by one, and it recommends black bars only. TechSmith, the maker of Snagit, also warns that some tools can reverse blur and pixelation, and recommends its solid shapes. In ShareX, a filled rectangle is the solid choice.
+
+### Where PhotoCleaner+ is weaker
+
+It does not take screenshots. You capture with another tool and paste with Ctrl+V. Saving as a PDF, printing and the list of words to always hide are in Pro; the free version saves pages as images. Text in a saved PDF can no longer be selected or searched, because each page becomes a picture. It cannot open password-protected PDFs. It reads text with the languages installed in Windows, so a missing language means missed text, and it does not find everything. There is no Mac version.
+
+### How to start with PhotoCleaner+
+
+
+
+1. Install PhotoCleaner+ from the Microsoft Store and open a photo or PDF, drop it on the window, or paste a screenshot with Ctrl+V.
+2. Check the suggested masks. Click one to turn it on or off, and draw over anything that was missed.
+3. Click Export, look at the result, then save, copy or share the copy. Your original is not changed.
+
+- Q: How do I black out text in a screenshot on Windows?
+  A: In Snipping Tool, open the screenshot and choose Text actions > Quick redact to hide emails and phone numbers. For names, card numbers or faces, cover them with a filled shape in ShareX, or use Snagit or PhotoCleaner+, which look for them. Zoom in before you share.
+- Q: What is a free way to redact a PDF offline on Windows?
+  A: PDFgear and PDF24 Creator are both free and say that files stay on your PC. PDFgear removes the marked content. PDF24 turns the redacted pages into pictures. The PDF24 website works differently: there, a server in Germany creates the finished file.
+- Q: Can Snipping Tool redact everything?
+  A: No. Microsoft says Quick redact hides email addresses and phone numbers. Names, addresses, card numbers and faces need to be covered by hand, or with a tool that looks for them. No tool finds everything, so always check the picture yourself.
+- Q: Is there a redaction tool that works on both Windows and Android?
+  A: PhotoCleaner+ is made for hiding personal info on both, in photos, screenshots and PDFs. Pro bought on one works on the other with the same Google account.
+
+Page: https://codedac.com/guides/compare-redaction-tools-windows.html
+
+## Floating browsers for Android compared: 7 apps and what your phone already does
+
+If you only need a web page over another app now and then, try what your phone already has: pop-up view on Samsung Galaxy, or bubbles on Android 17. If you open the same sites again and again and want each one back in its own place and size, FloatWeb+ fits. If you mostly tap links in chats and want to read them later, look at Orbit. If you also want a floating calculator, notes or widgets, Floating Apps or Overlays does more than a browser.
+
+### Who wrote this
+
+We make FloatWeb+, one of the apps below. The facts about the other apps come from their Google Play listings, and those about Samsung and Android from Samsung's and Google's own pages, all checked on December 30, 2026. "Not stated" means the listing does not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | Several pages at once | Folds away to | See-through window | Ads | Paid version |
+| --- | --- | --- | --- | --- | --- | --- |
+| Floating Apps | 10M+ | Yes, several floating windows | Minimized, form not stated | Yes | Yes | Yes, also as a separate paid app |
+| Overlays | 1M+ | Yes, several floating windows | Bubble | Yes | Yes | Pro |
+| Float Browser | 500K+ | Not stated | The left or right screen edge | Not stated | Yes | None shown |
+| Overlay Web | 100K+ | Not stated | Not stated | Not stated | Yes | In-app purchases |
+| FloatWeb+ (ours) | 1K+ | One window in the free version, more with Pro | Icon or title chip | Yes | Yes, but never in the floating window | Pro |
+| Orbit | 1K+ | Yes, several links in one bubble | Bubble | Not stated | Yes | Premium and Pro |
+| Floating Browser - Multitask | 500+ | Yes, several bubbles | Bubble | Yes, 50% to 100% | Yes | None shown |
+
+### Which one fits you
+
+The same few sites every day: FloatWeb+. Each saved site reopens where you left it, and you can put a site on the home screen with its own icon.
+
+A game wiki, map or guide over a game: FloatWeb+ or Floating Browser - Multitask. Both fold the page away when you need the whole screen.
+
+Links from chats to read later: Orbit. It can open links quietly in a bubble while you stay in the chat. Its listing says it hands logins, payments and downloads over to your main browser.
+
+More than a browser: Floating Apps comes with more than 41 small apps, such as notes, a calculator and a PDF viewer. Overlays adds floating widgets, shortcuts and automatic triggers.
+
+Taps that go through the window to the app below: Overlays (click through) or FloatWeb+ (Touch pass-through).
+
+The same site list on a Windows PC: FloatWeb+ has a Windows version. Syncing the list is a Pro feature.
+
+Nothing to install: Samsung pop-up view, split screen or Android 17 bubbles, described below.
+
+### Where FloatWeb+ is weaker
+
+The free version keeps one floating window open and saves up to 5 sites. There are no tabs inside a window and no reader mode, and it is not meant to replace your main browser. The app's own screens show ads in the free version; Pro removes them. It has far fewer downloads than Floating Apps or Overlays. There is no iPhone version.
+
+### What your phone can do without an app
+
+Samsung Galaxy: open Recents, tap the icon of your browser and choose "Open in pop-up view". You can move and resize the window, or minimize it to a floating icon. Samsung says it does not work on the front screen of the Galaxy Z Fold and Z Flip.
+
+Split screen: two apps share the screen, so nothing floats and each gets only a part. On Pixel phones, open the recent apps, tap the app's icon and choose "Split screen". Not every app supports it.
+
+Android 17 bubbles: long-press an app icon and choose the bubble option. The app opens in a floating window, and you can have up to five. When you tap outside it, it shrinks to an icon, so the page does not stay open while you use the app below. Google says this came to Pixel first, with other phones following during 2026.
+
+In all three, the whole browser goes into the window, with its address bar and buttons. A floating browser leaves more room for the page and remembers your sites.
+
+### How to start with FloatWeb+
+
+
+
+1. Install FloatWeb+ from Google Play and tap "Add site" to enter a web address.
+2. Tap the site and allow "Display over other apps" when asked. The site opens in a floating window.
+3. Drag the title bar to move it and the corner to resize it. Tap ⌄ to hide the title bar or to minimize the window to an icon or a title chip.
+
+- Q: What is the best floating browser for Android?
+  A: It depends on what you open. For sites you return to every day, FloatWeb+ keeps a list and remembers each window. For links you want to read later, Orbit collects them in a bubble. For a set of floating tools with a browser among them, look at Floating Apps or Overlays.
+- Q: How can I keep a website open on top of other apps on Android?
+  A: Use a floating browser such as FloatWeb+, or on a Samsung Galaxy open your browser in pop-up view from Recents. A floating browser needs the "Display over other apps" permission. Android 17 bubbles also float an app, but they fold up when you tap outside them.
+- Q: Is there a floating browser that works on both Android and Windows?
+  A: FloatWeb+ has an Android app and a Windows app. With Pro, your saved sites sync between them through your own Google Drive. Sign-ins and window positions stay on each device.
+- Q: Why does my floating browser not appear over other apps?
+  A: Usually the "Display over other apps" permission is off. Turn it on for the app in your phone's Settings. Some low-memory Android Go phones do not allow it at all, and floating browsers do not work there.
+
+Page: https://codedac.com/guides/compare-floating-browsers-android.html
+
+## How to keep a web page always on top in Windows: 7 ways compared
+
+If you want to keep the browser you already use on top, install Microsoft PowerToys and press Win+Ctrl+T. It is free. If you only want to watch a video, your browser's picture-in-picture button is enough and needs nothing installed. If you want certain sites in small windows of their own, see-through or with clicks passing through, choose FloatWeb+. For a wiki over a game, Overlay Browser is made for that.
+
+### Who wrote this
+
+We make FloatWeb+, one of the tools below. The facts about the others come from Microsoft's help pages, the Microsoft Store listings and each tool's own website or GitHub page, checked on December 30, 2026. "Not stated" means those pages do not say. The order is alphabetical.
+
+### At a glance
+
+| Tool | What stays on top | See-through | Clicks pass through | Cost |
+| --- | --- | --- | --- | --- |
+| Browser picture-in-picture (Chrome, Edge, Firefox, Opera) | Only the video | Not stated | Not stated | Free, already in the browser |
+| FloatWeb+ (ours) | Any website in its own window, when you turn on Always on top | Yes, down to 30% | Yes | Free version, and a paid Pro |
+| Flōt | A website | Yes | Yes | Open source |
+| Overlay Browser | Websites in tabs, listed for each game | Yes | Not stated | Free, open source |
+| PowerToys Always On Top | Any window, including your own browser | Not stated | Not stated | Free, from Microsoft |
+| Transparent Browser | Websites in tabs | Yes, down to 10% | Not stated | Free with ads, and a paid Pro |
+| WindowTop | Any window, including your own browser | Yes | Yes | Free for personal use from its website, and a paid Pro |
+
+### Which one fits you
+
+Your usual browser with its tabs, passwords and extensions: PowerToys, or WindowTop if you also want the window see-through.
+
+One video while you work: picture-in-picture. In Edge, hover over the video and click the icon. In Chrome, click the media control icon at the top right and choose "Enter picture-in-picture".
+
+Several sites, each in its own small window: FloatWeb+. Each one reopens with its last position, size and opacity, and can be folded into an icon or a title chip. Having more than one open at once needs Pro.
+
+A page laid over your document while you type: FloatWeb+, Flōt or WindowTop. All three can be see-through and let clicks through.
+
+A wiki or map over a game: Overlay Browser shows and hides with a key and keeps a separate list of sites for each game.
+
+The same site list on your phone: FloatWeb+ also has an Android app. Syncing the list is a Pro feature.
+
+### Where FloatWeb+ is weaker
+
+It keeps only websites on top, not other programs. It is a separate browser, so you sign in to sites again, and your usual browser's bookmarks, saved passwords and extensions are not there. A window has no tabs. The free version keeps one window open and saves up to 5 sites. There is no Mac version.
+
+### Two things to know first
+
+Full-screen games can cover everything. Overlay Browser's own listing says that games in exclusive full-screen mode may hide any window, and suggests setting the game to borderless windowed mode.
+
+Older guides often suggest Glass Browser, a free see-through browser on GitHub. The newest change listed there is from July 2018. Flōt's author asks people not to type passwords in it or use it for banking, because it turns off some web protections. For sites where you sign in, use another tool.
+
+### How to start with FloatWeb+
+
+
+
+1. Install FloatWeb+ from the Microsoft Store, type a website address and click Add.
+2. Click the site. It opens in its own window.
+3. Click ⋮ and choose "Always on top". Opacity and Click-through are in the same menu, and ⌄ hides the title bar or folds the window.
+
+- Q: How do I keep a browser window always on top in Windows 11?
+  A: Install Microsoft PowerToys, click the browser window and press Win+Ctrl+T. Press it again to unpin the window. If you want a single site in a small window instead of the whole browser, use a floating browser such as FloatWeb+.
+- Q: Is there a transparent browser for Windows that I can click through?
+  A: FloatWeb+ and Flōt both offer a see-through web window with a click-through mode. WindowTop does the same for the browser you already use. In FloatWeb+, you turn click-through off from the window's title bar or the system tray.
+- Q: How can I keep an AI chat or a dashboard visible while I work?
+  A: Picture-in-picture is made for videos, so use a tool that keeps the whole page on top. PowerToys pins your browser window. FloatWeb+ opens the page in a small window of its own and brings it back in the same place next time.
+- Q: Can I show a website over a full-screen game?
+  A: Often, if the game runs in borderless windowed mode. In exclusive full-screen mode the game may cover every other window. Overlay Browser is made for games, and it has the same limit. Its listing suggests borderless windowed mode.
+
+Page: https://codedac.com/guides/compare-always-on-top-browsers-windows.html
+
+## Apps that open other apps at startup on Android: 7 compared for phones, car screens and kiosks
+
+If you want several apps to open after every restart without paying, start with AutoStart App Manager: its listing says startup launches are free with no limit on the number of apps. For a car head unit that sleeps instead of restarting, choose AutoStart+, which has a Car mode for exactly that. For a wall tablet that should show one app and nothing else, use Fully Kiosk Browser. If opening an app is only one step of a longer routine, use MacroDroid or Tasker.
+
+### Who wrote this
+
+We make AutoStart+, one of the apps below. The facts about the other apps come from their Google Play listings and their own help pages, checked on December 30, 2026. "Not stated" means those pages do not say. The order is by downloads, not by our preference, and alphabetical where the download figures are the same.
+
+### At a glance
+
+| App | Downloads | What can open the apps | Several apps in order | Ads | Cost |
+| --- | --- | --- | --- | --- | --- |
+| MacroDroid | 10M+ | Startup, screen on, Bluetooth, time and many other triggers | Yes, you build the steps | Yes, removed in Pro | Free for up to 5 macros, one-time Pro |
+| Tasker | 1M+ | Startup and many other events | Yes, you build the steps | No | Paid, with a 7-day trial |
+| Fully Kiosk Browser | 500K+ | Startup | One main app in Single App Mode; more is experimental | No | Free, with a paid PLUS license for kiosk features |
+| AutoStart App Manager | 100K+ | Startup, first unlock, set time, charging, Wi-Fi | Yes | Yes, removed in Premium | Startup is free; other triggers need Premium |
+| Boot Apps | 100K+ | Startup | Yes | Yes | Free |
+| AutoStart+ (ours) | 10K+ | Startup; screen wake with Car mode | Yes, in Pro | Yes, in the free version | Free version for 1 app, and a paid Pro |
+| OnStartApps | 10K+ | Startup, screen on, unlock | Not stated | No | Free |
+
+### Which one fits you
+
+A phone or tablet, many apps, no payment: AutoStart App Manager or Boot Apps. Both show ads.
+
+A car head unit that sleeps when you turn off the engine: AutoStart+. Car mode opens your apps when the screen wakes after being off for 3 minutes or more, so a short screen-off does not start them again. OnStartApps can also open apps when the screen turns on.
+
+A slow device that needs time after starting: AutoStart App Manager can wait between apps. AutoStart+ can do that too in Pro, and MacroDroid and Tasker have a wait step.
+
+A home dashboard or a shop tablet that must stay on one app: Fully Kiosk Browser. It can become the Home app and lock the screen to one app with a PIN.
+
+An Android TV box: AutoStart App Manager or OnStartApps. Both listings name Android TV. AutoStart+ is made for phones, tablets and car head units.
+
+Open an app when Bluetooth connects or when you arrive somewhere: MacroDroid or Tasker.
+
+### Where AutoStart+ is weaker
+
+The free version opens one app after a restart, while AutoStart App Manager and Boot Apps open several for free. Launch delay and the launch banner need Pro. AutoStart+ has no triggers for a set time, charging, Wi-Fi or Bluetooth. It does not lock a tablet to one app, and it is not made for Android TV. The free version shows ads; Pro removes them.
+
+### What Android allows, whichever app you choose
+
+Since Android 10, an app in the background may not open a screen on its own. "Display over other apps" is one of the exceptions, which is why most startup apps ask for it. OnStartApps uses the Accessibility service instead.
+
+On a device with a PIN, pattern or password, apps like these start their work after the first unlock, not on the lock screen. For a dashboard or kiosk tablet, setting the screen lock to None removes that wait. Do this only where it is safe for anyone to use the tablet.
+
+Some brands add their own block. On Xiaomi, OPPO, vivo and HUAWEI phones you may also have to allow the startup app on the phone's Autostart screen. No app can promise the same result on every device, so restart once and check.
+
+The Home app is different: the system opens it by itself. That is why kiosk apps ask to become the Home app, and it is the better method when a tablet must always come back to the same screen.
+
+### How to start with AutoStart+
+
+
+
+1. Install AutoStart+ from Google Play and choose the app you want to open.
+2. Allow "Display over other apps". On a car head unit that sleeps, also turn on Car mode.
+3. Tap Test it now to try it without restarting. Then restart once and unlock the device to check the real result.
+
+- Q: What is the best app to automatically open apps after a reboot on Android?
+  A: It depends on the device. For several apps on a phone for free, try AutoStart App Manager. For a car head unit that sleeps instead of restarting, AutoStart+ has a Car mode. For a tablet locked to one app, use Fully Kiosk Browser.
+- Q: Can Android open an app at startup without installing anything?
+  A: Android has no general setting for it. Some car units have their own autostart list, so look in the unit's settings first. Otherwise you need a startup app, or a launcher or kiosk app that you set as the Home app.
+- Q: Why doesn't my navigation app open when I start the car?
+  A: Your head unit may be waking from sleep instead of restarting, and an app that only reacts to startup then does nothing. Use one that reacts to the screen turning on, such as AutoStart+ with Car mode or OnStartApps.
+- Q: How do I make a wall tablet open my dashboard after a power cut?
+  A: The tablet has to turn on by itself first, and that depends on the device. After that, Fully Kiosk Browser can start with the tablet and show a web dashboard. If your dashboard is a normal app, use Fully's Single App Mode or a startup app, and set the screen lock to None if it is safe to do so.
+
+Page: https://codedac.com/guides/compare-autostart-apps-android.html
+
+## Screen rotation apps for Android compared: 6 apps, per-app rules and Android 16 tablets
+
+If you want rules for many apps without paying, choose Screen Orientation & Rotation: it is free with ads and has no paid version. For an Android 16 tablet or an unfolded foldable, pick an app that says how it works there: Rotate+ or Screen Orientation & Rotation. Choose Rotate+ if you also want one rule for a whole category such as games, or a different orientation at set times or when a foldable is folded. On a Samsung Galaxy phone, look at the built-in Routines before you install anything.
+
+### Who wrote this
+
+We make Rotate+, one of the apps below. The facts about the other apps come from their Google Play listings, checked on December 30, 2026. "Not stated" means the listing does not say. The order is by downloads, not by our preference, and alphabetical where the download figures are the same. Two of the apps have almost the same name, so we add the maker.
+
+### At a glance
+
+| App | Downloads | Orientation per app | Android 16 tablets | Cost |
+| --- | --- | --- | --- | --- |
+| Rotation Control (org.crape) | 10M+ | None in the listing | Not stated; last updated in October 2023 | Free |
+| Rotation Control: Auto Rotate (snowlife01) | 1M+ | Yes, and by category | Not stated | 2-day trial, then one-time |
+| Rotation: Orientation Manager | 1M+ | Yes | Not stated | Free with ads, and a paid Premium |
+| Screen Orientation Control | 1M+ | Yes | Its settings may not apply on some of them | Free with ads |
+| Screen Orientation & Rotation | 100K+ | Yes | The four lock modes work, through the system setting | Free with ads |
+| Rotate+ (ours) | 5K+ | Yes, and by category in Pro | Works, through the system setting | Free version with ads and 1 app rule, and a paid Pro |
+
+### Which one fits you
+
+Different orientations for many apps, for free: Screen Orientation & Rotation or Screen Orientation Control.
+
+A tablet or foldable with Android 16 or later: Rotate+ or Screen Orientation & Rotation.
+
+One rule for all games or all video apps, including ones you install later: Rotate+ in Pro, or Rotation Control: Auto Rotate.
+
+No accessibility permission: Screen Orientation & Rotation does not use it. Rotate+ can use Usage access instead.
+
+The lock screen too: Rotation Control: Auto Rotate and Rotation can set it with the accessibility permission. Rotate+ has it as an option.
+
+Reading in bed: every app in the table can lock portrait. All except Rotation Control (org.crape) and Rotation also list modes made for lying on your side.
+
+Rotation as one step of a bigger routine: MacroDroid has a Force Screen Rotation action and can run it when an app opens.
+
+### Where Rotate+ is weaker
+
+The free version has one app rule. More rules, category rules, conditions, the floating button, and the Quick Settings tiles, widgets and app shortcuts are part of Pro. Screen Orientation & Rotation offers per-app rules, a tile, a widget and a floating control without a paid version. Rotate+ is also newer and has far fewer downloads than the others. The free version shows ads; Pro removes them.
+
+### What no rotation app can promise
+
+Most of these apps work by placing a tiny invisible window that asks Android for an orientation. An app made only for portrait can then look stretched, cut off or hard to use in landscape. That comes from the app, not from the rotation app.
+
+On Android 16 and later, displays at least 600dp wide on their shorter side, which means most tablets and unfolded foldables, ignore orientation requests from apps updated for Android 16. A rotation app has to change the system rotation setting there instead. Most phones are not affected.
+
+This also has a good side. On those tablets, updated apps that used to stay in portrait now fill the screen in landscape by themselves, so auto-rotate may be all you need. Games are an exception and can still keep their own orientation. App makers can also opt out for now.
+
+Some system screens keep their own orientation whatever you choose.
+
+### Try these built-in options first
+
+Quick Settings: turn off auto-rotate and turn the phone. On many phones a small rotate button appears, and one tap turns the screen just that once.
+
+Samsung Galaxy: in Modes and Routines, create a routine with App opened as the condition and Display > Screen orientation as the action. Guides from BGR and Android Police describe it. We have not checked whether it can turn an app made only for portrait.
+
+Tablets and foldables with an app aspect ratio menu: some devices with Android 14 or later let you set an app to full screen in the settings. It changes the shape of the app, not the direction of the screen, but it can remove the black bars at the sides.
+
+### How to start with Rotate+
+
+
+
+1. Install Rotate+ from Google Play and allow "Display over other apps".
+2. Tap Landscape, Portrait or another mode. It applies to the whole phone right away.
+3. For one app only, add a rule under App rules, allow Usage access or Accessibility when asked, and open that app to check it.
+
+- Q: How can I force landscape in an app that only works in portrait?
+  A: Use a rotation app that overrides the app's own orientation, such as Rotate+, Screen Orientation Control or Screen Orientation & Rotation, and set that app to landscape. It works with most apps, but the layout may look wrong because the app was not made for it.
+- Q: Why did my rotation app stop working on my tablet after Android 16?
+  A: Large screens with Android 16 or later ignore the request most rotation apps use. Check whether your app has a mode that uses the system rotation setting. Rotate+ switches to it by itself, and Screen Orientation & Rotation says its four lock modes work that way.
+- Q: What is the best free app to set screen rotation for each app?
+  A: For many apps at no cost, try Screen Orientation & Rotation or Screen Orientation Control. Both are free with ads. Rotate+ is free for one app rule and needs Pro for more.
+- Q: Can I keep a car head unit in landscape?
+  A: Usually, yes. Set landscape for the whole device with a rotation app and let it start when the unit starts. If one app still opens sideways, add a rule for that app. Head units differ a lot, so test it with the apps you use while parked.
+
+Page: https://codedac.com/guides/compare-screen-rotation-apps-android.html
+
+## Volume booster apps for Android compared: 8 apps and what they can really do
+
+If quiet videos or a weak phone speaker are the problem, choose an app made for boosting. Volume Booster GOODEV keeps it simple, and VolumeBooster+ adds a limiter and a color that warns you when the level gets high. If you mostly want better sound in headphones, an equalizer such as Wavelet or Music Volume EQ fits better. If speech is hard to follow through headphones, try Google's free Sound Amplifier first. No app can make a speaker play louder than its hardware allows.
+
+### Who wrote this
+
+We make VolumeBooster+, one of the apps below. The facts about the other apps come from their Google Play listings, checked on December 30, 2026. "Not stated" means the listing does not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | Made for | Stated maximum | Limiter | Cost |
+| --- | --- | --- | --- | --- | --- |
+| Sound Amplifier (Google) | 100M+ | Clearer speech and media, headphones needed | Not stated | Not stated | Free, no ads |
+| Volume Booster GOODEV | 50M+ | A simple boost for speaker or headphones | Not stated | Not stated | Free, with ads |
+| Volume Booster - Sound Booster (EZ Booster) | 50M+ | Boost with one-tap levels and music controls | 200% | Not stated | Free with ads, in-app purchases |
+| Music Volume EQ | 50M+ | 10-band equalizer with a loudness effect | Not stated | Yes | Free with ads, Premium by subscription or one-time |
+| Flat Equalizer | 10M+ | 10-band equalizer with a volume slider | Not stated | Not stated | Free with ads, in-app purchases |
+| Precise Volume 2.0 | 5M+ | Finer volume steps, equalizer and automation | Not stated | Yes | Free with ads, Pro without a subscription |
+| Wavelet | 5M+ | Headphone correction and equalizer | No volume boost in the listing | Yes | Free without ads, in-app purchases |
+| VolumeBooster+ (ours) | 10K+ | Boost with a limiter and safety colors | 225% (+15 dB), full range in Pro | Yes, always on | Free with ads, Pro |
+
+### Which one fits you
+
+Just louder, with as few controls as possible: Volume Booster GOODEV. Its listing also says plainly that some users have reported destroyed speakers and earphones, so raise it slowly.
+
+Louder, with a warning before it gets too loud: VolumeBooster+. One tap raises your device volume and then adds the boost, and the level is marked Safe, Caution or Danger.
+
+Adjusting the boost while a video or game is open: VolumeBooster+ has a floating panel. EZ Booster has a widget and notification controls.
+
+Better headphone sound, not just more of it: Wavelet, with more than 5,000 AutoEq profiles, or Music Volume EQ and Flat Equalizer for a 10-band equalizer.
+
+A different sound preset for each app: Music Volume EQ Premium, or the app automation in Precise Volume Pro.
+
+The steps between two volume levels are too big: Precise Volume.
+
+Speech is hard to follow in headphones: Sound Amplifier. It can reduce noise and boost quiet sounds, and it needs headphones.
+
+### What a volume booster can and cannot do
+
+A booster makes the audio signal stronger before it reaches the speaker. It does not add power to the speaker itself. Quiet recordings, podcasts and dialogue gain the most, because they leave room to go up.
+
+Sound that is already loud gains little. Android's own loudness effect compresses anything that would go past the maximum, so loud music can sound flat or even distort. A limiter keeps the peaks under control, but it cannot create more loudness than the phone can play.
+
+The percentages are not a shared scale. 225% in one app is not necessarily louder than 200% in another.
+
+### Look after your speaker and your hearing
+
+If you hear crackling or distortion, lower the level right away. It can mean the speaker is being pushed too hard.
+
+The World Health Organization says you can listen at 80 dB for up to 40 hours a week, but at 90 dB only for about four hours. It also advises keeping the device volume at no more than 60% of maximum. With a booster and headphones, use the smallest boost that works and take breaks.
+
+### Where VolumeBooster+ is weaker
+
+It has far fewer downloads than the other apps here. The free version shows ads, and the full 225% range and every AutoEQ headphone profile are part of Pro. The equalizer has 5 bands, while Music Volume EQ, Flat Equalizer and Precise Volume have 10. Wavelet lists more headphone profiles. It has no separate preset for each app. On phones that need compatibility mode, some video apps and browsers do not get louder. There is no iPhone version.
+
+### How to start with VolumeBooster+
+
+
+
+1. Install VolumeBooster+ from Google Play and tap Get started. Your device volume goes up and the boost turns on at 150%.
+2. Play the video or song that was too quiet, and pick a lower or higher level while you watch the Safe, Caution and Danger colors.
+3. If it is not louder, open the built-in help. It checks your device volume and can switch to compatibility mode.
+
+- Q: What is the best volume booster app for Android?
+  A: It depends on the problem. For a plain boost, Volume Booster GOODEV is simple and widely used. For a boost with a limiter, safety colors and a floating panel, choose VolumeBooster+. For headphone sound quality, choose Wavelet or Music Volume EQ.
+- Q: Can a volume booster damage my phone speaker or my hearing?
+  A: Yes, very loud sound can harm both. Raise the level in small steps, lower it as soon as the sound distorts, and avoid long listening at high volume in headphones. A limiter helps against distortion, but it does not make a loud level safe for your ears.
+- Q: How can I make my Android phone louder without an app?
+  A: Turn up the media volume while something is playing, and check that nothing covers the speaker. With Bluetooth headphones, also turn up the volume on the headphones. On a Samsung phone with headphones, check Settings > Sounds and vibration > Volume > More options > Media volume limit.
+- Q: Do volume boosters make phone calls louder?
+  A: Do not count on it. These apps are made for music, videos and games, and the GOODEV listing says it is not for calls. Raise the call volume with the volume buttons during the call instead.
+
+Page: https://codedac.com/guides/compare-volume-booster-apps-android.html
+
+## Floating calculator apps for Android compared: 8 apps, converters, ads and built-in options
+
+All eight apps keep a calculator on top of the app you are using. For converting prices and units in the same window, choose FloatCalc+ or FloatCalculator. For a calculator that is completely free with no ads, choose Floating Calculator: Popup. For scientific functions, choose QuickCalc, and for designing your own keypad, MiniCalculator. If you only need this now and then, try the pop-up view on a Samsung phone or app bubbles on Android 17 first. Neither needs an extra app.
+
+### Who wrote this
+
+We make FloatCalc+, one of the apps below. The facts about the other apps come from their Google Play listings, checked on December 30, 2026. "Not stated" means the listing does not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | What stands out | Converters | Ads | Paid version |
+| --- | --- | --- | --- | --- | --- |
+| Floating Apps (multitasking) | 10M+ | A calculator among 41 floating mini apps | Not stated | Yes | Separate full version |
+| Calculator - Floating Widget | 1M+ | Tax, discount and memory keys, history, floating widget | Not stated | Yes | Plug-in that removes ads |
+| Floating Calculator (AptApps) | 100K+ | Small and simple, resizable; last updated in 2019 | Not stated | No | None |
+| MiniCalculator: Floating Popup | 10K+ | Design your own keypad, tape mode, pinch to resize | Units, 8 categories | Yes | In-app purchases |
+| FloatCalc+ (ours) | 1K+ | Calculator, units and currency in one window; starts from a number you select | Units and 30+ currencies | Yes, in the free version | Pro, by subscription or one-time |
+| Floating Calculator: Popup (Ounce Works) | 1K+ | Compares the unit price of 2 to 4 products | Not stated | No | None, all features free |
+| QuickCalc: Floating Calculator | 500+ | Basic, shopping and scientific calculators, several open at once | Not stated | Yes, but not on the floating calculator | None |
+| FloatCalculator (Morrowware) | 100+ | Calculator with converters, history and notes | Units, currency and time zones | No | Pro, by subscription or one-time |
+
+### Which one fits you
+
+Prices in another currency while you shop or book: FloatCalc+ or FloatCalculator. In FloatCalculator the free version uses preset pairs and Pro lets you choose. In FloatCalc+ some currencies and unit categories are part of Pro.
+
+A number is already on the screen: FloatCalc+. Select the number in another app, tap "Calculate with FloatCalc+", and the calculator opens with it.
+
+Which pack is cheaper: Floating Calculator: Popup compares up to four products by unit price.
+
+No ads at all: Floating Calculator: Popup, FloatCalculator or the AptApps calculator.
+
+Sines, logarithms and powers: QuickCalc.
+
+Your own colors, photo background and key layout: MiniCalculator, or QuickCalc for the keys.
+
+Notes, a browser and a PDF viewer in floating windows as well: Floating Apps.
+
+### Try the built-in way first
+
+Samsung Galaxy: open Recents, tap the icon of the Calculator app and choose Open in pop-up view. You can move and resize the window.
+
+Android 17: touch and hold the Calculator icon and choose the option to open it as a bubble. Google says the update reaches devices at different times. A bubble folds into a small icon when you tap outside it, so you open it again for each calculation.
+
+A floating calculator app is worth installing when you go back and forth a lot, because its window stays open while you scroll and tap in the app underneath.
+
+### Where FloatCalc+ is weaker
+
+The free version shows ads, and some currencies, unit categories, themes and the full history are part of Pro. It has no scientific functions such as sine or logarithm, no unit price comparison, and it shows one calculator at a time. Exchange rates are the European Central Bank's daily reference rates, not live market rates. There is no iPhone version.
+
+### How to start with FloatCalc+
+
+
+
+1. Install FloatCalc+ from Google Play and allow "Display over other apps".
+2. Turn on the floating calculator in the app, or from the Quick Settings tile or the home screen widget, and drag it where it covers nothing you need.
+3. Tap ⌄ to fold it into an icon, or into a title chip that shows the current result, when you need the space.
+
+- Q: What is the best floating calculator app for Android?
+  A: Choose by what you calculate. FloatCalc+ and FloatCalculator put unit and currency converters in the same app, Floating Calculator: Popup is free without ads and compares prices, and QuickCalc has scientific functions.
+- Q: Can I keep a calculator on top of other apps on a Samsung phone without installing anything?
+  A: Yes. Open the Calculator, go to Recents, tap its icon and choose Open in pop-up view. The window can be moved and resized. Install an app only if you want converters, a history or a window that opens from the text you select.
+- Q: Is there a floating calculator without ads?
+  A: Yes. Google Play shows no ads label for Floating Calculator: Popup, FloatCalculator and the AptApps calculator. QuickCalc has ads but says none appear on the floating calculator. FloatCalc+ removes ads in Pro.
+- Q: Why does my floating calculator not appear over an app?
+  A: Check the "Display over other apps" permission in your phone's settings first. If it works in other apps, the app you are in may be hiding overlays. Since Android 12, an app can do this on its own screens for security, for example where you enter a payment.
+
+Page: https://codedac.com/guides/compare-floating-calculator-apps-android.html
+
+## Teleprompter apps for Android compared: 8 apps, floating windows, recording and voice scroll
+
+First decide which camera you will use. To keep your phone's own camera app, TikTok or a live-streaming app, you need a teleprompter that floats: Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty and FloatPrompter+ all do. If you want to record, caption and edit in one place, BIGVU or Teleprompter for Video fits better. For text that scrolls as you speak, look at Teleprompter.com, Teleprompter: Vlog & Scripts or FloatPrompter+, and read the note on the microphone below first.
+
+### Who wrote this
+
+We make FloatPrompter+, one of the apps below. The facts about the other apps come from their Google Play listings and, for Teleprompter.com, its website, checked on December 30, 2026. "Not stated" means those pages do not say. The order is by downloads, not by our preference.
+
+### At a glance
+
+| App | Downloads | Floats over other apps | Records video | Scrolls by voice | Ads | Paid version |
+| --- | --- | --- | --- | --- | --- | --- |
+| Elegant Teleprompter | 5M+ | Yes | Not stated | Not stated | Yes | Separate pro app |
+| BIGVU | 5M+ | "Floating teleprompter", other apps not mentioned | Yes, with captions and editing | Named, no details | No | In-app purchases |
+| Teleprompter for Video | 1M+ | Yes, in Premium | Yes, with captions and editing | Not stated | No | Subscription |
+| Teleprompter: Vlog & Scripts | 1M+ | Yes | Yes, full HD | Yes, starts and stops as you speak | No | In-app purchases |
+| Teleprompter.com | 500K+ | Not stated | Yes | Yes | No | Pro subscription |
+| Nano Teleprompter | 50K+ | Yes | Uses your own camera app | Not stated | No | One-time, no free version |
+| Floaty | 1K+ | Yes | Uses your own camera app | Not stated | No | Subscription or one-time |
+| FloatPrompter+ (ours) | 500+ | Yes | Yes, 1080p | Yes, in Pro, on Android 13 or later | Yes, but not on the prompter or recording screen | Pro, by subscription or one-time |
+
+### Which one fits you
+
+Your own camera app with all its settings: Nano Teleprompter, Floaty, FloatPrompter+ or Elegant Teleprompter. Float the script and record as usual.
+
+Live streaming: any of the apps that float. Place the window over the streaming app just below the lens.
+
+Captions and editing after the recording: BIGVU or Teleprompter for Video. FloatPrompter+ can add captions to its own recordings in Pro, but it has no editor.
+
+Scripts written on a PC: Nano Teleprompter syncs both ways with Google Drive. Teleprompter: Vlog & Scripts and Teleprompter.com sync between your devices.
+
+PDF, Word or PowerPoint notes: FloatPrompter+ imports all three. Elegant Teleprompter opens only .txt files in its free version.
+
+Long scripts without paying: check the limit first. Teleprompter for Video is free for scripts up to 750 characters and Floaty up to 1,001. FloatPrompter+ has no script length limit in the free version.
+
+Teleprompter glass: Elegant Teleprompter, Teleprompter for Video, Teleprompter: Vlog & Scripts, Teleprompter.com, Nano Teleprompter and FloatPrompter+ can all mirror the text.
+
+### Why voice scroll can stop over another camera app
+
+Android does not let two ordinary apps use the microphone at the same time, and an app that is recording video has priority. While your camera app records, a teleprompter floating over it usually hears only silence. This is a rule of Android, not a fault of one app.
+
+If you want the text to follow your voice, record inside the teleprompter app. If you want to keep your own camera app, use a steady scroll speed. Whatever a store page promises, make a short test recording with your own phone before an important take.
+
+### Where FloatPrompter+ is weaker
+
+It has the fewest downloads of the apps here. Voice follow is part of Pro and works in full screen and in-app recording, not over other camera apps. Videos recorded in the free version carry a watermark. In-app recording stops at 1080p, and there is no video editor and no sync between devices, only a backup file. Old .doc files and scanned PDFs cannot be imported. There is no iPhone version.
+
+### How to start with FloatPrompter+
+
+
+
+1. Install FloatPrompter+ from Google Play and allow "Display over other apps".
+2. Write or paste your script, or import a PDF, Word, PowerPoint or text file.
+3. Tap Float, open your camera app, drag the window just below the lens and press play.
+
+- Q: What is the best teleprompter app for Android that works over the camera app?
+  A: Among these eight, Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty and FloatPrompter+ float over other apps, and Teleprompter for Video does so in Premium. Choose Nano for Google Drive sync, Floaty for a small app without ads, and FloatPrompter+ for file import and a choice between floating and recording in the app.
+- Q: Is there a teleprompter app that scrolls as I speak?
+  A: Yes. Teleprompter.com, Teleprompter: Vlog & Scripts and FloatPrompter+ offer it. In FloatPrompter+ it is called voice follow. It needs Android 13 or later and works in full screen or when you record inside the app.
+- Q: Can I use a teleprompter while I live stream on TikTok or Instagram?
+  A: Yes, with an app that floats over other apps. Viewers see what the camera sees, not the window on your screen. That is different if you share or record the screen itself.
+- Q: Is there a free teleprompter app for long scripts?
+  A: FloatPrompter+ has no length limit in its free version, which shows ads outside the prompter. Elegant Teleprompter is also free with ads, and its listing mentions no length limit. Teleprompter for Video and Floaty limit the length of free scripts.
+
+Page: https://codedac.com/guides/compare-teleprompter-apps-android.html

@@ -63,8 +63,8 @@
   "headline": "Ouvrir une appli automatiquement après un redémarrage sur Android (sans root)",
   "description": "Android n’a aucun réglage pour lancer une appli au démarrage du téléphone. Voici comment faire s’ouvrir vos applis toutes seules après un redémarrage, sans root, et comment tester sans redémarrer.",
   "inLanguage": "fr",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/fr/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Faut-il le root pour lancer des applis automatiquement sur Android ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. AutoStart+ fonctionne sans root ; il a seulement besoin de l’autorisation « Superposition sur d’autres applis »."
+        "text": "Non. AutoStart+ fonctionne sans root ; il a besoin de l’autorisation « Superposition sur d’autres applis ». Sur les téléphones Xiaomi, OPPO, vivo et HUAWEI, autorisez-le aussi dans l’écran Démarrage automatique du téléphone. AutoStart+ vous y conduit."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Pourquoi mes applis sont-elles fermées chaque matin sur mon téléphone Galaxy ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le redémarrage automatique de Samsung redémarre peut-être le téléphone pendant la nuit. Vous pouvez le désactiver dans Paramètres > Maintenance de l’appareil > Optimisation automatique, ou le garder et laisser AutoStart+ rouvrir vos applis après chaque redémarrage."
+        "text": "Le redémarrage automatique de Samsung redémarre peut-être le téléphone pendant que vous dormez. Vous pouvez le désactiver dans Paramètres > Maintenance de l’appareil > Optimisation automatique > Redémarrage automatique, ou le garder et laisser AutoStart+ rouvrir vos applis après chaque redémarrage."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/fr/guides/">Guides</a>
       </nav>
       <h1>Ouvrir une appli automatiquement après un redémarrage sur Android (sans root)</h1>
-      <p class="guide-meta">Mis à jour <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Mis à jour <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Depuis Android 10, les applis n’ont plus le droit d’ouvrir d’elles-mêmes des écrans depuis l’arrière-plan. Une appli censée en ouvrir d’autres après un redémarrage a donc besoin de l’autorisation « Superposition sur d’autres applis », et elle ne peut les lancer qu’une fois le téléphone déverrouillé pour la première fois.</p>
 
         <h2>Avant de commencer : qu’est-ce qui redémarre votre téléphone ?</h2>
-        <p>Si vos applis sont fermées chaque matin, la cause est peut-être le redémarrage automatique des téléphones Samsung Galaxy, qui redémarre le téléphone pendant la nuit. Le désactiver peut suffire : allez dans Paramètres &gt; Maintenance de l’appareil &gt; Optimisation automatique et désactivez « Restart when needed » (« Auto restart » sur certaines versions). Les noms des menus varient selon la version de One UI, et le redémarrage aide le téléphone à rester fluide : le désactiver n’est donc pas toujours le bon choix.</p>
+        <p>Si vos applis sont fermées chaque matin, la cause est peut-être le redémarrage automatique des téléphones Samsung Galaxy, qui redémarre le téléphone pendant que vous ne l’utilisez pas. Le désactiver peut suffire : allez dans Paramètres &gt; Maintenance de l’appareil &gt; Optimisation automatique &gt; Redémarrage automatique et désactivez « Redémarrage en cas de besoin » et « Redémarrage selon le programme ». Les noms des menus varient selon le modèle et la version du logiciel. Samsung indique que le téléphone peut encore redémarrer parfois même si les deux sont désactivés, et le redémarrage aide le téléphone à rester fluide : le désactiver n’est donc pas toujours le bon choix.</p>
         <p>Si vous avez besoin de la navigation ou de la musique en voiture, vérifiez d’abord si votre voiture prend en charge Android Auto : branchez le téléphone et ces applis s’affichent sur l’écran de la voiture. Si la voiture ne le prend pas en charge, ou si vous posez le téléphone sur un support, une appli de démarrage automatique est la solution.</p>
 
         <h2>Configurer avec AutoStart+</h2>
-        <p>AutoStart+ (notre appli) ouvre les applis de votre choix après chaque redémarrage, dès que vous déverrouillez le téléphone. Aucun root n’est nécessaire.</p>
+        <p>AutoStart+ (notre appli) ouvre les applis de votre choix après chaque redémarrage, dès que vous déverrouillez le téléphone. Aucun root n’est nécessaire. La version gratuite ouvre une appli ; Pro en ouvre autant que vous voulez.</p>
         <ol class="guide-steps">
           <li>Installez AutoStart+ depuis Google Play et ouvrez-la.</li>
-          <li>Touchez « Ajouter des applis » et choisissez celles à ouvrir après un redémarrage. Faites glisser les lignes pour décider laquelle s’ouvre en premier.</li>
+          <li>Choisissez les applis à ouvrir après un redémarrage. Vous pourrez en ajouter d’autres plus tard avec le bouton +. Faites glisser les lignes pour décider laquelle s’ouvre en premier.</li>
           <li>Autorisez « Superposition sur d’autres applis » quand on vous le demande : sans cela, Android bloque le lancement.</li>
           <li>Touchez « Tester maintenant » pour voir ce qui va se passer, sans redémarrer le téléphone.</li>
           <li>Redémarrez le téléphone et déverrouillez-le : vos applis s’ouvrent dans l’ordre choisi.</li>
         </ol>
 
         <h2>Autoradios et appareils qui se mettent en veille</h2>
-        <p>Beaucoup d’autoradios Android ne redémarrent pas vraiment : ils se mettent en veille quand la voiture est éteinte. AutoStart+ dispose d’un « Mode voiture » qui rouvre vos applis à chaque réveil de l’écran.</p>
+        <p>Beaucoup d’autoradios Android ne redémarrent pas vraiment : ils se mettent en veille quand la voiture est éteinte. Activez le Mode voiture dans AutoStart+ et vos applis se rouvrent quand l’écran se réveille après avoir été éteint 3 minutes ou plus. Laissez-le désactivé sur un téléphone que vous gardez sur vous.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Questions</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Faut-il le root pour lancer des applis automatiquement sur Android ?</p><p class="faq-a">Non. AutoStart+ fonctionne sans root ; il a seulement besoin de l’autorisation « Superposition sur d’autres applis ».</p></div>
+        <div class="faq-item"><p class="faq-q">Faut-il le root pour lancer des applis automatiquement sur Android ?</p><p class="faq-a">Non. AutoStart+ fonctionne sans root ; il a besoin de l’autorisation « Superposition sur d’autres applis ». Sur les téléphones Xiaomi, OPPO, vivo et HUAWEI, autorisez-le aussi dans l’écran Démarrage automatique du téléphone. AutoStart+ vous y conduit.</p></div>
         <div class="faq-item"><p class="faq-q">Pourquoi mes applis ne s’ouvrent-elles pas avant que je déverrouille le téléphone ?</p><p class="faq-a">Android ne laisse pas les applis en ouvrir d’autres tant que le téléphone n’a pas été déverrouillé une fois après un redémarrage. Vos applis s’ouvrent juste après le déverrouillage.</p></div>
-        <div class="faq-item"><p class="faq-q">Pourquoi mes applis sont-elles fermées chaque matin sur mon téléphone Galaxy ?</p><p class="faq-a">Le redémarrage automatique de Samsung redémarre peut-être le téléphone pendant la nuit. Vous pouvez le désactiver dans Paramètres &gt; Maintenance de l’appareil &gt; Optimisation automatique, ou le garder et laisser AutoStart+ rouvrir vos applis après chaque redémarrage.</p></div>
+        <div class="faq-item"><p class="faq-q">Pourquoi mes applis sont-elles fermées chaque matin sur mon téléphone Galaxy ?</p><p class="faq-a">Le redémarrage automatique de Samsung redémarre peut-être le téléphone pendant que vous dormez. Vous pouvez le désactiver dans Paramètres &gt; Maintenance de l’appareil &gt; Optimisation automatique &gt; Redémarrage automatique, ou le garder et laisser AutoStart+ rouvrir vos applis après chaque redémarrage.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/fr/guides/compare-clipboard-managers-android.html">Gestionnaires de presse-papiers Android comparés : 6 applis, limites gratuites et synchro PC</a></li>
         <li><a href="/fr/guides/compare-reading-ruler-apps-android.html">Règles de lecture pour Android comparées : 5 applis, superposition, publicités et versions payantes</a></li>
         <li><a href="/fr/guides/compare-reading-rulers-windows.html">Règles de lecture pour Windows comparées : 7 outils qui fonctionnent par-dessus tout programme</a></li>
+        <li><a href="/fr/guides/compare-floating-timer-apps-android.html">Minuteurs flottants pour Android comparés : 7 applis, nombre de minuteurs à la fois et publicités</a></li>
+        <li><a href="/fr/guides/compare-always-on-top-timers-windows.html">Minuteurs toujours au premier plan pour Windows comparés : 7 outils, de l’appli Horloge aux cartes flottantes</a></li>
+        <li><a href="/fr/guides/compare-crypto-ticker-apps-android.html">Bandeaux flottants de cours crypto pour Android comparés : 7 applis, superposition, widgets et alertes</a></li>
+        <li><a href="/fr/guides/compare-crypto-tickers-windows.html">Bandeaux de cours crypto pour Windows comparés : 6 façons de garder les cours à l’écran</a></li>
+        <li><a href="/fr/guides/compare-photo-redaction-apps-android.html">Applis pour masquer les infos personnelles sur une photo Android comparées : 7 options</a></li>
+        <li><a href="/fr/guides/compare-redaction-tools-windows.html">Outils pour masquer des infos sur une capture d’écran ou un PDF sous Windows comparés : 7 options</a></li>
+        <li><a href="/fr/guides/compare-floating-browsers-android.html">Navigateurs flottants pour Android comparés : 7 applis et ce que votre téléphone fait déjà</a></li>
+        <li><a href="/fr/guides/compare-always-on-top-browsers-windows.html">Garder une page web toujours au premier plan dans Windows : 7 façons comparées</a></li>
+        <li><a href="/fr/guides/compare-autostart-apps-android.html">Applis qui ouvrent d’autres applis au démarrage d’Android : 7 comparées pour téléphones, autoradios et bornes</a></li>
+        <li><a href="/fr/guides/compare-screen-rotation-apps-android.html">Applis de rotation d’écran pour Android comparées : 6 applis, règles par appli et tablettes Android 16</a></li>
+        <li><a href="/fr/guides/compare-volume-booster-apps-android.html">Boosters de volume pour Android comparés : 8 applis et ce qu’elles peuvent vraiment faire</a></li>
+        <li><a href="/fr/guides/compare-floating-calculator-apps-android.html">Calculatrices flottantes pour Android comparées : 8 applis, convertisseurs, publicités et options intégrées</a></li>
+        <li><a href="/fr/guides/compare-teleprompter-apps-android.html">Applis de téléprompteur pour Android comparées : 8 applis, fenêtre flottante, enregistrement et défilement vocal</a></li>
       </ul>
     </div>
   </section>

@@ -63,8 +63,8 @@
   "headline": "Android'de uygulamaya göre ekran döndürme nasıl zorlanır (root olmadan)",
   "description": "Android'in otomatik döndürmesi tüm telefon için tek bir anahtardır ve bazı uygulamalar dönmeyi reddeder. Videoları yatay, sohbeti dikey tutmayı uygulama uygulama, root olmadan nasıl yapacağınızı anlatıyoruz.",
   "inLanguage": "tr",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/tr/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Yalnızca dikeyi destekleyen bir uygulamada yatayı zorlayabilir miyim?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Genellikle evet; Rotate+ tam da bunun için var. Seçtiğiniz yönü 1 piksellik görünmez bir pencereyle, root olmadan korur. Uygulama ekranı geri çevirirse “Yönü koru” seçiminizi geri getirir; uygulama direnmeye devam ederse Rotate+ denemeyi bırakır, böylece ekran sonsuz döngüye girmez."
+        "text": "Genellikle evet; Rotate+ tam da bunun için var. Seçtiğiniz yönü 1 piksellik görünmez bir pencereyle, root olmadan korur. Uygulama yalnızca dikey için yapıldıysa gerilmiş veya kesilmiş görünebilir. Uygulama ekranı geri çevirirse “Yönü koru” seçiminizi geri getirir; uygulama direnmeye devam ederse Rotate+ denemeyi bırakır, böylece ekran sonsuz döngüye girmez."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Rotate+ neden Erişilebilirlik izni istiyor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yalnızca ekrandaki uygulamanın hangisi olduğunu bilmek (uygulamaya göre kurallar için) ve seçtiğiniz yönü 1 piksellik görünmez bir pencereyle korumak için. Rotate+ ekran içeriğini, metinleri veya şifreleri asla okumaz. Bunun yerine kullanım erişimini kullanabilirsiniz; hiçbir şey hiçbir yere gönderilmez."
+        "text": "Yalnızca ekrandaki uygulamanın hangisi olduğunu bilmek (uygulamaya göre kurallar için) ve seçtiğiniz yönü 1 piksellik görünmez bir pencereyle korumak için. Rotate+ ekran içeriğini, metinleri veya şifreleri asla okumaz. Bunun yerine “Kullanım erişimi”ni kullanabilirsiniz."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/tr/guides/">Rehberler</a>
       </nav>
       <h1>Android'de uygulamaya göre ekran döndürme nasıl zorlanır (root olmadan)</h1>
-      <p class="guide-meta">Güncellendi <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Güncellendi <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Android kendi başına neler yapabilir</h2>
         <p>Hızlı ayarlardaki “Otomatik döndür”, ekranı telefonla birlikte tüm uygulamalar için aynı anda döndürür. Kapalıyken ekran olduğu gibi kalır; birçok telefonda bu durumda telefonu çevirdiğinizde gezinme çubuğunda küçük bir döndürme düğmesi belirir, böylece yalnızca o seferlik döndürebilirsiniz.</p>
-        <p>Android'in yapamadığı şey, her uygulama için farklı bir yönü hatırlamaktır; yalnızca dikey için yapılmış bir uygulama da ayar ne olursa olsun dikey kalır.</p>
+        <p>Android'in kendisinde her uygulama için farklı bir yönü hatırlayan bir ayar yoktur. Samsung Galaxy telefonlarda, Modlar ve Rutinler'deki bir rutin, bir uygulama açıldığında ekran yönünü değiştirebilir. Telefonlarda yalnızca dikey için yapılmış bir uygulama, otomatik döndürme açıkken bile dikey kalır.</p>
 
         <h2>Android 16 tabletler ve büyük ekranlar</h2>
-        <p>Android 16'da tabletler gibi büyük ekranlar, uygulamaların olağan döndürme isteğini yok sayar; bu, döndürme uygulamalarının yönü zorlamak için normalde kullandığı istektir. Rotate+ bunu algılar ve otomatik olarak sistemin döndürme ayarını kullanmaya geçer, böylece orada da çalışmaya devam eder.</p>
+        <p>Android 16 ve sonrasında tabletler ve açılmış katlanabilir telefonlar gibi büyük ekranlar, uygulamaların olağan döndürme isteğini yok sayar; bu, döndürme uygulamalarının yönü zorlamak için normalde kullandığı istektir. Rotate+ bunu algılar ve otomatik olarak sistemin döndürme ayarını kullanmaya geçer, böylece orada da çalışmaya devam eder. Eskiden dikey kalan birçok uygulama bu ekranlarda artık kendiliğinden döner, ama oyunlar kendi yönlerini hâlâ koruyabilir.</p>
 
         <h2>Rotate+ ile ayarlayın</h2>
-        <p>Rotate+ (bizim uygulamamız) ekran yönünü tüm telefon ya da her uygulama için tek dokunuşla sabitler. Root gerekmez.</p>
+        <p>Rotate+ (bizim uygulamamız) ekran yönünü tüm telefon ya da her uygulama için tek dokunuşla sabitler. Root gerekmez. Ücretsiz sürümde bir uygulama kuralı vardır; Pro'da sınır yoktur.</p>
         <ol class="guide-steps">
           <li>Rotate+'ı Google Play'den yükleyin, açın ve istendiğinde “Diğer uygulamaların üzerinde göster” iznini verin.</li>
           <li>Bir moda dokunun: Otomatik, Dikey, Yatay, Ters dikey, Ters yatay veya Mevcut yönü kilitle. Seçtiğiniz mod tüm telefona hemen uygulanır.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Bir uygulama ekranı geri çevirdiğinde</h2>
-        <p>Bazı uygulamalar kendi yönlerini yeniden ayarlar. “Yönü koru” seçiminizi geri getirir ve uygulama direnmeye devam ederse denemeyi bırakır, böylece sonsuz döngü olmaz.</p>
-        <p>Tek seferlik bir ihtiyaç için “Bir kez döndür” yalnızca açık uygulamayı diğer yöne çevirir ve uygulama değiştirdiğinizde ya da ekranı kapattığınızda kendiliğinden kalkar. İki hızlı ayar kutucuğu, ana ekran widget'ları ve uygulama kısayolları bunu tek dokunuş uzaklıkta tutar.</p>
+        <p>Bazı uygulamalar kendi yönlerini yeniden ayarlar. “Yönü koru” seçiminizi geri getirir ve uygulama direnmeye devam ederse denemeyi bırakır, böylece sonsuz döngü olmaz. Ekran cihazınızda hiç dönmüyorsa Rotate+ size haber verir ve “Değiştir” düğmesi döndürme yöntemini değiştirir.</p>
+        <p>Tek seferlik bir ihtiyaç için “Bu uygulamayı döndür” yalnızca açık uygulamayı diğer yöne çevirir ve uygulama değiştirdiğinizde ya da ekranı kapattığınızda kendiliğinden kalkar. Pro'da iki Hızlı Ayarlar kutucuğu, ana ekran widget'ları ve uygulama kısayolları kontrolleri tek dokunuş uzaklıkta tutar.</p>
 
         <h2>Koşullar ve yüzen düğme</h2>
-        <p>Rotate+ ayrıca ihtiyacınız kadar uygulama kuralı, yönü otomatik değiştiren koşullar (şarjdayken, kulaklıkla, bir Bluetooth cihazıyla, araç veya masa yuvasında, arama sırasında ya da belirlediğiniz saatlerde) ve diğer uygulamaların üstünde yüzen bir döndürme düğmesi sunar.</p>
+        <p>Pro ayrıca ihtiyacınız kadar uygulama kuralı, tüm oyunlar veya video uygulamaları için kategori kuralları, yönü otomatik değiştiren koşullar (şarjdayken, kulaklıkla, bir Bluetooth cihazıyla, araç veya masa yuvasında, arama sırasında, belirlediğiniz saatlerde ya da katlanabilir telefon kapatıldığında veya açıldığında) ve diğer uygulamaların üstünde yüzen bir döndürme düğmesi ekler.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Sorular</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Yalnızca dikeyi destekleyen bir uygulamada yatayı zorlayabilir miyim?</p><p class="faq-a">Genellikle evet; Rotate+ tam da bunun için var. Seçtiğiniz yönü 1 piksellik görünmez bir pencereyle, root olmadan korur. Uygulama ekranı geri çevirirse “Yönü koru” seçiminizi geri getirir; uygulama direnmeye devam ederse Rotate+ denemeyi bırakır, böylece ekran sonsuz döngüye girmez.</p></div>
+        <div class="faq-item"><p class="faq-q">Yalnızca dikeyi destekleyen bir uygulamada yatayı zorlayabilir miyim?</p><p class="faq-a">Genellikle evet; Rotate+ tam da bunun için var. Seçtiğiniz yönü 1 piksellik görünmez bir pencereyle, root olmadan korur. Uygulama yalnızca dikey için yapıldıysa gerilmiş veya kesilmiş görünebilir. Uygulama ekranı geri çevirirse “Yönü koru” seçiminizi geri getirir; uygulama direnmeye devam ederse Rotate+ denemeyi bırakır, böylece ekran sonsuz döngüye girmez.</p></div>
         <div class="faq-item"><p class="faq-q">Root gerekir mi?</p><p class="faq-a">Hayır. Rotate+ root olmadan çalışır. Uygulamaların olağan döndürme isteğini yok sayan Android 16 büyük ekranlarda otomatik olarak sistemin döndürme ayarını kullanmaya geçer.</p></div>
-        <div class="faq-item"><p class="faq-q">Rotate+ neden Erişilebilirlik izni istiyor?</p><p class="faq-a">Yalnızca ekrandaki uygulamanın hangisi olduğunu bilmek (uygulamaya göre kurallar için) ve seçtiğiniz yönü 1 piksellik görünmez bir pencereyle korumak için. Rotate+ ekran içeriğini, metinleri veya şifreleri asla okumaz. Bunun yerine kullanım erişimini kullanabilirsiniz; hiçbir şey hiçbir yere gönderilmez.</p></div>
+        <div class="faq-item"><p class="faq-q">Rotate+ neden Erişilebilirlik izni istiyor?</p><p class="faq-a">Yalnızca ekrandaki uygulamanın hangisi olduğunu bilmek (uygulamaya göre kurallar için) ve seçtiğiniz yönü 1 piksellik görünmez bir pencereyle korumak için. Rotate+ ekran içeriğini, metinleri veya şifreleri asla okumaz. Bunun yerine “Kullanım erişimi”ni kullanabilirsiniz.</p></div>
         <div class="faq-item"><p class="faq-q">Her ekranda çalışır mı?</p><p class="faq-a">Tam olarak değil. Samsung telefonlardaki bazı ayar sayfaları gibi birkaç sistem ekranı seçtiğiniz yöne uymayabilir. Bu ekranlardan çıktığınız anda yön geri gelir.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/tr/guides/compare-clipboard-managers-android.html">Android pano yöneticileri karşılaştırması: 6 uygulama, ücretsiz sınırlar ve bilgisayarla senkronizasyon</a></li>
         <li><a href="/tr/guides/compare-reading-ruler-apps-android.html">Android için okuma cetveli uygulamaları: 5 uygulama, ekran katmanı, reklamlar ve ücretli sürümler</a></li>
         <li><a href="/tr/guides/compare-reading-rulers-windows.html">Windows için okuma cetvelleri: her programın üzerinde çalışan 7 aracın karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-floating-timer-apps-android.html">Android için yüzen zamanlayıcı uygulamaları: 7 uygulama, aynı anda kaç tane ve reklamlar</a></li>
+        <li><a href="/tr/guides/compare-always-on-top-timers-windows.html">Windows için her zaman üstte kalan zamanlayıcılar: Saat uygulamasından yüzen kartlara 7 araç</a></li>
+        <li><a href="/tr/guides/compare-crypto-ticker-apps-android.html">Android için yüzen kripto fiyat uygulamaları: 7 uygulama, ekran katmanı, widget ve alarmlar</a></li>
+        <li><a href="/tr/guides/compare-crypto-tickers-windows.html">Windows için kripto fiyat şeritleri: fiyatları ekranda tutmanın 6 yolu</a></li>
+        <li><a href="/tr/guides/compare-photo-redaction-apps-android.html">Android'de fotoğraflardaki kişisel bilgileri gizleme uygulamaları: 7 seçenek karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-redaction-tools-windows.html">Windows'ta ekran görüntüsü ve PDF karartma araçları: 7 seçenek karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-floating-browsers-android.html">Android için yüzen tarayıcılar: 7 uygulama ve telefonunuzun zaten yapabildikleri</a></li>
+        <li><a href="/tr/guides/compare-always-on-top-browsers-windows.html">Windows'ta bir web sayfası nasıl her zaman üstte tutulur: 7 yolun karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-autostart-apps-android.html">Android'de açılışta diğer uygulamaları başlatan uygulamalar: telefon, araç ekranı ve kiosk için 7 seçenek</a></li>
+        <li><a href="/tr/guides/compare-screen-rotation-apps-android.html">Android için ekran döndürme uygulamaları: 6 uygulama, uygulamaya özel kurallar ve Android 16 tabletler</a></li>
+        <li><a href="/tr/guides/compare-volume-booster-apps-android.html">Android için ses yükseltici uygulamaları: 8 uygulama ve gerçekte neler yapabildikleri</a></li>
+        <li><a href="/tr/guides/compare-floating-calculator-apps-android.html">Android için yüzen hesap makinesi uygulamaları: 8 uygulama, çeviriciler, reklamlar ve yerleşik seçenekler</a></li>
+        <li><a href="/tr/guides/compare-teleprompter-apps-android.html">Android için teleprompter uygulamaları: 8 uygulama, yüzen pencere, kayıt ve sesle kaydırma</a></li>
       </ul>
     </div>
   </section>

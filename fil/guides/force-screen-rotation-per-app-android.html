@@ -63,8 +63,8 @@
   "headline": "Paano i-force ang screen rotation kada app sa Android (walang root)",
   "description": "Iisang switch lang para sa buong telepono ang auto-rotate ng Android, at may mga app na ayaw umikot. Narito kung paano panatilihing landscape ang mga video at portrait ang chat, sa bawat app, nang walang root.",
   "inLanguage": "tl",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/fil/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Puwede ko bang i-force ang landscape sa app na portrait lang ang suportado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Kadalasan, oo — iyan mismo ang silbi ng Rotate+. Pinapanatili nito ang piniling orientation gamit ang invisible na window na 1 pixel, nang walang root. Kapag ibinalik ng app ang ikot ng screen, ibabalik ng “Panatilihin ang orientation” ang pinili mo; kapag patuloy itong lumalaban, titigil ang Rotate+ para hindi paulit-ulit umikot ang screen."
+        "text": "Kadalasan, oo — iyan mismo ang silbi ng Rotate+. Pinapanatili nito ang piniling orientation gamit ang invisible na window na 1 pixel, nang walang root. Maaaring magmukhang banat o putol ang app kung ginawa ito para sa portrait lang. Kapag ibinalik ng app ang ikot ng screen, ibabalik ng “Panatilihin ang direksyon” ang pinili mo; kapag patuloy itong lumalaban, titigil ang Rotate+ para hindi paulit-ulit umikot ang screen."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Bakit humihingi ang Rotate+ ng Accessibility?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Para lang malaman kung aling app ang nasa screen (para sa rules kada app) at para mapanatili ang piniling orientation gamit ang invisible na window na 1 pixel. Hindi kailanman binabasa ng Rotate+ ang laman ng screen, text o password. Puwede mong gamitin ang Usage access sa halip, at walang ipinapadala kahit saan."
+        "text": "Para lang malaman kung aling app ang nasa screen, para sa mga panuntunan kada app, at para mapanatili ang piniling orientation gamit ang invisible na window na 1 pixel. Hindi kailanman binabasa ng Rotate+ ang laman ng screen, text o password. Puwede mong gamitin ang Access sa paggamit sa halip."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/fil/guides/">Mga gabay</a>
       </nav>
       <h1>Paano i-force ang screen rotation kada app sa Android (walang root)</h1>
-      <p class="guide-meta">Na-update <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Na-update <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Ang kayang gawin ng Android nang mag-isa</h2>
         <p>Iniikot ng “Auto-rotate” sa Quick Settings ang screen kasabay ng telepono, para sa lahat ng app nang sabay-sabay. Kapag naka-off ito, hindi gumagalaw ang screen; sa maraming telepono, may lalabas na maliit na rotate button sa navigation bar kapag iniikot mo ang telepono, para maikot mo ito nang isang beses lang.</p>
-        <p>Ang hindi kaya ng Android ay tandaan ang ibang orientation para sa bawat app, at ang app na ginawa para sa portrait lang ay mananatiling portrait anuman ang nakatakda sa setting.</p>
+        <p>Walang setting ang Android mismo na nakakatanda ng ibang orientation para sa bawat app. Sa mga Samsung Galaxy phone, kayang baguhin ng isang routine sa Modes and Routines ang orientation ng screen kapag bumukas ang isang app. Sa mga telepono, ang app na ginawa para sa portrait lang ay mananatiling portrait kahit naka-on ang auto-rotate.</p>
 
         <h2>Mga tablet at malalaking screen sa Android 16</h2>
-        <p>Sa Android 16, hindi pinapansin ng malalaking screen gaya ng mga tablet ang karaniwang rotation request ng mga app — ang parehong request na karaniwang ginagamit ng isang rotation app para i-force ang orientation. Nade-detect ito ng Rotate+ at awtomatikong lumilipat sa rotation setting ng system, kaya gumagana pa rin ito roon.</p>
+        <p>Sa Android 16 at mas bago, hindi pinapansin ng malalaking screen gaya ng mga tablet at nakabukang foldable ang karaniwang rotation request ng mga app — ang parehong request na karaniwang ginagamit ng isang rotation app para i-force ang orientation. Nade-detect ito ng Rotate+ at awtomatikong lumilipat sa rotation setting ng system, kaya gumagana pa rin ito roon. Kusa nang umiikot sa mga screen na ito ang maraming app na dating nananatiling portrait, pero puwede pa ring panatilihin ng mga laro ang sarili nilang orientation.</p>
 
         <h2>I-set up gamit ang Rotate+</h2>
-        <p>Ini-force ng Rotate+ (aming app) ang orientation ng screen sa buong telepono o sa bawat app, sa isang tap lang at walang root.</p>
+        <p>Ini-force ng Rotate+ (aming app) ang orientation ng screen sa buong telepono o sa bawat app, sa isang tap lang at walang root. May kasamang isang panuntunan ng app ang libreng bersyon; walang limitasyon ang Pro.</p>
         <ol class="guide-steps">
           <li>I-install ang Rotate+ mula sa Google Play, buksan ito at payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi.</li>
           <li>Mag-tap ng mode — Auto, Portrait, Landscape, Baligtad na portrait, Baligtad na landscape o I-lock ang kasalukuyan. Agad itong nalalapat sa buong telepono.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Kapag ibinalik ng app ang ikot ng screen</h2>
-        <p>May mga app na muling nagtatakda ng sarili nilang orientation. Ibinabalik ng “Panatilihin ang orientation” ang pinili mo, at titigil ito kapag patuloy na lumalaban ang app, kaya walang paulit-ulit na pag-ikot.</p>
-        <p>Para sa minsanan, iniikot ng “Ikot nang isang beses” ang kasalukuyang app lang sa kabilang orientation at kusang natatanggal kapag lumipat ka ng app o pinatay ang screen. Isang tap lang ito palagi sa dalawang Quick Settings tile, mga widget sa home screen at app shortcut.</p>
+        <p>May mga app na muling nagtatakda ng sarili nilang orientation. Ibinabalik ng “Panatilihin ang direksyon” ang pinili mo, at titigil ito kapag patuloy na lumalaban ang app, kaya walang paulit-ulit na pag-ikot. Kung talagang hindi umiikot ang screen sa device mo, sasabihin ito sa iyo ng Rotate+ at mababago ng button na “Palitan” ang paraan ng pag-ikot.</p>
+        <p>Para sa minsanan, iniikot ng “Iikot ang app na ito” ang kasalukuyang app lang sa kabilang orientation at kusang natatanggal kapag lumipat ka ng app o pinatay ang screen. Sa Pro, isang tap lang palagi ang mga kontrol sa dalawang tile ng Mabilisang Setting, mga widget sa home screen at app shortcut.</p>
 
         <h2>Mga kondisyon at floating button</h2>
-        <p>Mayroon din ang Rotate+ ng kahit ilang rules kada app na kailangan mo, mga kondisyon na awtomatikong nagbabago ng orientation (habang nagcha-charge, may headphones, Bluetooth device, car o desk dock, habang may tawag o sa mga itinakdang oras), at floating rotate button sa ibabaw ng ibang app.</p>
+        <p>May dagdag din ang Pro na kahit ilang panuntunan kada app na kailangan mo, mga panuntunan sa kategorya para sa lahat ng laro o video app, mga kondisyon na awtomatikong nagbabago ng orientation (habang nagcha-charge, may headphones, Bluetooth device, car o desk dock, habang may tawag, sa mga itinakdang oras, o kapag itiniklop o ibinuka ang foldable), at floating rotate button sa ibabaw ng ibang app.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Mga tanong</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Puwede ko bang i-force ang landscape sa app na portrait lang ang suportado?</p><p class="faq-a">Kadalasan, oo — iyan mismo ang silbi ng Rotate+. Pinapanatili nito ang piniling orientation gamit ang invisible na window na 1 pixel, nang walang root. Kapag ibinalik ng app ang ikot ng screen, ibabalik ng “Panatilihin ang orientation” ang pinili mo; kapag patuloy itong lumalaban, titigil ang Rotate+ para hindi paulit-ulit umikot ang screen.</p></div>
+        <div class="faq-item"><p class="faq-q">Puwede ko bang i-force ang landscape sa app na portrait lang ang suportado?</p><p class="faq-a">Kadalasan, oo — iyan mismo ang silbi ng Rotate+. Pinapanatili nito ang piniling orientation gamit ang invisible na window na 1 pixel, nang walang root. Maaaring magmukhang banat o putol ang app kung ginawa ito para sa portrait lang. Kapag ibinalik ng app ang ikot ng screen, ibabalik ng “Panatilihin ang direksyon” ang pinili mo; kapag patuloy itong lumalaban, titigil ang Rotate+ para hindi paulit-ulit umikot ang screen.</p></div>
         <div class="faq-item"><p class="faq-q">Kailangan ba ng root?</p><p class="faq-a">Hindi. Gumagana ang Rotate+ nang walang root. Sa malalaking screen sa Android 16, na hindi pinapansin ang karaniwang rotation request ng mga app, awtomatiko itong lumilipat sa rotation setting ng system.</p></div>
-        <div class="faq-item"><p class="faq-q">Bakit humihingi ang Rotate+ ng Accessibility?</p><p class="faq-a">Para lang malaman kung aling app ang nasa screen (para sa rules kada app) at para mapanatili ang piniling orientation gamit ang invisible na window na 1 pixel. Hindi kailanman binabasa ng Rotate+ ang laman ng screen, text o password. Puwede mong gamitin ang Usage access sa halip, at walang ipinapadala kahit saan.</p></div>
+        <div class="faq-item"><p class="faq-q">Bakit humihingi ang Rotate+ ng Accessibility?</p><p class="faq-a">Para lang malaman kung aling app ang nasa screen, para sa mga panuntunan kada app, at para mapanatili ang piniling orientation gamit ang invisible na window na 1 pixel. Hindi kailanman binabasa ng Rotate+ ang laman ng screen, text o password. Puwede mong gamitin ang Access sa paggamit sa halip.</p></div>
         <div class="faq-item"><p class="faq-q">Gumagana ba ito sa lahat ng screen?</p><p class="faq-a">Hindi lahat. May ilang system screen, gaya ng ilang settings page sa mga teleponong Samsung, na maaaring hindi sumunod sa piniling orientation. Babalik ito sa sandaling umalis ka sa mga iyon.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/fil/guides/compare-clipboard-managers-android.html">Paghahambing ng 6 na clipboard manager para sa Android: libreng limitasyon at PC sync</a></li>
         <li><a href="/fil/guides/compare-reading-ruler-apps-android.html">Paghahambing ng mga reading ruler app para sa Android: 5 app, overlay, ad at bayad na bersyon</a></li>
         <li><a href="/fil/guides/compare-reading-rulers-windows.html">Paghahambing ng mga reading ruler para sa Windows: 7 tool na gumagana sa ibabaw ng kahit anong program</a></li>
+        <li><a href="/fil/guides/compare-floating-timer-apps-android.html">Paghahambing ng mga floating timer app para sa Android: 7 app, ilan ang sabay-sabay at mga ad</a></li>
+        <li><a href="/fil/guides/compare-always-on-top-timers-windows.html">Paghahambing ng mga always-on-top na timer para sa Windows: 7 tool, mula sa Clock app hanggang sa mga lumulutang na card</a></li>
+        <li><a href="/fil/guides/compare-crypto-ticker-apps-android.html">Paghahambing ng mga floating crypto price ticker para sa Android: 7 app, overlay, widget at alerto</a></li>
+        <li><a href="/fil/guides/compare-crypto-tickers-windows.html">Paghahambing ng mga crypto price ticker para sa Windows: 6 na paraan para manatili sa screen ang presyo</a></li>
+        <li><a href="/fil/guides/compare-photo-redaction-apps-android.html">Paghahambing ng mga app para itago ang personal na impormasyon sa litrato sa Android: 7 opsyon</a></li>
+        <li><a href="/fil/guides/compare-redaction-tools-windows.html">Paghahambing ng mga tool para mag-redact ng screenshot at PDF sa Windows: 7 opsyon</a></li>
+        <li><a href="/fil/guides/compare-floating-browsers-android.html">Paghahambing ng mga floating browser para sa Android: 7 app at ang kaya na ng telepono mo</a></li>
+        <li><a href="/fil/guides/compare-always-on-top-browsers-windows.html">Paano panatilihing laging nasa itaas ang isang web page sa Windows: 7 paraan na pinaghambing</a></li>
+        <li><a href="/fil/guides/compare-autostart-apps-android.html">Mga app na nagbubukas ng ibang app sa pag-start ng Android: 7 pinaghambing para sa telepono, screen ng kotse at kiosk</a></li>
+        <li><a href="/fil/guides/compare-screen-rotation-apps-android.html">Paghahambing ng mga screen rotation app para sa Android: 6 na app, panuntunan kada app at mga tablet na Android 16</a></li>
+        <li><a href="/fil/guides/compare-volume-booster-apps-android.html">Paghahambing ng mga volume booster app para sa Android: 8 app at ang talagang kaya nilang gawin</a></li>
+        <li><a href="/fil/guides/compare-floating-calculator-apps-android.html">Paghahambing ng mga floating calculator app para sa Android: 8 app, converter, ad at built-in na opsyon</a></li>
+        <li><a href="/fil/guides/compare-teleprompter-apps-android.html">Paghahambing ng mga teleprompter app para sa Android: 8 app, floating window, pag-record at pag-scroll sa boses</a></li>
       </ul>
     </div>
   </section>

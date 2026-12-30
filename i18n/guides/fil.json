@@ -63,7 +63,7 @@
     },
     "open-app-automatically-after-reboot-android": {
       "app": "autostart",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Paano awtomatikong buksan ang app pagkatapos mag-reboot sa Android (walang root)",
       "desc": "Walang setting ang Android na nagbubukas ng app pagbukas ng telepono. Narito kung paano kusang bubukas ang mga app mo pagkatapos mag-restart, nang walang root — at kung paano ito subukan nang hindi nagre-reboot.",
       "intro": "Walang setting ang Android na nagbubukas ng app kapag nag-start ang telepono. Kung binubuksan mo ang parehong mga app tuwing magre-restart — navigation app sa kotse, launcher sa kiosk tablet, music app sa head unit — magagawa ito ng isang auto start app para sa iyo.",
@@ -77,18 +77,18 @@
         {
           "h": "Bago ka magsimula: ano ang nagre-restart sa telepono mo?",
           "p": [
-            "Kung sarado ang mga app mo tuwing umaga, maaaring ang auto restart ng mga Samsung Galaxy phone ang dahilan, na nagre-reboot ng telepono sa gabi. Baka sapat na ang i-off ito: pumunta sa Settings > Device care > Automatic optimization at i-off ang “Restart when needed” (“Auto restart” sa ilang bersyon). Nag-iiba ang pangalan ng mga menu ayon sa bersyon ng One UI, at nakakatulong naman ang pag-restart para manatiling maayos ang takbo ng telepono, kaya hindi laging tama ang pag-off nito.",
+            "Kung sarado ang mga app mo tuwing umaga, maaaring ang auto restart ng mga Samsung Galaxy phone ang dahilan, na nagre-restart ng telepono habang hindi mo ito ginagamit. Baka sapat na ang i-off ito: pumunta sa Settings > Device care > Auto optimization > Auto restart at i-off ang “Restart when needed” at “Restart on schedule”. Nag-iiba ang pangalan ng mga menu ayon sa modelo at bersyon ng software. Ayon sa Samsung, maaaring minsan ay mag-restart pa rin ang telepono kahit naka-off ang dalawa, at nakakatulong naman ang pag-restart para manatiling maayos ang takbo ng telepono, kaya hindi laging tama ang pag-off nito.",
             "Kung kailangan mo ng navigation o musika sa kotse, tingnan muna kung sinusuportahan ng kotse mo ang Android Auto: ikonekta ang telepono at lalabas ang mga ito sa screen ng kotse. Kung hindi ito sinusuportahan ng kotse, o nakalagay ang telepono mo sa mount, auto start app ang dapat gamitin."
           ]
         },
         {
           "h": "I-set up gamit ang AutoStart+",
           "p": [
-            "Binubuksan ng AutoStart+ (aming app) ang mga app na pinili mo pagkatapos ng bawat restart, sa sandaling i-unlock mo ang telepono. Hindi ito kailangan ng root."
+            "Binubuksan ng AutoStart+ (aming app) ang mga app na pinili mo pagkatapos ng bawat restart, sa sandaling i-unlock mo ang telepono. Hindi nito kailangan ng root. Isang app ang binubuksan ng libreng bersyon; kahit ilan ang gusto mo ang binubuksan ng Pro."
           ],
           "steps": [
             "I-install ang AutoStart+ mula sa Google Play at buksan ito.",
-            "I-tap ang Magdagdag ng apps at piliin ang mga app na gusto mong bumukas pagkatapos mag-reboot. I-drag ang mga row para itakda kung alin ang unang bubukas.",
+            "Piliin ang mga app na gusto mong bumukas pagkatapos mag-reboot. Makakapagdagdag ka pa sa ibang pagkakataon gamit ang + button. I-drag ang mga row para itakda kung alin ang unang bubukas.",
             "Payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi — kung wala ito, haharangin ng Android ang pagbukas.",
             "I-tap ang Subukan ngayon para makita kung ano ang mangyayari, nang hindi nire-restart ang telepono.",
             "I-restart ang telepono at i-unlock ito: bubukas ang mga app mo ayon sa pagkakasunod na itinakda mo."
@@ -97,14 +97,14 @@
         {
           "h": "Car head unit at mga device na natutulog",
           "p": [
-            "Maraming Android head unit ang hindi talaga nagre-reboot — natutulog lang sila kapag pinatay ang kotse. May Car mode ang AutoStart+ na muling nagbubukas ng mga app mo tuwing magigising ang screen."
+            "Maraming Android head unit ang hindi talaga nagre-reboot — natutulog lang sila kapag pinatay ang kotse. I-on ang Car mode sa AutoStart+ at muling bubukas ang mga app mo kapag nagising ang screen matapos itong naka-off nang 3 minuto o higit pa. Hayaan itong naka-off sa teleponong dala-dala mo."
           ]
         }
       ],
       "faq": [
         {
           "q": "Kailangan ko ba ng root para mag-auto start ng app sa Android?",
-          "a": "Hindi. Gumagana ang AutoStart+ nang walang root; ang kailangan lang nito ay ang pahintulot na “Ipakita sa ibabaw ng ibang app”."
+          "a": "Hindi. Gumagana ang AutoStart+ nang walang root; kailangan nito ang pahintulot na “Ipakita sa ibabaw ng ibang app”. Sa mga Xiaomi, OPPO, vivo at HUAWEI phone, payagan din ito sa Autostart screen ng telepono. Dadalhin ka roon ng AutoStart+."
         },
         {
           "q": "Bakit hindi bumubukas ang mga app ko bago ko i-unlock ang telepono?",
@@ -112,7 +112,7 @@
         },
         {
           "q": "Bakit sarado ang mga app ko tuwing umaga sa Galaxy phone ko?",
-          "a": "Maaaring nire-reboot ng auto restart ng Samsung ang telepono sa gabi. Maaari mo itong i-off sa Settings > Device care > Automatic optimization, o hayaan itong naka-on at hayaang buksan ulit ng AutoStart+ ang mga app mo pagkatapos ng bawat restart."
+          "a": "Maaaring nire-restart ng auto restart ng Samsung ang telepono habang natutulog ka. Maaari mo itong i-off sa Settings > Device care > Auto optimization > Auto restart, o hayaan itong naka-on at hayaang buksan ulit ng AutoStart+ ang mga app mo pagkatapos ng bawat restart."
         }
       ]
     },
@@ -179,7 +179,7 @@
     },
     "floating-timer-over-other-apps-android": {
       "app": "floattimer",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Paano panatilihing nakikita ang timer habang gumagamit ng ibang app sa Android",
       "desc": "Nawawala ang timer ng Clock app kapag lumipat ka ng app. Narito kung paano panatilihing nakalutang ang countdown, stopwatch o counter sa ibabaw ng kahit anong app.",
       "intro": "Tumatakbo sa background ang timer ng Clock app, pero hindi mo ito nakikita habang nasa ibang app ka — kailangan mo pang hilahin pababa ang notifications o bumalik sa app. Kapag nag-aaral habang may lecture, nagtatakda ng oras ng presentasyon, o naglalaro, nakakatulong kung nasa screen ang oras sa buong panahon.",
@@ -211,7 +211,7 @@
         {
           "h": "Higit sa isa nang sabay",
           "p": [
-            "Makakagawa ka ng kahit ilang timer, counter at stopwatch, mapapalutang mo nang sabay-sabay ang kahit ilan, at patuloy silang lahat na tumatakbo."
+            "Makakagawa ka ng kahit ilang timer, counter at stopwatch, at patuloy silang lahat na tumatakbo. Isa sa bawat pagkakataon ang pinalulutang ng libreng bersyon sa ibabaw ng ibang app; ilan nang sabay-sabay ang pinalulutang ng Pro."
           ]
         }
       ],
@@ -232,44 +232,48 @@
     },
     "hide-personal-info-in-screenshots": {
       "app": "photocleaner",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano itago ang personal na impormasyon sa screenshot bago ito i-share",
-      "desc": "Puwedeng mabasa pa rin ang teksto sa blur, manipis na panulat o highlighter. Narito kung paano takpan ang mga numero ng telepono, card number at mukha para hindi na mabawi — sa telepono mo, nang walang ina-upload.",
+      "desc": "Puwedeng mabasa pa rin ang teksto sa blur, manipis na panulat o highlighter. Narito kung paano takpan nang tama ang mga numero ng telepono, card number at mukha sa telepono mo, nang walang ina-upload.",
       "intro": "Kadalasang mas marami ang laman ng mga screenshot at litrato ng dokumento kaysa sa gusto mong i-share: numero ng telepono, ID o card number, address, mukha, QR code. Bago i-post o ipadala ang mga ito, takpan nang maayos ang impormasyong iyon.",
       "sections": [
         {
           "h": "Mga dapat iwasan",
           "p": [
-            "Sa semi-transparent na highlighter o manipis na guhit ng panulat, puwedeng mabasa pa rin ang teksto kapag tinaasan ng iba ang contrast, at minsan nahuhulaan ang maliit na tekstong naka-blur o naka-mosaic. Gumamit ng solido at opaque na kahon sa anumang pribado, at kopya ang i-share, hindi ang orihinal."
+            "Sa semi-transparent na highlighter o manipis na guhit ng panulat, puwedeng mabasa pa rin ang teksto kapag binago ng iba ang liwanag o contrast, at minsan nalalaman ang tekstong naka-pixelate o naka-blur. Gumamit ng solido at opaque na kahon sa anumang pribado, at kopya ang i-share, hindi ang orihinal."
           ]
         },
         {
-          "h": "Opsyon 1: ang photo editor ng telepono mo",
+          "h": "Opsyon 1: Google Photos o ang photo editor ng telepono mo",
           "p": [
-            "May markup o drawing tool ang karamihan ng gallery app. Kung gagamitin mo ito, pumili ng solidong hugis o ganap na opaque na panulat, takpan nang buo ang bawat item, at mag-zoom in para tingnan ang mga gilid bago mag-save."
+            "Sa Google Photos, buksan ang litrato at i-tap ang Edit > Markup > Redact (sa ilang telepono, Edit > Tools > Markup). Sinasabi ng Google na hindi maa-undo ng mga taong binahagian mo ng ni-redact na litrato ang edit o mailalantad ang mga nakatagong pixel. Sa ibang gallery app, pumili ng hugis na may laman o ganap na opaque na panulat, takpan nang buo ang bawat item, at mag-zoom in para tingnan ang mga gilid bago mag-save."
           ]
         },
         {
           "h": "Opsyon 2: PhotoCleaner+",
           "p": [
-            "Ginawa ang PhotoCleaner+ (aming app) para sa trabahong ito. Nagmumungkahi ito ng malamang na personal na impormasyon, ire-review mo ang bawat kahon, at nag-e-export ito ng kopyang may solidong mask — tumatakbo lahat sa telepono mo, walang ina-upload."
+            "Ginawa ang PhotoCleaner+ (aming app) para sa trabahong ito. Nagmumungkahi ito ng malamang na personal na impormasyon, ire-review mo ang bawat kahon, at nag-e-export ito ng kopyang may solidong mask. May mosaic at blur din, pero Buo ang pinakaligtas para sa teksto at mga ID number. Tumatakbo lahat sa telepono mo, walang ina-upload."
           ],
           "steps": [
             "Magbukas ng litrato, screenshot o PDF sa PhotoCleaner+.",
-            "Tingnan ang mga iminungkahing kahon — numero ng telepono, email, card number at katulad na teksto — at magdagdag ng sarili mo sa pamamagitan ng pagguhit.",
+            "Tingnan ang mga iminungkahing kahon (mga numero ng ID, card, account at telepono, email, mukha, QR code) at magdagdag ng sarili mo gamit ang Kahon o Panulat. Mano-manong takpan ang mga address ng tirahan.",
             "Ilipat, baguhin ang laki o burahin ang mga kahon hanggang matakpan ang lahat ng pribado.",
-            "I-export ang kopyang may mask at iyon ang i-share. Hindi nababago ang orihinal mo, at walang EXIF o GPS data ang mga na-save na kopya."
+            "I-tap ang I-export, saka i-save o i-share ang kopyang may mask. Hindi nababago ang orihinal mo, at walang EXIF o GPS data ang mga na-save na kopya."
           ]
         }
       ],
       "faq": [
         {
           "q": "Sapat na ba ang blur para itago ang numero ng telepono?",
-          "a": "Hindi palagi. Minsan nababasa o nahuhulaan ang maliit na teksto na bahagyang naka-blur. Ang solido at opaque na mask ang ligtas na pagpipilian."
+          "a": "Hindi palagi. Minsan nababasa o nalalaman ang tekstong naka-blur o naka-pixelate. Ang solido at opaque na mask ang ligtas na pagpipilian."
         },
         {
           "q": "Ina-upload ba ng PhotoCleaner+ ang mga litrato ko?",
           "a": "Hindi. Tumatakbo sa telepono mo ang pagtuklas at pagtakip, at hindi kailanman ina-upload ang mga litrato at dokumento mo."
+        },
+        {
+          "q": "Puwede ko bang alisin ang lokasyon lang sa isang litrato?",
+          "a": "Oo. Sa PhotoCleaner+, i-tap ang “Alisin ang lokasyon at info ng camera” at piliin ang mga litrato mo. Nagse-save ito ng malilinis na kopya na walang GPS location, petsa ng pagkuha o modelo ng camera, at hindi nagbabago ang mga orihinal mo."
         }
       ]
     },
@@ -383,7 +387,7 @@
     },
     "timer-always-on-top-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano panatilihin ang timer sa ibabaw ng ibang window sa Windows",
       "desc": "Panatilihing nakikita ang countdown habang nagtatrabaho ka sa ibang window — gamit ang “Keep on top” ng Clock app, o gamit ang mga timer na lumulutang bilang maliliit na card sa ibabaw ng lahat.",
       "intro": "Mas madaling orasan ang presentasyon, focus session o tawag kapag nakikita mo ang oras. May isang built-in na paraan ang Windows, at may dagdag na paraan ang isang floating-timer app.",
@@ -409,7 +413,7 @@
         {
           "h": "Ang makukuha mo",
           "p": [
-            "Makakagawa ka ng kahit ilang timer, counter at stopwatch at mapapalutang mo nang sabay-sabay ang kahit ilang card, na may umuulit na timer at custom na alerto."
+            "Makakagawa ka ng kahit ilang timer, counter at stopwatch. Isang card sa bawat pagkakataon ang pinalulutang ng libreng bersyon; ilan nang sabay-sabay ang pinalulutang ng Pro, na may dagdag pang umuulit na timer at custom na alerto."
           ]
         }
       ],
@@ -512,33 +516,35 @@
     },
     "floating-calculator-over-other-apps-android": {
       "app": "floatcalc",
-      "updated": "2026-10-24",
+      "updated": "2026-12-30",
       "title": "Paano gumamit ng calculator sa ibabaw ng ibang app sa Android",
       "desc": "Mag-compute ng diskwento o mag-convert ng presyo nang hindi umaalis sa shopping, banking o browser screen mo: isang floating calculator na nananatili sa ibabaw ng kahit anong app, may unit at currency converter.",
       "intro": "Nagche-check ng presyo sa shopping app, naghahati ng bayarin sa chat, nagko-convert ng pera habang nagbu-book — kapag lumipat ka sa Calculator app at bumalik, nawawala ang puwesto mo at kailangan mong tandaan ang mga numero sa isip. Nananatili sa screen ang floating calculator sa ibabaw ng app na ginagamit mo.",
       "sections": [
         {
-          "h": "Opsyon 1: split screen",
+          "h": "Opsyon 1: ang mga window na mayroon na sa telepono mo",
           "p": [
-            "Kayang magpakita ng Android ng dalawang app nang sabay sa split screen. Buksan ang screen ng mga kamakailang app, piliin ang split screen para sa isang app, at piliin ang Calculator para sa kabilang kalahati. Gumagana ito, pero kalahati lang ng screen ang napupunta sa bawat app."
+            "Split screen: buksan ang screen ng mga kamakailang app, piliin ang split screen para sa isang app, at piliin ang Calculator para sa kabilang kalahati. Gumagana ito, pero kalahati lang ng screen ang napupunta sa bawat app.",
+            "Pop-up view sa Samsung Galaxy: buksan ang Recents, i-tap ang icon ng Calculator at piliin ang Open in pop-up view.",
+            "Mga app bubble sa Android 17: pindutin nang matagal ang icon ng Calculator at piliin ang opsyong buksan ito bilang bubble. Natitiklop ito bilang maliit na icon kapag nag-tap ka sa labas nito."
           ]
         },
         {
           "h": "Opsyon 2: floating calculator",
           "p": [
-            "Ang FloatCalc+ (aming app) ay isang calculator window na lumulutang sa ibabaw ng kahit anong app. Magkasama sa iisang window at iisang keypad ang calculator, unit converter at currency converter; i-drag ito kahit saan, at paliitin bilang icon sa gilid ng screen kapag kailangan mo ng espasyo."
+            "Ang FloatCalc+ (aming app) ay isang calculator window na lumulutang sa ibabaw ng kahit anong app at nananatiling bukas habang ginagamit mo ang app sa ilalim. Magkasama sa iisang window at iisang keypad ang calculator, unit converter at currency converter. I-drag ito kahit saan, at itiklop bilang icon sa gilid ng screen o bilang title chip na nagpapakita ng resulta kapag kailangan mo ng espasyo."
           ],
           "steps": [
             "I-install ang FloatCalc+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
             "Buksan ang floating calculator mula sa app, sa Quick Settings tile o sa home screen widget, at i-drag ito sa lugar na hindi nito natatakpan ang kailangan mo.",
-            "I-type ang computation sa keypad — lumalabas ang sagot habang nagta-type ka. Para gamitin ang numero mula sa ibang app, piliin ito at i-tap ang “Kalkulahin gamit ang FloatCalc+”; kopyahin ang sagot mula sa ⋮ menu.",
+            "I-type ang computation sa keypad. Lumalabas ang sagot habang nagta-type ka. Para gamitin ang numero mula sa ibang app, piliin ito at i-tap ang “Kalkulahin gamit ang FloatCalc+”. Pindutin nang matagal ang sagot para kopyahin ito.",
             "Lumipat sa unit o currency converter sa parehong window. Galing sa European Central Bank ang exchange rates, nire-refresh araw-araw at gumagana pa rin offline."
           ]
         },
         {
           "h": "Ang makukuha mo",
           "p": [
-            "Bukod sa calculator, nagko-convert ang FloatCalc+ sa pagitan ng 30+ na currency at sa lahat ng kategorya ng unit — haba, bigat, temperatura, area, volume, bilis at oras — at may 8 color theme."
+            "Bukod sa calculator, nagko-convert ang FloatCalc+ sa pagitan ng 30+ na currency at sa haba, bigat, temperatura, area, volume, bilis at oras, at may 8 color theme. Puwede mong piliin kung ilang decimal place ang ipapakita sa mga resulta. Bahagi ng Pro ang ilang currency, kategorya ng unit at theme at ang buong history, at inaalis din nito ang mga ad."
           ]
         }
       ],
@@ -555,159 +561,162 @@
     },
     "crypto-price-ticker-over-other-apps-android": {
       "app": "floatcrypto",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano makita ang presyo ng crypto habang gumagamit ng ibang app sa Android",
-      "desc": "Panatilihing nasa screen ang live na crypto ticker habang nanonood ka ng video, nagbabasa o nakikipag-chat, at maabisuhan kapag nilampasan ng isang coin ang target price mo.",
-      "intro": "Ipinapakita ng mga exchange app ang presyo sa loob ng app o sa home-screen widget, kaya para matingnan ang market, kailangan mong iwan ang ginagawa mo. Pinapanatili ng floating ticker sa screen ang mga presyong sinusubaybayan mo, sa ibabaw ng kahit anong app.",
+      "desc": "Panatilihing nasa screen ang crypto ticker habang nanonood ka ng video, nagbabasa o nakikipag-chat, at maabisuhan kapag nilampasan ng isang coin ang target price mo.",
+      "intro": "Nawawala ang widget sa home screen sa sandaling magbukas ka ng ibang app, kaya para matingnan ang market, kailangan mong iwan ang ginagawa mo. Pinapanatili ng floating ticker sa screen ang mga presyong sinusubaybayan mo, sa ibabaw ng kahit anong app. May ganito nang built-in ang ilang exchange app. Ipinapakita ng gabay na ito kung paano ito gawin nang walang exchange app.",
       "sections": [
         {
           "h": "I-set up ang floating ticker gamit ang FloatCrypto+",
           "p": [
-            "Pinalulutang ng FloatCrypto+ (aming app) ang price ticker sa ibabaw ng bawat app — YouTube, balita, laro, chat. I-drag ito kahit saan, baguhin ang laki, at hinaan ang opacity para hindi nito matakpan ang binabasa mo."
+            "Pinalulutang ng FloatCrypto+ (aming app) ang price ticker sa ibabaw ng bawat app, gaya ng YouTube, balita, laro o chat. I-drag ito kahit saan, baguhin ang laki ng text nito, at hinaan ang opacity para hindi nito matakpan ang binabasa mo. Kaya nitong ipakita ang presyo, ang 24-oras na pagbabago o pareho."
           ],
           "steps": [
             "I-install ang FloatCrypto+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
-            "Idagdag sa watchlist mo ang mga coin na sinusubaybayan mo at i-drag sila ayon sa gusto mong pagkakasunod.",
-            "I-on ang floating ticker at ilagay ito kung saan mo gusto.",
+            "Idagdag sa watchlist mo ang mga coin na sinusubaybayan mo at i-drag sila ayon sa gusto mong pagkakasunod. Nasa parehong listahan ang ginto, langis at mga token ng US stock.",
+            "I-on ang “Ipakita ang presyo ng coin sa screen” at i-drag ang ticker kung saan mo gusto.",
             "Magtakda ng mataas o mababang price alert mula sa ⋮ menu ng coin para maabisuhan ka kapag nilampasan ito ng market."
           ]
         },
         {
           "h": "Dapat malaman",
           "p": [
-            "Galing sa Binance ang mga presyo na may awtomatikong fallback na pinagkukunan, at maaaring maantala nang hanggang 10 segundo. Para sa sanggunian lamang ang mga ito, at hindi nagte-trade ang app o kumokonekta sa exchange account. Walang anuman dito na payo sa pamumuhunan.",
-            "Subaybayan ang hanggang 10 coin na may walang limitasyong alerto at mas mahabang chart."
+            "Galing sa Binance ang mga presyo, na may awtomatikong reserbang pinagkukunan. Ina-update ang mga ito bawat 30 segundo sa libreng bersyon at bawat 10 segundo sa Pro. Para sa impormasyon lang ang mga ito, at hindi nagte-trade ang app o kumokonekta sa exchange account. Walang anuman dito na payo sa pamumuhunan.",
+            "Hanggang 5 item ang sinusubaybayan ng libreng bersyon, at may 1 alerto sa presyo at 1-araw na chart ito. Hanggang 10 item ang sinusubaybayan ng Pro, na may dagdag na walang limitasyong alerto, 7-araw at 30-araw na chart, at walang ad.",
+            "May dalawa ring widget sa home screen, isa para sa buong listahan mo at isa para sa iisang presyo. Dark theme lang ang mayroon sa app."
           ]
         }
       ],
       "faq": [
         {
           "q": "Makikita ko ba ang presyo ng crypto sa ibabaw ng YouTube o ng laro?",
-          "a": "Oo. Lumulutang ang ticker sa ibabaw ng bawat app kapag pinayagan mo na ang “Ipakita sa ibabaw ng ibang app”."
+          "a": "Oo. Lumulutang ang ticker sa ibabaw ng ibang app kapag pinayagan mo na ang “Ipakita sa ibabaw ng ibang app”."
         },
         {
           "q": "Real-time ba ang mga presyo?",
-          "a": "Maaaring maantala ang mga ito nang hanggang 10 segundo at para sa sanggunian lamang."
+          "a": "Hindi eksakto. Ina-update ang mga ito bawat 30 segundo sa libreng bersyon at bawat 10 segundo sa Pro, at para sa impormasyon lang."
         }
       ]
     },
     "make-android-phone-louder": {
       "app": "volumebooster",
-      "updated": "2026-10-23",
+      "updated": "2026-12-30",
       "title": "Paano palakasin ang tunog ng Android phone",
       "desc": "Masyadong mahina ang telepono kahit nasa pinakamalakas na ang volume? Tingnan muna ang mga setting na ito, saka alamin kung paano itinataas ng volume booster ang volume ng device at bino-boost ang karamihan ng app sa isang tap.",
-      "intro": "Kung masyadong mahina ang mga video, tawag na naka-speaker o musika, magsimula sa ilang setting — minsan nililimitahan lang pala ng telepono ang sarili nito. Kung hindi pa rin sapat, kaya pang itaas ng volume booster ang output.",
+      "intro": "Kung masyadong mahina ang mga video, musika o laro, magsimula sa ilang setting. Minsan, mababa lang pala ang pagkakatakda ng telepono o ng headphones. Kung hindi pa rin sapat, kaya pang itaas ng volume booster ang output.",
       "sections": [
         {
           "h": "Tingnan muna ang mga ito",
           "p": [
-            "Siguraduhing media volume ang tinataasan mo, hindi ang ringtone: pindutin ang volume button habang may tumutugtog na video, o buksan ang volume panel at itaas ang media slider.",
-            "May limitasyon sa media volume ang ilang telepono. Sa mga Samsung phone, hanapin ang “Media volume limiter” sa volume settings. Subukan din ang sariling sound effects o equalizer ng telepono kung mayroon, at tingnan kung natatakpan ng case ang speaker."
+            "Siguraduhing media volume ang tinataasan mo, hindi ang ringtone: pindutin ang volume button habang may tumutugtog na video, o buksan ang volume panel at itaas ang media slider. Tingnan din kung natatakpan ng case ang speaker.",
+            "Kung may headphones o Bluetooth speaker, itaas din ang volume sa device na iyon. May limitasyon ang mga Samsung phone para sa headphones at Bluetooth speaker: Settings > Sounds and vibration > Volume > More options > Media volume limit. Hindi nito naaapektuhan ang sariling speaker ng telepono.",
+            "Kung may equalizer o sound effects gaya ng Dolby Atmos ang telepono mo, ikumpara ang tunog kapag naka-on at naka-off ang mga ito."
           ]
         },
         {
           "h": "Itaas ang output gamit ang VolumeBooster+",
           "p": [
-            "Itinataas ng VolumeBooster+ (aming app) ang output ng sistema sa halip na ang volume ng iisang app, kaya lumalakas ang mga video, musika at laro. Idinadagdag lang ang boost sa ibabaw ng volume ng device, kaya itinataas muna ng mga level button nito ang volume ng device saka idinadagdag ang boost — at parehong ipinapakita ng main screen."
+            "Itinataas ng VolumeBooster+ (aming app) ang output ng sistema sa halip na ang volume ng iisang app, kaya lumalakas ang karamihan ng mga video, musika at laro. Idinadagdag lang ang boost sa ibabaw ng volume ng device, kaya itinataas muna ng mga level button nito ang volume ng device saka idinadagdag ang boost, at parehong ipinapakita ng main screen."
           ],
           "steps": [
             "I-install ang VolumeBooster+ mula sa Google Play at i-tap ang Magsimula: tataas ang volume ng device at mag-o-on ang boost sa 150%.",
-            "Magpatugtog ng kahit ano at pumili ng ibang level kung kailangan — 100%, 125%, 150% o Max — o i-fine-tune gamit ang slider habang binabantayan ang mga kulay na Ligtas, Mag-ingat at Delikado.",
-            "Gamitin ang mga equalizer preset, bass booster o AutoEQ para sa headphone mo para luminaw ang tunog, hindi lang lumakas.",
-            "Hinaan ang boost kapag hindi mo ito kailangan — magpapasalamat ang tainga at speaker mo."
+            "Magpatugtog ng kahit ano at pumili ng ibang level kung kailangan, o i-fine-tune gamit ang slider habang binabantayan ang mga kulay na Ligtas, Mag-ingat at Delikado.",
+            "Gamitin ang mga equalizer preset o AutoEQ para sa headphone mo para luminaw ang tunog, hindi lang lumakas.",
+            "Kung walang lumalakas, buksan ang built-in na tulong. Tinitingnan nito ang volume ng device mo at kaya nitong lumipat sa compatibility mode."
           ]
         },
         {
           "h": "Gaano kalakas, at ang pandinig mo",
           "p": [
-            "Nagbo-boost ang VolumeBooster+ nang hanggang 225% (+15 dB). Tantiya lang ang halaga ng dB, at hindi medical device ang app — kung makaramdam ka ng sakit sa tainga o pag-ugong, hinaan ang volume."
+            "Nagbo-boost ang VolumeBooster+ nang hanggang 225% (+15 dB). Bahagi ng Pro ang buong saklaw; mas mababa ang hangganan ng libreng bersyon. Walang app na kayang magpatunog sa speaker nang mas malakas kaysa sa kaya ng hardware nito, kaya mas malaki ang nadaragdag sa mahihinang recording kaysa sa malakas na musika.",
+            "Tantiya lang ang halaga ng dB, at hindi medical device ang app. Kung makaramdam ka ng sakit sa tainga o pag-ugong, hinaan ang volume."
           ]
         }
       ],
       "faq": [
         {
           "q": "Puwede bang masira ng volume booster ang speaker o pandinig ko?",
-          "a": "Puwede kapag sobrang lakas ng volume. Itaas nang paunti-unti ang level, bantayan ang mga kulay na Ligtas/Mag-ingat/Delikado, at hinaan ito kapag nagdi-distort ang tunog o sumasakit ang tainga mo."
+          "a": "Puwede kapag sobrang lakas ng volume. Itaas nang paunti-unti ang level, bantayan ang mga kulay na Ligtas, Mag-ingat at Delikado, at hinaan ito kapag nagdi-distort ang tunog o sumasakit ang tainga mo."
         },
         {
           "q": "Gaano pa ito kalakas?",
-          "a": "Hanggang 225% (+15 dB) sa ibabaw ng volume ng device mo. Nag-iiba ang tunay na lakas depende sa device, headphone at nilalaman."
+          "a": "Hanggang 225% (+15 dB) sa ibabaw ng volume ng device mo gamit ang Pro. Nag-iiba ang tunay na lakas depende sa device, headphone at nilalaman."
         }
       ]
     },
     "hide-personal-info-in-screenshots-windows": {
       "app": "photocleanerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano itago ang personal na impormasyon sa screenshot at PDF sa Windows",
-      "desc": "Bago mo i-share ang screenshot o na-scan na dokumento mula sa PC mo, takpan ng solidong mask ang mga numero ng telepono, card number, ID at mukha — nang walang ina-upload.",
+      "desc": "Bago mo i-share ang screenshot o na-scan na dokumento mula sa PC mo, takpan ng solidong mask ang mga numero ng telepono, card number, ID at mukha, nang walang ina-upload.",
       "intro": "Kadalasang may numero ng telepono, email, card o ID number, address o mukha ang mga screenshot at na-scan na dokumento. Bago mo ipadala o i-post ang mga ito mula sa PC mo, takpan ang impormasyong iyon para hindi na ito mabawi.",
       "sections": [
         {
           "h": "Opsyon 1: Snipping Tool",
           "p": [
-            "Kayang itago ng mga bagong bersyon ng Snipping Tool sa Windows 11 ang mga email address at numero ng telepono sa screenshot gamit ang “Text actions”, at puwede kang gumuhit sa ibabaw ng iba pa. Iwasan ang highlighter dito — semi-transparent ito — at gumamit ng solidong guhit na buong tumatakip sa bawat item."
+            "Buksan ang screenshot sa Snipping Tool at piliin ang Text actions > Quick redact. Itinatago nito ang mga email address at numero ng telepono, at sa PC mo binabasa ang teksto. Ikaw na ang magtakip ng iba pa gamit ang hugis o solidong panulat. Iwasan ang highlighter dito, dahil semi-transparent ito."
           ]
         },
         {
           "h": "Opsyon 2: PhotoCleaner+ for Windows",
           "p": [
-            "Hinahanap ng PhotoCleaner+ for Windows (aming app) ang malamang na personal na impormasyon sa mga litrato, screenshot at PDF — numero ng telepono, email, card number, IBAN, numero ng pasaporte, pangalan, address, plaka ng sasakyan, mukha at QR code — at nag-e-export ito ng kopyang may solidong mask. Tumatakbo ang lahat sa PC mo; walang ina-upload."
+            "Hinahanap ng PhotoCleaner+ for Windows (aming app) ang malamang na personal na impormasyon sa mga litrato, screenshot at PDF: mga numero ng ID, pasaporte, card at bank account, numero ng telepono, email, mukha at QR code. Pagkatapos ay nag-e-export ito ng kopyang may solidong mask. Binabasa ang teksto gamit ang mga wikang naka-install sa Windows, kaya kailangang naka-install ang wikang Korean para sa mga Korean na ID, pangalan at address. Tumatakbo ang lahat sa PC mo; walang ina-upload."
           ],
           "steps": [
             "Magbukas ng file, i-paste ito gamit ang Ctrl+V, i-drag ito sa window, o i-right-click ito sa File Explorer at piliin ang “Clean with PhotoCleaner+”.",
             "Suriin ang mga kahon: i-click para i-on o i-off ang isa, i-drag para ilipat o baguhin ang laki, at gumuhit ng sarili mong kahon sa anumang nakaligtaan.",
-            "I-export ang kopyang may mask — i-save, kopyahin, i-share, o i-save bilang PDF. Hindi kailanman ino-overwrite ang orihinal mo, at walang metadata ang mga na-save na kopya."
+            "I-click ang I-export, saka i-save, kopyahin o i-share ang kopyang may mask. Hindi kailanman nababago ang orihinal mo, at walang EXIF, GPS o detalye ng camera ang mga na-save na kopya."
           ]
         },
         {
           "h": "Ang makukuha mo",
           "p": [
-            "Walang limitasyon ang paghahanap ng personal na impormasyon at ang pag-export ng mga naka-mask na kopya, at makakapag-save ka rin bilang PDF at makakapag-print. Walang watermark ang mga export."
+            "May libreng bersyon at may bayad na Pro. Nasa libreng bersyon ang paghahanap ng personal na impormasyon, pagtakip sa kahit anong kulay, ang panulat, at ang mga estilong mosaic at blur. Nasa Pro ang “I-save ang PDF”, “I-print” at ang listahan ng mga salitang laging itatago. Walang watermark ang mga export."
           ]
         }
       ],
       "faq": [
         {
           "q": "Mahahanap ba nito ang bawat personal na impormasyon?",
-          "a": "Walang tool na makapangangako niyon. Panimula lang ang pagtuklas — laging suriin ang mga kahon bago mag-export at takpan ang anumang nakaligtaan."
+          "a": "Walang tool na makapangangako niyon. Panimula lang ang pagtuklas. Laging suriin ang mga kahon bago mag-export at takpan ang anumang nakaligtaan."
         },
         {
           "q": "Ina-upload ba ang mga file ko?",
-          "a": "Hindi. Tumatakbo sa PC mo ang pagtuklas, pagtakip at pag-export, nang walang account at walang ina-upload."
+          "a": "Hindi. Tumatakbo sa PC mo ang pagtuklas, pagtakip at pag-export, walang ina-upload, at hindi mo kailangan ng account."
         }
       ]
     },
     "crypto-price-ticker-on-top-windows": {
       "app": "floatcryptowin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano panatilihin ang live na crypto ticker sa ibabaw ng ibang window sa Windows",
-      "desc": "Bantayan ang mga coin na sinusubaybayan mo habang nagtatrabaho: isang manipis na price ticker sa ibabaw ng bawat window, price alert bilang desktop notification, at chart sa isang double-click.",
+      "desc": "Bantayan ang mga coin na sinusubaybayan mo habang nagtatrabaho: isang manipis na price ticker sa ibabaw ng bawat window, price alert bilang desktop notification, at mga chart na 1 araw hanggang 30 araw.",
       "intro": "Kapag nakabukas ang tab ng exchange, kailangan mong lumipat dito sa tuwing gusto mong makita ang presyo. Pinapanatiling nakikita ng floating ticker ang mga coin na sinusubaybayan mo sa ibabaw ng bawat window.",
       "sections": [
         {
           "h": "I-set up ang FloatCrypto+ for Windows",
           "p": [
-            "Pinapanatili ng FloatCrypto+ for Windows (aming app) ang isang manipis na ticker sa ibabaw ng bawat window, na nagpapakita ng simbolo at 24-oras na pagbabago ng bawat coin. Hindi nito kailanman kinukuha ang focus, kaya nananatili ang cursor mo kung saan ka nagta-type."
+            "Pinapanatili ng FloatCrypto+ for Windows (aming app) ang isang manipis na ticker sa ibabaw ng bawat window, na nagpapakita ng presyo at 24-oras na pagbabago ng bawat coin. Puwede ring isa lang sa dalawa ang ipakita mo. Hindi nito kailanman kinukuha ang focus, kaya nananatili ang cursor mo kung saan ka nagta-type."
           ],
           "steps": [
             "I-install ang FloatCrypto+ mula sa Microsoft Store; nakatira ito sa system tray.",
-            "Pumili ng mga coin mula sa mga pares sa Binance at i-drag sila ayon sa gusto mong pagkakasunod.",
-            "Ilagay ang ticker kahit saan, at i-adjust ang opacity at laki ng text nito — o i-collapse ito sa bubble sa gilid ng screen.",
-            "Magtakda ng target na mas mataas o mas mababa sa kasalukuyang presyo para makakuha ng desktop notification kapag nilampasan ito ng market. I-double-click ang coin para sa chart nito."
+            "Pumili ng mga coin mula sa mga pares sa Binance, o ng ginto, langis at mga token ng US stock, at i-drag sila ayon sa gusto mong pagkakasunod.",
+            "Pindutin ang Ctrl+Alt+B para ipakita ang ticker at ilagay ito kahit saan. I-adjust ang opacity at laki ng text nito, o itiklop ito bilang maliit na icon sa gilid ng screen.",
+            "Magtakda ng target na mas mataas o mas mababa sa kasalukuyang presyo para makakuha ng desktop notification kapag nilampasan ito ng market. I-double-click ang coin sa watchlist para sa chart nito."
           ]
         },
         {
           "h": "Dapat malaman",
           "p": [
-            "I-hover ang tray icon para sa buong talaan ng presyo, at itago ang ticker gamit ang Ctrl+Alt+T. Galing ang mga presyo sa pampublikong market data ng Binance na may awtomatikong fallback at maaaring maantala nang hanggang 10 segundo; hindi nagte-trade ang app o kumokonekta sa exchange account, at walang anuman dito na payo sa pamumuhunan.",
-            "Subaybayan ang hanggang 10 coin na may walang limitasyong alerto at mas mahahabang chart."
+            "I-hover ang tray icon para sa talaan ng presyo, at ipakita o itago ang ticker gamit ang Ctrl+Alt+B. Puwede mong baguhin ang mga shortcut sa Mga Setting. Galing ang mga presyo sa pampublikong market data ng Binance na may awtomatikong reserbang pinagkukunan, at ina-update bawat 30 segundo sa libreng bersyon at bawat 10 segundo sa Pro. Para sa impormasyon lang ang mga ito; hindi nagte-trade ang app o kumokonekta sa exchange account, at walang anuman dito na payo sa pamumuhunan.",
+            "Hanggang 5 item ang sinusubaybayan ng libreng bersyon, at may 1 alerto sa presyo at 1-araw na chart ito. Hanggang 10 item ang sinusubaybayan ng Pro, na may dagdag na walang limitasyong alerto at 7-araw at 30-araw na chart. Dark theme lang ang mayroon sa app at wala itong ad."
           ]
         }
       ],
       "faq": [
         {
           "q": "Makakaabala ba ang ticker sa trabaho ko?",
-          "a": "Hindi. Hindi nito kailanman kinukuha ang focus; puwede mong hinaan ang opacity nito, i-collapse ito sa bubble, o itago gamit ang Ctrl+Alt+T."
+          "a": "Hindi nito kailanman kinukuha ang focus. Kung may natatakpan ito, hinaan ang opacity nito, itiklop ito bilang maliit na icon, o itago ito gamit ang Ctrl+Alt+B."
         },
         {
           "q": "Kailangan ba nito ang exchange account ko?",
@@ -717,7 +726,7 @@
     },
     "floating-stopwatch-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-30",
+      "updated": "2026-12-30",
       "title": "Paano panatilihing nakikita ang stopwatch sa screen ng Windows PC",
       "desc": "Panatilihing nakikita ang tumatakbong stopwatch sa ibabaw ng laro, browser o dokumento mo — gamit ang “Keep on top” ng Clock app, o gamit ang mga stopwatch na lumulutang bilang maliliit na card sa ibabaw ng bawat window.",
       "intro": "Mas madaling orasan ang speedrun, workout, gawain o meeting kapag nakikita ang stopwatch at hindi nakatago sa likod ng window na ginagamit mo. May isang built-in na paraan ang Windows, at may dagdag na paraan ang isang floating-timer app.",
@@ -759,7 +768,7 @@
         },
         {
           "q": "Puwede ba akong magpatakbo ng higit sa isang stopwatch nang sabay?",
-          "a": "Sa FloatTimer+, makakagawa ka ng kahit ilan, na hiwalay ang oras ng bawat isa, at mapapalutang mo silang lahat nang sabay-sabay."
+          "a": "Sa FloatTimer+, makakagawa ka ng kahit ilan, na hiwalay ang oras ng bawat isa. Isa sa bawat pagkakataon ang pinalulutang ng libreng bersyon habang patuloy na tumatakbo ang iba; ilan nang sabay-sabay ang pinalulutang ng Pro."
         }
       ]
     },
@@ -832,7 +841,7 @@
     },
     "force-screen-rotation-per-app-android": {
       "app": "rotate",
-      "updated": "2026-11-03",
+      "updated": "2026-12-30",
       "title": "Paano i-force ang screen rotation kada app sa Android (walang root)",
       "desc": "Iisang switch lang para sa buong telepono ang auto-rotate ng Android, at may mga app na ayaw umikot. Narito kung paano panatilihing landscape ang mga video at portrait ang chat, sa bawat app, nang walang root.",
       "intro": "Iisa lang ang rotation setting ng Android para sa buong telepono. May mga app na nananatiling portrait kahit naka-on ang auto-rotate, at may iba namang umiikot kapag humiga ka lang. Kung gusto mong naka-landscape ang mga video at games pero naka-portrait ang chat at pagbabasa, kailangan mo ng rule para sa bawat app.",
@@ -841,19 +850,19 @@
           "h": "Ang kayang gawin ng Android nang mag-isa",
           "p": [
             "Iniikot ng “Auto-rotate” sa Quick Settings ang screen kasabay ng telepono, para sa lahat ng app nang sabay-sabay. Kapag naka-off ito, hindi gumagalaw ang screen; sa maraming telepono, may lalabas na maliit na rotate button sa navigation bar kapag iniikot mo ang telepono, para maikot mo ito nang isang beses lang.",
-            "Ang hindi kaya ng Android ay tandaan ang ibang orientation para sa bawat app, at ang app na ginawa para sa portrait lang ay mananatiling portrait anuman ang nakatakda sa setting."
+            "Walang setting ang Android mismo na nakakatanda ng ibang orientation para sa bawat app. Sa mga Samsung Galaxy phone, kayang baguhin ng isang routine sa Modes and Routines ang orientation ng screen kapag bumukas ang isang app. Sa mga telepono, ang app na ginawa para sa portrait lang ay mananatiling portrait kahit naka-on ang auto-rotate."
           ]
         },
         {
           "h": "Mga tablet at malalaking screen sa Android 16",
           "p": [
-            "Sa Android 16, hindi pinapansin ng malalaking screen gaya ng mga tablet ang karaniwang rotation request ng mga app — ang parehong request na karaniwang ginagamit ng isang rotation app para i-force ang orientation. Nade-detect ito ng Rotate+ at awtomatikong lumilipat sa rotation setting ng system, kaya gumagana pa rin ito roon."
+            "Sa Android 16 at mas bago, hindi pinapansin ng malalaking screen gaya ng mga tablet at nakabukang foldable ang karaniwang rotation request ng mga app — ang parehong request na karaniwang ginagamit ng isang rotation app para i-force ang orientation. Nade-detect ito ng Rotate+ at awtomatikong lumilipat sa rotation setting ng system, kaya gumagana pa rin ito roon. Kusa nang umiikot sa mga screen na ito ang maraming app na dating nananatiling portrait, pero puwede pa ring panatilihin ng mga laro ang sarili nilang orientation."
           ]
         },
         {
           "h": "I-set up gamit ang Rotate+",
           "p": [
-            "Ini-force ng Rotate+ (aming app) ang orientation ng screen sa buong telepono o sa bawat app, sa isang tap lang at walang root."
+            "Ini-force ng Rotate+ (aming app) ang orientation ng screen sa buong telepono o sa bawat app, sa isang tap lang at walang root. May kasamang isang panuntunan ng app ang libreng bersyon; walang limitasyon ang Pro."
           ],
           "steps": [
             "I-install ang Rotate+ mula sa Google Play, buksan ito at payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi.",
@@ -865,21 +874,21 @@
         {
           "h": "Kapag ibinalik ng app ang ikot ng screen",
           "p": [
-            "May mga app na muling nagtatakda ng sarili nilang orientation. Ibinabalik ng “Panatilihin ang orientation” ang pinili mo, at titigil ito kapag patuloy na lumalaban ang app, kaya walang paulit-ulit na pag-ikot.",
-            "Para sa minsanan, iniikot ng “Ikot nang isang beses” ang kasalukuyang app lang sa kabilang orientation at kusang natatanggal kapag lumipat ka ng app o pinatay ang screen. Isang tap lang ito palagi sa dalawang Quick Settings tile, mga widget sa home screen at app shortcut."
+            "May mga app na muling nagtatakda ng sarili nilang orientation. Ibinabalik ng “Panatilihin ang direksyon” ang pinili mo, at titigil ito kapag patuloy na lumalaban ang app, kaya walang paulit-ulit na pag-ikot. Kung talagang hindi umiikot ang screen sa device mo, sasabihin ito sa iyo ng Rotate+ at mababago ng button na “Palitan” ang paraan ng pag-ikot.",
+            "Para sa minsanan, iniikot ng “Iikot ang app na ito” ang kasalukuyang app lang sa kabilang orientation at kusang natatanggal kapag lumipat ka ng app o pinatay ang screen. Sa Pro, isang tap lang palagi ang mga kontrol sa dalawang tile ng Mabilisang Setting, mga widget sa home screen at app shortcut."
           ]
         },
         {
           "h": "Mga kondisyon at floating button",
           "p": [
-            "Mayroon din ang Rotate+ ng kahit ilang rules kada app na kailangan mo, mga kondisyon na awtomatikong nagbabago ng orientation (habang nagcha-charge, may headphones, Bluetooth device, car o desk dock, habang may tawag o sa mga itinakdang oras), at floating rotate button sa ibabaw ng ibang app."
+            "May dagdag din ang Pro na kahit ilang panuntunan kada app na kailangan mo, mga panuntunan sa kategorya para sa lahat ng laro o video app, mga kondisyon na awtomatikong nagbabago ng orientation (habang nagcha-charge, may headphones, Bluetooth device, car o desk dock, habang may tawag, sa mga itinakdang oras, o kapag itiniklop o ibinuka ang foldable), at floating rotate button sa ibabaw ng ibang app."
           ]
         }
       ],
       "faq": [
         {
           "q": "Puwede ko bang i-force ang landscape sa app na portrait lang ang suportado?",
-          "a": "Kadalasan, oo — iyan mismo ang silbi ng Rotate+. Pinapanatili nito ang piniling orientation gamit ang invisible na window na 1 pixel, nang walang root. Kapag ibinalik ng app ang ikot ng screen, ibabalik ng “Panatilihin ang orientation” ang pinili mo; kapag patuloy itong lumalaban, titigil ang Rotate+ para hindi paulit-ulit umikot ang screen."
+          "a": "Kadalasan, oo — iyan mismo ang silbi ng Rotate+. Pinapanatili nito ang piniling orientation gamit ang invisible na window na 1 pixel, nang walang root. Maaaring magmukhang banat o putol ang app kung ginawa ito para sa portrait lang. Kapag ibinalik ng app ang ikot ng screen, ibabalik ng “Panatilihin ang direksyon” ang pinili mo; kapag patuloy itong lumalaban, titigil ang Rotate+ para hindi paulit-ulit umikot ang screen."
         },
         {
           "q": "Kailangan ba ng root?",
@@ -887,7 +896,7 @@
         },
         {
           "q": "Bakit humihingi ang Rotate+ ng Accessibility?",
-          "a": "Para lang malaman kung aling app ang nasa screen (para sa rules kada app) at para mapanatili ang piniling orientation gamit ang invisible na window na 1 pixel. Hindi kailanman binabasa ng Rotate+ ang laman ng screen, text o password. Puwede mong gamitin ang Usage access sa halip, at walang ipinapadala kahit saan."
+          "a": "Para lang malaman kung aling app ang nasa screen, para sa mga panuntunan kada app, at para mapanatili ang piniling orientation gamit ang invisible na window na 1 pixel. Hindi kailanman binabasa ng Rotate+ ang laman ng screen, text o password. Puwede mong gamitin ang Access sa paggamit sa halip."
         },
         {
           "q": "Gumagana ba ito sa lahat ng screen?",
@@ -897,7 +906,7 @@
     },
     "teleprompter-over-camera-app-android": {
       "app": "floatprompter",
-      "updated": "2026-11-12",
+      "updated": "2026-12-30",
       "title": "Paano gumamit ng teleprompter sa ibabaw ng camera app sa Android",
       "desc": "Basahin ang script habang nakatingin sa lens. Paano ipalutang ang teleprompter sa ibabaw ng camera o live-streaming app sa Android, ilagay ito para may eye contact, at panatilihing tama ang bilis ng pag-scroll.",
       "intro": "Kapag kinukunan mo ang sarili gamit ang telepono, napapatingin ka sa note sa gilid at napapansin agad ito ng manonood. Inilalagay ng teleprompter ang mga linya mo sa tabi mismo ng lens. Sa Android, puwede mo itong ipalutang sa ibabaw ng camera app na gamit mo na, o sa ibabaw ng live-streaming app, sa halip na bumili ng hiwalay na device.",
@@ -932,20 +941,20 @@
           "h": "Itama ang bilis",
           "p": [
             "Sa ilalim ng numero ng bilis, ipinapakita ng FloatPrompter+ kung gaano katagal ang natitirang script sa kasalukuyang bilis. Itakda ito para tumugma ang oras na iyon sa haba ng video na gusto mo.",
-            "I-tap ang text para i-pause at hilahin ito para bumalik o lumaktaw pasulong. Kapag hindi mo kailangan ang window, itiklop ito sa maliit na bubble."
+            "I-tap ang text para i-pause at hilahin ito para bumalik o lumaktaw pasulong. Kapag hindi mo kailangan ang window, i-tap ang ⌄ para itiklop ito sa maliit na icon o title chip, o para itago ang title bar lang."
           ]
         },
         {
           "h": "Mag-record sa app, o hayaang sundan nito ang boses mo",
           "p": [
-            "Puwede ka ring mag-record sa loob ng FloatPrompter+ habang nasa screen ang script: harap o likod na camera, 1080p, i-tap para mag-focus at ayusin ang liwanag. Naka-save ang mga video sa Movies/FloatPrompter at lumalabas sa gallery mo.",
-            "Sa full screen at sa pag-record sa app, sinusundan ng Sundan ang boses ang sinasabi mo para i-scroll ang script (Android 13 o mas bago, gamit ang speech recognition ng telepono). Hindi ito available sa ibabaw ng ibang camera app, dahil ibinibigay lang ng Android ang mikropono sa app na nagre-record — doon, gamitin ang speed control."
+            "Puwede ka ring mag-record sa loob ng FloatPrompter+ habang nasa screen ang script: harap o likod na camera, 1080p nang patayo o pahiga, i-tap para mag-focus at ayusin ang liwanag. Naka-save ang mga video sa Movies/FloatPrompter at lumalabas sa gallery mo. May watermark ang mga recording sa libreng bersyon. Inaalis ito ng Pro, na kaya ring maglagay ng mga caption sa video at nagse-save ng caption file (.srt).",
+            "Sa full screen at sa pag-record sa app, sinusundan ng “Sundan ang boses” ang sinasabi mo para i-scroll ang script (bahagi ng Pro; Android 13 o mas bago, gamit ang speech recognition ng telepono). Hindi ito available sa ibabaw ng ibang camera app, dahil ibinibigay lang ng Android ang mikropono sa app na nagre-record. Doon, gamitin ang speed control."
           ]
         },
         {
           "h": "Paggamit ng teleprompter glass o remote",
           "p": [
-            "Kung ilalagay mo ang telepono sa ilalim ng teleprompter glass, gamitin ang full screen na may Mirror mode, pakaliwa–pakanan o baligtad. Sa full screen, kaya ng Bluetooth remote o keyboard na mag-play, mag-pause, gumalaw sa script at magpalit ng bilis, kaya hindi mo na kailangang hawakan ang telepono."
+            "Kung ilalagay mo ang telepono sa ilalim ng teleprompter glass, gamitin ang full screen na may Mirror mode, pakaliwa–pakanan o baligtad. Sa full screen at habang nagre-record sa app, kaya ng Bluetooth remote o keyboard na mag-play, mag-pause, gumalaw sa script at magpalit ng bilis, kaya hindi mo na kailangang hawakan ang telepono."
           ]
         }
       ],
@@ -970,7 +979,7 @@
     },
     "floating-browser-over-other-apps-android": {
       "app": "floatweb",
-      "updated": "2026-12-02",
+      "updated": "2026-12-30",
       "title": "Paano magbukas ng website sa lumulutang na window sa ibabaw ng ibang app sa Android",
       "desc": "Panatilihin sa screen ang isang website o video habang gumagamit ka ng ibang app. Tatlong paraan para palutangin ang browser window sa Android: pop-up view, picture-in-picture at floating browser.",
       "intro": "Nakikipag-chat ka at gusto mong may mapa o product page sa tabi ng usapan, o nagno-notes ka at gusto mong nasa screen ang lecture video. Kapag lumipat ka ng app, napapalitan ang buong screen, at nawawala ang puwesto mo sa bawat pagkakataon. May ilang paraan ang Android para manatiling nakalutang ang isang web page sa ibabaw ng ibang app. Narito sila, mula sa mga hindi na kailangang mag-install hanggang sa floating browser.",
@@ -989,13 +998,13 @@
         {
           "h": "Ang hindi kaya ng pop-up view",
           "p": [
-            "Wala kang kailangang i-install, pero pumapasok sa window ang buong browser, kasama ang address bar at toolbar nito, kaya kaunti na lang ang puwang para sa page sa maliit na window. Walang listahan ng mga site na mabubuksan sa isang tap, at medyo iba-iba ang pangalan ng menu depende sa modelo at bersyon ng One UI. Sa ibang Android phone, split screen ang maaaring makuha mo sa halip, na hinahati sa dalawa ang screen sa halip na magpalutang ng window."
+            "Wala kang kailangang i-install, pero pumapasok sa window ang buong browser, kasama ang address bar at toolbar nito, kaya kaunti na lang ang puwang para sa page sa maliit na window. Walang listahan ng mga site na mabubuksan sa isang tap, at medyo iba-iba ang pangalan ng menu depende sa modelo at bersyon ng One UI. May split screen ang ibang Android phone, na hinahati ang screen sa halip na magpalutang ng window. May dagdag na mga bubble ang Android 17, na nauna sa Pixel: pindutin nang matagal ang icon ng app para buksan ang app sa lumulutang na window. Lumiliit ang bubble bilang icon kapag nag-tap ka sa labas nito."
           ]
         },
         {
           "h": "Paraan 2: picture-in-picture sa YouTube app",
           "p": [
-            "Kung isang YouTube video lang ang gusto mo sa screen, pindutin ang Home habang nagpe-play ito at liliit ito bilang maliit na picture-in-picture window. Depende sa plan at rehiyon mo kung gagana ito, at para lang ito sa mga YouTube video, hindi sa mga website o ibang video site."
+            "Kung isang YouTube video lang ang gusto mo sa screen, pindutin ang Home habang nagpe-play ito at liliit ito bilang maliit na picture-in-picture window. Kung walang mangyari, tingnan kung pinapayagan ang picture-in-picture para sa YouTube sa settings ng telepono mo at kung naka-on ito sa YouTube app. Ayon sa YouTube, kailangan ng Premium membership para sa music content. Para lang ito sa mga YouTube video, hindi sa mga website o ibang video site."
           ]
         },
         {
@@ -1021,7 +1030,7 @@
           "h": "Video lang ang panoorin, o magbukas ng link mula sa kahit anong app",
           "p": [
             "Sa isang video page, piliin ang “Video lang” sa ⋮ menu: player na lang ang matitira sa window, aangkop ang window sa hugis ng video, at tuloy ang playback kung saan ito huminto. Puwede mo pa ring baguhin ang laki ng window habang nagpe-play ito.",
-            "Sa ibang app, i-share ang isang link at piliin ang “Lumulutang na window” (FloatWeb+). Bubukas ito sa window sa ibabaw ng app na ginagamit mo; ang video link ay diretsong bubukas bilang video lang. Puwede ka ring magbukas ng ilang site sa magkakahiwalay na window, at maglagay ng site sa home screen na may sarili nitong icon para buksan itong nakalutang sa isang tap. Kung ayaw mong aksidenteng gumalaw ang window, i-on ang “I-lock ang window” sa ⋮ menu."
+            "Sa ibang app, i-share ang isang link at piliin ang “Lumulutang na window” (FloatWeb+). Bubukas ito sa window sa ibabaw ng app na ginagamit mo; ang video link ay diretsong bubukas bilang video lang. Sa Pro, puwede ka ring magbukas ng ilang site sa magkakahiwalay na window; isang window ang nananatiling bukas sa libreng bersyon. Puwede kang maglagay ng site sa home screen na may sarili nitong icon para buksan itong nakalutang sa isang tap. Kung ayaw mong aksidenteng gumalaw ang window, i-tap ang padlock sa title bar."
           ]
         }
       ],
@@ -1040,7 +1049,7 @@
         },
         {
           "q": "Nakikita ba ng FloatWeb+ ang mga site na binibisita ko?",
-          "a": "Hindi. Walang account at walang server. Nasa telepono mo lang ang mga naka-save mong site, cookies at login."
+          "a": "Hindi. Hindi kinokolekta ng app ang mga address ng mga site na binubuksan mo, at nananatili sa telepono mo ang cookies at mga login mo. Kung i-on mo ang sync, na isang Pro feature, itinatago ang mga naka-save mong site at ang mga setting ng mga ito sa isang pribadong app folder sa sarili mong Google Drive. Sinusunod ng mga website na binubuksan mo ang sarili nilang mga patakaran sa privacy."
         }
       ]
     },
@@ -1724,6 +1733,1823 @@
         {
           "q": "May libreng reading ruler ba para sa Windows?",
           "a": "Libre ang Reading Mask sa Microsoft Store, at libre ang Dismantle para sa personal na gamit. May libreng bersyon at may bayad na Pro ang ReadFocus+."
+        }
+      ]
+    },
+    "compare-floating-timer-apps-android": {
+      "app": "floattimer",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga floating timer app para sa Android: 7 app, ilan ang sabay-sabay at mga ad",
+      "desc": "Pinaghambing ang Floating Stopwatch Timer, Floating Timer, Floty, Floating Multi Timer, Floating Clock & Timer Overlay, FloatTimer+ at Over Timer: ano ang lumulutang, ilan ang sabay-sabay, at ano ang libre.",
+      "intro": "Alamin muna kung ilang timer ang kailangan mo sa screen nang sabay-sabay. Kung ilan ang gusto mo nang walang bayad, tingnan ang Floating Multi Timer Stopwatch, na nagpapalutang ng hanggang 10 at may mga ad. Para sa isang simpleng timer o stopwatch na walang ad, sapat na ang Floating Timer o Over Timer. Piliin ang FloatTimer+ kung gusto mong tumagos ang mga tap sa timer papunta sa laro o video sa ilalim, kung kailangan mo ng counter sa tabi ng mga timer mo, o kung gusto mo ng parehong mga timer sa Windows PC. Isang panel sa bawat pagkakataon ang pinalulutang ng libreng bersyon nito.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatTimer+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang listing. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Ano ang pinalulutang nito",
+              "Ilan ang sabay-sabay",
+              "Mga ad",
+              "Bayad na bersyon"
+            ],
+            "rows": [
+              [
+                "Floating Stopwatch Timer",
+                "1M+",
+                "Mga stopwatch, mga countdown",
+                "Ilan; hindi nakasaad ang limitasyon ng libreng bersyon",
+                "Oo",
+                "Mga in-app purchase"
+              ],
+              [
+                "Floating Timer",
+                "100K+",
+                "Mga countdown, stopwatch",
+                "Hanggang 2; mas marami sa Premium",
+                "Wala",
+                "Premium"
+              ],
+              [
+                "Floty",
+                "100K+",
+                "Timer, stopwatch, orasan, Pomodoro",
+                "Isang timer, isang stopwatch at isang orasan; walang limitasyon sa Pro",
+                "Mayroon, inaalis sa Pro",
+                "Pro"
+              ],
+              [
+                "Floating Clock & Timer Overlay",
+                "10K+",
+                "Orasan, timer, stopwatch, Pomodoro",
+                "Ilan sa Premium",
+                "Oo",
+                "Premium"
+              ],
+              [
+                "Floating Multi Timer Stopwatch",
+                "10K+",
+                "Mga timer, stopwatch, orasan at counter",
+                "Hanggang 10",
+                "Oo",
+                "Isang beses na bayad, nag-aalis ng mga ad"
+              ],
+              [
+                "FloatTimer+ (aming app)",
+                "1K+",
+                "Mga timer, stopwatch, counter at orasan",
+                "Isa; ilan sa Pro",
+                "Mayroon, inaalis sa Pro",
+                "Pro"
+              ],
+              [
+                "Over Timer",
+                "1K+",
+                "Mga timer at isang stopwatch sa iisang bubble",
+                "Ilan ang tumatakbo; i-tap ang gilid ng bubble para lumipat",
+                "Wala",
+                "Wala"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Ilang timer sa screen nang libre: Floating Multi Timer Stopwatch.",
+            "Isang timer na walang ad: Over Timer, o Floating Timer, na open source din.",
+            "Timer sa ibabaw ng laro o video na hindi dapat humarang sa mga tap mo: FloatTimer+. Kapag naka-on ang “Ipasa ang mga tap”, umaabot ang mga tap sa app sa ilalim. Gumagana ito sa mga timer, stopwatch, counter at orasan.",
+            "Timer na hindi pinapansin ang mga aksidenteng tap: Floty. Ang Safe Mode nito, na bahagi ng Pro, ay humihingi ng matagal na pagpindot bago ito mag-pause.",
+            "Mga lap time: Over Timer, Floating Multi Timer Stopwatch o Floating Clock & Timer Overlay.",
+            "Pomodoro na may oras ng focus at pahinga: Floty o Floating Clock & Timer Overlay.",
+            "Pagbibilang ng reps o score: FloatTimer+ o Floating Multi Timer Stopwatch.",
+            "Parehong mga timer sa Windows PC: FloatTimer+. Gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account, at sini-sync din ng Pro ang mga timer mo sa pagitan ng dalawa."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatTimer+",
+          "p": [
+            "Isang panel lang sa bawat pagkakataon ang pinalulutang ng libreng bersyon. Puwede ka pa ring gumawa at magpatakbo ng kahit ilang timer; patuloy na umaandar ang iba sa loob ng app. Mga Pro feature ang mga full-screen na alerto, sarili mong tunog ng alerto at awtomatikong pag-ulit. Hindi nagtatala ng lap ang stopwatch, at walang Pomodoro mode na kusang lumilipat sa pagitan ng focus at pahinga. May mga ad ang libreng bersyon. Malayong mas kaunti ang download nito kaysa sa Floating Stopwatch Timer, at walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Ang kailangan ng bawat floating timer sa Android",
+          "p": [
+            "Kailangan ng anumang app na lumulutang sa ibabaw ng iba ang permission na “Ipakita sa ibabaw ng ibang app”. Kung hindi lumalabas ang timer, tingnan muna ang permission na iyon sa Settings > Apps.",
+            "May limitasyon din ang pagpapatagos ng mga tap. Sa Android 12 at mas bago, umaabot lang ang mga tap sa app sa ilalim kung bahagyang naaaninag ang panel, sa humigit-kumulang 80% na opacity o mas mababa. Kaya laging medyo kupas ang timer na tinatagusan ng tap."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatTimer+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatTimer+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
+            "Magdagdag ng timer, pumili ng preset gaya ng 5 o 25 minuto, at i-tap ang “I-save at simulan”.",
+            "Buksan ang app na gusto mong gamitin at i-drag ang panel kung saan mo gusto. I-tap ang ⌄ sa panel para itago ang title bar o i-minimize ito bilang icon."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang floating timer app para sa Android?",
+          "a": "Depende ito sa kung ilan ang kailangan mo sa screen. Nagpapalutang ng hanggang 10 ang Floating Multi Timer Stopwatch, na may mga ad. Walang ad ang Over Timer at Floating Timer at bagay ang mga ito sa isang timer sa bawat pagkakataon. Bagay ang FloatTimer+ kung gusto mong tumagos ang mga tap sa timer, magkaroon din ng counter, o ng bersyon para sa Windows."
+        },
+        {
+          "q": "Paano ako makakapagpatakbo ng ilang timer nang sabay-sabay sa Android screen ko habang gumagamit ng ibang app?",
+          "a": "Nagpapalutang ng hanggang 10 ang Floating Multi Timer Stopwatch. Nagpapakita ng hanggang 2 ang Floating Timer, at mas marami sa Premium. Nagpapalutang ng ilan ang FloatTimer+ sa Pro; sa libreng bersyon, isa ang nasa screen habang patuloy na tumatakbo ang iba sa loob ng app."
+        },
+        {
+          "q": "May floating timer ba para sa mga laro sa Android na hindi humaharang sa mga tap ko?",
+          "a": "Mayroon. May “Ipasa ang mga tap” ang FloatTimer+, na nagpapadala ng mga tap sa larong nasa ilalim ng timer. Para ilipat ang timer, i-drag ang maliit na handle sa itaas nito. Kung ang gusto mo lang ay huwag itong aksidenteng ma-pause, may Safe Mode ang Floty sa Pro na bersyon nito."
+        },
+        {
+          "q": "May timer app ba na gumagana sa parehong Android at Windows?",
+          "a": "May Android app at Windows app ang FloatTimer+. Gumagana ang Pro sa dalawa gamit ang parehong Google account at kaya nitong i-sync ang mga timer mo. Puwede mo ring ilipat ang mga ito gamit ang backup file."
+        }
+      ]
+    },
+    "compare-always-on-top-timers-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga always-on-top na timer para sa Windows: 7 tool, mula sa Clock app hanggang sa mga lumulutang na card",
+      "desc": "Pinaghambing ang Windows Clock, Hourglass, SnapTimer, MultiTimer, Hot Alarm Clock, Timing = Everything at FloatTimer+: ano ang nananatili sa itaas, ilan ang sabay-sabay, at ano ang libre.",
+      "intro": "Subukan muna ang Clock app na kasama na sa Windows. Inilalagay ng button nitong Keep on top ang isang timer o ang stopwatch sa maliit na window sa ibabaw ng lahat ng iba pa, at wala itong bayad. Kung gusto mo ng ilang countdown sa screen nang libre, piliin ang Hourglass. Kung gusto mo ng mga timer, stopwatch, counter at orasan bilang maliliit na card na hindi kumukuha ng focus at puwedeng tagusan ng mga click, piliin ang FloatTimer+. Isang card sa bawat pagkakataon ang pinalulutang ng libreng bersyon nito.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatTimer+, isa sa mga tool sa ibaba. Galing ang impormasyon tungkol sa iba sa kanilang page sa Microsoft Store o Steam at sa sarili nilang website, na tiningnan namin noong Disyembre 30, 2026. Hindi binabanggit ang Keep on top sa mga help page ng Microsoft na nabasa namin, kaya gabay ng Windows Central ang ginamit namin para sa button na iyon. Nakaayos ang listahan ayon sa alpabeto."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Ano ang nananatili sa itaas",
+              "Ilan ang sabay-sabay",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "FloatTimer+ (aming app)",
+                "Mga timer, stopwatch, counter at orasan bilang mga card",
+                "Isa; ilan sa Pro",
+                "May libreng bersyon, at may bayad na Pro"
+              ],
+              [
+                "Hot Alarm Clock",
+                "Mga timer, stopwatch at orasan sa mga lumulutang na window",
+                "Ilan",
+                "May bayad, may 30 araw na trial"
+              ],
+              [
+                "Hourglass",
+                "Mga countdown timer",
+                "Ilan, may sariling window ang bawat isa",
+                "Libre"
+              ],
+              [
+                "MultiTimer",
+                "Mini view ng mga tumatakbo at tapos nang timer mo",
+                "Lahat sa iisang maliit na window",
+                "Libreng i-download"
+              ],
+              [
+                "SnapTimer",
+                "Isang countdown, o isang stopwatch",
+                "Isa; payo ng website nito na i-off ang on-top kung higit pa",
+                "Libre"
+              ],
+              [
+                "Timing = Everything",
+                "Mga stopwatch at countdown",
+                "Kahit ilan ang kailangan mo",
+                "May bayad, sa Steam"
+              ],
+              [
+                "Windows Clock",
+                "Isang timer o ang stopwatch",
+                "Isang maliit na window",
+                "Libre, bahagi ng Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Isang timer ngayon na, nang walang ini-install: Windows Clock.",
+            "Ilang countdown nang libre: Hourglass. I-type ang “5 minutes” o isang oras ng araw at pindutin ang Enter.",
+            "Nagta-type ka o nagpe-present at hindi dapat kunin ng timer ang focus: FloatTimer+. Kapag nag-click ka sa card, nananatili ang cursor mo sa kinalalagyan nito, at ipinapadala ng “Paglusot ng click” ang mga click sa window sa ilalim.",
+            "Ilang stopwatch habang naglalaro, na may sariling key ang bawat isa: Timing = Everything.",
+            "Mga hakbang na sunod-sunod na nagsisimula: MultiTimer.",
+            "May mga alarm, paalala at to-do list din: Hot Alarm Clock.",
+            "Tool na tumatakbo mula sa USB drive: SnapTimer, o ang portable na bersyon ng Hourglass.",
+            "Parehong mga timer sa Android phone: may Android app din ang FloatTimer+. Gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account, at sini-sync nito ang mga timer mo."
+          ]
+        },
+        {
+          "h": "Ang kaya nang gawin ng Windows",
+          "p": [
+            "Sa Clock app, buksan ang Timer o Stopwatch, simulan ito, at i-click ang Keep on top. I-click ang Back to full view para bumalik. Sapat na ito para sa isang meeting o isang exam.",
+            "Puwede mo ring i-pin ang timer na walang sariling opsyong on-top. May Always On Top ang libreng PowerToys ng Microsoft: i-click ang window ng timer at pindutin ang Win+Ctrl+T. Ang parehong mga key ang nag-aalis ng pagka-pin.",
+            "Walang window ng timer na kayang pumatong sa larong nasa exclusive full-screen mode. Ilipat ang laro sa borderless o windowed mode at makikita ulit ang timer."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatTimer+",
+          "p": [
+            "Isang card lang sa bawat pagkakataon ang pinalulutang ng libreng bersyon, samantalang nagpapakita ng ilan ang Hourglass nang libre. Puwede ka pa ring gumawa at magpatakbo ng kahit ilang timer sa loob ng app. Mga Pro feature ang awtomatikong pag-ulit, mga full-screen na alerto at sarili mong tunog ng alerto. Hindi nagtatala ng lap ang stopwatch. Wala itong iisang timer na pumupuno sa screen para sa silid-aralan; mas simple ang Hourglass at SnapTimer kung countdown lang ang kailangan mo. Walang bersyon para sa Mac."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatTimer+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatTimer+ mula sa Microsoft Store. Nananatili ito sa system tray.",
+            "Magdagdag ng timer, stopwatch, counter o orasan, at palutangin ito.",
+            "I-drag ang card kung saan mo gusto. Pindutin ang Ctrl+Alt+P para magsimula o mag-pause, at ang Ctrl+Alt+K para itago ang mga card."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "May timer ba para sa Windows na laging nasa ibabaw ng ibang window?",
+          "a": "Mayroon. May button na Keep on top ang Clock app sa Windows para sa isang timer o sa stopwatch. Kaya ring manatili sa ibabaw ng ibang window ng Hourglass, SnapTimer, Hot Alarm Clock at FloatTimer+."
+        },
+        {
+          "q": "Ano ang magandang always-on-top na stopwatch para sa Windows PC?",
+          "a": "Para sa isang stopwatch, gamitin ang Stopwatch sa Windows Clock na may Keep on top. Para sa ilan na may kani-kaniyang key, tingnan ang Timing = Everything. Pinalulutang ng FloatTimer+ ang stopwatch bilang maliit na card na hindi kumukuha ng focus mula sa program na ginagamit mo."
+        },
+        {
+          "q": "Paano ko mapapanatiling nakikita ang countdown sa PC ko habang may presentation o exam?",
+          "a": "Kung ikaw lang ang kailangang makakita, gamitin ang Windows Clock na may Keep on top, o isang FloatTimer+ card sa sulok ng screen. Kung dapat itong makita ng buong silid, gumamit ng timer na pumupuno sa screen. May full-screen mode ang Hourglass at Hot Alarm Clock."
+        },
+        {
+          "q": "Puwede bang tumagos ang mga click sa timer na nananatili sa itaas?",
+          "a": "Sa FloatTimer+, oo. I-on ang “Paglusot ng click” sa ⋮ menu ng card at aabot ang mga click sa window sa ilalim. Para i-off ito, gamitin ang ⋮ o ⌄ menu sa title bar o sa handle sa itaas ng card. Kaya lang ito ng Hot Alarm Clock para sa transparent na analog clock nito, kapag ni-lock mo iyon. Wala kaming nakitang ganitong opsyon sa mga page ng lima pang tool."
+        }
+      ]
+    },
+    "compare-crypto-ticker-apps-android": {
+      "app": "floatcrypto",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga floating crypto price ticker para sa Android: 7 app, overlay, widget at alerto",
+      "desc": "Pinaghambing ang FloatCrypto+, FloatDot, OKX, Gate, CoinMarketCap, Bitcoin Ticker Widget at Simple Crypto Widget: alin ang nagpapalutang ng presyo sa ibabaw ng ibang app, at alin ang nangangailangan ng exchange app.",
+      "intro": "Kung gumagamit ka na ng OKX o Gate, subukan muna ang floating na price window sa loob ng app na iyon: libre ito at ipinapakita ang sariling presyo ng exchange na iyon. Kung gusto mo ng floating ticker nang walang exchange app o account, piliin ang FloatCrypto+. Kung sapat na sa iyo na makita ang presyo sa home screen, mas simple at walang natatakpan ang isang home-screen widget gaya ng Simple Crypto Widget.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatCrypto+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing at sa sarili nilang mga help page, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin. Para sa impormasyon lang ang mga presyo sa lahat ng app na ito, at walang anuman dito na payo sa pamumuhunan."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Lumulutang sa ibabaw ng ibang app",
+              "Ano ito",
+              "Mga alerto sa presyo",
+              "Mga ad"
+            ],
+            "rows": [
+              [
+                "CoinMarketCap",
+                "10M+",
+                "May floating na price widget para sa watchlist mo; ang paggamit lang nito sa ibang bahagi ng CoinMarketCap ang inilalarawan sa gabay nito",
+                "Price tracker na may balita at portfolio",
+                "Oo",
+                "Oo"
+              ],
+              [
+                "Gate",
+                "10M+",
+                "Oo, ino-on sa loob ng app",
+                "Exchange app",
+                "Hindi nakasaad",
+                "Hindi ipinapakita sa listing"
+              ],
+              [
+                "OKX",
+                "10M+",
+                "Oo, ino-on sa loob ng app",
+                "Exchange app",
+                "Hindi nakasaad",
+                "Hindi ipinapakita sa listing"
+              ],
+              [
+                "Bitcoin Ticker Widget",
+                "1M+",
+                "Hindi nakasaad; mga widget sa home at lock screen",
+                "Price tracker na may mga chart",
+                "Oo",
+                "Mayroon, inaalis sa Pro"
+              ],
+              [
+                "Simple Crypto Widget",
+                "100K+",
+                "Hindi, widget sa home screen",
+                "Widget lang, open source",
+                "Hindi nakasaad",
+                "Hindi ipinapakita sa listing"
+              ],
+              [
+                "FloatCrypto+ (aming app)",
+                "500+",
+                "Oo",
+                "Price ticker, walang trading",
+                "Oo",
+                "Oo, sa libreng bersyon"
+              ],
+              [
+                "FloatDot",
+                "100+",
+                "Oo, bilang gumagalaw na teksto sa isang maliit na dot",
+                "Maraming maliliit na tool, isa ang crypto sa mga ito",
+                "Para sa stocks, ginto at pilak; hindi nakasaad para sa crypto",
+                "Hindi ipinapakita sa listing"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Nagte-trade ka sa OKX: kayang ipakita ng floating widget nito ang mga pares na pinili mo, pati ang kita o lugi ng mga bukas mong posisyon.",
+            "Nagte-trade ka sa Gate: nagpapakita ang floating window nito ng 3 hanggang 8 market bawat page at kaya nitong kusang magpalipat-lipat sa mga ito. Puwede mong itakda ang laki ng font at transparency.",
+            "Ayaw mo ng exchange app at ayaw mong mag-sign up: FloatCrypto+. Ipinapakita nito ang ilang coin sa isang linya kasama ang presyo, ang 24-oras na pagbabago o pareho, at may mga widget din ito sa home screen.",
+            "Ginto, langis at mga token ng US stock sa tabi ng mga coin mo: FloatCrypto+. Galing ang presyo ng stocks sa mga token sa Binance, hindi sa mismong stock exchange.",
+            "Presyo sa home screen lang: ipinapakita ng Simple Crypto Widget ang presyo mula sa mahigit 80 exchange. May mga widget din ang FloatCrypto+ at Bitcoin Ticker Widget.",
+            "Order book, live na trades at portfolio: Bitcoin Ticker Widget.",
+            "Panahon, mga paalala at balita sa parehong lumulutang na dot: FloatDot.",
+            "Parehong ticker sa PC: may Windows app din ang FloatCrypto+, at gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatCrypto+",
+          "p": [
+            "Price ticker lang ito. Hindi ka makakapag-trade, makakakita ng mga posisyon mo o makakasubaybay ng portfolio. May pagitan ang pagkuha ng mga presyo, bawat 30 segundo sa libreng bersyon at bawat 10 segundo sa Pro, kaya para sa mabilisang trading, gamitin ang sariling app ng exchange mo. Hanggang 5 item ang sinusubaybayan nito sa libreng bersyon at hanggang 10 sa Pro. May 1 alerto sa presyo at mga ad ang libreng bersyon. Maaaring wala sa listahan ang coin na hindi tine-trade sa Binance. Malayong mas kaunti ang download nito kaysa sa mga exchange app. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Bakit puwedeng tumigil o mag-freeze ang floating ticker sa Android",
+          "p": [
+            "Kailangan ng bawat floating window ang permission na “Ipakita sa ibabaw ng ibang app”. “Appear on top” ang tawag dito ng ilang telepono. Kailangan ding patuloy na tumakbo ang app sa background. Parehong sinasabi ito ng Gate at OKX sa kanilang mga help page, at iminumungkahi ng OKX na i-off ang battery optimization para sa app. Ang parehong mga setting ang magandang tingnan para sa kahit aling app dito kung tumigil sa pag-update ang presyo."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatCrypto+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatCrypto+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
+            "Idagdag ang mga coin na sinusubaybayan mo at i-on ang “Ipakita ang presyo ng coin sa screen”.",
+            "I-drag ang ticker kung saan mo gusto. Sa Mga Setting, piliin kung ang presyo, ang % ng pagbabago o pareho ang ipapakita nito, at itakda ang laki ng text at opacity."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang app para ipakita ang presyo ng Bitcoin sa ibabaw ng ibang app sa Android?",
+          "a": "Kung gumagamit ka ng OKX o Gate, ang sarili nilang floating window ang natural na piliin. Kung ayaw mo ng exchange app o account, pinalulutang ng FloatCrypto+ ang Bitcoin at iba pang coin sa ibabaw ng kahit anong app at may mga alerto ito sa presyo."
+        },
+        {
+          "q": "Makikita ko ba ang presyo ng crypto habang nanonood ng YouTube o naglalaro?",
+          "a": "Oo, gamit ang app na lumulutang sa ibabaw ng ibang app, gaya ng FloatCrypto+, OKX, Gate o FloatDot. Natatakpan ang widget sa home screen sa sandaling magbukas ka ng ibang app."
+        },
+        {
+          "q": "Makakakuha ba ako ng alerto sa presyo ng Bitcoin nang walang exchange account?",
+          "a": "Oo. Hindi kailangan ng account sa FloatCrypto+, at inaabisuhan ka nito kapag tumaas o bumaba ang isang coin lampas sa target mo. Nakalista rin ang mga alerto sa presyo sa CoinMarketCap at Bitcoin Ticker Widget."
+        },
+        {
+          "q": "Real-time ba ang mga presyo sa mga app na ito?",
+          "a": "Hindi eksakto. May sariling pinagkukunan at pagitan ng pag-update ang bawat app, kaya puwedeng bahagyang magkaiba ang ipinapakitang presyo ng parehong coin. Ituring ang mga ito na impormasyon at tingnan ang exchange mo bago kumilos batay sa presyo."
+        }
+      ]
+    },
+    "compare-crypto-tickers-windows": {
+      "app": "floatcryptowin",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga crypto price ticker para sa Windows: 6 na paraan para manatili sa screen ang presyo",
+      "desc": "Pinaghambing ang BitTab, BTC Widget Pro, Coin & Stock Monitor, Finance Toolbar, FloatCrypto+ at TrenchHQ: saan nananatili ang presyo sa screen, mga alerto, pinagkukunan ng data at ano ang libre.",
+      "intro": "Para sa isang manipis na linya ng presyo ng coin sa ibabaw ng bawat window, na may mga alerto sa presyo at chart, piliin ang FloatCrypto+. Para sa mga on-chain token, aktibidad ng wallet at ilang panel, piliin ang TrenchHQ, na libre at open source. Kung gusto mong nasa mismong taskbar ng Windows 11 ang presyo, gamitin ang mod na Coin & Stock Monitor. Kung stocks ang pangunahin mong sinusubaybayan at gusto mo ng gumagalaw na bar na kasinlapad ng screen, tingnan ang Finance Toolbar.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatCrypto+, isa sa mga tool sa ibaba. Galing ang impormasyon tungkol sa iba sa kanilang Microsoft Store listing, opisyal na website at inilathalang source page, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa alpabeto. Para sa impormasyon lang ang mga presyo sa lahat ng tool na ito, at walang anuman dito na payo sa pamumuhunan."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Saan nananatili ang presyo",
+              "Ano ang sinusubaybayan nito",
+              "Mga alerto sa presyo",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "BitTab",
+                "Isang bar sa itaas o ibaba ng screen, o isang box na mailalagay mo kahit saan",
+                "Mga coin mula sa 60+ exchange, presyo ng NFT",
+                "Oo",
+                "Libreng bersyon na may mga ad at limitasyon sa bilang ng item, at taunang lisensya ng Pro"
+              ],
+              [
+                "BTC Widget Pro",
+                "Desktop widget na puwedeng maging floating window sa ibabaw ng ibang window",
+                "Daan-daang pares ng crypto",
+                "Oo",
+                "May bayad"
+              ],
+              [
+                "Coin & Stock Monitor",
+                "Sa kaliwang bahagi ng taskbar ng Windows 11",
+                "Hanggang 4 na coin o stock",
+                "Hindi nakasaad",
+                "Libre, open source, tumatakbo sa Windhawk"
+              ],
+              [
+                "Finance Toolbar",
+                "Gumagalaw o nakapirming bar na puwede mong i-pin sa itaas",
+                "Stocks, currency at crypto mula sa Yahoo Finance",
+                "Oo",
+                "May bayad"
+              ],
+              [
+                "FloatCrypto+ (aming app)",
+                "Isang linyang ticker sa ibabaw ng bawat window",
+                "Mga coin sa Binance, ginto, langis at mga token ng US stock",
+                "Oo",
+                "May libreng bersyon, at may bayad na Pro"
+              ],
+              [
+                "TrenchHQ",
+                "Mga floating overlay o panel sa mga gilid ng screen",
+                "Mga coin sa 13 exchange, on-chain pool, wallet, X feed",
+                "Hindi nakasaad",
+                "Libre, open source"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Maliit na ticker na hindi nakakaabala sa pagta-type: FloatCrypto+. Hindi nito kailanman kinukuha ang cursor mula sa program na ginagamit mo, at puwede mo itong itiklop bilang maliit na icon sa gilid ng screen.",
+            "Mga bagong token na wala sa malalaking exchange: TrenchHQ. Sinusubaybayan nito ang mga pool sa Solana, Ethereum, Base, BNB Smart Chain at Robinhood Chain. Kailangan ng ilan sa mga feed na ito ang sarili mong key mula sa data provider.",
+            "Walang kahit anong lumulutang: inilalagay ng Coin & Stock Monitor ang mga presyo sa taskbar. Gumagana lang ito sa pahalang na taskbar ng pangunahing monitor.",
+            "Stocks muna, crypto ang pangalawa: Finance Toolbar.",
+            "Kita at lugi ng mga hawak mo: BitTab, o Finance Toolbar para sa listahan ng stocks.",
+            "Parehong watchlist sa telepono mo: may Android app din ang FloatCrypto+. Pinapanatili ng Pro na magkapareho ang watchlist at mga alerto sa presyo sa dalawa, at gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account.",
+            "Mac: may bersyon para sa Mac ang Finance Toolbar."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatCrypto+",
+          "p": [
+            "Galing sa Binance ang mga presyo, at CoinGecko ang reserba, kaya hindi ka makakapili ng ibang exchange, at maaaring wala sa listahan ang coin na hindi tine-trade sa Binance. Hindi nito sinusubaybayan ang mga on-chain pool, wallet o NFT, at wala itong portfolio o pagkalkula ng kita. Kinukuha ang mga presyo bawat 30 segundo sa libreng bersyon at bawat 10 segundo sa Pro. Hanggang 5 item ang sinusubaybayan nito sa libreng bersyon at hanggang 10 sa Pro, at may 1 alerto sa presyo at 1-araw na chart ang libreng bersyon. Hindi tumatagos ang mga click sa ticker, kaya i-drag ito sa bakanteng puwesto. Walang bersyon para sa Mac."
+          ]
+        },
+        {
+          "h": "Kaya ba ito ng Windows nang mag-isa?",
+          "p": [
+            "Walang built-in na price ticker ang Windows na nananatili sa ibabaw ng ibang window. Malapit dito ang libreng PowerToys ng Microsoft: buksan ang chart ng exchange mo sa sarili nitong maliit na browser window at pindutin ang Win+Ctrl+T, at mananatili sa itaas ang window na iyon. Mas malaki ang kinukuha nitong espasyo kaysa sa ticker at wala itong sariling mga alerto sa presyo, pero makikita mo ang mismong page na ginagamit mo na."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatCrypto+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatCrypto+ mula sa Microsoft Store at idagdag ang mga coin na gusto mong subaybayan.",
+            "Pindutin ang Ctrl+Alt+B para ipakita ang ticker, saka i-drag ito kung saan mo gusto.",
+            "Para makakuha ng alerto sa presyo, buksan ang ⋮ menu ng isang coin sa watchlist at magtakda ng target na mas mataas o mas mababa sa kasalukuyang presyo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ko mapapanatiling laging nasa itaas ang presyo ng Bitcoin sa Windows?",
+          "a": "Gumamit ng ticker na nananatili sa ibabaw ng ibang window, gaya ng FloatCrypto+, TrenchHQ o BTC Widget Pro. Sa FloatCrypto+, idagdag ang Bitcoin at pindutin ang Ctrl+Alt+B para ipakita o itago ang ticker."
+        },
+        {
+          "q": "Puwede ko bang ipakita ang presyo ng crypto sa taskbar ng Windows 11?",
+          "a": "Walang setting para dito ang Windows. Nagpapakita ang mod na Coin & Stock Monitor para sa Windhawk ng hanggang 4 na presyo sa kaliwang bahagi ng taskbar. Puwede mo ring ilagay ang ticker ng FloatCrypto+ o TrenchHQ sa itaas mismo ng taskbar."
+        },
+        {
+          "q": "May libreng crypto ticker ba para sa Windows?",
+          "a": "Libre at open source ang TrenchHQ at Coin & Stock Monitor. May libreng bersyon at may bayad na Pro ang FloatCrypto+ at BitTab. Walang ad ang bersyon ng FloatCrypto+ para sa Windows."
+        },
+        {
+          "q": "Kailangan ba ng mga ticker na ito ang exchange account ko?",
+          "a": "Sinasabi ng FloatCrypto+, TrenchHQ at BitTab na hindi nila kailangan ng exchange login para sa mga presyo. Huwag kailanman maglagay ng password ng exchange o recovery phrase ng wallet sa isang price ticker."
+        }
+      ]
+    },
+    "compare-photo-redaction-apps-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga app para itago ang personal na impormasyon sa litrato sa Android: 7 opsyon",
+      "desc": "Pinaghambing ang Google Photos, Blur Face, PrivacyBlur, Pixelate, Redactify, PhotoCleaner+ at Mask Shot: ano ang kusang nahahanap ng bawat isa, paano nito itinatago, at alin ang nagbubukas ng PDF.",
+      "intro": "Para sa isa o dalawang bagay sa screenshot, magsimula sa Redact tool ng Google Photos, na nasa maraming telepono na. Kung mukha lang ang itatago, mas simple ang Blur Face o PrivacyBlur kaysa sa redaction app. Kung nagpapadala ka ng mga ID card, bank statement o PDF at gusto mong hanapin ng app ang mga numero para sa iyo, tingnan ang PhotoCleaner+ o Redactify. Para sa teksto at mga numero, buong takip ang piliin sa halip na blur, kahit aling app ang gamitin mo.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng PhotoCleaner+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing at sa sariling help page ng Google, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Kusang nahahanap",
+              "Mga paraan ng pagtatago",
+              "PDF",
+              "Mga ad",
+              "Bayad na bersyon"
+            ],
+            "rows": [
+              [
+                "Google Photos",
+                "10B+",
+                "Hindi nakasaad",
+                "Redact tool sa Markup, para i-blur o alisin",
+                "Hindi nakasaad",
+                "Wala",
+                "Hindi nakasaad"
+              ],
+              [
+                "Blur Face (Double Ape)",
+                "1M+",
+                "Mga mukha",
+                "Blur, pixelate, emoji",
+                "Hindi nakasaad",
+                "Oo",
+                "Mga in-app purchase"
+              ],
+              [
+                "PrivacyBlur",
+                "1M+",
+                "Mga mukha",
+                "Blur, pixelate",
+                "Hindi nakasaad",
+                "Wala",
+                "Mga in-app purchase"
+              ],
+              [
+                "Pixelate",
+                "50K+",
+                "Mga mukha, mga bloke ng teksto",
+                "Pixelate, blur, blackout at iba pang filter",
+                "Hindi nakasaad",
+                "Mayroon, inaalis sa Pro",
+                "Pro, isang beses na bayad"
+              ],
+              [
+                "Redactify",
+                "1K+",
+                "Mga mukha, teksto gaya ng card number at numero ng telepono",
+                "Mga itim na bar, blur, pixelate",
+                "Oo, ilang pahina",
+                "Wala",
+                "Mga in-app purchase"
+              ],
+              [
+                "PhotoCleaner+ (aming app)",
+                "100+",
+                "Mga numero ng ID, card, account at telepono, email, mukha, QR code",
+                "Buong takip sa kahit anong kulay, mosaic, blur",
+                "Oo, ilang pahina; nasa Pro ang pag-save bilang PDF",
+                "Oo, sa libreng bersyon",
+                "Pro"
+              ],
+              [
+                "Mask Shot",
+                "50+",
+                "Mga email, link, card number, API key at token",
+                "Blur, pixelate, pagtakip ng itim",
+                "Hindi nakasaad",
+                "Wala",
+                "Premium"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Isang screenshot, ngayon na: Google Photos. Buksan ang litrato, i-tap ang Edit > Markup > Redact. Sa ilang telepono, nasa Edit > Tools > Markup ito.",
+            "Mga mukha sa group photo: hinahanap ng Blur Face ang bawat mukha, kaya nitong takpan ang mga ito ng emoji, at nag-e-edit ito ng ilang litrato nang sabay-sabay. Ganoon din ang pangunahing trabaho ng PrivacyBlur, pero walang ad.",
+            "ID card, bank statement o chat na may mga numero: PhotoCleaner+ o Redactify. Parehong nagmumungkahi ang mga ito ng dapat takpan, at ikaw ang tumitingin sa resulta.",
+            "PDF na may ilang pahina: Redactify o PhotoCleaner+. Sila ang dalawa sa listahang ito na nagsasabing nagbubukas ng PDF.",
+            "Screenshot ng code o ng developer tool: Mask Shot, na naghahanap ng mga API key at access token.",
+            "Pati data ng lokasyon: sinasabi ng PhotoCleaner+ at Redactify na hindi isinasama sa mga na-save na kopya ang GPS at mga detalye ng camera. Kaya rin ng PhotoCleaner+ na ang impormasyong iyon lang ang alisin, nang walang tinatakpan.",
+            "Telepono at PC: may bersyon para sa Windows ang PhotoCleaner+, at gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account."
+          ]
+        },
+        {
+          "h": "Bakit mas ligtas ang buong takip kaysa sa blur para sa teksto",
+          "p": [
+            "Hinahalo ng blur at pixelate ang mga kulay ng mga letra, kaya nakadepende pa rin ang resulta sa kung ano ang nakasulat. Naglathala ang security company na Bishop Fox ng libreng tool na Unredacter, na humuhula ng isang letra sa bawat pagkakataon, pini-pixelate ang hula at ikinukumpara ito sa larawan. Payo nito na gumamit ng mga itim na bar sa buong teksto at wala nang iba. Hindi ibig sabihin nito na nababasa ang bawat naka-blur na litrato, pero hindi nagbibigay ng ganoong pagkakataon kaninuman ang buong takip.",
+            "Puwede ring maaninag ang nasa ilalim ng highlighter o marker kahit mukha itong itim. Ipinakita ito ng 9to5Mac gamit ang marker sa iPhone: bumalik ang teksto nang paliwanagin ang larawan. Kung mano-mano kang magtatakip, gumamit ng ganap na opaque na panulat o ng hugis na may laman.",
+            "May mosaic at blur din ang PhotoCleaner+, at malakas ang pagkakatakda ng mga ito, pero ganoon pa rin ang tuntunin: panatilihin ang Buo, na siyang default, para sa teksto at mga ID number."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang PhotoCleaner+",
+          "p": [
+            "Bago ang app na ito at malayong mas kaunti ang download kaysa sa karamihan ng iba. May mga ad ang libreng bersyon, at nasa Pro ang pag-save bilang PDF, pag-print at ang listahan ng mga salitang laging itatago. Hindi nito nahahanap ang lahat: halimbawa, mas mabuting mano-manong takpan ang mga address ng tirahan. Isang litrato o isang PDF sa bawat pagkakataon ang tinatakpan mo, walang takip na emoji, at hindi ito nag-e-edit ng video. Hindi na mapipili o mahahanap ang teksto sa na-save na PDF, dahil nagiging larawan ang bawat pahina. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "I-install ang PhotoCleaner+ mula sa Google Play at i-tap ang “Magbukas ng file”, o mag-share dito ng litrato o PDF mula sa gallery mo.",
+            "Tingnan ang mga iminungkahing mask. Ilipat, baguhin ang laki o burahin ang mga ito, at takpan ang anumang nakaligtaan gamit ang Kahon o Panulat.",
+            "I-tap ang I-export, tingnan ang resulta, saka i-save o i-share ang kopya. Hindi nagbabago ang orihinal mo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang app para takpan ng itim ang personal na impormasyon sa litrato sa Android?",
+          "a": "Para sa mabilisan, gamitin ang Redact sa Google Photos. Kung gusto mong hanapin para sa iyo ang mga numero ng card, ID at telepono, o kailangan mong magtakip sa PDF, gamitin ang PhotoCleaner+ o Redactify. Para sa teksto, buong takip ang piliin, hindi blur."
+        },
+        {
+          "q": "May makakapag-alis ba ng blur sa screenshot ko?",
+          "a": "Minsan, para sa teksto. Ipinakita ng Bishop Fox na kayang alamin ang mga naka-pixelate na letra kapag alam ang font at laki. Hindi ito madali sa bawat larawan, pero iniiwasan ng buong takip ang panganib. Sinasabi ng Google na kapag nag-share ka ng litratong ni-redact sa Google Photos, hindi maa-undo ng ibang tao ang edit o mailalantad ang mga nakatagong pixel."
+        },
+        {
+          "q": "Aling mga app ang nagtatago ng personal na impormasyon nang hindi ina-upload ang mga litrato ko?",
+          "a": "Sinasabi ng PhotoCleaner+, Redactify, Mask Shot at Blur Face sa kanilang listing na sa telepono pinoproseso ang mga litrato at hindi ina-upload. Ganito rin ang sinasabi ng PrivacyBlur tungkol sa pagtukoy nito ng mukha. Kung nagba-back up ka sa Google Photos, maaaring nasa account mo pa rin ang orihinal, kaya tingnan kung aling kopya ang ishe-share mo."
+        },
+        {
+          "q": "Paano ko itatago ang numero sa ID card ko bago ko ipadala ang litrato nito?",
+          "a": "Buksan ang litrato sa isang redaction app, maglagay ng buong kahon sa ibabaw ng numero, mag-zoom in para tingnan ang mga gilid, at ang bagong kopya ang ipadala sa halip na ang orihinal. Nagmumungkahi ang PhotoCleaner+ ng kahon para sa ID number, at puwede kang magdagdag ng sarili mo sa ibabaw ng mukha o address mo. Itanong muna kung aling mga bahagi ang kailangang makita ng kabilang panig."
+        }
+      ]
+    },
+    "compare-redaction-tools-windows": {
+      "app": "photocleanerwin",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga tool para mag-redact ng screenshot at PDF sa Windows: 7 opsyon",
+      "desc": "Pinaghambing ang Greenshot, PDF24 Creator, PDFgear, PhotoCleaner+, ShareX, Snagit at Snipping Tool: ano ang kusang nahahanap ng bawat isa, kung kaya nito ang PDF, at magkano ang gastos.",
+      "intro": "Para sa mga email at numero ng telepono sa screenshot, kaya na ito ng Snipping Tool gamit ang Quick redact. Kung buong araw kang kumukuha ng screenshot, gumamit ng capture program: libre ang ShareX o Greenshot, at kusang nahahanap ng Snagit ang sensitibong data. Para sa mga PDF na dapat manatiling nahahanap ang natitirang teksto, magsimula sa PDFgear. Kung magkakasama ang mga litrato, scan at PDF mo at gusto mong mahanap sa PC mo ang mga numero, mukha at QR code, bagay ang PhotoCleaner+.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng PhotoCleaner+, isa sa mga tool sa ibaba. Galing ang impormasyon tungkol sa iba sa kanilang opisyal na website at mga help page, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa alpabeto. Madalas ding irekomenda ang Adobe Acrobat Pro para sa mga PDF. Wala ito sa talahanayan dahil hindi namin nabuksan ang help page ng Adobe para masuri ito."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Gumagana sa",
+              "Kusang nahahanap",
+              "Mga paraan ng pagtatago",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "Greenshot",
+                "Mga screenshot",
+                "Hindi nakasaad",
+                "Blur, pixelize",
+                "Libre, open source"
+              ],
+              [
+                "PDF24 Creator",
+                "Mga PDF",
+                "Bawat tugma ng salitang hinahanap mo",
+                "Mga kahon; ginagawang larawan ang pahina",
+                "Libre"
+              ],
+              [
+                "PDFgear",
+                "Mga PDF",
+                "Mga salitang hinahanap mo",
+                "Itim o ibang kulay; inaalis ang nilalaman",
+                "Libre"
+              ],
+              [
+                "PhotoCleaner+ (aming app)",
+                "Mga litrato, screenshot, PDF",
+                "Mga numero ng ID, card, account at telepono, email, mukha, QR code",
+                "Buong takip sa kahit anong kulay, mosaic, blur",
+                "May libreng bersyon, at may bayad na Pro"
+              ],
+              [
+                "ShareX",
+                "Mga screenshot",
+                "Hindi nakasaad",
+                "Blur, pixelate, smart eraser, mga hugis na may laman",
+                "Libre, open source"
+              ],
+              [
+                "Snagit",
+                "Mga screenshot, larawan",
+                "Mga email, numero ng telepono at card, mukha, address, petsa at iba pa",
+                "Mga solidong hugis, blur, pixelate",
+                "Subscription, may 15 araw na trial"
+              ],
+              [
+                "Snipping Tool",
+                "Mga screenshot",
+                "Mga email at numero ng telepono",
+                "Quick redact; puwede ka ring gumuhit ng mga hugis",
+                "Kasama na sa Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Mabilisang screenshot na may email o numero ng telepono: Snipping Tool. Piliin ang Text actions > Quick redact, saka ikaw na ang magtakip ng iba pa.",
+            "Maraming screenshot para sa mga gabay o support: Snagit kung gusto mong hanapin ang data para sa iyo, ShareX o Greenshot kung gusto mo ng libreng tool.",
+            "PDF na gusto mong panatilihing totoong dokumento: PDFgear. Sinasabi nitong binubura nito sa file ang minarkahang teksto o larawan sa halip na takpan lang.",
+            "Isang salitang maraming beses na lumalabas sa PDF: PDF24 Creator o PDFgear, na kayang hanapin ito.",
+            "Mga ID card, scan, litrato at PDF sa iisang lugar: PhotoCleaner+. Puwede mo ring i-right-click ang file sa File Explorer at piliin ang “Linisin gamit ang PhotoCleaner+”.",
+            "Pati sa telepono: may Android app ang PhotoCleaner+, at gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account. May Android app din ang PDFgear."
+          ]
+        },
+        {
+          "h": "Dalawang paraan kung paano bumabalik ang nakatagong teksto",
+          "p": [
+            "Puwedeng maiwan sa file ang teksto kahit may itim na hugis na iginuhit sa ibabaw nito sa PDF. Maaaring mapili, makopya o mahanap ito ng kahit sino. Gumamit ng totoong redaction tool, saka subukan ang na-save na file: hanapin ang itinagong salita, at kopyahin ang bahaging iyon sa Notepad.",
+            "Minsan, nalalaman ang naka-blur o naka-pixelate na teksto. Naglathala ang security company na Bishop Fox ng libreng tool, ang Unredacter, na isa-isang hinuhulaan ang mga naka-pixelate na letra, at mga itim na bar lang ang inirerekomenda nito. Nagbababala rin ang TechSmith, ang gumagawa ng Snagit, na kayang baligtarin ng ilang tool ang blur at pixelation, at inirerekomenda nito ang mga solidong hugis nito. Sa ShareX, ang rectangle na may laman ang solidong pagpipilian."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang PhotoCleaner+",
+          "p": [
+            "Hindi ito kumukuha ng screenshot. Sa ibang tool ka kukuha at saka mo ipe-paste gamit ang Ctrl+V. Nasa Pro ang pag-save bilang PDF, pag-print at ang listahan ng mga salitang laging itatago; bilang larawan ang pag-save ng mga pahina sa libreng bersyon. Hindi na mapipili o mahahanap ang teksto sa na-save na PDF, dahil nagiging larawan ang bawat pahina. Hindi nito mabubuksan ang mga PDF na may password. Binabasa nito ang teksto gamit ang mga wikang naka-install sa Windows, kaya kapag may kulang na wika, may tekstong makakaligtaan, at hindi nito nahahanap ang lahat. Walang bersyon para sa Mac."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "I-install ang PhotoCleaner+ mula sa Microsoft Store at magbukas ng litrato o PDF, i-drop ito sa window, o mag-paste ng screenshot gamit ang Ctrl+V.",
+            "Tingnan ang mga iminungkahing mask. I-click ang isa para i-on o i-off ito, at takpan ang anumang nakaligtaan sa pamamagitan ng pagguhit.",
+            "I-click ang I-export, tingnan ang resulta, saka i-save, kopyahin o i-share ang kopya. Hindi nababago ang orihinal mo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ko tatakpan ng itim ang teksto sa screenshot sa Windows?",
+          "a": "Sa Snipping Tool, buksan ang screenshot at piliin ang Text actions > Quick redact para itago ang mga email at numero ng telepono. Para sa mga pangalan, card number o mukha, takpan ang mga ito ng hugis na may laman sa ShareX, o gamitin ang Snagit o PhotoCleaner+, na naghahanap ng mga ito. Mag-zoom in bago ka mag-share."
+        },
+        {
+          "q": "Ano ang libreng paraan para mag-redact ng PDF offline sa Windows?",
+          "a": "Parehong libre ang PDFgear at PDF24 Creator at sinasabing nananatili sa PC mo ang mga file. Inaalis ng PDFgear ang minarkahang nilalaman. Ginagawang larawan ng PDF24 ang mga pahinang ni-redact. Iba ang paraan ng website ng PDF24: doon, isang server sa Germany ang gumagawa ng tapos na file."
+        },
+        {
+          "q": "Kaya bang i-redact ng Snipping Tool ang lahat?",
+          "a": "Hindi. Ayon sa Microsoft, mga email address at numero ng telepono ang itinatago ng Quick redact. Kailangang mano-manong takpan ang mga pangalan, address, card number at mukha, o gamitan ng tool na naghahanap ng mga ito. Walang tool na nakakahanap ng lahat, kaya laging ikaw mismo ang tumingin sa larawan."
+        },
+        {
+          "q": "May redaction tool ba na gumagana sa parehong Windows at Android?",
+          "a": "Ginawa ang PhotoCleaner+ para magtago ng personal na impormasyon sa dalawa, sa mga litrato, screenshot at PDF. Gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account."
+        }
+      ]
+    },
+    "compare-floating-browsers-android": {
+      "app": "floatweb",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga floating browser para sa Android: 7 app at ang kaya na ng telepono mo",
+      "desc": "Pinaghambing ang Floating Apps, Overlays, Float Browser, Overlay Web, FloatWeb+, Orbit at Floating Browser, pati ang pop-up view ng Samsung at mga bubble ng Android 17: mga window, ad at bayad na bersyon.",
+      "intro": "Kung paminsan-minsan mo lang kailangan ng web page sa ibabaw ng ibang app, subukan ang mayroon na sa telepono mo: pop-up view sa Samsung Galaxy, o mga bubble sa Android 17. Kung paulit-ulit mong binubuksan ang parehong mga site at gusto mong bumalik ang bawat isa sa sarili nitong puwesto at laki, bagay ang FloatWeb+. Kung madalas kang mag-tap ng mga link sa chat at gusto mong basahin ang mga iyon mamaya, tingnan ang Orbit. Kung gusto mo rin ng lumulutang na calculator, notes o widget, higit pa sa browser ang nagagawa ng Floating Apps o Overlays.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatWeb+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, at ang tungkol sa Samsung at Android sa sariling mga page ng Samsung at Google, na lahat ay tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang listing. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Ilang page nang sabay-sabay",
+              "Natitiklop bilang",
+              "Naaaninag na window",
+              "Mga ad",
+              "Bayad na bersyon"
+            ],
+            "rows": [
+              [
+                "Floating Apps",
+                "10M+",
+                "Oo, ilang lumulutang na window",
+                "Naka-minimize, hindi nakasaad ang anyo",
+                "Oo",
+                "Oo",
+                "Oo, bilang hiwalay na bayad na app din"
+              ],
+              [
+                "Overlays",
+                "1M+",
+                "Oo, ilang lumulutang na window",
+                "Bubble",
+                "Oo",
+                "Oo",
+                "Pro"
+              ],
+              [
+                "Float Browser",
+                "500K+",
+                "Hindi nakasaad",
+                "Sa kaliwa o kanang gilid ng screen",
+                "Hindi nakasaad",
+                "Oo",
+                "Walang ipinapakita"
+              ],
+              [
+                "Overlay Web",
+                "100K+",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Oo",
+                "Mga in-app purchase"
+              ],
+              [
+                "FloatWeb+ (aming app)",
+                "1K+",
+                "Isang window sa libreng bersyon, mas marami sa Pro",
+                "Icon o title chip",
+                "Oo",
+                "Mayroon, pero hindi kailanman sa lumulutang na window",
+                "Pro"
+              ],
+              [
+                "Orbit",
+                "1K+",
+                "Oo, ilang link sa iisang bubble",
+                "Bubble",
+                "Hindi nakasaad",
+                "Oo",
+                "Premium at Pro"
+              ],
+              [
+                "Floating Browser - Multitask",
+                "500+",
+                "Oo, ilang bubble",
+                "Bubble",
+                "Oo, 50% hanggang 100%",
+                "Oo",
+                "Walang ipinapakita"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Parehong iilang site araw-araw: FloatWeb+. Bumubukas ulit ang bawat naka-save na site kung saan mo ito iniwan, at puwede kang maglagay ng site sa home screen na may sarili nitong icon.",
+            "Wiki, mapa o gabay ng laro sa ibabaw ng laro: FloatWeb+ o Floating Browser - Multitask. Parehong natitiklop ang page kapag kailangan mo ang buong screen.",
+            "Mga link mula sa chat na babasahin mamaya: Orbit. Kaya nitong tahimik na magbukas ng mga link sa bubble habang nananatili ka sa chat. Ayon sa listing nito, ipinapasa nito sa pangunahin mong browser ang mga login, bayad at download.",
+            "Higit pa sa browser: may kasamang mahigit 41 maliliit na app ang Floating Apps, gaya ng notes, calculator at PDF viewer. May dagdag na lumulutang na widget, shortcut at awtomatikong trigger ang Overlays.",
+            "Mga tap na tumatagos sa window papunta sa app sa ibaba: Overlays (click through) o FloatWeb+ (Ipasa ang mga tap).",
+            "Parehong listahan ng site sa Windows PC: may bersyon para sa Windows ang FloatWeb+. Pro feature ang pag-sync ng listahan.",
+            "Walang kailangang i-install: pop-up view ng Samsung, split screen o mga bubble ng Android 17, na inilalarawan sa ibaba."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatWeb+",
+          "p": [
+            "Isang lumulutang na window lang ang nananatiling bukas sa libreng bersyon at hanggang 5 site ang nase-save nito. Walang mga tab sa loob ng window at walang reader mode, at hindi ito ginawa para palitan ang pangunahin mong browser. May mga ad sa sariling mga screen ng app sa libreng bersyon; inaalis ng Pro ang mga ito. Malayong mas kaunti ang download nito kaysa sa Floating Apps o Overlays. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Ang kayang gawin ng telepono mo nang walang app",
+          "p": [
+            "Samsung Galaxy: buksan ang Recents, i-tap ang icon ng browser mo at piliin ang “Open in pop-up view”. Puwede mong ilipat at baguhin ang laki ng window, o i-minimize ito bilang lumulutang na icon. Ayon sa Samsung, hindi ito gumagana sa front screen ng Galaxy Z Fold at Z Flip.",
+            "Split screen: naghahati ang dalawang app sa screen, kaya walang lumulutang at bahagi lang ang nakukuha ng bawat isa. Sa mga Pixel phone, buksan ang mga kamakailang app, i-tap ang icon ng app at piliin ang “Split screen”. Hindi lahat ng app ay sinusuportahan ito.",
+            "Mga bubble ng Android 17: pindutin nang matagal ang icon ng app at piliin ang opsyong bubble. Bubukas ang app sa lumulutang na window, at puwede kang magkaroon ng hanggang lima. Kapag nag-tap ka sa labas nito, liliit ito bilang icon, kaya hindi nananatiling bukas ang page habang ginagamit mo ang app sa ibaba. Ayon sa Google, nauna ito sa Pixel, at sumunod ang ibang telepono sa loob ng 2026.",
+            "Sa tatlong ito, pumapasok sa window ang buong browser, kasama ang address bar at mga button nito. Mas maraming puwang para sa page ang iniiwan ng floating browser at natatandaan nito ang mga site mo."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatWeb+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatWeb+ mula sa Google Play at i-tap ang “Magdagdag ng site” para maglagay ng web address.",
+            "I-tap ang site at payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi. Bubukas ang site sa lumulutang na window.",
+            "I-drag ang title bar para ilipat ito at ang sulok para baguhin ang laki nito. I-tap ang ⌄ para itago ang title bar o i-minimize ang window bilang icon o title chip."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang floating browser para sa Android?",
+          "a": "Depende ito sa binubuksan mo. Para sa mga site na binabalikan mo araw-araw, may listahan ang FloatWeb+ at natatandaan nito ang bawat window. Para sa mga link na gusto mong basahin mamaya, iniipon ng Orbit ang mga iyon sa isang bubble. Para sa hanay ng mga lumulutang na tool na may kasamang browser, tingnan ang Floating Apps o Overlays."
+        },
+        {
+          "q": "Paano ko mapapanatiling bukas ang isang website sa ibabaw ng ibang app sa Android?",
+          "a": "Gumamit ng floating browser gaya ng FloatWeb+, o sa Samsung Galaxy, buksan ang browser mo sa pop-up view mula sa Recents. Kailangan ng floating browser ang permission na “Ipakita sa ibabaw ng ibang app”. Nagpapalutang din ng app ang mga bubble ng Android 17, pero natitiklop ang mga ito kapag nag-tap ka sa labas."
+        },
+        {
+          "q": "May floating browser ba na gumagana sa parehong Android at Windows?",
+          "a": "May Android app at Windows app ang FloatWeb+. Sa Pro, nasi-sync ang mga naka-save mong site sa pagitan ng dalawa gamit ang sarili mong Google Drive. Nananatili sa bawat device ang mga pag-sign in at posisyon ng window."
+        },
+        {
+          "q": "Bakit hindi lumalabas ang floating browser ko sa ibabaw ng ibang app?",
+          "a": "Kadalasan, naka-off ang permission na “Ipakita sa ibabaw ng ibang app”. I-on ito para sa app sa Settings ng telepono mo. May ilang Android Go phone na mababa ang memory na talagang hindi ito pinapayagan, at hindi gumagana roon ang mga floating browser."
+        }
+      ]
+    },
+    "compare-always-on-top-browsers-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Paano panatilihing laging nasa itaas ang isang web page sa Windows: 7 paraan na pinaghambing",
+      "desc": "Pinaghambing ang PowerToys, picture-in-picture ng browser, FloatWeb+, Flōt, Overlay Browser, Transparent Browser at WindowTop: ano ang nananatili sa itaas, opacity, click-through at gastos.",
+      "intro": "Kung gusto mong manatili sa itaas ang browser na ginagamit mo na, i-install ang Microsoft PowerToys at pindutin ang Win+Ctrl+T. Libre ito. Kung gusto mo lang manood ng video, sapat na ang picture-in-picture button ng browser mo at walang kailangang i-install. Kung gusto mong nasa sarili nilang maliliit na window ang ilang site, naaaninag o tinatagusan ng mga click, piliin ang FloatWeb+. Para sa wiki sa ibabaw ng laro, doon ginawa ang Overlay Browser.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatWeb+, isa sa mga tool sa ibaba. Galing ang impormasyon tungkol sa iba sa mga help page ng Microsoft, sa mga Microsoft Store listing at sa sariling website o GitHub page ng bawat tool, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa alpabeto."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Ano ang nananatili sa itaas",
+              "Naaaninag",
+              "Tumatagos ang mga click",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "Picture-in-picture ng browser (Chrome, Edge, Firefox, Opera)",
+                "Ang video lang",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Libre, nasa browser na"
+              ],
+              [
+                "FloatWeb+ (aming app)",
+                "Kahit anong website sa sarili nitong window, kapag in-on mo ang “Laging nasa itaas”",
+                "Oo, hanggang 30%",
+                "Oo",
+                "May libreng bersyon, at may bayad na Pro"
+              ],
+              [
+                "Flōt",
+                "Isang website",
+                "Oo",
+                "Oo",
+                "Open source"
+              ],
+              [
+                "Overlay Browser",
+                "Mga website sa mga tab, nakalista para sa bawat laro",
+                "Oo",
+                "Hindi nakasaad",
+                "Libre, open source"
+              ],
+              [
+                "PowerToys Always On Top",
+                "Kahit anong window, pati ang sarili mong browser",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Libre, mula sa Microsoft"
+              ],
+              [
+                "Transparent Browser",
+                "Mga website sa mga tab",
+                "Oo, hanggang 10%",
+                "Hindi nakasaad",
+                "Libre na may mga ad, at may bayad na Pro"
+              ],
+              [
+                "WindowTop",
+                "Kahit anong window, pati ang sarili mong browser",
+                "Oo",
+                "Oo",
+                "Libre para sa personal na gamit mula sa website nito, at may bayad na Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Ang karaniwan mong browser kasama ang mga tab, password at extension nito: PowerToys, o WindowTop kung gusto mo ring maaninag ang window.",
+            "Isang video habang nagtatrabaho ka: picture-in-picture. Sa Edge, itapat ang pointer sa video at i-click ang icon. Sa Chrome, i-click ang media control icon sa kanang itaas at piliin ang “Enter picture-in-picture”.",
+            "Ilang site, bawat isa sa sarili nitong maliit na window: FloatWeb+. Bumubukas ulit ang bawat isa sa huli nitong posisyon, laki at opacity, at puwedeng itiklop bilang icon o title chip. Kailangan ng Pro para magbukas ng higit sa isa nang sabay-sabay.",
+            "Page na nakapatong sa dokumento mo habang nagta-type ka: FloatWeb+, Flōt o WindowTop. Puwedeng maaninag ang tatlong ito at tagusan ng mga click.",
+            "Wiki o mapa sa ibabaw ng laro: naipapakita at naitatago ang Overlay Browser gamit ang isang key at may hiwalay itong listahan ng mga site para sa bawat laro.",
+            "Parehong listahan ng site sa telepono mo: may Android app din ang FloatWeb+. Pro feature ang pag-sync ng listahan."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatWeb+",
+          "p": [
+            "Mga website lang ang pinapanatili nito sa itaas, hindi ang ibang program. Hiwalay na browser ito, kaya mag-sa-sign in ka ulit sa mga site, at wala roon ang mga bookmark, naka-save na password at extension ng karaniwan mong browser. Walang mga tab ang window. Isang window ang nananatiling bukas sa libreng bersyon at hanggang 5 site ang nase-save nito. Walang bersyon para sa Mac."
+          ]
+        },
+        {
+          "h": "Dalawang bagay na dapat malaman muna",
+          "p": [
+            "Puwedeng takpan ng mga full-screen na laro ang lahat. Ayon mismo sa listing ng Overlay Browser, maaaring itago ng mga larong nasa exclusive full-screen mode ang kahit anong window, at iminumungkahi nitong itakda ang laro sa borderless windowed mode.",
+            "Madalas imungkahi ng mga lumang gabay ang Glass Browser, isang libreng browser sa GitHub na naaaninag. Hulyo 2018 pa ang pinakabagong pagbabagong nakalista roon. Hinihiling ng gumawa ng Flōt na huwag mag-type ng password dito o gamitin ito sa banking, dahil pinapatay nito ang ilang proteksyon sa web. Para sa mga site kung saan ka nagsa-sign in, gumamit ng ibang tool."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatWeb+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatWeb+ mula sa Microsoft Store, i-type ang address ng website at i-click ang Idagdag.",
+            "I-click ang site. Bubukas ito sa sarili nitong window.",
+            "I-click ang ⋮ at piliin ang “Laging nasa itaas”. Nasa parehong menu ang Opacity at “Paglusot ng click”, at itinatago ng ⌄ ang title bar o itinitiklop ang window."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ko mapapanatiling laging nasa itaas ang isang browser window sa Windows 11?",
+          "a": "I-install ang Microsoft PowerToys, i-click ang browser window at pindutin ang Win+Ctrl+T. Pindutin ulit ito para alisin sa pagka-pin ang window. Kung isang site lang sa maliit na window ang gusto mo sa halip na ang buong browser, gumamit ng floating browser gaya ng FloatWeb+."
+        },
+        {
+          "q": "May transparent na browser ba para sa Windows na tinatagusan ng click?",
+          "a": "Parehong may naaaninag na web window na may click-through mode ang FloatWeb+ at Flōt. Ganoon din ang ginagawa ng WindowTop para sa browser na ginagamit mo na. Sa FloatWeb+, ino-off mo ang click-through mula sa title bar ng window o sa system tray."
+        },
+        {
+          "q": "Paano ko mapapanatiling nakikita ang isang AI chat o dashboard habang nagtatrabaho?",
+          "a": "Para sa mga video ang picture-in-picture, kaya gumamit ng tool na pinapanatili sa itaas ang buong page. Pini-pin ng PowerToys ang browser window mo. Binubuksan ng FloatWeb+ ang page sa sarili nitong maliit na window at ibinabalik ito sa parehong puwesto sa susunod."
+        },
+        {
+          "q": "Puwede ba akong magpakita ng website sa ibabaw ng full-screen na laro?",
+          "a": "Kadalasan, kung tumatakbo ang laro sa borderless windowed mode. Sa exclusive full-screen mode, maaaring takpan ng laro ang lahat ng ibang window. Ginawa para sa mga laro ang Overlay Browser, at ganito rin ang limitasyon nito. Borderless windowed mode ang iminumungkahi ng listing nito."
+        }
+      ]
+    },
+    "compare-autostart-apps-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Mga app na nagbubukas ng ibang app sa pag-start ng Android: 7 pinaghambing para sa telepono, screen ng kotse at kiosk",
+      "desc": "Pinaghambing ang AutoStart App Manager, AutoStart+, Boot Apps, Fully Kiosk, MacroDroid, OnStartApps at Tasker: pagbubukas ng app pagkatapos mag-reboot o kapag nagising ang screen, gamit sa kiosk, mga ad at gastos.",
+      "intro": "Kung gusto mong bumukas ang ilang app pagkatapos ng bawat restart nang walang bayad, magsimula sa AutoStart App Manager: ayon sa listing nito, libre ang pagbubukas sa startup at walang limitasyon sa dami ng app. Para sa head unit ng kotse na natutulog sa halip na mag-restart, piliin ang AutoStart+, na may Car mode para mismo roon. Para sa tablet sa dingding na isang app lang ang dapat ipakita at wala nang iba, gamitin ang Fully Kiosk Browser. Kung isang hakbang lang sa mas mahabang routine ang pagbubukas ng app, gamitin ang MacroDroid o Tasker.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng AutoStart+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing at sa sarili nilang mga help page, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin, at ayon sa alpabeto kapag pareho ang bilang ng download."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Ano ang puwedeng magbukas sa mga app",
+              "Ilang app nang sunod-sunod",
+              "Mga ad",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "MacroDroid",
+                "10M+",
+                "Startup, pag-on ng screen, Bluetooth, oras at marami pang trigger",
+                "Oo, ikaw ang bumubuo ng mga hakbang",
+                "Mayroon, inaalis sa Pro",
+                "Libre para sa hanggang 5 macro, isang beses na bayad na Pro"
+              ],
+              [
+                "Tasker",
+                "1M+",
+                "Startup at marami pang ibang event",
+                "Oo, ikaw ang bumubuo ng mga hakbang",
+                "Wala",
+                "May bayad, may 7 araw na trial"
+              ],
+              [
+                "Fully Kiosk Browser",
+                "500K+",
+                "Startup",
+                "Isang pangunahing app sa Single App Mode; pang-eksperimento pa ang higit doon",
+                "Wala",
+                "Libre, na may bayad na PLUS license para sa mga kiosk feature"
+              ],
+              [
+                "AutoStart App Manager",
+                "100K+",
+                "Startup, unang pag-unlock, itinakdang oras, pag-charge, Wi-Fi",
+                "Oo",
+                "Mayroon, inaalis sa Premium",
+                "Libre ang startup; kailangan ng Premium ang ibang trigger"
+              ],
+              [
+                "Boot Apps",
+                "100K+",
+                "Startup",
+                "Oo",
+                "Oo",
+                "Libre"
+              ],
+              [
+                "AutoStart+ (aming app)",
+                "10K+",
+                "Startup; paggising ng screen gamit ang Car mode",
+                "Oo, sa Pro",
+                "Oo, sa libreng bersyon",
+                "Libreng bersyon para sa 1 app, at may bayad na Pro"
+              ],
+              [
+                "OnStartApps",
+                "10K+",
+                "Startup, pag-on ng screen, pag-unlock",
+                "Hindi nakasaad",
+                "Wala",
+                "Libre"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Telepono o tablet, maraming app, walang bayad: AutoStart App Manager o Boot Apps. Parehong may mga ad.",
+            "Head unit ng kotse na natutulog kapag pinatay mo ang makina: AutoStart+. Binubuksan ng Car mode ang mga app mo kapag nagising ang screen matapos itong naka-off nang 3 minuto o higit pa, kaya hindi ulit bubukas ang mga ito sa sandaling pag-off lang ng screen. Kaya ring magbukas ng mga app ng OnStartApps kapag nag-on ang screen.",
+            "Mabagal na device na kailangan ng oras pagkatapos mag-start: kayang maghintay ng AutoStart App Manager sa pagitan ng mga app. Kaya rin iyon ng AutoStart+ sa Pro, at may hakbang na paghihintay ang MacroDroid at Tasker.",
+            "Home dashboard o tablet sa tindahan na dapat manatili sa isang app: Fully Kiosk Browser. Puwede itong maging Home app at i-lock ang screen sa isang app gamit ang PIN.",
+            "Android TV box: AutoStart App Manager o OnStartApps. Binabanggit ang Android TV sa parehong listing. Ginawa ang AutoStart+ para sa mga telepono, tablet at head unit ng kotse.",
+            "Magbukas ng app kapag kumonekta ang Bluetooth o kapag dumating ka sa isang lugar: MacroDroid o Tasker."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang AutoStart+",
+          "p": [
+            "Isang app ang binubuksan ng libreng bersyon pagkatapos mag-restart, samantalang ilan ang binubuksan ng AutoStart App Manager at Boot Apps nang libre. Kailangan ng Pro ang paghihintay bago magbukas at ang launch banner. Walang trigger ang AutoStart+ para sa itinakdang oras, pag-charge, Wi-Fi o Bluetooth. Hindi nito nila-lock ang tablet sa isang app, at hindi ito ginawa para sa Android TV. May mga ad ang libreng bersyon; inaalis ng Pro ang mga ito."
+          ]
+        },
+        {
+          "h": "Ang pinapayagan ng Android, kahit aling app ang piliin mo",
+          "p": [
+            "Mula Android 10, hindi puwedeng kusang magbukas ng screen ang app na nasa background. Isa sa mga eksepsyon ang “Ipakita sa ibabaw ng ibang app”, kaya hinihingi ito ng karamihan ng startup app. Accessibility service naman ang ginagamit ng OnStartApps.",
+            "Sa device na may PIN, pattern o password, nagsisimulang gumana ang ganitong mga app pagkatapos ng unang pag-unlock, hindi sa lock screen. Para sa dashboard o kiosk tablet, mawawala ang paghihintay na iyon kapag itinakda sa None ang screen lock. Gawin lang ito kung ligtas na magamit ng kahit sino ang tablet.",
+            "May sariling dagdag na harang ang ilang brand. Sa mga Xiaomi, OPPO, vivo at HUAWEI phone, maaaring kailangan mo ring payagan ang startup app sa Autostart screen ng telepono. Walang app na makapangangako ng parehong resulta sa bawat device, kaya mag-restart nang isang beses at tingnan.",
+            "Iba ang Home app: ang system mismo ang nagbubukas nito. Kaya hinihiling ng mga kiosk app na maging Home app, at ito ang mas mabuting paraan kapag dapat laging bumalik ang tablet sa parehong screen."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa AutoStart+",
+          "p": [],
+          "steps": [
+            "I-install ang AutoStart+ mula sa Google Play at piliin ang app na gusto mong buksan.",
+            "Payagan ang “Ipakita sa ibabaw ng ibang app”. Sa head unit ng kotse na natutulog, i-on din ang Car mode.",
+            "I-tap ang “Subukan ngayon” para masubukan ito nang hindi nagre-restart. Pagkatapos ay mag-restart nang isang beses at i-unlock ang device para makita ang totoong resulta."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang app para awtomatikong magbukas ng mga app pagkatapos mag-reboot sa Android?",
+          "a": "Depende ito sa device. Para sa ilang app sa telepono nang libre, subukan ang AutoStart App Manager. Para sa head unit ng kotse na natutulog sa halip na mag-restart, may Car mode ang AutoStart+. Para sa tablet na naka-lock sa isang app, gamitin ang Fully Kiosk Browser."
+        },
+        {
+          "q": "Kaya bang magbukas ng app ng Android sa startup nang walang ini-install?",
+          "a": "Walang pangkalahatang setting para dito ang Android. May sariling autostart list ang ilang unit ng kotse, kaya tingnan muna ang settings ng unit. Kung wala, kailangan mo ng startup app, o ng launcher o kiosk app na itatakda mo bilang Home app."
+        },
+        {
+          "q": "Bakit hindi bumubukas ang navigation app ko kapag pinaandar ko ang kotse?",
+          "a": "Maaaring nagigising lang mula sa sleep ang head unit mo sa halip na mag-restart, at walang ginagawa sa ganoong pagkakataon ang app na sa startup lang tumutugon. Gumamit ng tumutugon sa pag-on ng screen, gaya ng AutoStart+ na may Car mode o OnStartApps."
+        },
+        {
+          "q": "Paano ko mapapabuksan sa tablet sa dingding ang dashboard ko pagkatapos mawalan ng kuryente?",
+          "a": "Kailangan munang kusang mag-on ang tablet, at nakadepende iyon sa device. Pagkatapos niyon, kayang sumabay ng Fully Kiosk Browser sa pag-start ng tablet at magpakita ng web dashboard. Kung karaniwang app ang dashboard mo, gamitin ang Single App Mode ng Fully o isang startup app, at itakda sa None ang screen lock kung ligtas itong gawin."
+        }
+      ]
+    },
+    "compare-screen-rotation-apps-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga screen rotation app para sa Android: 6 na app, panuntunan kada app at mga tablet na Android 16",
+      "desc": "Pinaghambing ang Rotate+, Rotation, Rotation Control, Screen Orientation Control at Screen Orientation & Rotation: alin ang nagtatakda ng orientation kada app, alin ang gumagana sa mga tablet na Android 16, at ano ang libre.",
+      "intro": "Kung gusto mo ng mga panuntunan para sa maraming app nang walang bayad, piliin ang Screen Orientation & Rotation: libre ito na may mga ad at walang bayad na bersyon. Para sa tablet na Android 16 o nakabukang foldable, pumili ng app na nagsasabi kung paano ito gumagana roon: Rotate+ o Screen Orientation & Rotation. Piliin ang Rotate+ kung gusto mo rin ng isang panuntunan para sa buong kategorya gaya ng mga laro, o ng ibang orientation sa mga itinakdang oras o kapag nakatiklop ang foldable. Sa Samsung Galaxy phone, tingnan muna ang built-in na Routines bago ka mag-install ng kahit ano.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng Rotate+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang listing. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin, at ayon sa alpabeto kapag pareho ang bilang ng download. Halos magkapareho ang pangalan ng dalawa sa mga app, kaya isinama namin ang gumawa."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Orientation kada app",
+              "Mga tablet na Android 16",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "Rotation Control (org.crape)",
+                "10M+",
+                "Walang nakasaad sa listing",
+                "Hindi nakasaad; huling na-update noong Oktubre 2023",
+                "Libre"
+              ],
+              [
+                "Rotation Control: Auto Rotate (snowlife01)",
+                "1M+",
+                "Oo, at ayon sa kategorya",
+                "Hindi nakasaad",
+                "2 araw na trial, saka isang beses na bayad"
+              ],
+              [
+                "Rotation: Orientation Manager",
+                "1M+",
+                "Oo",
+                "Hindi nakasaad",
+                "Libre na may mga ad, at may bayad na Premium"
+              ],
+              [
+                "Screen Orientation Control",
+                "1M+",
+                "Oo",
+                "Maaaring hindi umepekto ang mga setting nito sa ilan sa mga ito",
+                "Libre na may mga ad"
+              ],
+              [
+                "Screen Orientation & Rotation",
+                "100K+",
+                "Oo",
+                "Gumagana ang apat na lock mode, gamit ang setting ng system",
+                "Libre na may mga ad"
+              ],
+              [
+                "Rotate+ (aming app)",
+                "5K+",
+                "Oo, at ayon sa kategorya sa Pro",
+                "Gumagana, gamit ang setting ng system",
+                "Libreng bersyon na may mga ad at 1 panuntunan ng app, at may bayad na Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Iba-ibang orientation para sa maraming app, nang libre: Screen Orientation & Rotation o Screen Orientation Control.",
+            "Tablet o foldable na may Android 16 o mas bago: Rotate+ o Screen Orientation & Rotation.",
+            "Isang panuntunan para sa lahat ng laro o lahat ng video app, pati ang mga i-install mo pa lang: Rotate+ sa Pro, o Rotation Control: Auto Rotate.",
+            "Walang accessibility permission: hindi ito ginagamit ng Screen Orientation & Rotation. Sa Rotate+, puwedeng Access sa paggamit ang gamitin sa halip.",
+            "Pati ang lock screen: kaya itong itakda ng Rotation Control: Auto Rotate at Rotation gamit ang accessibility permission. May opsyon para dito ang Rotate+.",
+            "Pagbabasa sa kama: kayang i-lock sa patayo ng bawat app sa talahanayan. Lahat maliban sa Rotation Control (org.crape) at Rotation ay naglilista rin ng mga mode para sa paghiga nang patagilid.",
+            "Pag-ikot bilang isang hakbang ng mas malaking routine: may Force Screen Rotation na action ang MacroDroid at kaya nitong patakbuhin ito kapag bumukas ang isang app."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang Rotate+",
+          "p": [
+            "Isang panuntunan ng app ang mayroon sa libreng bersyon. Bahagi ng Pro ang mas maraming panuntunan, mga panuntunan sa kategorya, mga kondisyon, ang floating button, at ang mga tile ng Mabilisang Setting, widget at app shortcut. May mga panuntunan kada app, tile, widget at floating control ang Screen Orientation & Rotation nang walang bayad na bersyon. Mas bago rin ang Rotate+ at malayong mas kaunti ang download kaysa sa iba. May mga ad ang libreng bersyon; inaalis ng Pro ang mga ito."
+          ]
+        },
+        {
+          "h": "Ang hindi maipapangako ng kahit anong rotation app",
+          "p": [
+            "Gumagana ang karamihan ng mga app na ito sa pamamagitan ng paglalagay ng napakaliit na invisible na window na humihingi ng orientation sa Android. Kaya puwedeng magmukhang banat, putol o mahirap gamitin nang pahiga ang app na ginawa para sa patayo lang. Galing iyon sa app, hindi sa rotation app.",
+            "Sa Android 16 at mas bago, hindi pinapansin ng mga display na hindi bababa sa 600dp ang lapad sa mas maikling gilid, na ang ibig sabihin ay karamihan ng tablet at nakabukang foldable, ang mga orientation request mula sa mga app na na-update para sa Android 16. Doon, kailangang baguhin ng rotation app ang rotation setting ng system sa halip. Hindi apektado ang karamihan ng telepono.",
+            "May maganda rin itong dulot. Sa mga tablet na iyon, kusa nang pinupuno ng mga na-update na app na dating nananatiling patayo ang screen kapag pahiga, kaya baka auto-rotate lang ang kailangan mo. Eksepsyon ang mga laro at puwede pa ring panatilihin ang sarili nilang orientation. Puwede ring mag-opt out muna ang mga gumagawa ng app.",
+            "May ilang screen ng system na pinapanatili ang sarili nilang orientation anuman ang piliin mo."
+          ]
+        },
+        {
+          "h": "Subukan muna ang mga built-in na opsyong ito",
+          "p": [
+            "Quick Settings: i-off ang auto-rotate at ipihit ang telepono. Sa maraming telepono, may lalabas na maliit na rotate button, at sa isang tap ay iikot ang screen para sa pagkakataong iyon lang.",
+            "Samsung Galaxy: sa Modes and Routines, gumawa ng routine na may App opened bilang kondisyon at Display > Screen orientation bilang action. Inilalarawan ito ng mga gabay mula sa BGR at Android Police. Hindi pa namin nasusuri kung kaya nitong paikutin ang app na ginawa para sa patayo lang.",
+            "Mga tablet at foldable na may menu para sa aspect ratio ng app: sa ilang device na may Android 14 o mas bago, puwede mong itakda ang app sa full screen sa settings. Hugis ng app ang binabago nito, hindi ang direksyon ng screen, pero kaya nitong alisin ang mga itim na bar sa gilid."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa Rotate+",
+          "p": [],
+          "steps": [
+            "I-install ang Rotate+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
+            "I-tap ang Pahiga, Patayo o ibang mode. Agad itong umeepekto sa buong telepono.",
+            "Para sa isang app lang, magdagdag ng panuntunan sa “Mga panuntunan ng app”, payagan ang Access sa paggamit o Accessibility kapag hiningi, at buksan ang app na iyon para tingnan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ko mapipilit na maging pahiga ang app na sa portrait lang gumagana?",
+          "a": "Gumamit ng rotation app na nangingibabaw sa sariling orientation ng app, gaya ng Rotate+, Screen Orientation Control o Screen Orientation & Rotation, at itakda ang app na iyon sa pahiga. Gumagana ito sa karamihan ng app, pero maaaring magmukhang mali ang layout dahil hindi ginawa ang app para doon."
+        },
+        {
+          "q": "Bakit tumigil sa paggana ang rotation app ko sa tablet pagkatapos ng Android 16?",
+          "a": "Hindi pinapansin ng malalaking screen na may Android 16 o mas bago ang request na ginagamit ng karamihan ng rotation app. Tingnan kung may mode ang app mo na gumagamit ng rotation setting ng system. Kusang lumilipat doon ang Rotate+, at sinasabi ng Screen Orientation & Rotation na ganoon gumagana ang apat na lock mode nito."
+        },
+        {
+          "q": "Ano ang pinakamagandang libreng app para itakda ang pag-ikot ng screen para sa bawat app?",
+          "a": "Para sa maraming app nang walang gastos, subukan ang Screen Orientation & Rotation o Screen Orientation Control. Parehong libre ang mga ito na may mga ad. Libre ang Rotate+ para sa isang panuntunan ng app at kailangan ng Pro para sa higit pa."
+        },
+        {
+          "q": "Puwede ko bang panatilihing pahiga ang head unit ng kotse?",
+          "a": "Kadalasan, oo. Itakda ang pahiga para sa buong device gamit ang rotation app at hayaan itong magsimula kapag nag-start ang unit. Kung may app pa ring bumubukas nang patagilid, magdagdag ng panuntunan para sa app na iyon. Malaki ang pagkakaiba-iba ng mga head unit, kaya subukan ito sa mga app na ginagamit mo habang nakaparada."
+        }
+      ]
+    },
+    "compare-volume-booster-apps-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga volume booster app para sa Android: 8 app at ang talagang kaya nilang gawin",
+      "desc": "Pinaghambing ang Volume Booster GOODEV, EZ Booster, Music Volume EQ, Flat Equalizer, Precise Volume, Wavelet, VolumeBooster+ at Sound Amplifier ng Google: boost, limiter, equalizer at mga ad.",
+      "intro": "Kung mahihinang video o mahinang speaker ng telepono ang problema, pumili ng app na ginawa para mag-boost. Simple lang ang Volume Booster GOODEV, at may dagdag na limiter ang VolumeBooster+ at kulay na nagbababala kapag tumataas na ang level. Kung mas magandang tunog sa headphones ang pangunahin mong gusto, mas bagay ang equalizer gaya ng Wavelet o Music Volume EQ. Kung mahirap intindihin ang pagsasalita sa headphones, subukan muna ang libreng Sound Amplifier ng Google. Walang app na kayang magpatunog sa speaker nang mas malakas kaysa sa kaya ng hardware nito.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng VolumeBooster+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang listing. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Para saan ginawa",
+              "Nakasaad na maximum",
+              "Limiter",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "Sound Amplifier (Google)",
+                "100M+",
+                "Mas malinaw na pagsasalita at media, kailangan ng headphones",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Libre, walang ad"
+              ],
+              [
+                "Volume Booster GOODEV",
+                "50M+",
+                "Simpleng boost para sa speaker o headphones",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Libre, may mga ad"
+              ],
+              [
+                "Volume Booster - Sound Booster (EZ Booster)",
+                "50M+",
+                "Boost na may mga level sa isang tap at kontrol sa musika",
+                "200%",
+                "Hindi nakasaad",
+                "Libre na may mga ad, may in-app purchase"
+              ],
+              [
+                "Music Volume EQ",
+                "50M+",
+                "10-band na equalizer na may loudness effect",
+                "Hindi nakasaad",
+                "Oo",
+                "Libre na may mga ad, Premium sa subscription o isang beses na bayad"
+              ],
+              [
+                "Flat Equalizer",
+                "10M+",
+                "10-band na equalizer na may volume slider",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Libre na may mga ad, may in-app purchase"
+              ],
+              [
+                "Precise Volume 2.0",
+                "5M+",
+                "Mas pinong hakbang ng volume, equalizer at automation",
+                "Hindi nakasaad",
+                "Oo",
+                "Libre na may mga ad, Pro nang walang subscription"
+              ],
+              [
+                "Wavelet",
+                "5M+",
+                "Pagtatama ng tunog ng headphone at equalizer",
+                "Walang volume boost sa listing",
+                "Oo",
+                "Libre nang walang ad, may in-app purchase"
+              ],
+              [
+                "VolumeBooster+ (aming app)",
+                "10K+",
+                "Boost na may limiter at mga kulay para sa kaligtasan",
+                "225% (+15 dB), nasa Pro ang buong saklaw",
+                "Mayroon, laging naka-on",
+                "Libre na may mga ad, Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Basta mas malakas, na kaunti lang ang kontrol: Volume Booster GOODEV. Tahasan ding sinasabi ng listing nito na may ilang user na nag-ulat ng nasirang speaker at earphones, kaya itaas ito nang dahan-dahan.",
+            "Mas malakas, na may babala bago ito maging sobrang lakas: VolumeBooster+. Sa isang tap, itinataas nito ang volume ng device mo saka idinadagdag ang boost, at may marka ang level na Ligtas, Mag-ingat o Delikado.",
+            "Pag-adjust ng boost habang nakabukas ang video o laro: may lumulutang na panel ang VolumeBooster+. May widget at mga kontrol sa notification ang EZ Booster.",
+            "Mas magandang tunog sa headphone, hindi lang mas malakas: Wavelet, na may mahigit 5,000 AutoEq profile, o Music Volume EQ at Flat Equalizer para sa 10-band na equalizer.",
+            "Ibang sound preset para sa bawat app: Music Volume EQ Premium, o ang app automation sa Precise Volume Pro.",
+            "Masyadong malaki ang pagitan ng dalawang volume level: Precise Volume.",
+            "Mahirap intindihin ang pagsasalita sa headphones: Sound Amplifier. Kaya nitong bawasan ang ingay at palakasin ang mahihinang tunog, at kailangan nito ng headphones."
+          ]
+        },
+        {
+          "h": "Ang kaya at hindi kaya ng volume booster",
+          "p": [
+            "Pinalalakas ng booster ang audio signal bago ito umabot sa speaker. Hindi nito dinadagdagan ang power ng mismong speaker. Pinakamalaki ang nadaragdag sa mahihinang recording, podcast at usapan, dahil may natitira pang espasyo para lumakas.",
+            "Kaunti ang nadaragdag sa tunog na malakas na. Kino-compress ng sariling loudness effect ng Android ang anumang lalampas sa maximum, kaya puwedeng maging flat o mag-distort pa ang malakas na musika. Kinokontrol ng limiter ang mga peak, pero hindi nito kayang lumikha ng mas malakas na tunog kaysa sa kayang i-play ng telepono.",
+            "Hindi iisa ang sukatan ng mga porsiyento. Hindi ibig sabihin na mas malakas ang 225% sa isang app kaysa sa 200% sa iba."
+          ]
+        },
+        {
+          "h": "Alagaan ang speaker at pandinig mo",
+          "p": [
+            "Kung may naririnig kang kaluskos o distortion, hinaan agad ang level. Maaaring ibig sabihin nito na sobra nang napipilit ang speaker.",
+            "Ayon sa World Health Organization, puwede kang makinig sa 80 dB nang hanggang 40 oras sa isang linggo, pero sa 90 dB ay mga apat na oras lang. Payo rin nito na huwag lumampas sa 60% ng maximum ang volume ng device. Kapag gumagamit ng booster at headphones, gamitin ang pinakamaliit na boost na sapat na at magpahinga paminsan-minsan."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang VolumeBooster+",
+          "p": [
+            "Malayong mas kaunti ang download nito kaysa sa ibang app dito. May mga ad ang libreng bersyon, at bahagi ng Pro ang buong 225% na saklaw at ang lahat ng AutoEQ headphone profile. May 5 band ang equalizer, samantalang 10 ang nasa Music Volume EQ, Flat Equalizer at Precise Volume. Mas maraming headphone profile ang nakalista sa Wavelet. Wala itong hiwalay na preset para sa bawat app. Sa mga teleponong kailangan ng compatibility mode, hindi lumalakas ang ilang video app at browser. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa VolumeBooster+",
+          "p": [],
+          "steps": [
+            "I-install ang VolumeBooster+ mula sa Google Play at i-tap ang Magsimula. Tataas ang volume ng device mo at mag-o-on ang boost sa 150%.",
+            "I-play ang video o kantang masyadong mahina, at pumili ng mas mababa o mas mataas na level habang binabantayan ang mga kulay na Ligtas, Mag-ingat at Delikado.",
+            "Kung hindi ito lumakas, buksan ang built-in na tulong. Tinitingnan nito ang volume ng device mo at kaya nitong lumipat sa compatibility mode."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang volume booster app para sa Android?",
+          "a": "Depende ito sa problema. Para sa karaniwang boost, simple at marami ang gumagamit ng Volume Booster GOODEV. Para sa boost na may limiter, mga kulay para sa kaligtasan at lumulutang na panel, piliin ang VolumeBooster+. Para sa kalidad ng tunog sa headphone, piliin ang Wavelet o Music Volume EQ."
+        },
+        {
+          "q": "Puwede bang masira ng volume booster ang speaker ng telepono o ang pandinig ko?",
+          "a": "Oo, puwedeng makasama sa dalawa ang sobrang lakas na tunog. Itaas ang level nang paunti-unti, hinaan ito sa sandaling mag-distort ang tunog, at iwasan ang matagal na pakikinig sa malakas na volume sa headphones. Nakakatulong ang limiter laban sa distortion, pero hindi nito ginagawang ligtas sa tainga mo ang malakas na level."
+        },
+        {
+          "q": "Paano ko mapapalakas ang Android phone ko nang walang app?",
+          "a": "Itaas ang media volume habang may nagpe-play, at tingnan kung walang tumatakip sa speaker. Kung may Bluetooth headphones, itaas din ang volume sa headphones. Sa Samsung phone na may headphones, tingnan ang Settings > Sounds and vibration > Volume > More options > Media volume limit."
+        },
+        {
+          "q": "Pinalalakas ba ng mga volume booster ang mga tawag sa telepono?",
+          "a": "Huwag umasa rito. Ginawa ang mga app na ito para sa musika, video at laro, at sinasabi ng listing ng GOODEV na hindi ito para sa mga tawag. Itaas na lang ang call volume gamit ang mga volume button habang may tawag."
+        }
+      ]
+    },
+    "compare-floating-calculator-apps-android": {
+      "app": "floatcalc",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga floating calculator app para sa Android: 8 app, converter, ad at built-in na opsyon",
+      "desc": "Pinaghambing ang FloatCalc+, MiniCalculator, QuickCalc, FloatCalculator, Floating Apps at tatlo pa: alin ang nagko-convert ng currency, alin ang walang ad, at kailan sapat na ang sariling pop-up window ng telepono mo.",
+      "intro": "Pinapanatili ng lahat ng walong app ang calculator sa ibabaw ng app na ginagamit mo. Para mag-convert ng presyo at unit sa parehong window, piliin ang FloatCalc+ o FloatCalculator. Para sa calculator na ganap na libre at walang ad, piliin ang Floating Calculator: Popup. Para sa mga scientific function, piliin ang QuickCalc, at para magdisenyo ng sarili mong keypad, ang MiniCalculator. Kung paminsan-minsan mo lang ito kailangan, subukan muna ang pop-up view sa Samsung phone o ang mga app bubble sa Android 17. Walang kailangang dagdag na app ang dalawang iyon.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatCalc+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang listing. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Ano ang namumukod-tangi",
+              "Mga converter",
+              "Mga ad",
+              "Bayad na bersyon"
+            ],
+            "rows": [
+              [
+                "Floating Apps (multitasking)",
+                "10M+",
+                "Calculator na kabilang sa 41 lumulutang na mini app",
+                "Hindi nakasaad",
+                "Oo",
+                "Hiwalay na buong bersyon"
+              ],
+              [
+                "Calculator - Floating Widget",
+                "1M+",
+                "Mga key para sa tax, diskuwento at memory, history, floating widget",
+                "Hindi nakasaad",
+                "Oo",
+                "Plug-in na nag-aalis ng mga ad"
+              ],
+              [
+                "Floating Calculator (AptApps)",
+                "100K+",
+                "Maliit at simple, nababago ang laki; huling na-update noong 2019",
+                "Hindi nakasaad",
+                "Wala",
+                "Wala"
+              ],
+              [
+                "MiniCalculator: Floating Popup",
+                "10K+",
+                "Magdisenyo ng sarili mong keypad, tape mode, i-pinch para baguhin ang laki",
+                "Mga unit, 8 kategorya",
+                "Oo",
+                "Mga in-app purchase"
+              ],
+              [
+                "FloatCalc+ (aming app)",
+                "1K+",
+                "Calculator, mga unit at currency sa iisang window; nagsisimula sa numerong pinili mo",
+                "Mga unit at 30+ na currency",
+                "Oo, sa libreng bersyon",
+                "Pro, sa subscription o isang beses na bayad"
+              ],
+              [
+                "Floating Calculator: Popup (Ounce Works)",
+                "1K+",
+                "Ikinukumpara ang presyo bawat unit ng 2 hanggang 4 na produkto",
+                "Hindi nakasaad",
+                "Wala",
+                "Wala, libre ang lahat ng feature"
+              ],
+              [
+                "QuickCalc: Floating Calculator",
+                "500+",
+                "Basic, pang-shopping at scientific na calculator, ilan ang puwedeng bukas nang sabay-sabay",
+                "Hindi nakasaad",
+                "Mayroon, pero wala sa floating calculator",
+                "Wala"
+              ],
+              [
+                "FloatCalculator (Morrowware)",
+                "100+",
+                "Calculator na may mga converter, history at notes",
+                "Mga unit, currency at time zone",
+                "Wala",
+                "Pro, sa subscription o isang beses na bayad"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Presyo sa ibang currency habang namimili o nagbu-book ka: FloatCalc+ o FloatCalculator. Sa FloatCalculator, mga nakatakdang pares ang gamit ng libreng bersyon at sa Pro ka makakapili. Sa FloatCalc+, bahagi ng Pro ang ilang currency at kategorya ng unit.",
+            "Nasa screen na ang numero: FloatCalc+. Piliin ang numero sa ibang app, i-tap ang “Kalkulahin gamit ang FloatCalc+”, at bubukas ang calculator na naroon na ito.",
+            "Aling pakete ang mas mura: ikinukumpara ng Floating Calculator: Popup ang hanggang apat na produkto ayon sa presyo bawat unit.",
+            "Walang kahit anong ad: Floating Calculator: Popup, FloatCalculator o ang calculator ng AptApps.",
+            "Mga sine, logarithm at power: QuickCalc.",
+            "Sarili mong kulay, litratong background at ayos ng mga key: MiniCalculator, o QuickCalc para sa mga key.",
+            "Pati notes, browser at PDF viewer sa mga lumulutang na window: Floating Apps."
+          ]
+        },
+        {
+          "h": "Subukan muna ang built-in na paraan",
+          "p": [
+            "Samsung Galaxy: buksan ang Recents, i-tap ang icon ng Calculator app at piliin ang Open in pop-up view. Puwede mong ilipat at baguhin ang laki ng window.",
+            "Android 17: pindutin nang matagal ang icon ng Calculator at piliin ang opsyong buksan ito bilang bubble. Ayon sa Google, magkakaiba ang panahon ng pagdating ng update sa mga device. Natitiklop ang bubble bilang maliit na icon kapag nag-tap ka sa labas nito, kaya bubuksan mo ulit ito sa bawat pagkalkula.",
+            "Sulit mag-install ng floating calculator app kapag madalas kang magpabalik-balik, dahil nananatiling bukas ang window nito habang nag-i-scroll at nagta-tap ka sa app sa ilalim."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatCalc+",
+          "p": [
+            "May mga ad ang libreng bersyon, at bahagi ng Pro ang ilang currency, kategorya ng unit, theme at ang buong history. Wala itong mga scientific function gaya ng sine o logarithm, walang paghahambing ng presyo bawat unit, at isang calculator sa bawat pagkakataon ang ipinapakita nito. Ang mga exchange rate ay ang araw-araw na reference rate ng European Central Bank, hindi live na market rate. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatCalc+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatCalc+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
+            "I-on ang floating na calculator sa app, o mula sa tile ng Quick Settings o widget sa home screen, at i-drag ito kung saan wala itong matatakpang kailangan mo.",
+            "I-tap ang ⌄ para itiklop ito bilang icon, o bilang title chip na nagpapakita ng kasalukuyang resulta, kapag kailangan mo ng espasyo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang floating calculator app para sa Android?",
+          "a": "Pumili ayon sa kinakalkula mo. Nasa parehong app ang mga unit at currency converter sa FloatCalc+ at FloatCalculator, libre at walang ad ang Floating Calculator: Popup at nagkukumpara ito ng presyo, at may mga scientific function ang QuickCalc."
+        },
+        {
+          "q": "Puwede bang manatili ang calculator sa ibabaw ng ibang app sa Samsung phone nang walang ini-install?",
+          "a": "Oo. Buksan ang Calculator, pumunta sa Recents, i-tap ang icon nito at piliin ang Open in pop-up view. Naililipat at nababago ang laki ng window. Mag-install lang ng app kung gusto mo ng mga converter, history o window na bumubukas mula sa tekstong pinili mo."
+        },
+        {
+          "q": "May floating calculator ba na walang ad?",
+          "a": "Mayroon. Walang ipinapakitang label na may ad ang Google Play para sa Floating Calculator: Popup, FloatCalculator at calculator ng AptApps. May mga ad ang QuickCalc pero sinasabi nitong walang lumalabas sa floating calculator. Inaalis ng FloatCalc+ ang mga ad sa Pro."
+        },
+        {
+          "q": "Bakit hindi lumalabas ang floating calculator ko sa ibabaw ng isang app?",
+          "a": "Tingnan muna ang permission na “Ipakita sa ibabaw ng ibang app” sa settings ng telepono mo. Kung gumagana ito sa ibang app, maaaring itinatago ng app na ginagamit mo ang mga overlay. Mula Android 12, magagawa ito ng isang app sa sarili nitong mga screen para sa seguridad, halimbawa kung saan ka naglalagay ng bayad."
+        }
+      ]
+    },
+    "compare-teleprompter-apps-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga teleprompter app para sa Android: 8 app, floating window, pag-record at pag-scroll sa boses",
+      "desc": "Pinaghambing ang Elegant Teleprompter, BIGVU, Teleprompter for Video, Nano, Floaty, FloatPrompter+ at iba pa: alin ang lumulutang sa ibabaw ng camera app mo, alin ang nagre-record ng video, at alin ang nag-i-scroll ayon sa boses.",
+      "intro": "Alamin muna kung aling camera ang gagamitin mo. Para magamit pa rin ang sariling camera app ng telepono mo, ang TikTok o isang live-streaming app, kailangan mo ng teleprompter na lumulutang: ganito ang Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty at FloatPrompter+. Kung gusto mong mag-record, maglagay ng caption at mag-edit sa iisang lugar, mas bagay ang BIGVU o Teleprompter for Video. Para sa tekstong nag-i-scroll habang nagsasalita ka, tingnan ang Teleprompter.com, Teleprompter: Vlog & Scripts o FloatPrompter+, at basahin muna ang paalala tungkol sa mikropono sa ibaba.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng FloatPrompter+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing at, para sa Teleprompter.com, sa website nito, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Lumulutang sa ibabaw ng ibang app",
+              "Nagre-record ng video",
+              "Nag-i-scroll ayon sa boses",
+              "Mga ad",
+              "Bayad na bersyon"
+            ],
+            "rows": [
+              [
+                "Elegant Teleprompter",
+                "5M+",
+                "Oo",
+                "Hindi nakasaad",
+                "Hindi nakasaad",
+                "Oo",
+                "Hiwalay na pro app"
+              ],
+              [
+                "BIGVU",
+                "5M+",
+                "“Floating teleprompter”, hindi binabanggit ang ibang app",
+                "Oo, may mga caption at pag-edit",
+                "Nabanggit, walang detalye",
+                "Wala",
+                "Mga in-app purchase"
+              ],
+              [
+                "Teleprompter for Video",
+                "1M+",
+                "Oo, sa Premium",
+                "Oo, may mga caption at pag-edit",
+                "Hindi nakasaad",
+                "Wala",
+                "Subscription"
+              ],
+              [
+                "Teleprompter: Vlog & Scripts",
+                "1M+",
+                "Oo",
+                "Oo, full HD",
+                "Oo, nagsisimula at humihinto kasabay ng pagsasalita mo",
+                "Wala",
+                "Mga in-app purchase"
+              ],
+              [
+                "Teleprompter.com",
+                "500K+",
+                "Hindi nakasaad",
+                "Oo",
+                "Oo",
+                "Wala",
+                "Pro na subscription"
+              ],
+              [
+                "Nano Teleprompter",
+                "50K+",
+                "Oo",
+                "Ginagamit ang sarili mong camera app",
+                "Hindi nakasaad",
+                "Wala",
+                "Isang beses na bayad, walang libreng bersyon"
+              ],
+              [
+                "Floaty",
+                "1K+",
+                "Oo",
+                "Ginagamit ang sarili mong camera app",
+                "Hindi nakasaad",
+                "Wala",
+                "Subscription o isang beses na bayad"
+              ],
+              [
+                "FloatPrompter+ (aming app)",
+                "500+",
+                "Oo",
+                "Oo, 1080p",
+                "Oo, sa Pro, sa Android 13 o mas bago",
+                "Mayroon, pero wala sa prompter o recording screen",
+                "Pro, sa subscription o isang beses na bayad"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Sarili mong camera app kasama ang lahat ng setting nito: Nano Teleprompter, Floaty, FloatPrompter+ o Elegant Teleprompter. Palutangin ang script at mag-record gaya ng dati.",
+            "Live streaming: alinman sa mga app na lumulutang. Ilagay ang window sa ibabaw ng streaming app, sa ibaba mismo ng lens.",
+            "Mga caption at pag-edit pagkatapos mag-record: BIGVU o Teleprompter for Video. Kaya ng FloatPrompter+ na maglagay ng mga caption sa sarili nitong mga recording sa Pro, pero wala itong editor.",
+            "Mga script na isinulat sa PC: nagsi-sync ang Nano Teleprompter sa Google Drive nang dalawang direksyon. Nagsi-sync sa pagitan ng mga device mo ang Teleprompter: Vlog & Scripts at Teleprompter.com.",
+            "Mga note sa PDF, Word o PowerPoint: ini-import ng FloatPrompter+ ang tatlong ito. Mga .txt file lang ang binubuksan ng Elegant Teleprompter sa libreng bersyon nito.",
+            "Mahahabang script nang walang bayad: tingnan muna ang limitasyon. Libre ang Teleprompter for Video para sa mga script na hanggang 750 character at ang Floaty na hanggang 1,001. Walang limitasyon sa haba ng script ang FloatPrompter+ sa libreng bersyon.",
+            "Teleprompter glass: kayang i-mirror ng Elegant Teleprompter, Teleprompter for Video, Teleprompter: Vlog & Scripts, Teleprompter.com, Nano Teleprompter at FloatPrompter+ ang teksto."
+          ]
+        },
+        {
+          "h": "Bakit puwedeng huminto ang pag-scroll sa boses sa ibabaw ng ibang camera app",
+          "p": [
+            "Hindi pinapayagan ng Android na sabay na gamitin ng dalawang karaniwang app ang mikropono, at may priyoridad ang app na nagre-record ng video. Habang nagre-record ang camera app mo, kadalasan ay katahimikan lang ang naririnig ng teleprompter na lumulutang sa ibabaw nito. Tuntunin ito ng Android, hindi pagkukulang ng isang app.",
+            "Kung gusto mong sumunod ang teksto sa boses mo, mag-record sa loob ng teleprompter app. Kung gusto mong gamitin pa rin ang sarili mong camera app, gumamit ng tuloy-tuloy na bilis ng pag-scroll. Anuman ang ipangako ng isang store page, gumawa ng maikling test recording gamit ang sarili mong telepono bago ang mahalagang take."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang FloatPrompter+",
+          "p": [
+            "Ito ang may pinakakaunting download sa mga app dito. Bahagi ng Pro ang “Sundan ang boses” at gumagana ito sa full screen at sa pag-record sa app, hindi sa ibabaw ng ibang camera app. May watermark ang mga video na ni-record sa libreng bersyon. Hanggang 1080p ang pag-record sa app, at walang video editor at walang sync sa pagitan ng mga device, backup file lang. Hindi mai-import ang mga lumang .doc file at na-scan na PDF. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa FloatPrompter+",
+          "p": [],
+          "steps": [
+            "I-install ang FloatPrompter+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
+            "Isulat o i-paste ang script mo, o mag-import ng PDF, Word, PowerPoint o text file.",
+            "I-tap ang Ipalutang, buksan ang camera app mo, i-drag ang window sa ibaba mismo ng lens at pindutin ang I-play."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang teleprompter app para sa Android na gumagana sa ibabaw ng camera app?",
+          "a": "Sa walong ito, lumulutang sa ibabaw ng ibang app ang Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty at FloatPrompter+, at sa Premium naman ang Teleprompter for Video. Piliin ang Nano para sa sync sa Google Drive, ang Floaty para sa maliit na app na walang ad, at ang FloatPrompter+ para sa pag-import ng file at para makapili sa pagitan ng pagpapalutang at pag-record sa app."
+        },
+        {
+          "q": "May teleprompter app ba na nag-i-scroll habang nagsasalita ako?",
+          "a": "Mayroon. May ganito ang Teleprompter.com, Teleprompter: Vlog & Scripts at FloatPrompter+. Sa FloatPrompter+, “Sundan ang boses” ang tawag dito. Kailangan nito ng Android 13 o mas bago at gumagana ito sa full screen o kapag nagre-record ka sa loob ng app."
+        },
+        {
+          "q": "Puwede ba akong gumamit ng teleprompter habang nagla-live stream sa TikTok o Instagram?",
+          "a": "Oo, gamit ang app na lumulutang sa ibabaw ng ibang app. Nakikita ng mga manonood ang nakikita ng camera, hindi ang window sa screen mo. Iba na kung ang screen mismo ang ishe-share o ire-record mo."
+        },
+        {
+          "q": "May libreng teleprompter app ba para sa mahahabang script?",
+          "a": "Walang limitasyon sa haba ang FloatPrompter+ sa libreng bersyon nito, na may mga ad sa labas ng prompter. Libre rin ang Elegant Teleprompter na may mga ad, at walang binabanggit na limitasyon sa haba ang listing nito. Nililimitahan ng Teleprompter for Video at Floaty ang haba ng mga libreng script."
         }
       ]
     }

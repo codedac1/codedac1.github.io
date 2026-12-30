@@ -63,8 +63,8 @@
   "headline": "Android: App nach Neustart automatisch öffnen (ohne Root)",
   "description": "Android hat keine Einstellung, die beim Hochfahren eine App startet. So öffnen sich deine Apps nach einem Neustart von selbst, ganz ohne Root – und so testest du es, ohne neu zu starten.",
   "inLanguage": "de",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/de/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Brauche ich Root, um Apps auf Android automatisch zu starten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. AutoStart+ funktioniert ohne Root; es braucht nur die Berechtigung „Über anderen Apps einblenden“."
+        "text": "Nein. AutoStart+ funktioniert ohne Root; es braucht die Berechtigung „Über anderen Apps einblenden“. Erlaube es auf Handys von Xiaomi, OPPO, vivo und HUAWEI auch auf der Autostart-Seite des Handys. AutoStart+ führt dich dorthin."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Warum sind meine Apps auf meinem Galaxy jeden Morgen geschlossen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Vielleicht startet der automatische Neustart von Samsung das Handy nachts neu. Du kannst ihn unter Einstellungen > Gerätewartung > Automatische Optimierung ausschalten oder ihn anlassen und AutoStart+ deine Apps nach jedem Neustart wieder öffnen lassen."
+        "text": "Vielleicht startet der automatische Neustart von Samsung das Handy neu, während du schläfst. Du kannst ihn unter Einstellungen > Gerätewartung > Automatische Optimierung > Automatischer Neustart ausschalten oder ihn anlassen und AutoStart+ deine Apps nach jedem Neustart wieder öffnen lassen."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/de/guides/">Anleitungen</a>
       </nav>
       <h1>Android: App nach Neustart automatisch öffnen (ohne Root)</h1>
-      <p class="guide-meta">Aktualisiert <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Aktualisiert <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Seit Android 10 dürfen Apps aus dem Hintergrund nicht mehr von sich aus Bildschirme öffnen. Eine App, die nach einem Neustart andere öffnen soll, braucht deshalb die Berechtigung „Über anderen Apps einblenden“, und sie kann sie erst starten, nachdem das Handy zum ersten Mal entsperrt wurde.</p>
 
         <h2>Vorab: Was startet dein Handy neu?</h2>
-        <p>Wenn deine Apps jeden Morgen geschlossen sind, steckt vielleicht der automatische Neustart dahinter, mit dem ein Samsung Galaxy nachts neu startet. Ihn auszuschalten kann schon reichen: Geh zu Einstellungen &gt; Gerätewartung &gt; Automatische Optimierung und schalte „Restart when needed“ aus (in manchen Versionen „Auto restart“). Die Menünamen unterscheiden sich je nach Version von One UI, und der Neustart hilft dabei, dass das Handy flüssig läuft – ausschalten ist also nicht immer die richtige Wahl.</p>
+        <p>Wenn deine Apps jeden Morgen geschlossen sind, steckt vielleicht der automatische Neustart dahinter, mit dem ein Samsung Galaxy neu startet, während du es nicht benutzt. Ihn auszuschalten kann schon reichen: Geh zu Einstellungen &gt; Gerätewartung &gt; Automatische Optimierung &gt; Automatischer Neustart und schalte „Neustart bei Bedarf“ und „Neustart nach Zeitplan“ aus. Die Menünamen unterscheiden sich je nach Modell und Softwareversion. Laut Samsung kann das Handy trotzdem manchmal neu starten, auch wenn beide aus sind, und der Neustart hilft dabei, dass das Handy flüssig läuft – ausschalten ist also nicht immer die richtige Wahl.</p>
         <p>Wenn du im Auto Navigation oder Musik brauchst, prüfe zuerst, ob dein Auto Android Auto unterstützt: Verbinde das Handy, und beides erscheint auf dem Bildschirm im Auto. Unterstützt das Auto es nicht oder steckt das Handy in einer Halterung, ist eine Autostart-App der richtige Weg.</p>
 
         <h2>Einrichten mit AutoStart+</h2>
-        <p>AutoStart+ (unsere App) öffnet die Apps deiner Wahl nach jedem Neustart, sobald du das Handy entsperrst. Root ist nicht nötig.</p>
+        <p>AutoStart+ (unsere App) öffnet die Apps deiner Wahl nach jedem Neustart, sobald du das Handy entsperrst. Root ist nicht nötig. Die kostenlose Version öffnet eine App, Pro so viele, wie du willst.</p>
         <ol class="guide-steps">
           <li>Installiere AutoStart+ aus Google Play und öffne die App.</li>
-          <li>Tippe auf „Apps hinzufügen“ und wähle die Apps, die nach einem Neustart öffnen sollen. Ziehe die Zeilen, um festzulegen, welche zuerst öffnet.</li>
+          <li>Wähle die Apps, die nach einem Neustart öffnen sollen. Weitere kannst du später mit der Taste + hinzufügen. Ziehe die Zeilen, um festzulegen, welche zuerst öffnet.</li>
           <li>Erlaube „Über anderen Apps einblenden“, wenn du gefragt wirst – ohne diese Berechtigung blockiert Android den Start.</li>
           <li>Tippe auf „Jetzt testen“, um zu sehen, was passieren wird, ohne das Handy neu zu starten.</li>
           <li>Starte das Handy neu und entsperre es: Deine Apps öffnen sich in der festgelegten Reihenfolge.</li>
         </ol>
 
         <h2>Autoradios und Geräte, die in den Ruhezustand gehen</h2>
-        <p>Viele Android-Autoradios starten gar nicht richtig neu – sie gehen in den Ruhezustand, wenn das Auto aus ist. AutoStart+ hat einen „Automodus“, der deine Apps jedes Mal wieder öffnet, wenn der Bildschirm aufwacht.</p>
+        <p>Viele Android-Autoradios starten gar nicht richtig neu – sie gehen in den Ruhezustand, wenn das Auto aus ist. Schalte in AutoStart+ den „Automodus“ ein, dann öffnen sich deine Apps wieder, wenn der Bildschirm aufwacht, nachdem er 3 Minuten oder länger aus war. Auf einem Handy, das du bei dir trägst, lass ihn aus.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Fragen</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Brauche ich Root, um Apps auf Android automatisch zu starten?</p><p class="faq-a">Nein. AutoStart+ funktioniert ohne Root; es braucht nur die Berechtigung „Über anderen Apps einblenden“.</p></div>
+        <div class="faq-item"><p class="faq-q">Brauche ich Root, um Apps auf Android automatisch zu starten?</p><p class="faq-a">Nein. AutoStart+ funktioniert ohne Root; es braucht die Berechtigung „Über anderen Apps einblenden“. Erlaube es auf Handys von Xiaomi, OPPO, vivo und HUAWEI auch auf der Autostart-Seite des Handys. AutoStart+ führt dich dorthin.</p></div>
         <div class="faq-item"><p class="faq-q">Warum öffnen sich meine Apps nicht, bevor ich das Handy entsperre?</p><p class="faq-a">Android lässt Apps erst andere öffnen, wenn das Handy nach einem Neustart einmal entsperrt wurde. Deine Apps öffnen sich direkt nach dem Entsperren.</p></div>
-        <div class="faq-item"><p class="faq-q">Warum sind meine Apps auf meinem Galaxy jeden Morgen geschlossen?</p><p class="faq-a">Vielleicht startet der automatische Neustart von Samsung das Handy nachts neu. Du kannst ihn unter Einstellungen &gt; Gerätewartung &gt; Automatische Optimierung ausschalten oder ihn anlassen und AutoStart+ deine Apps nach jedem Neustart wieder öffnen lassen.</p></div>
+        <div class="faq-item"><p class="faq-q">Warum sind meine Apps auf meinem Galaxy jeden Morgen geschlossen?</p><p class="faq-a">Vielleicht startet der automatische Neustart von Samsung das Handy neu, während du schläfst. Du kannst ihn unter Einstellungen &gt; Gerätewartung &gt; Automatische Optimierung &gt; Automatischer Neustart ausschalten oder ihn anlassen und AutoStart+ deine Apps nach jedem Neustart wieder öffnen lassen.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/de/guides/compare-clipboard-managers-android.html">Zwischenablage-Manager für Android im Vergleich: 6 Apps, Gratis-Grenzen und PC-Sync</a></li>
         <li><a href="/de/guides/compare-reading-ruler-apps-android.html">Leselineal-Apps für Android im Vergleich: 5 Apps, Overlays, Werbung und Bezahlversionen</a></li>
         <li><a href="/de/guides/compare-reading-rulers-windows.html">Leselineale für Windows im Vergleich: 7 Tools, die über jedem Programm funktionieren</a></li>
+        <li><a href="/de/guides/compare-floating-timer-apps-android.html">Schwebende Timer-Apps für Android im Vergleich: 7 Apps, Anzahl gleichzeitiger Timer und Werbung</a></li>
+        <li><a href="/de/guides/compare-always-on-top-timers-windows.html">Timer für Windows, die immer im Vordergrund bleiben: 7 Tools im Vergleich, von der Uhr-App bis zu schwebenden Karten</a></li>
+        <li><a href="/de/guides/compare-crypto-ticker-apps-android.html">Schwebende Krypto-Ticker für Android im Vergleich: 7 Apps, Overlays, Widgets und Preisalarme</a></li>
+        <li><a href="/de/guides/compare-crypto-tickers-windows.html">Krypto-Ticker für Windows im Vergleich: 6 Wege, Kurse auf dem Bildschirm zu behalten</a></li>
+        <li><a href="/de/guides/compare-photo-redaction-apps-android.html">Apps zum Unkenntlichmachen persönlicher Daten in Fotos auf Android: 7 Optionen im Vergleich</a></li>
+        <li><a href="/de/guides/compare-redaction-tools-windows.html">Screenshots und PDFs unter Windows schwärzen: 7 Tools im Vergleich</a></li>
+        <li><a href="/de/guides/compare-floating-browsers-android.html">Schwebende Browser für Android im Vergleich: 7 Apps und was dein Handy schon kann</a></li>
+        <li><a href="/de/guides/compare-always-on-top-browsers-windows.html">Webseite unter Windows immer im Vordergrund halten: 7 Wege im Vergleich</a></li>
+        <li><a href="/de/guides/compare-autostart-apps-android.html">Apps beim Start automatisch öffnen auf Android: 7 Apps für Handy, Autoradio und Kiosk im Vergleich</a></li>
+        <li><a href="/de/guides/compare-screen-rotation-apps-android.html">Apps zum Bildschirmdrehen für Android im Vergleich: 6 Apps, Regeln pro App und Tablets mit Android 16</a></li>
+        <li><a href="/de/guides/compare-volume-booster-apps-android.html">Lautstärke-Booster-Apps für Android im Vergleich: 8 Apps und was sie wirklich können</a></li>
+        <li><a href="/de/guides/compare-floating-calculator-apps-android.html">Schwebende Taschenrechner-Apps für Android im Vergleich: 8 Apps, Umrechner, Werbung und Bordmittel</a></li>
+        <li><a href="/de/guides/compare-teleprompter-apps-android.html">Teleprompter-Apps für Android im Vergleich: 8 Apps, schwebende Fenster, Aufnahme und Scrollen per Stimme</a></li>
       </ul>
     </div>
   </section>

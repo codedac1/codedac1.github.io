@@ -63,7 +63,7 @@
     },
     "open-app-automatically-after-reboot-android": {
       "app": "autostart",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Android'de yeniden başlatmadan sonra uygulama otomatik nasıl açılır (root olmadan)",
       "desc": "Android'de telefon açılınca bir uygulamayı başlatan bir ayar yok. Uygulamalarınızın yeniden başlatmadan sonra root olmadan kendiliğinden açılmasını nasıl sağlayacağınızı ve bunu yeniden başlatmadan nasıl test edeceğinizi anlatıyoruz.",
       "intro": "Android'de telefon açıldığında bir uygulamayı açan bir ayar yoktur. Her yeniden başlatmadan sonra aynı uygulamaları açıyorsanız (araçta bir navigasyon uygulaması, kiosk tabletinde bir başlatıcı, araç multimedya cihazında bir müzik uygulaması), bir otomatik başlatma uygulaması bunu sizin yerinize yapabilir.",
@@ -77,18 +77,18 @@
         {
           "h": "Başlamadan önce: telefonunuzu ne yeniden başlatıyor?",
           "p": [
-            "Uygulamalarınız her sabah kapalıysa, nedeni Samsung Galaxy telefonlarda telefonu gece yeniden başlatan otomatik yeniden başlatma olabilir. Bunu kapatmak yeterli olabilir: Ayarlar > “Device care” > “Automatic optimization” bölümüne gidin ve “Restart when needed” (bazı sürümlerde “Auto restart”) seçeneğini kapatın. Menü adları One UI sürümüne göre değişir ve yeniden başlatma telefonun sorunsuz çalışmasına yardımcı olur; bu yüzden kapatmak her zaman doğru seçim değildir.",
+            "Uygulamalarınız her sabah kapalıysa, nedeni Samsung Galaxy telefonlarda telefonu siz kullanmazken yeniden başlatan otomatik yeniden başlatma olabilir. Bunu kapatmak yeterli olabilir: Ayarlar > “Device care” > “Auto optimization” > “Auto restart” bölümüne gidin ve “Restart when needed” ile “Restart on schedule” seçeneklerini kapatın. Menü adları modele ve yazılım sürümüne göre değişir. Samsung, ikisi de kapalıyken telefonun bazen yine de yeniden başlayabileceğini belirtiyor; yeniden başlatma telefonun sorunsuz çalışmasına da yardımcı olur, bu yüzden kapatmak her zaman doğru seçim değildir.",
             "Araçta navigasyona veya müziğe ihtiyacınız varsa önce aracınızın Android Auto'yu destekleyip desteklemediğini kontrol edin: telefonu bağladığınızda bunlar aracın ekranında görünür. Araç desteklemiyorsa ya da telefonu bir tutucuda kullanıyorsanız otomatik başlatma uygulaması doğru seçimdir."
           ]
         },
         {
           "h": "AutoStart+ ile ayarlayın",
           "p": [
-            "AutoStart+ (bizim uygulamamız) seçtiğiniz uygulamaları her yeniden başlatmadan sonra, telefonun kilidini açar açmaz başlatır. Root gerekmez."
+            "AutoStart+ (bizim uygulamamız) seçtiğiniz uygulamaları her yeniden başlatmadan sonra, telefonun kilidini açar açmaz başlatır. Root gerekmez. Ücretsiz sürüm bir uygulama açar; Pro istediğiniz kadarını açar."
           ],
           "steps": [
             "AutoStart+'ı Google Play'den yükleyin ve açın.",
-            "“Uygulama ekle”ye dokunun ve yeniden başlatmadan sonra açılmasını istediğiniz uygulamaları seçin. Hangisinin önce açılacağını belirlemek için satırları sürükleyin.",
+            "Yeniden başlatmadan sonra açılmasını istediğiniz uygulamaları seçin. Daha sonra + düğmesiyle yenilerini ekleyebilirsiniz. Hangisinin önce açılacağını belirlemek için satırları sürükleyin.",
             "İstendiğinde “Diğer uygulamaların üzerinde göster” iznini verin; bu izin olmadan Android açılışı engeller.",
             "Telefonu yeniden başlatmadan ne olacağını görmek için “Şimdi test et”e dokunun.",
             "Telefonu yeniden başlatın ve kilidini açın: uygulamalarınız belirlediğiniz sırayla açılır."
@@ -97,14 +97,14 @@
         {
           "h": "Araç multimedya cihazları ve uykuya geçen cihazlar",
           "p": [
-            "Birçok Android araç multimedya cihazı aslında yeniden başlamaz; kontak kapatıldığında uykuya geçer. AutoStart+'ın, ekran her uyandığında uygulamalarınızı yeniden açan bir “Araç modu” vardır."
+            "Birçok Android araç multimedya cihazı aslında yeniden başlamaz; kontak kapatıldığında uykuya geçer. AutoStart+'ta “Araç modu”nu açın; ekran 3 dakika veya daha uzun süre kapalı kaldıktan sonra uyandığında uygulamalarınız yeniden açılır. Yanınızda taşıdığınız telefonda kapalı bırakın."
           ]
         }
       ],
       "faq": [
         {
           "q": "Android'de uygulamaları otomatik başlatmak için root gerekir mi?",
-          "a": "Hayır. AutoStart+ root olmadan çalışır; yalnızca “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar."
+          "a": "Hayır. AutoStart+ root olmadan çalışır; “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar. Xiaomi, OPPO, vivo ve HUAWEI telefonlarda, telefonun otomatik başlatma ekranından da izin verin. AutoStart+ sizi oraya götürür."
         },
         {
           "q": "Uygulamalarım neden telefonun kilidini açmadan önce açılmıyor?",
@@ -112,7 +112,7 @@
         },
         {
           "q": "Galaxy telefonumda uygulamalarım neden her sabah kapalı?",
-          "a": "Samsung'un otomatik yeniden başlatma özelliği telefonu gece yeniden başlatıyor olabilir. Bunu Ayarlar > “Device care” > “Automatic optimization” bölümünden kapatabilir ya da açık bırakıp her yeniden başlatmadan sonra uygulamalarınızı AutoStart+'ın yeniden açmasını sağlayabilirsiniz."
+          "a": "Samsung'un otomatik yeniden başlatma özelliği siz uyurken telefonu yeniden başlatıyor olabilir. Bunu Ayarlar > “Device care” > “Auto optimization” > “Auto restart” bölümünden kapatabilir ya da açık bırakıp her yeniden başlatmadan sonra uygulamalarınızı AutoStart+'ın yeniden açmasını sağlayabilirsiniz."
         }
       ]
     },
@@ -179,7 +179,7 @@
     },
     "floating-timer-over-other-apps-android": {
       "app": "floattimer",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Android'de başka uygulamaları kullanırken zamanlayıcı ekranda nasıl tutulur",
       "desc": "Saat uygulamasının zamanlayıcısı uygulama değiştirince kaybolur. Geri sayımı, kronometreyi veya sayacı her uygulamanın üstünde nasıl yüzdüreceğinizi anlatıyoruz.",
       "intro": "Saat uygulamasındaki zamanlayıcı arka planda çalışır ama başka bir uygulamadayken onu göremezsiniz; bildirimleri aşağı çekmeniz ya da geri dönmeniz gerekir. Bir dersle çalışırken, bir sunumun süresini tutarken ya da oyun oynarken sürenin sürekli ekranda olması işinizi kolaylaştırır.",
@@ -211,7 +211,7 @@
         {
           "h": "Aynı anda birden fazla",
           "p": [
-            "İstediğiniz kadar zamanlayıcı, sayaç ve kronometre oluşturabilir, istediğiniz kadarını aynı anda yüzdürebilirsiniz; hepsi çalışmaya devam eder."
+            "İstediğiniz kadar zamanlayıcı, sayaç ve kronometre oluşturabilirsiniz; hepsi çalışmaya devam eder. Ücretsiz sürüm diğer uygulamaların üzerinde aynı anda bir tane, Pro ise birkaç tane yüzdürür."
           ]
         }
       ],
@@ -232,44 +232,48 @@
     },
     "hide-personal-info-in-screenshots": {
       "app": "photocleaner",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Ekran görüntüsünü paylaşmadan önce kişisel bilgiler nasıl gizlenir",
-      "desc": "Bulanıklaştırma, ince bir kalem ya da fosforlu kalem metni okunur bırakabilir. Telefon numaralarını, kart numaralarını ve yüzleri geri getirilemeyecek şekilde nasıl örteceğinizi anlatıyoruz; telefonunuzda, hiçbir şey yüklemeden.",
+      "desc": "Bulanıklaştırma, ince bir kalem ya da fosforlu kalem metni okunur bırakabilir. Telefon numaralarını, kart numaralarını ve yüzleri telefonunuzda, hiçbir şey yüklemeden nasıl düzgünce örteceğinizi anlatıyoruz.",
       "intro": "Ekran görüntüleri ve belge fotoğrafları çoğu zaman paylaşmak istediğinizden fazlasını içerir: bir telefon numarası, kimlik veya kart numarası, bir adres, bir yüz, bir QR kod. Paylaşmadan ya da göndermeden önce bu bilgileri düzgünce örtün.",
       "sections": [
         {
           "h": "Nelerden kaçınmalı",
           "p": [
-            "Yarı saydam bir fosforlu kalem ya da ince kalem çizgileri, biri kontrastı artırdığında metni okunur bırakabilir; küçük metin üzerindeki bulanıklaştırma veya mozaik de bazen tahmin edilebilir. Özel olan her şeyin üstüne düz, opak bir kutu koyun ve orijinal yerine bir kopyasını paylaşın."
+            "Yarı saydam bir fosforlu kalem ya da ince kalem çizgileri, biri parlaklığı veya kontrastı değiştirdiğinde metni okunur bırakabilir; mozaiklenmiş veya bulanıklaştırılmış metin de bazen çözülebilir. Özel olan her şeyin üstüne düz, opak bir kutu koyun ve orijinal yerine bir kopyasını paylaşın."
           ]
         },
         {
-          "h": "1. yol: telefonunuzun fotoğraf düzenleyicisi",
+          "h": "1. yol: Google Fotoğraflar veya telefonunuzun fotoğraf düzenleyicisi",
           "p": [
-            "Çoğu galeri uygulamasında işaretleme veya çizim aracı bulunur. Bunu kullanacaksanız düz bir şekil ya da tamamen opak bir kalem seçin, her öğeyi eksiksiz örtün ve kaydetmeden önce yakınlaştırıp kenarları kontrol edin."
+            "Google Fotoğraflar'da fotoğrafı açın ve Düzenle > İşaretleme > Redact'e dokunun (bazı telefonlarda Düzenle > Araçlar > İşaretleme). Google, karartılmış fotoğrafı paylaştığınız kişilerin düzenlemeyi geri alamayacağını ve gizlenen pikselleri ortaya çıkaramayacağını belirtiyor. Başka bir galeri uygulamasında içi dolu bir şekil ya da tamamen opak bir kalem seçin, her öğeyi eksiksiz örtün ve kaydetmeden önce yakınlaştırıp kenarları kontrol edin."
           ]
         },
         {
           "h": "2. yol: PhotoCleaner+",
           "p": [
-            "PhotoCleaner+ (bizim uygulamamız) tam da bu iş için yapıldı. Olası kişisel bilgileri önerir, siz her kutuyu gözden geçirirsiniz ve düz maskeli bir kopya dışa aktarılır. Her şey telefonunuzda çalışır, hiçbir şey yüklenmez."
+            "PhotoCleaner+ (bizim uygulamamız) tam da bu iş için yapıldı. Olası kişisel bilgileri önerir, siz her kutuyu gözden geçirirsiniz ve düz maskeli bir kopya dışa aktarılır. Mozaik ve bulanıklaştırma da vardır, ama metin ve kimlik numaraları için en güvenlisi “Düz” seçeneğidir. Her şey telefonunuzda çalışır, hiçbir şey yüklenmez."
           ],
           "steps": [
             "PhotoCleaner+'ta bir fotoğraf, ekran görüntüsü veya PDF açın.",
-            "Önerilen kutuları (telefon numaraları, e-postalar, kart numaraları ve benzeri metinler) kontrol edin ve çizerek kendi kutularınızı ekleyin.",
+            "Önerilen kutuları (kimlik, kart, hesap ve telefon numaraları, e-postalar, yüzler, QR kodları) kontrol edin ve “Kutu” ya da “Kalem” ile kendi kutularınızı ekleyin. Sokak adreslerini elle örtün.",
             "Özel olan her şey örtülene kadar kutuları taşıyın, yeniden boyutlandırın veya silin.",
-            "Maskelenmiş kopyayı dışa aktarın ve onu paylaşın. Orijinaliniz değişmez ve kaydedilen kopyalar EXIF ya da GPS verisi taşımaz."
+            "“Dışa aktar”a dokunun, ardından maskelenmiş kopyayı kaydedin veya paylaşın. Orijinaliniz değişmez ve kaydedilen kopyalar EXIF ya da GPS verisi taşımaz."
           ]
         }
       ],
       "faq": [
         {
           "q": "Bir telefon numarasını gizlemek için bulanıklaştırmak yeterli mi?",
-          "a": "Her zaman değil. Küçük metin üzerindeki hafif bulanıklık bazen okunabilir veya tahmin edilebilir. Güvenli seçim, düz ve opak bir maskedir."
+          "a": "Her zaman değil. Bulanık veya mozaiklenmiş metin bazen okunabilir ya da çözülebilir. Güvenli seçim, düz ve opak bir maskedir."
         },
         {
           "q": "PhotoCleaner+ fotoğraflarımı yükler mi?",
           "a": "Hayır. Algılama ve maskeleme telefonunuzda çalışır; fotoğraflarınız ve belgeleriniz hiçbir zaman yüklenmez."
+        },
+        {
+          "q": "Bir fotoğraftan yalnızca konumu kaldırabilir miyim?",
+          "a": "Evet. PhotoCleaner+'ta “Konum ve kamera bilgisini sil”e dokunun ve fotoğraflarınızı seçin. GPS konumu, çekim tarihi ve kamera modeli içermeyen temiz kopyalar kaydedilir; orijinalleriniz olduğu gibi kalır."
         }
       ]
     },
@@ -383,7 +387,7 @@
     },
     "timer-always-on-top-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Windows'ta zamanlayıcı diğer pencerelerin üstünde nasıl tutulur",
       "desc": "Başka pencerelerde çalışırken geri sayımı göz önünde tutun: Saat uygulamasının “Keep on top” özelliğiyle ya da her şeyin üstünde küçük kartlar olarak yüzen zamanlayıcılarla.",
       "intro": "Bir sunumun, odak seansının ya da görüşmenin süresini tutmak, süre sürekli göz önündeyken daha kolaydır. Windows'un yerleşik bir yolu var; yüzen zamanlayıcı uygulaması ise daha fazlasını ekler.",
@@ -409,7 +413,7 @@
         {
           "h": "Neler sunuyor",
           "p": [
-            "İstediğiniz kadar zamanlayıcı, sayaç ve kronometre oluşturabilir, istediğiniz kadar kartı aynı anda yüzdürebilirsiniz; tekrarlayan zamanlayıcılar ve özel uyarılar da var."
+            "İstediğiniz kadar zamanlayıcı, sayaç ve kronometre oluşturabilirsiniz. Ücretsiz sürüm aynı anda bir kart yüzdürür; Pro birkaç kartı aynı anda yüzdürür, tekrarlayan zamanlayıcılar ve özel uyarılar ekler."
           ]
         }
       ],
@@ -512,33 +516,35 @@
     },
     "floating-calculator-over-other-apps-android": {
       "app": "floatcalc",
-      "updated": "2026-10-24",
+      "updated": "2026-12-30",
       "title": "Android'de diğer uygulamaların üstünde hesap makinesi nasıl kullanılır",
       "desc": "Alışveriş, bankacılık ya da tarayıcı ekranından çıkmadan indirim hesaplayın veya fiyat çevirin: her uygulamanın üstünde duran, birim ve döviz çeviricili yüzen bir hesap makinesi.",
       "intro": "Bir alışveriş uygulamasında fiyata bakarken, bir sohbette hesabı bölüşürken ya da rezervasyon yaparken döviz çevirirken Hesap Makinesi uygulamasına geçip geri dönmek, kaldığınız yeri kaybetmek ve sayıları aklınızda tutmak demektir. Yüzen bir hesap makinesi, kullandığınız uygulamanın üstünde ekranda kalır.",
       "sections": [
         {
-          "h": "1. yol: bölünmüş ekran",
+          "h": "1. yol: telefonunuzda zaten bulunan pencereler",
           "p": [
-            "Android, bölünmüş ekranda iki uygulamayı aynı anda gösterebilir. Son uygulamalar ekranını açın, bir uygulama için bölünmüş ekranı seçin ve diğer yarı için Hesap Makinesi'ni seçin. Bu işe yarar ama her uygulama ekranın yalnızca yarısını alır."
+            "Bölünmüş ekran: son uygulamalar ekranını açın, bir uygulama için bölünmüş ekranı seçin ve diğer yarı için Hesap Makinesi'ni seçin. Bu işe yarar ama her uygulama ekranın yalnızca yarısını alır.",
+            "Samsung Galaxy'de açılır pencere görünümü: Son uygulamalar'ı açın, Hesap Makinesi'nin simgesine dokunun ve “Open in pop-up view” (açılır pencere görünümünde aç) seçeneğini seçin.",
+            "Android 17'de uygulama baloncukları: Hesap Makinesi simgesine basılı tutun ve baloncuk olarak açma seçeneğini seçin. Dışına dokunduğunuzda küçük bir simgeye küçülür."
           ]
         },
         {
           "h": "2. yol: yüzen hesap makinesi",
           "p": [
-            "FloatCalc+ (bizim uygulamamız) her uygulamanın üstünde yüzen bir hesap makinesi penceresidir. Hesap makinesi, birim çevirici ve döviz çevirici tek bir pencereyi ve tek bir tuş takımını paylaşır; pencereyi istediğiniz yere sürükleyin, yere ihtiyacınız olduğunda ekran kenarında bir simgeye küçültün."
+            "FloatCalc+ (bizim uygulamamız) her uygulamanın üstünde yüzen ve siz alttaki uygulamayı kullanırken açık kalan bir hesap makinesi penceresidir. Hesap makinesi, birim çevirici ve döviz çevirici tek bir pencereyi ve tek bir tuş takımını paylaşır. Pencereyi istediğiniz yere sürükleyin; yere ihtiyacınız olduğunda ekran kenarında bir simgeye veya sonucu gösteren bir başlık etiketine küçültün."
           ],
           "steps": [
             "FloatCalc+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
             "Yüzen hesap makinesini uygulamadan, Hızlı Ayarlar kutucuğundan veya ana ekran widget'ından açın ve ihtiyacınız olan yeri kapatmayacağı bir yere sürükleyin.",
-            "İşlemi tuş takımında yazın; sonuç siz yazarken görünür. Başka bir uygulamadaki bir sayıyı kullanmak için sayıyı seçip “FloatCalc+ ile hesapla” seçeneğine dokunun; sonucu ⋮ menüsünden kopyalayın.",
+            "İşlemi tuş takımında yazın. Sonuç siz yazarken görünür. Başka bir uygulamadaki bir sayıyı kullanmak için sayıyı seçip “FloatCalc+ ile hesapla” seçeneğine dokunun. Kopyalamak için sonuca uzun basın.",
             "Aynı pencerede birim veya döviz çeviriciye geçin. Döviz kurları Avrupa Merkez Bankası'ndan gelir, her gün güncellenir ve çevrimdışıyken de çalışmaya devam eder."
           ]
         },
         {
           "h": "Neler sunuyor",
           "p": [
-            "FloatCalc+ hesap makinesinin yanı sıra 30'dan fazla para birimi arasında ve tüm birim kategorilerinde (uzunluk, ağırlık, sıcaklık, alan, hacim, hız ve zaman) çeviri yapar; 8 renk temasıyla gelir."
+            "FloatCalc+ hesap makinesinin yanı sıra 30'dan fazla para birimi arasında ve uzunluk, ağırlık, sıcaklık, alan, hacim, hız ve zaman birimlerinde çeviri yapar; 8 renk temasıyla gelir. Sonuçların kaç ondalık basamak göstereceğini seçebilirsiniz. Bazı para birimleri, birim kategorileri ve temalar ile tüm geçmiş, reklamları da kaldıran Pro'ya dahildir."
           ]
         }
       ],
@@ -555,159 +561,162 @@
     },
     "crypto-price-ticker-over-other-apps-android": {
       "app": "floatcrypto",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Android'de başka uygulamaları kullanırken kripto fiyatları nasıl görülür",
-      "desc": "Video izlerken, okurken ya da sohbet ederken canlı bir kripto fiyat çubuğunu ekranda tutun ve bir coin hedef fiyatınızı geçtiğinde bildirim alın.",
-      "intro": "Borsa uygulamaları fiyatları uygulamanın içinde ya da ana ekran widget'ında gösterir; bu yüzden piyasaya bakmak, yaptığınız işi bırakmak demektir. Yüzen bir fiyat çubuğu, takip ettiğiniz fiyatları her uygulamanın üstünde ekranda tutar.",
+      "desc": "Video izlerken, okurken ya da sohbet ederken bir kripto fiyat çubuğunu ekranda tutun ve bir coin hedef fiyatınızı geçtiğinde bildirim alın.",
+      "intro": "Ana ekran widget'ı, başka bir uygulama açtığınız anda kaybolur; bu yüzden piyasaya bakmak, yaptığınız işi bırakmak demektir. Yüzen bir fiyat çubuğu, takip ettiğiniz fiyatları her uygulamanın üstünde ekranda tutar. Bazı borsa uygulamalarında bu özellik yerleşik olarak bulunur. Bu rehber, bunu borsa uygulaması olmadan nasıl yapacağınızı gösterir.",
       "sections": [
         {
           "h": "FloatCrypto+ ile yüzen bir fiyat çubuğu kurun",
           "p": [
-            "FloatCrypto+ (bizim uygulamamız) her uygulamanın üstünde bir fiyat çubuğu yüzdürür: YouTube, haberler, bir oyun, bir sohbet. İstediğiniz yere sürükleyin, boyutunu ayarlayın ve okuduğunuz şeyi kapatmaması için daha saydam yapın."
+            "FloatCrypto+ (bizim uygulamamız) YouTube, haberler, bir oyun veya bir sohbet gibi her uygulamanın üstünde bir fiyat çubuğu yüzdürür. İstediğiniz yere sürükleyin, yazı boyutunu değiştirin ve okuduğunuz şeyi kapatmaması için daha saydam yapın. Fiyatı, 24 saatlik değişimi ya da ikisini birden gösterebilir."
           ],
           "steps": [
             "FloatCrypto+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
-            "Takip ettiğiniz coin'leri izleme listenize ekleyin ve sürükleyerek sıralayın.",
-            "Yüzen fiyat çubuğunu açın ve istediğiniz yere yerleştirin.",
+            "Takip ettiğiniz coin'leri izleme listenize ekleyin ve sürükleyerek sıralayın. Altın, petrol ve ABD hisse token'ları da aynı listededir.",
+            "“Coin fiyatlarını ekranda göster”i açın ve fiyat çubuğunu istediğiniz yere sürükleyin.",
             "Piyasa belirlediğiniz fiyatı geçtiğinde bildirim almak için bir coin'in ⋮ menüsünden üst veya alt fiyat alarmı kurun."
           ]
         },
         {
           "h": "Bilmeniz gerekenler",
           "p": [
-            "Fiyatlar, otomatik bir yedek kaynakla birlikte Binance'ten gelir ve en fazla 10 saniye gecikebilir. Yalnızca bilgi amaçlıdır; uygulama alım satım yapmaz ve bir borsa hesabına bağlanmaz. Buradaki hiçbir şey yatırım tavsiyesi değildir.",
-            "10 coine kadar takip edin; sınırsız alarm ve daha uzun grafikler de var."
+            "Fiyatlar, otomatik bir yedek kaynakla birlikte Binance'ten gelir. Ücretsiz sürümde her 30 saniyede, Pro'da her 10 saniyede bir güncellenir. Yalnızca bilgi amaçlıdır; uygulama alım satım yapmaz ve bir borsa hesabına bağlanmaz. Buradaki hiçbir şey yatırım tavsiyesi değildir.",
+            "Ücretsiz sürüm en fazla 5 öğe takip eder; 1 fiyat alarmı ve 1 günlük grafik içerir. Pro en fazla 10 öğe takip eder; sınırsız alarm, 7 günlük ve 30 günlük grafikler ekler ve reklamları kaldırır.",
+            "Ayrıca iki ana ekran widget'ı vardır: biri tüm listeniz, diğeri tek bir fiyat için. Uygulamada yalnızca koyu tema bulunur."
           ]
         }
       ],
       "faq": [
         {
           "q": "YouTube'un veya bir oyunun üstünde kripto fiyatlarını görebilir miyim?",
-          "a": "Evet. “Diğer uygulamaların üzerinde göster” iznini verdiğinizde fiyat çubuğu her uygulamanın üstünde yüzer."
+          "a": "Evet. “Diğer uygulamaların üzerinde göster” iznini verdiğinizde fiyat çubuğu diğer uygulamaların üstünde yüzer."
         },
         {
           "q": "Fiyatlar gerçek zamanlı mı?",
-          "a": "En fazla 10 saniye gecikebilir ve yalnızca bilgi amaçlıdır."
+          "a": "Tam olarak değil. Ücretsiz sürümde her 30 saniyede, Pro'da her 10 saniyede bir güncellenir ve yalnızca bilgi amaçlıdır."
         }
       ]
     },
     "make-android-phone-louder": {
       "app": "volumebooster",
-      "updated": "2026-10-23",
+      "updated": "2026-12-30",
       "title": "Android telefonun sesi nasıl yükseltilir",
       "desc": "Telefonunuzun sesi en yüksekte bile kısık mı? Önce bu ayarları kontrol edin, ardından bir ses yükselticinin tek dokunuşla cihaz ses düzeyini nasıl artırıp çoğu uygulamayı yükselttiğini görün.",
-      "intro": "Videolar, hoparlördeki aramalar ya da müzik çok kısıksa birkaç ayarla başlayın; bazen telefon sadece kendini sınırlıyordur. Bu yetmezse bir ses yükseltici çıkışı daha da artırabilir.",
+      "intro": "Videolar, müzik ya da oyunların sesi çok kısıksa birkaç ayarla başlayın. Bazen telefonun ya da kulaklığın sesi sadece fazla kısılmıştır. Bu yetmezse bir ses yükseltici çıkışı daha da artırabilir.",
       "sections": [
         {
           "h": "Önce bunları kontrol edin",
           "p": [
-            "Zil sesini değil medya sesini açtığınızdan emin olun: bir video oynarken ses düğmesine basın ya da ses panelini açıp medya kaydırıcısını yükseltin.",
-            "Bazı telefonlarda medya ses sınırı vardır. Samsung telefonlarda ses ayarlarında “Media volume limiter”ı arayın. Varsa telefonun kendi ses efektlerini veya ekolayzerini de deneyin ve bir kılıfın hoparlörü kapatıp kapatmadığını kontrol edin."
+            "Zil sesini değil medya sesini açtığınızdan emin olun: bir video oynarken ses düğmesine basın ya da ses panelini açıp medya kaydırıcısını yükseltin. Bir kılıfın hoparlörü kapatıp kapatmadığını da kontrol edin.",
+            "Kulaklık veya Bluetooth hoparlör kullanıyorsanız o cihazın sesini de açın. Samsung telefonlarda kulaklıklar ve Bluetooth hoparlörler için bir sınır vardır: Ayarlar > “Sounds and vibration” > “Volume” > “More options” > “Media volume limit”. Bu, telefonun kendi hoparlörünü etkilemez.",
+            "Telefonunuzda ekolayzır veya Dolby Atmos gibi ses efektleri varsa, sesi bunlar açıkken ve kapalıyken karşılaştırın."
           ]
         },
         {
           "h": "VolumeBooster+ ile çıkışı yükseltin",
           "p": [
-            "VolumeBooster+ (bizim uygulamamız) tek bir uygulamanın sesini değil sistem çıkışını yükseltir; böylece videolar, müzik ve oyunlar daha yüksek sesli olur. Yükseltme yalnızca cihaz ses düzeyinin üzerine eklenir; bu yüzden seviye düğmeleri önce cihaz ses düzeyini açar, sonra yükseltmeyi ekler — ana ekran da ikisini birden gösterir."
+            "VolumeBooster+ (bizim uygulamamız) tek bir uygulamanın sesini değil sistem çıkışını yükseltir; böylece çoğu video, müzik ve oyun daha yüksek sesli olur. Yükseltme yalnızca cihaz ses düzeyinin üzerine eklenir; bu yüzden seviye düğmeleri önce cihaz ses düzeyini açar, sonra yükseltmeyi ekler. Ana ekran da ikisini birden gösterir."
           ],
           "steps": [
             "VolumeBooster+'ı Google Play'den yükleyin ve Başla'ya dokunun: cihaz ses düzeyi yükselir ve yükseltme 150%'de açılır.",
-            "Bir şey oynatın ve gerekirse başka bir seviye seçin — 100%, 125%, 150% veya Maks — ya da Güvenli, Dikkat ve Tehlike renklerini izleyerek kaydırıcıyla ince ayar yapın.",
-            "Sesi yalnızca daha yüksek değil daha net yapmak için ekolayzer hazır ayarlarını, bas yükselticiyi veya kulaklığınıza göre AutoEQ'yu kullanın.",
-            "İhtiyacınız olmadığında yükseltmeyi azaltın; kulaklarınız ve hoparlörünüz size teşekkür edecek."
+            "Bir şey oynatın ve gerekirse başka bir seviye seçin ya da Güvenli, Dikkat ve Tehlike renklerini izleyerek kaydırıcıyla ince ayar yapın.",
+            "Sesi yalnızca daha yüksek değil daha net yapmak için ekolayzır hazır ayarlarını veya kulaklığınıza göre AutoEQ'yu kullanın.",
+            "Hiçbir şeyin sesi yükselmiyorsa yerleşik yardımı açın. Cihaz ses düzeyinizi kontrol eder ve uyumluluk moduna geçebilir."
           ]
         },
         {
           "h": "Ne kadar yükseliyor, bir de işitmeniz",
           "p": [
-            "VolumeBooster+ sesi 225%'e (+15 dB) kadar yükseltir. dB değeri bir tahmindir ve uygulama tıbbi bir cihaz değildir; kulağınızda ağrı veya çınlama fark ederseniz sesi kısın."
+            "VolumeBooster+ sesi %225'e (+15 dB) kadar yükseltir. Tam aralık Pro'ya dahildir; ücretsiz sürüm daha düşük bir seviyede durur. Hiçbir uygulama bir hoparlörü donanımının izin verdiğinden daha yüksek sesle çaldıramaz; bu yüzden kısık kayıtlar yüksek sesli müzikten daha çok kazanır.",
+            "dB değeri bir tahmindir ve uygulama tıbbi bir cihaz değildir. Kulağınızda ağrı veya çınlama fark ederseniz sesi kısın."
           ]
         }
       ],
       "faq": [
         {
           "q": "Ses yükseltici hoparlörüme veya işitmeme zarar verebilir mi?",
-          "a": "Çok yüksek ses verebilir. Seviyeyi kademeli olarak artırın, Güvenli/Dikkat/Tehlike renklerine göz kulak olun ve ses bozulursa ya da kulaklarınız ağrırsa azaltın."
+          "a": "Çok yüksek ses verebilir. Seviyeyi kademeli olarak artırın, Güvenli, Dikkat ve Tehlike renklerine göz kulak olun ve ses bozulursa ya da kulaklarınız ağrırsa azaltın."
         },
         {
           "q": "Ses ne kadar yükselebilir?",
-          "a": "Cihaz ses düzeyinin üzerine 225%'e (+15 dB) kadar. Gerçek ses yüksekliği cihaza, kulaklığa ve içeriğe göre değişir."
+          "a": "Pro ile cihaz ses düzeyinin üzerine %225'e (+15 dB) kadar. Gerçek ses yüksekliği cihaza, kulaklığa ve içeriğe göre değişir."
         }
       ]
     },
     "hide-personal-info-in-screenshots-windows": {
       "app": "photocleanerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Windows'ta ekran görüntülerinde ve PDF'lerde kişisel bilgiler nasıl gizlenir",
-      "desc": "Bilgisayarınızdan bir ekran görüntüsünü veya taranmış bir belgeyi paylaşmadan önce telefon numaralarını, kart numaralarını, kimlik numaralarını ve yüzleri düz maskelerle örtün; hiçbir şey yüklemeden.",
+      "desc": "Bilgisayarınızdan bir ekran görüntüsünü veya taranmış bir belgeyi paylaşmadan önce telefon numaralarını, kart numaralarını, kimlik numaralarını ve yüzleri hiçbir şey yüklemeden düz maskelerle örtün.",
       "intro": "Ekran görüntüleri ve taranmış belgeler çoğu zaman bir telefon numarası, bir e-posta, bir kart veya kimlik numarası, bir adres ya da bir yüz içerir. Bilgisayarınızdan göndermeden veya paylaşmadan önce bu bilgileri geri getirilemeyecek şekilde örtün.",
       "sections": [
         {
           "h": "1. yol: Ekran Alıntısı Aracı (Snipping Tool)",
           "p": [
-            "Windows 11'deki Ekran Alıntısı Aracı'nın (Snipping Tool) yeni sürümleri, “Text actions” ile bir ekran görüntüsündeki e-posta adreslerini ve telefon numaralarını gizleyebilir; geri kalan her şeyin üstüne de çizim yapabilirsiniz. Bunun için fosforlu kalemi kullanmayın, çünkü yarı saydamdır; her öğeyi tamamen örten düz çizgiler kullanın."
+            "Ekran görüntüsünü Ekran Alıntısı Aracı'nda (Snipping Tool) açın ve “Text actions” > “Quick redact”i seçin. E-posta adreslerini ve telefon numaralarını gizler; metin bilgisayarınızda okunur. Geri kalan her şeyi bir şekille veya düz bir kalemle kendiniz örtün. Bunun için fosforlu kalemi kullanmayın, çünkü yarı saydamdır."
           ]
         },
         {
           "h": "2. yol: PhotoCleaner+ for Windows",
           "p": [
-            "PhotoCleaner+ for Windows (bizim uygulamamız) fotoğraflarda, ekran görüntülerinde ve PDF'lerde olası kişisel bilgileri (telefon numaraları, e-postalar, kart numaraları, IBAN, pasaport numaraları, adlar, adresler, plakalar, yüzler ve QR kodları) bulur ve düz maskeli bir kopya dışa aktarır. Her şey bilgisayarınızda çalışır, hiçbir şey yüklenmez."
+            "PhotoCleaner+ for Windows (bizim uygulamamız) fotoğraflarda, ekran görüntülerinde ve PDF'lerde olası kişisel bilgileri bulur: kimlik, pasaport, kart ve banka hesap numaraları, telefon numaraları, e-postalar, yüzler ve QR kodları. Ardından düz maskeli bir kopya dışa aktarır. Metin, Windows'ta yüklü dillerle okunur; bu yüzden Kore kimlikleri, adları ve adresleri için Korece dilinin yüklü olması gerekir. Her şey bilgisayarınızda çalışır, hiçbir şey yüklenmez."
           ],
           "steps": [
             "Bir dosya açın, Ctrl+V ile yapıştırın, pencereye sürükleyin ya da Dosya Gezgini'nde dosyaya sağ tıklayıp “Clean with PhotoCleaner+” seçeneğini seçin.",
             "Kutuları gözden geçirin: açıp kapatmak için bir kutuya tıklayın, taşımak veya boyutlandırmak için sürükleyin ve gözden kaçan her şeyin üstüne kendi kutunuzu çizin.",
-            "Maskelenmiş kopyayı dışa aktarın: kaydedin, kopyalayın, paylaşın veya PDF olarak kaydedin. Orijinalinizin üzerine asla yazılmaz ve kaydedilen kopyalar meta veri taşımaz."
+            "“Dışa aktar”a tıklayın, ardından maskelenmiş kopyayı kaydedin, kopyalayın veya paylaşın. Orijinaliniz asla değişmez ve kaydedilen kopyalar EXIF, GPS ya da kamera bilgisi taşımaz."
           ]
         },
         {
           "h": "Neler sunuyor",
           "p": [
-            "Kişisel bilgileri bulmak ve maskelenmiş kopyaları dışa aktarmak sınırsızdır; ayrıca PDF olarak kaydedebilir ve yazdırabilirsiniz. Dışa aktarılan dosyalarda filigran yoktur."
+            "Ücretsiz bir sürüm ve ücretli Pro vardır. Kişisel bilgileri bulma, istediğiniz renkte maskeleme, kalem, mozaik ve bulanıklaştırma stilleri ücretsiz sürümdedir. “PDF kaydet”, “Yazdır” ve her zaman gizlenecek kelimeler listesi Pro'dadır. Dışa aktarılan dosyalarda filigran yoktur."
           ]
         }
       ],
       "faq": [
         {
           "q": "Her kişisel bilgiyi bulur mu?",
-          "a": "Hiçbir araç bunu vaat edemez. Algılama bir başlangıç noktasıdır; dışa aktarmadan önce kutuları her zaman kontrol edin ve gözden kaçan her şeyin üstüne çizin."
+          "a": "Hiçbir araç bunu vaat edemez. Algılama bir başlangıç noktasıdır. Dışa aktarmadan önce kutuları her zaman kontrol edin ve gözden kaçan her şeyin üstüne çizin."
         },
         {
           "q": "Dosyalarım yükleniyor mu?",
-          "a": "Hayır. Algılama, maskeleme ve dışa aktarma bilgisayarınızda çalışır; hesap gerekmez ve hiçbir şey yüklenmez."
+          "a": "Hayır. Algılama, maskeleme ve dışa aktarma bilgisayarınızda çalışır, hiçbir şey yüklenmez ve hesap gerekmez."
         }
       ]
     },
     "crypto-price-ticker-on-top-windows": {
       "app": "floatcryptowin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Windows'ta canlı kripto fiyat şeridi diğer pencerelerin üstünde nasıl tutulur",
-      "desc": "Çalışırken takip ettiğiniz coin'leri izleyin: her pencerenin üstünde ince bir fiyat şeridi, masaüstü bildirimi olarak fiyat uyarıları ve çift tıklayınca açılan grafikler.",
+      "desc": "Çalışırken takip ettiğiniz coin'leri izleyin: her pencerenin üstünde ince bir fiyat şeridi, masaüstü bildirimi olarak fiyat uyarıları ve 1 günlükten 30 günlüğe kadar grafikler.",
       "intro": "Borsa sekmesini açık tutmak, her fiyata bakmak istediğinizde o sekmeye geçmek demektir. Yüzen bir fiyat şeridi, takip ettiğiniz coin'leri her pencerenin üstünde göz önünde tutar.",
       "sections": [
         {
           "h": "FloatCrypto+ for Windows'u kurun",
           "p": [
-            "FloatCrypto+ for Windows (bizim uygulamamız) her pencerenin üstünde ince bir şerit tutar ve her coin'in sembolünü ve 24 saatlik değişimini gösterir. Odağı asla almaz, bu yüzden imleciniz yazdığınız yerde kalır."
+            "FloatCrypto+ for Windows (bizim uygulamamız) her pencerenin üstünde ince bir şerit tutar ve her coin'in fiyatını ve 24 saatlik değişimini gösterir. İsterseniz ikisinden yalnızca birini de gösterebilirsiniz. Odağı asla almaz, bu yüzden imleciniz yazdığınız yerde kalır."
           ],
           "steps": [
             "FloatCrypto+'ı Microsoft Store'dan yükleyin; sistem tepsisinde durur.",
-            "Binance paritelerinden coin seçin ve sürükleyerek sıralayın.",
-            "Şeridi istediğiniz yere yerleştirin; saydamlığını ve yazı boyutunu ayarlayın ya da ekran kenarında bir baloncuğa daraltın.",
-            "Piyasa geçtiğinde masaüstü bildirimi almak için güncel fiyatın üstünde veya altında bir hedef belirleyin. Grafiğini görmek için bir coin'e çift tıklayın."
+            "Binance paritelerinden coin seçin ya da altın, petrol ve ABD hisse token'larını ekleyin ve sürükleyerek sıralayın.",
+            "Şeridi göstermek için Ctrl+Alt+B tuşlarına basın ve istediğiniz yere yerleştirin. Saydamlığını ve yazı boyutunu ayarlayın ya da ekran kenarında küçük bir simgeye küçültün.",
+            "Piyasa geçtiğinde masaüstü bildirimi almak için güncel fiyatın üstünde veya altında bir hedef belirleyin. Grafiğini görmek için izleme listesinde bir coin'e çift tıklayın."
           ]
         },
         {
           "h": "Bilmeniz gerekenler",
           "p": [
-            "Tam fiyat tablosu için tepsi simgesinin üzerine gelin; şeridi Ctrl+Alt+T ile gizleyin. Fiyatlar, otomatik yedek kaynakla Binance'in herkese açık piyasa verilerinden gelir ve 10 saniyeye kadar gecikebilir; uygulama alım satım yapmaz, bir borsa hesabına bağlanmaz ve içindeki hiçbir şey yatırım tavsiyesi değildir.",
-            "10 coine kadar takip edin; sınırsız uyarı ve daha uzun grafikler de var."
+            "Fiyat tablosu için tepsi simgesinin üzerine gelin; şeridi Ctrl+Alt+B ile gösterin veya gizleyin. Kısayolları Ayarlar'dan değiştirebilirsiniz. Fiyatlar, otomatik yedek kaynakla Binance'in herkese açık piyasa verilerinden gelir; ücretsiz sürümde her 30 saniyede, Pro'da her 10 saniyede bir güncellenir. Yalnızca bilgi amaçlıdır; uygulama alım satım yapmaz, bir borsa hesabına bağlanmaz ve içindeki hiçbir şey yatırım tavsiyesi değildir.",
+            "Ücretsiz sürüm en fazla 5 öğe takip eder; 1 fiyat uyarısı ve 1 günlük grafik içerir. Pro en fazla 10 öğe takip eder; sınırsız uyarı, 7 günlük ve 30 günlük grafikler ekler. Uygulamada yalnızca koyu tema bulunur ve reklam gösterilmez."
           ]
         }
       ],
       "faq": [
         {
           "q": "Şerit işimi engeller mi?",
-          "a": "Hayır. Odağı asla almaz; daha saydam yapabilir, bir baloncuğa daraltabilir veya Ctrl+Alt+T ile gizleyebilirsiniz."
+          "a": "Odağı asla almaz. Bir şeyi kapatıyorsa daha saydam yapabilir, küçük bir simgeye küçültebilir veya Ctrl+Alt+B ile gizleyebilirsiniz."
         },
         {
           "q": "Borsa hesabıma ihtiyaç duyar mı?",
@@ -717,7 +726,7 @@
     },
     "floating-stopwatch-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-30",
+      "updated": "2026-12-30",
       "title": "Windows'ta kronometre ekranda her zaman üstte nasıl tutulur",
       "desc": "Çalışan kronometreyi oyununuzun, tarayıcınızın ya da belgenizin üstünde göz önünde tutun: Saat uygulamasının “Keep on top” özelliğiyle ya da tüm pencerelerin üstünde küçük kartlar olarak yüzen kronometrelerle.",
       "intro": "Bir speedrun'ın, antrenmanın, bir işin ya da toplantının süresini tutmak, kronometre kullandığınız pencerenin arkasında kaybolmak yerine göz önünde kaldığında daha kolaydır. Windows'un yerleşik bir yolu var; yüzen zamanlayıcı uygulaması ise daha fazlasını ekler.",
@@ -759,7 +768,7 @@
         },
         {
           "q": "Aynı anda birden fazla kronometre çalıştırabilir miyim?",
-          "a": "FloatTimer+ ile istediğiniz kadar oluşturabilir ve hepsini aynı anda yüzdürebilirsiniz; her biri süreyi ayrı tutar."
+          "a": "FloatTimer+ ile istediğiniz kadar oluşturabilirsiniz; her biri süreyi ayrı tutar. Ücretsiz sürüm aynı anda bir tane yüzdürür, diğerleri çalışmaya devam eder; Pro birkaç tanesini aynı anda yüzdürür."
         }
       ]
     },
@@ -832,7 +841,7 @@
     },
     "force-screen-rotation-per-app-android": {
       "app": "rotate",
-      "updated": "2026-11-03",
+      "updated": "2026-12-30",
       "title": "Android'de uygulamaya göre ekran döndürme nasıl zorlanır (root olmadan)",
       "desc": "Android'in otomatik döndürmesi tüm telefon için tek bir anahtardır ve bazı uygulamalar dönmeyi reddeder. Videoları yatay, sohbeti dikey tutmayı uygulama uygulama, root olmadan nasıl yapacağınızı anlatıyoruz.",
       "intro": "Android'de tüm telefon için tek bir döndürme ayarı vardır. Bazı uygulamalar otomatik döndürme açıkken bile dikey kalır, bazıları ise siz uzanır uzanmaz döner. Video ve oyunların yatay, sohbet ve okumanın dikey olmasını istiyorsanız her uygulama için bir kurala ihtiyacınız var.",
@@ -841,19 +850,19 @@
           "h": "Android kendi başına neler yapabilir",
           "p": [
             "Hızlı ayarlardaki “Otomatik döndür”, ekranı telefonla birlikte tüm uygulamalar için aynı anda döndürür. Kapalıyken ekran olduğu gibi kalır; birçok telefonda bu durumda telefonu çevirdiğinizde gezinme çubuğunda küçük bir döndürme düğmesi belirir, böylece yalnızca o seferlik döndürebilirsiniz.",
-            "Android'in yapamadığı şey, her uygulama için farklı bir yönü hatırlamaktır; yalnızca dikey için yapılmış bir uygulama da ayar ne olursa olsun dikey kalır."
+            "Android'in kendisinde her uygulama için farklı bir yönü hatırlayan bir ayar yoktur. Samsung Galaxy telefonlarda, Modlar ve Rutinler'deki bir rutin, bir uygulama açıldığında ekran yönünü değiştirebilir. Telefonlarda yalnızca dikey için yapılmış bir uygulama, otomatik döndürme açıkken bile dikey kalır."
           ]
         },
         {
           "h": "Android 16 tabletler ve büyük ekranlar",
           "p": [
-            "Android 16'da tabletler gibi büyük ekranlar, uygulamaların olağan döndürme isteğini yok sayar; bu, döndürme uygulamalarının yönü zorlamak için normalde kullandığı istektir. Rotate+ bunu algılar ve otomatik olarak sistemin döndürme ayarını kullanmaya geçer, böylece orada da çalışmaya devam eder."
+            "Android 16 ve sonrasında tabletler ve açılmış katlanabilir telefonlar gibi büyük ekranlar, uygulamaların olağan döndürme isteğini yok sayar; bu, döndürme uygulamalarının yönü zorlamak için normalde kullandığı istektir. Rotate+ bunu algılar ve otomatik olarak sistemin döndürme ayarını kullanmaya geçer, böylece orada da çalışmaya devam eder. Eskiden dikey kalan birçok uygulama bu ekranlarda artık kendiliğinden döner, ama oyunlar kendi yönlerini hâlâ koruyabilir."
           ]
         },
         {
           "h": "Rotate+ ile ayarlayın",
           "p": [
-            "Rotate+ (bizim uygulamamız) ekran yönünü tüm telefon ya da her uygulama için tek dokunuşla sabitler. Root gerekmez."
+            "Rotate+ (bizim uygulamamız) ekran yönünü tüm telefon ya da her uygulama için tek dokunuşla sabitler. Root gerekmez. Ücretsiz sürümde bir uygulama kuralı vardır; Pro'da sınır yoktur."
           ],
           "steps": [
             "Rotate+'ı Google Play'den yükleyin, açın ve istendiğinde “Diğer uygulamaların üzerinde göster” iznini verin.",
@@ -865,21 +874,21 @@
         {
           "h": "Bir uygulama ekranı geri çevirdiğinde",
           "p": [
-            "Bazı uygulamalar kendi yönlerini yeniden ayarlar. “Yönü koru” seçiminizi geri getirir ve uygulama direnmeye devam ederse denemeyi bırakır, böylece sonsuz döngü olmaz.",
-            "Tek seferlik bir ihtiyaç için “Bir kez döndür” yalnızca açık uygulamayı diğer yöne çevirir ve uygulama değiştirdiğinizde ya da ekranı kapattığınızda kendiliğinden kalkar. İki hızlı ayar kutucuğu, ana ekran widget'ları ve uygulama kısayolları bunu tek dokunuş uzaklıkta tutar."
+            "Bazı uygulamalar kendi yönlerini yeniden ayarlar. “Yönü koru” seçiminizi geri getirir ve uygulama direnmeye devam ederse denemeyi bırakır, böylece sonsuz döngü olmaz. Ekran cihazınızda hiç dönmüyorsa Rotate+ size haber verir ve “Değiştir” düğmesi döndürme yöntemini değiştirir.",
+            "Tek seferlik bir ihtiyaç için “Bu uygulamayı döndür” yalnızca açık uygulamayı diğer yöne çevirir ve uygulama değiştirdiğinizde ya da ekranı kapattığınızda kendiliğinden kalkar. Pro'da iki Hızlı Ayarlar kutucuğu, ana ekran widget'ları ve uygulama kısayolları kontrolleri tek dokunuş uzaklıkta tutar."
           ]
         },
         {
           "h": "Koşullar ve yüzen düğme",
           "p": [
-            "Rotate+ ayrıca ihtiyacınız kadar uygulama kuralı, yönü otomatik değiştiren koşullar (şarjdayken, kulaklıkla, bir Bluetooth cihazıyla, araç veya masa yuvasında, arama sırasında ya da belirlediğiniz saatlerde) ve diğer uygulamaların üstünde yüzen bir döndürme düğmesi sunar."
+            "Pro ayrıca ihtiyacınız kadar uygulama kuralı, tüm oyunlar veya video uygulamaları için kategori kuralları, yönü otomatik değiştiren koşullar (şarjdayken, kulaklıkla, bir Bluetooth cihazıyla, araç veya masa yuvasında, arama sırasında, belirlediğiniz saatlerde ya da katlanabilir telefon kapatıldığında veya açıldığında) ve diğer uygulamaların üstünde yüzen bir döndürme düğmesi ekler."
           ]
         }
       ],
       "faq": [
         {
           "q": "Yalnızca dikeyi destekleyen bir uygulamada yatayı zorlayabilir miyim?",
-          "a": "Genellikle evet; Rotate+ tam da bunun için var. Seçtiğiniz yönü 1 piksellik görünmez bir pencereyle, root olmadan korur. Uygulama ekranı geri çevirirse “Yönü koru” seçiminizi geri getirir; uygulama direnmeye devam ederse Rotate+ denemeyi bırakır, böylece ekran sonsuz döngüye girmez."
+          "a": "Genellikle evet; Rotate+ tam da bunun için var. Seçtiğiniz yönü 1 piksellik görünmez bir pencereyle, root olmadan korur. Uygulama yalnızca dikey için yapıldıysa gerilmiş veya kesilmiş görünebilir. Uygulama ekranı geri çevirirse “Yönü koru” seçiminizi geri getirir; uygulama direnmeye devam ederse Rotate+ denemeyi bırakır, böylece ekran sonsuz döngüye girmez."
         },
         {
           "q": "Root gerekir mi?",
@@ -887,7 +896,7 @@
         },
         {
           "q": "Rotate+ neden Erişilebilirlik izni istiyor?",
-          "a": "Yalnızca ekrandaki uygulamanın hangisi olduğunu bilmek (uygulamaya göre kurallar için) ve seçtiğiniz yönü 1 piksellik görünmez bir pencereyle korumak için. Rotate+ ekran içeriğini, metinleri veya şifreleri asla okumaz. Bunun yerine kullanım erişimini kullanabilirsiniz; hiçbir şey hiçbir yere gönderilmez."
+          "a": "Yalnızca ekrandaki uygulamanın hangisi olduğunu bilmek (uygulamaya göre kurallar için) ve seçtiğiniz yönü 1 piksellik görünmez bir pencereyle korumak için. Rotate+ ekran içeriğini, metinleri veya şifreleri asla okumaz. Bunun yerine “Kullanım erişimi”ni kullanabilirsiniz."
         },
         {
           "q": "Her ekranda çalışır mı?",
@@ -897,7 +906,7 @@
     },
     "teleprompter-over-camera-app-android": {
       "app": "floatprompter",
-      "updated": "2026-11-12",
+      "updated": "2026-12-30",
       "title": "Android'de kamera uygulamasının üstünde teleprompter nasıl kullanılır",
       "desc": "Lense bakarken metni okumanın yolu: Android'de kamera ya da canlı yayın uygulamasının üstünde teleprompter yüzdürmek, göz temasını koruyacak yere koymak ve doğru hızda kaydırmak.",
       "intro": "Kendinizi telefonla çekerken gözünüz yandaki nota kayarsa izleyenler bunu hemen fark eder. Teleprompter metni lensin hemen yanında tutar. Android'de ayrı bir cihaz almanıza gerek yok; teleprompter'ı zaten kullandığınız kamera uygulamasının ya da canlı yayın uygulamasının üstünde yüzdürebilirsiniz.",
@@ -932,20 +941,20 @@
           "h": "Hızı doğru ayarlayın",
           "p": [
             "FloatPrompter+ hız sayısının altında, metnin geri kalanının mevcut hızla ne kadar süreceğini gösterir. Hızı, bu süre istediğiniz video uzunluğuna denk gelecek şekilde ayarlayın.",
-            "Duraklatmak için metne dokunun, geri dönmek ya da ileri atlamak için sürükleyin. Pencereye ihtiyacınız olmadığında küçük bir baloncuğa katlayın."
+            "Duraklatmak için metne dokunun, geri dönmek ya da ileri atlamak için sürükleyin. Pencereye ihtiyacınız olmadığında, onu küçük bir simgeye veya başlık etiketine küçültmek ya da yalnızca başlık çubuğunu gizlemek için ⌄ simgesine dokunun."
           ]
         },
         {
           "h": "Uygulamada kaydedin ya da sesinizi takip etsin",
           "p": [
-            "Metin ekrandayken doğrudan FloatPrompter+ içinde de kayıt yapabilirsiniz: ön veya arka kamera, 1080p, dokunarak odak ve parlaklık ayarı. Videolar Movies/FloatPrompter klasörüne kaydedilir ve galerinizde görünür.",
-            "Tam ekranda ve uygulama içi kayıtta ses takibi, siz konuştukça metni kaydırır (Android 13 veya üstü, telefonunuzun konuşma tanımasını kullanır). Başka bir kamera uygulamasının üstünde kullanılamaz, çünkü Android mikrofonu yalnızca kayıt yapan uygulamaya verir — orada hız ayarını kullanın."
+            "Metin ekrandayken doğrudan FloatPrompter+ içinde de kayıt yapabilirsiniz: ön veya arka kamera, dikey ya da yatay 1080p, dokunarak odak ve parlaklık ayarı. Videolar Movies/FloatPrompter klasörüne kaydedilir ve galerinizde görünür. Ücretsiz sürümdeki kayıtlarda filigran bulunur. Pro filigranı kaldırır, videoya altyazı ekleyebilir ve bir altyazı dosyası (.srt) kaydeder.",
+            "Tam ekranda ve uygulama içi kayıtta ses takibi, siz konuştukça metni kaydırır (Pro'ya dahildir; Android 13 veya üstü, telefonunuzun konuşma tanımasını kullanır). Başka bir kamera uygulamasının üstünde kullanılamaz, çünkü Android mikrofonu yalnızca kayıt yapan uygulamaya verir. Orada hız ayarını kullanın."
           ]
         },
         {
           "h": "Teleprompter camı ya da kumandayla kullanma",
           "p": [
-            "Telefonu teleprompter camının altına koyuyorsanız tam ekranda ayna modunu kullanın: sol–sağ aynalama ya da baş aşağı çevirme. Tam ekranda Bluetooth kumanda ya da klavyeyle oynatabilir, duraklatabilir, metinde ilerleyip geri gidebilir ve hızı değiştirebilirsiniz; telefona dokunmanız gerekmez."
+            "Telefonu teleprompter camının altına koyuyorsanız tam ekranda ayna modunu kullanın: sol–sağ aynalama ya da baş aşağı çevirme. Tam ekranda ve uygulama içinde kayıt yaparken Bluetooth kumanda ya da klavyeyle oynatabilir, duraklatabilir, metinde ilerleyip geri gidebilir ve hızı değiştirebilirsiniz; telefona dokunmanız gerekmez."
           ]
         }
       ],
@@ -970,7 +979,7 @@
     },
     "floating-browser-over-other-apps-android": {
       "app": "floatweb",
-      "updated": "2026-12-02",
+      "updated": "2026-12-30",
       "title": "Android'de bir web sitesini diğer uygulamaların üzerinde yüzen pencerede açma",
       "desc": "Başka bir uygulamayı kullanırken bir web sitesini veya videoyu ekranda tutun. Android'de tarayıcı penceresini yüzdürmenin üç yolu: açılır pencere görünümü, pencere içinde pencere ve yüzen tarayıcı.",
       "intro": "Sohbet ederken konuşmanın yanında bir harita ya da ürün sayfası görmek istiyorsunuz veya not alırken bir ders videosunu ekranda tutmak istiyorsunuz. Uygulama değiştirmek tüm ekranı değiştirir ve her seferinde kaldığınız yeri kaybedersiniz. Android'de bir web sayfasını başka bir uygulamanın üzerinde yüzdürmenin birkaç yolu var. Hiçbir şey yüklemeyi gerektirmeyenlerden yüzen bir tarayıcıya kadar hepsi burada.",
@@ -989,13 +998,13 @@
         {
           "h": "Açılır pencere görünümünün yapamadıkları",
           "p": [
-            "Hiçbir şey yüklemeniz gerekmez, ancak adres çubuğu ve araç çubuğuyla birlikte tarayıcının tamamı pencereye girer, bu yüzden küçük bir pencerede sayfaya az yer kalır. Tek dokunuşla açılacak bir site listesi yoktur ve menü adı modele ve One UI sürümüne göre biraz değişir. Diğer Android telefonlar bunun yerine bölünmüş ekran sunabilir; bu, bir pencereyi yüzdürmek yerine ekranı ikiye böler."
+            "Hiçbir şey yüklemeniz gerekmez, ancak adres çubuğu ve araç çubuğuyla birlikte tarayıcının tamamı pencereye girer, bu yüzden küçük bir pencerede sayfaya az yer kalır. Tek dokunuşla açılacak bir site listesi yoktur ve menü adı modele ve One UI sürümüne göre biraz değişir. Diğer Android telefonlarda bölünmüş ekran vardır; bu, bir pencereyi yüzdürmek yerine ekranı böler. Android 17, önce Pixel'de olmak üzere baloncukları ekler: uygulamayı yüzen bir pencerede açmak için simgesine uzun basın. Baloncuk, dışına dokunduğunuzda bir simgeye küçülür."
           ]
         },
         {
           "h": "Seçenek 2: YouTube uygulamasında pencere içinde pencere",
           "p": [
-            "Ekranda yalnızca bir YouTube videosu istiyorsanız, video oynarken Ana ekran düğmesine basın; video küçük bir pencere içinde pencere görünümüne küçülür. Bunun çalışıp çalışmaması planınıza ve bölgenize bağlıdır ve yalnızca YouTube videoları için geçerlidir; web siteleri veya diğer video siteleri için değil."
+            "Ekranda yalnızca bir YouTube videosu istiyorsanız, video oynarken Ana ekran düğmesine basın; video küçük bir pencere içinde pencere görünümüne küçülür. Hiçbir şey olmazsa telefonunuzun ayarlarında YouTube için pencere içinde pencereye izin verildiğini ve YouTube uygulamasında bu özelliğin açık olduğunu kontrol edin. YouTube, müzik içerikleri için Premium üyelik gerektiğini belirtiyor. Bu yalnızca YouTube videoları için geçerlidir; web siteleri veya diğer video siteleri için değil."
           ]
         },
         {
@@ -1021,7 +1030,7 @@
           "h": "Yalnızca videoyu izleyin veya herhangi bir uygulamadan bağlantı açın",
           "p": [
             "Bir video sayfasında ⋮ menüsünden “Yalnızca video” seçeneğini seçin: pencerede yalnızca oynatıcı kalır, pencere videonun şekline uyar ve oynatma kaldığı yerden devam eder. Video oynarken pencereyi yine boyutlandırabilirsiniz.",
-            "Başka bir uygulamada bir bağlantıyı paylaşın ve “Yüzen pencere” (FloatWeb+) seçeneğini seçin. Bağlantı, bulunduğunuz uygulamanın üstünde bir pencerede açılır; video bağlantısı doğrudan “Yalnızca video” modunda açılır. Ayrıca birkaç siteyi ayrı pencerelerde açabilir ve bir siteyi kendi simgesiyle ana ekranınıza ekleyerek tek dokunuşla yüzen pencerede açabilirsiniz. Pencerenin yanlışlıkla kaymasını istemiyorsanız ⋮ menüsünden “Pencereyi kilitle” seçeneğini açın."
+            "Başka bir uygulamada bir bağlantıyı paylaşın ve “Yüzen pencere” (FloatWeb+) seçeneğini seçin. Bağlantı, bulunduğunuz uygulamanın üstünde bir pencerede açılır; video bağlantısı doğrudan “Yalnızca video” modunda açılır. Pro ile birkaç siteyi ayrı pencerelerde de açabilirsiniz; ücretsiz sürüm bir pencereyi açık tutar. Bir siteyi kendi simgesiyle ana ekranınıza ekleyerek tek dokunuşla yüzen pencerede açabilirsiniz. Pencerenin yanlışlıkla kaymasını istemiyorsanız başlık çubuğundaki kilit simgesine dokunun."
           ]
         }
       ],
@@ -1040,7 +1049,7 @@
         },
         {
           "q": "FloatWeb+ ziyaret ettiğim siteleri görür mü?",
-          "a": "Hayır. Hesap da sunucu da yok. Kaydettiğiniz siteler, çerezler ve girişleriniz telefonunuzda kalır."
+          "a": "Hayır. Uygulama açtığınız sitelerin adreslerini toplamaz; çerezleriniz ve girişleriniz telefonunuzda kalır. Bir Pro özelliği olan senkronizasyonu açarsanız kaydettiğiniz siteler ve ayarları, kendi Google Drive'ınızdaki özel bir uygulama klasöründe tutulur. Açtığınız web siteleri kendi gizlilik politikalarına uyar."
         }
       ]
     },
@@ -1724,6 +1733,1823 @@
         {
           "q": "Windows için ücretsiz bir okuma cetveli var mı?",
           "a": "Reading Mask, Microsoft Store'da ücretsizdir; Dismantle ise kişisel kullanım için ücretsizdir. ReadFocus+'ın ücretsiz bir sürümü ve ücretli bir Pro sürümü vardır."
+        }
+      ]
+    },
+    "compare-floating-timer-apps-android": {
+      "app": "floattimer",
+      "updated": "2026-12-30",
+      "title": "Android için yüzen zamanlayıcı uygulamaları: 7 uygulama, aynı anda kaç tane ve reklamlar",
+      "desc": "Floating Stopwatch Timer, Floating Timer, Floty, Floating Multi Timer, Floating Clock & Timer Overlay, FloatTimer+ ve Over Timer karşılaştırması: ne yüzer, aynı anda kaç tane, neler ücretsiz.",
+      "intro": "Önce ekranda aynı anda kaç zamanlayıcıya ihtiyacınız olduğuna karar verin. Ödeme yapmadan birkaç tanesini birden istiyorsanız Floating Multi Timer Stopwatch'a bakın; 10 taneye kadar yüzdürür ve reklam gösterir. Reklamsız, basit tek bir zamanlayıcı ya da kronometre için Floating Timer veya Over Timer yeterlidir. Dokunuşların zamanlayıcının altındaki oyuna ya da videoya geçmesini, zamanlayıcıların yanında bir sayaç bulunmasını veya aynı zamanlayıcıları Windows bilgisayarda da kullanmayı istiyorsanız FloatTimer+'ı seçin. Ücretsiz sürümü aynı anda bir panel yüzdürür.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan FloatTimer+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, sayfada bu bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Neyi yüzdürür",
+              "Aynı anda kaç tane",
+              "Reklam",
+              "Ücretli sürüm"
+            ],
+            "rows": [
+              [
+                "Floating Stopwatch Timer",
+                "1 Mn+",
+                "Kronometreler, geri sayımlar",
+                "Birkaç tane; ücretsiz sınır belirtilmemiş",
+                "Var",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "Floating Timer",
+                "100 B+",
+                "Geri sayımlar, kronometre",
+                "En fazla 2; Premium'da daha fazla",
+                "Yok",
+                "Premium"
+              ],
+              [
+                "Floty",
+                "100 B+",
+                "Zamanlayıcı, kronometre, saat, Pomodoro",
+                "Bir zamanlayıcı, bir kronometre ve bir saat; Pro'da sınırsız",
+                "Var, Pro'da kaldırılır",
+                "Pro"
+              ],
+              [
+                "Floating Clock & Timer Overlay",
+                "10 B+",
+                "Saat, zamanlayıcı, kronometre, Pomodoro",
+                "Premium'da birkaç tane",
+                "Var",
+                "Premium"
+              ],
+              [
+                "Floating Multi Timer Stopwatch",
+                "10 B+",
+                "Zamanlayıcılar, kronometreler, saatler, sayaçlar",
+                "En fazla 10",
+                "Var",
+                "Tek seferlik, reklamları kaldırır"
+              ],
+              [
+                "FloatTimer+ (bizim)",
+                "1.000+",
+                "Zamanlayıcılar, kronometreler, sayaçlar, saatler",
+                "Bir tane; Pro'da birkaç tane",
+                "Var, Pro'da kaldırılır",
+                "Pro"
+              ],
+              [
+                "Over Timer",
+                "1.000+",
+                "Tek baloncukta zamanlayıcılar ve bir kronometre",
+                "Birkaçı birden çalışır; geçiş yapmak için baloncuğun kenarına dokunun",
+                "Yok",
+                "Yok"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Ekranda ücretsiz olarak birkaç zamanlayıcı: Floating Multi Timer Stopwatch.",
+            "Reklamsız tek zamanlayıcı: Over Timer ya da açık kaynaklı da olan Floating Timer.",
+            "Oyun veya video üzerinde dokunuşlarınızı engellememesi gereken bir zamanlayıcı: FloatTimer+. “Dokunuşları geçir” açıkken dokunuşlar alttaki uygulamaya ulaşır. Zamanlayıcılar, kronometreler, sayaçlar ve saatler için çalışır.",
+            "Yanlışlıkla yapılan dokunuşları yok sayan bir zamanlayıcı: Floty. Pro'ya dahil olan Safe Mode, duraklatmadan önce uzun basmanızı ister.",
+            "Tur süreleri: Over Timer, Floating Multi Timer Stopwatch veya Floating Clock & Timer Overlay.",
+            "Odaklanma ve mola süreleriyle Pomodoro: Floty veya Floating Clock & Timer Overlay.",
+            "Tekrar ya da skor saymak: FloatTimer+ veya Floating Multi Timer Stopwatch.",
+            "Aynı zamanlayıcılar Windows bilgisayarda: FloatTimer+. Birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir; Pro ayrıca zamanlayıcılarınızı ikisi arasında senkronize eder."
+          ]
+        },
+        {
+          "h": "FloatTimer+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürüm aynı anda yalnızca bir panel yüzdürür. Yine de istediğiniz kadar zamanlayıcı oluşturup çalıştırabilirsiniz; diğerleri uygulamada saymaya devam eder. Tam ekran uyarılar, kendi uyarı sesiniz ve otomatik tekrar Pro özellikleridir. Kronometre tur süresi kaydetmez ve odaklanma ile mola arasında kendiliğinden geçiş yapan bir Pomodoro modu yoktur. Ücretsiz sürüm reklam gösterir. Floating Stopwatch Timer'dan çok daha az indirilmiştir ve iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "Her yüzen zamanlayıcının Android'den istediği izin",
+          "p": [
+            "Diğer uygulamaların üzerinde yüzen her uygulama “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar. Zamanlayıcı görünmüyorsa önce Ayarlar > Uygulamalar bölümünden bu izni kontrol edin.",
+            "Dokunuşları geçirmenin de bir sınırı vardır. Android 12 ve sonrasında dokunuşlar alttaki uygulamaya ancak panel biraz saydamsa, yani opaklığı yaklaşık %80 veya daha düşükse ulaşır. Bu yüzden dokunuşları geçiren bir zamanlayıcı her zaman biraz soluk görünür."
+          ]
+        },
+        {
+          "h": "FloatTimer+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatTimer+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
+            "Bir zamanlayıcı ekleyin, 5 veya 25 dakika gibi hazır bir süre seçin ve “Kaydet ve başlat”a dokunun.",
+            "Kullanmak istediğiniz uygulamayı açın ve paneli istediğiniz yere sürükleyin. Başlık çubuğunu gizlemek veya paneli simgeye küçültmek için paneldeki ⌄ simgesine dokunun."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android için en iyi yüzen zamanlayıcı uygulaması hangisi?",
+          "a": "Ekranda kaç tane gerektiğine bağlı. Floating Multi Timer Stopwatch reklamlarla 10 taneye kadar yüzdürür. Over Timer ve Floating Timer reklamsızdır ve tek seferde bir zamanlayıcı için uygundur. Dokunuşların zamanlayıcının altına geçmesini, ayrıca bir sayaç ya da Windows sürümü istiyorsanız FloatTimer+ size uyar."
+        },
+        {
+          "q": "Android'de başka uygulamaları kullanırken ekranda aynı anda birkaç zamanlayıcıyı nasıl çalıştırabilirim?",
+          "a": "Floating Multi Timer Stopwatch 10 taneye kadar yüzdürür. Floating Timer en fazla 2, Premium ile daha fazlasını gösterir. FloatTimer+ Pro ile birkaç tanesini birden yüzdürür; ücretsiz sürümde biri ekranda dururken diğerleri uygulamada çalışmaya devam eder."
+        },
+        {
+          "q": "Android oyunları için dokunuşlarımı engellemeyen yüzen bir zamanlayıcı var mı?",
+          "a": "Evet. FloatTimer+'taki “Dokunuşları geçir” özelliği, dokunuşları zamanlayıcının altındaki oyuna iletir. Zamanlayıcıyı taşımak için üstündeki küçük tutamacı sürükleyin. Tek istediğiniz onu yanlışlıkla duraklatmamaksa Floty'nin Pro sürümünde Safe Mode vardır."
+        },
+        {
+          "q": "Hem Android'de hem Windows'ta çalışan bir zamanlayıcı uygulaması var mı?",
+          "a": "FloatTimer+'ın bir Android uygulaması ve bir Windows uygulaması vardır. Pro, aynı Google hesabıyla ikisinde de geçerlidir ve zamanlayıcılarınızı senkronize edebilir. Bunları yedek dosyasıyla da taşıyabilirsiniz."
+        }
+      ]
+    },
+    "compare-always-on-top-timers-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "Windows için her zaman üstte kalan zamanlayıcılar: Saat uygulamasından yüzen kartlara 7 araç",
+      "desc": "Windows Clock (Saat), Hourglass, SnapTimer, MultiTimer, Hot Alarm Clock, Timing = Everything ve FloatTimer+ karşılaştırması: ne üstte kalır, aynı anda kaç tane, neler ücretsiz.",
+      "intro": "Önce Windows ile gelen Saat uygulamasını deneyin. “Keep on top” düğmesi, bir zamanlayıcıyı ya da kronometreyi her şeyin üstünde küçük bir pencereye koyar ve ücretsizdir. Ekranda ücretsiz olarak birkaç geri sayım istiyorsanız Hourglass'ı seçin. Odağı almayan ve tıklamaları alta geçirebilen küçük kartlar halinde zamanlayıcı, kronometre, sayaç ve saat istiyorsanız FloatTimer+'ı seçin. Ücretsiz sürümü aynı anda bir kart yüzdürür.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki araçlardan biri olan FloatTimer+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler Microsoft Store veya Steam sayfalarından ve kendi web sitelerinden alındı, 30 Aralık 2026'da kontrol edildi. Okuduğumuz Microsoft yardım sayfalarında “Keep on top” geçmediği için bu düğmede Windows Central'ın bir rehberinden yararlandık. Sıralama alfabetiktir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Araç",
+              "Ne üstte kalır",
+              "Aynı anda kaç tane",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "FloatTimer+ (bizim)",
+                "Kart olarak zamanlayıcılar, kronometreler, sayaçlar ve saatler",
+                "Bir tane; Pro'da birkaç tane",
+                "Ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "Hot Alarm Clock",
+                "Yüzen pencerelerde zamanlayıcılar, kronometreler ve saatler",
+                "Birkaç tane",
+                "Ücretli, 30 günlük denemeyle"
+              ],
+              [
+                "Hourglass",
+                "Geri sayım zamanlayıcıları",
+                "Birkaç tane, her biri kendi penceresinde",
+                "Ücretsiz"
+              ],
+              [
+                "MultiTimer",
+                "Çalışan ve biten zamanlayıcılarınızın mini görünümü",
+                "Hepsi tek bir küçük pencerede",
+                "İndirmesi ücretsiz"
+              ],
+              [
+                "SnapTimer",
+                "Bir geri sayım ya da bir kronometre",
+                "Bir tane; sitesi, daha fazlası için üstte kalmayı kapatmayı öneriyor",
+                "Ücretsiz"
+              ],
+              [
+                "Timing = Everything",
+                "Kronometreler ve geri sayımlar",
+                "İhtiyacınız kadar",
+                "Ücretli, Steam'de"
+              ],
+              [
+                "Windows Clock (Saat)",
+                "Bir zamanlayıcı ya da kronometre",
+                "Tek bir küçük pencere",
+                "Ücretsiz, Windows'un parçası"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Hiçbir şey yüklemeden, hemen şimdi tek bir zamanlayıcı: Windows Clock (Saat).",
+            "Ücretsiz birkaç geri sayım: Hourglass. “5 minutes” ya da bir saat yazıp Enter'a basın.",
+            "Yazı yazıyor ya da sunum yapıyorsunuz ve zamanlayıcının odağı almaması gerekiyor: FloatTimer+. Bir karta tıkladığınızda imleciniz olduğu yerde kalır; “Tıklama geçirme” ise tıklamaları alttaki pencereye iletir.",
+            "Oyun sırasında her biri kendi tuşuna sahip birkaç kronometre: Timing = Everything.",
+            "Birbiri ardına başlayan adımlar: MultiTimer.",
+            "Ayrıca alarmlar, hatırlatıcılar ve yapılacaklar listesi: Hot Alarm Clock.",
+            "USB bellekten çalışan bir araç: SnapTimer ya da Hourglass'ın taşınabilir sürümü.",
+            "Aynı zamanlayıcılar Android telefonda: FloatTimer+'ın Android uygulaması da vardır. Birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir ve zamanlayıcılarınızı senkronize eder."
+          ]
+        },
+        {
+          "h": "Windows'un zaten yapabildikleri",
+          "p": [
+            "Saat uygulamasında Zamanlayıcı'yı veya Kronometre'yi açın, başlatın ve “Keep on top”a tıklayın. Geri dönmek için “Back to full view”a tıklayın. Tek bir toplantı ya da sınav için bu yeterlidir.",
+            "Kendi üstte kalma seçeneği olmayan bir zamanlayıcıyı da sabitleyebilirsiniz. Microsoft'un ücretsiz PowerToys'unda Always On Top (Her Zaman Üstte) vardır: zamanlayıcı penceresine tıklayıp Win+Ctrl+T tuşlarına basın. Aynı tuşlar sabitlemeyi kaldırır.",
+            "Hiçbir zamanlayıcı penceresi, özel tam ekran modundaki bir oyunun üstünü kaplayamaz. Oyunu kenarlıksız veya pencereli moda geçirin; zamanlayıcı yeniden görünür."
+          ]
+        },
+        {
+          "h": "FloatTimer+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürüm aynı anda yalnızca bir kart yüzdürür; Hourglass ise ücretsiz olarak birkaç tane gösterir. Yine de uygulamada istediğiniz kadar zamanlayıcı oluşturup çalıştırabilirsiniz. Otomatik tekrar, tam ekran uyarılar ve kendi uyarı sesiniz Pro özellikleridir. Kronometre tur süresi kaydetmez. Sınıfta kullanmak için ekranı dolduran tek bir zamanlayıcısı yoktur; tek ihtiyacınız geri sayımsa Hourglass ve SnapTimer daha basittir. Mac sürümü yoktur."
+          ]
+        },
+        {
+          "h": "FloatTimer+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatTimer+'ı Microsoft Store'dan yükleyin. Sistem tepsisinde durur.",
+            "Bir zamanlayıcı, kronometre, sayaç veya saat ekleyip yüzdürün.",
+            "Kartı istediğiniz yere sürükleyin. Başlatmak veya duraklatmak için Ctrl+Alt+P, kartları gizlemek için Ctrl+Alt+K tuşlarına basın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Windows'ta her zaman diğer pencerelerin üstünde kalan bir zamanlayıcı var mı?",
+          "a": "Evet. Windows'taki Saat uygulamasında, bir zamanlayıcı ya da kronometre için “Keep on top” düğmesi vardır. Hourglass, SnapTimer, Hot Alarm Clock ve FloatTimer+ da diğer pencerelerin üstünde kalabilir."
+        },
+        {
+          "q": "Windows bilgisayar için her zaman üstte kalan iyi bir kronometre hangisi?",
+          "a": "Tek kronometre için Windows Clock (Saat) uygulamasındaki Kronometre'yi “Keep on top” ile kullanın. Her birinin kendi tuşu olan birkaç kronometre için Timing = Everything'e bakın. FloatTimer+, kronometreyi kullandığınız programdan odağı almayan küçük bir kart olarak yüzdürür."
+        },
+        {
+          "q": "Sunum veya sınav sırasında geri sayımı bilgisayarımda nasıl görünür tutarım?",
+          "a": "Yalnızca sizin görmeniz gerekiyorsa Windows Clock (Saat) uygulamasını “Keep on top” ile ya da ekranın köşesinde bir FloatTimer+ kartı kullanın. Tüm salonun görmesi gerekiyorsa ekranı dolduran bir zamanlayıcı kullanın. Hourglass ve Hot Alarm Clock'ta tam ekran modu vardır."
+        },
+        {
+          "q": "Tıklamalar, üstte kalan bir zamanlayıcının altına geçebilir mi?",
+          "a": "FloatTimer+'ta evet. Kartın ⋮ menüsünden “Tıklama geçirme”yi açın; tıklamalar alttaki pencereye ulaşır. Kapatmak için kartın başlık çubuğundaki veya üst tutamacındaki ⋮ ya da ⌄ menüsünü kullanın. Hot Alarm Clock bunu yalnızca saydam analog saatini kilitlediğinizde yapabilir. Diğer beş aracın sayfalarında bu seçeneği bulamadık."
+        }
+      ]
+    },
+    "compare-crypto-ticker-apps-android": {
+      "app": "floatcrypto",
+      "updated": "2026-12-30",
+      "title": "Android için yüzen kripto fiyat uygulamaları: 7 uygulama, ekran katmanı, widget ve alarmlar",
+      "desc": "FloatCrypto+, FloatDot, OKX, Gate, CoinMarketCap, Bitcoin Ticker Widget ve Simple Crypto Widget karşılaştırması: hangileri fiyatları diğer uygulamaların üzerinde yüzdürür, hangileri borsa uygulaması gerektirir.",
+      "intro": "Zaten OKX veya Gate kullanıyorsanız önce o uygulamanın içindeki yüzen fiyat penceresini deneyin: ücretsizdir ve o borsanın kendi fiyatlarını gösterir. Borsa uygulaması ya da hesap olmadan yüzen bir fiyat çubuğu istiyorsanız FloatCrypto+'ı seçin. Fiyatı ana ekranda görmek size yetiyorsa Simple Crypto Widget gibi bir ana ekran widget'ı daha basittir ve hiçbir şeyi kapatmaz.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan FloatCrypto+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından ve kendi yardım sayfalarından alındı, 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir. Bu uygulamaların hepsindeki fiyatlar yalnızca bilgi amaçlıdır ve buradaki hiçbir şey yatırım tavsiyesi değildir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Diğer uygulamaların üzerinde yüzer mi",
+              "Ne olduğu",
+              "Fiyat alarmları",
+              "Reklam"
+            ],
+            "rows": [
+              [
+                "CoinMarketCap",
+                "10 Mn+",
+                "İzleme listeniz için yüzen bir fiyat widget'ı var; rehberi bunu yalnızca CoinMarketCap'in diğer bölümlerinde kullanmayı anlatıyor",
+                "Haber ve portföy içeren fiyat takipçisi",
+                "Var",
+                "Var"
+              ],
+              [
+                "Gate",
+                "10 Mn+",
+                "Evet, uygulamanın içinden açılır",
+                "Borsa uygulaması",
+                "Belirtilmemiş",
+                "Mağaza sayfasında görünmüyor"
+              ],
+              [
+                "OKX",
+                "10 Mn+",
+                "Evet, uygulamanın içinden açılır",
+                "Borsa uygulaması",
+                "Belirtilmemiş",
+                "Mağaza sayfasında görünmüyor"
+              ],
+              [
+                "Bitcoin Ticker Widget",
+                "1 Mn+",
+                "Belirtilmemiş; ana ekran ve kilit ekranı widget'ları",
+                "Grafikli fiyat takipçisi",
+                "Var",
+                "Var, Pro'da kaldırılır"
+              ],
+              [
+                "Simple Crypto Widget",
+                "100 B+",
+                "Hayır, ana ekran widget'ı",
+                "Yalnızca widget, açık kaynak",
+                "Belirtilmemiş",
+                "Mağaza sayfasında görünmüyor"
+              ],
+              [
+                "FloatCrypto+ (bizim)",
+                "500+",
+                "Var",
+                "Fiyat çubuğu, alım satım yok",
+                "Var",
+                "Ücretsiz sürümde var"
+              ],
+              [
+                "FloatDot",
+                "100+",
+                "Evet, küçük bir nokta üzerinde kayan yazı olarak",
+                "Birçok küçük araç, kripto bunlardan biri",
+                "Hisse, altın ve gümüş için; kripto için belirtilmemiş",
+                "Mağaza sayfasında görünmüyor"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "OKX'te işlem yapıyorsanız: yüzen widget'ı seçtiğiniz pariteleri, ayrıca açık pozisyonlarınızın kâr veya zararını gösterebilir.",
+            "Gate'te işlem yapıyorsanız: yüzen penceresi sayfa başına 3 ila 8 piyasa gösterir ve aralarında kendiliğinden geçiş yapabilir. Yazı boyutunu ve saydamlığı ayarlayabilirsiniz.",
+            "Borsa uygulaması ve üyelik istemiyorsanız: FloatCrypto+. Birkaç coin'i tek satırda fiyatıyla, 24 saatlik değişimiyle ya da ikisiyle birden gösterir; ana ekran widget'ları da vardır.",
+            "Coin'lerinizin yanında altın, petrol ve ABD hisse token'ları: FloatCrypto+. Hisse fiyatları doğrudan borsadan değil, Binance'teki token'lardan gelir.",
+            "Fiyatlar yalnızca ana ekranda: Simple Crypto Widget 80'den fazla borsanın fiyatını gösterir. FloatCrypto+ ve Bitcoin Ticker Widget'ta da widget vardır.",
+            "Emir defteri, canlı işlemler ve portföy: Bitcoin Ticker Widget.",
+            "Aynı yüzen noktada hava durumu, hatırlatıcılar ve haberler: FloatDot.",
+            "Aynı fiyat çubuğu bilgisayarda: FloatCrypto+'ın Windows uygulaması da vardır ve birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir."
+          ]
+        },
+        {
+          "h": "FloatCrypto+'ın zayıf kaldığı yerler",
+          "p": [
+            "Yalnızca bir fiyat çubuğudur. Alım satım yapamaz, pozisyonlarınızı göremez, portföy takip edemezsiniz. Fiyatlar aralıklarla, ücretsiz sürümde her 30 saniyede, Pro'da her 10 saniyede bir kontrol edilir; bu yüzden hızlı işlemler için borsanızın kendi uygulamasını kullanın. Ücretsiz sürümde en fazla 5, Pro'da en fazla 10 öğe takip eder. Ücretsiz sürümde 1 fiyat alarmı vardır ve reklam gösterilir. Binance'te işlem görmeyen bir coin listede olmayabilir. Borsa uygulamalarından çok daha az indirilmiştir. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "Yüzen fiyat çubuğu Android'de neden durur veya donar",
+          "p": [
+            "Her yüzen pencere “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar. Bazı telefonlarda bu iznin adı “Üstte görünme”dir. Uygulamanın arka planda çalışmaya devam etmesi de gerekir. Gate de OKX de bunu yardım sayfalarında belirtir; OKX, uygulama için pil optimizasyonunu kapatmayı önerir. Fiyat güncellenmiyorsa buradaki her uygulama için aynı ayarları kontrol etmeye değer."
+          ]
+        },
+        {
+          "h": "FloatCrypto+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatCrypto+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
+            "Takip ettiğiniz coin'leri ekleyin ve “Coin fiyatlarını ekranda göster”i açın.",
+            "Fiyat çubuğunu istediğiniz yere sürükleyin. Ayarlar'da fiyatı mı, değişim yüzdesini mi yoksa ikisini de mi göstereceğini seçin; yazı boyutunu ve opaklığı ayarlayın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android'de Bitcoin fiyatını diğer uygulamaların üzerinde gösteren en iyi uygulama hangisi?",
+          "a": "OKX veya Gate kullanıyorsanız doğal seçim onların kendi yüzen penceresidir. Borsa uygulaması ya da hesap istemiyorsanız FloatCrypto+, Bitcoin'i ve diğer coin'leri her uygulamanın üzerinde yüzdürür; fiyat alarmları da vardır."
+        },
+        {
+          "q": "YouTube izlerken veya oyun oynarken kripto fiyatlarını görebilir miyim?",
+          "a": "Evet; FloatCrypto+, OKX, Gate veya FloatDot gibi diğer uygulamaların üzerinde yüzen bir uygulamayla. Ana ekran widget'ı ise başka bir uygulama açtığınız anda gözden kaybolur."
+        },
+        {
+          "q": "Borsa hesabı olmadan Bitcoin fiyat alarmı kurabilir miyim?",
+          "a": "Evet. FloatCrypto+ hesap gerektirmez ve bir coin hedefinizin üstüne çıktığında veya altına indiğinde size bildirim gönderir. CoinMarketCap ve Bitcoin Ticker Widget da sayfalarında fiyat alarmlarından söz ediyor."
+        },
+        {
+          "q": "Bu uygulamalardaki fiyatlar gerçek zamanlı mı?",
+          "a": "Tam olarak değil. Her uygulama kendi kaynağını ve güncelleme aralığını kullanır; bu yüzden aynı coin için biraz farklı fiyatlar görebilirsiniz. Bunları bilgi olarak değerlendirin ve bir fiyata göre harekete geçmeden önce borsanızı kontrol edin."
+        }
+      ]
+    },
+    "compare-crypto-tickers-windows": {
+      "app": "floatcryptowin",
+      "updated": "2026-12-30",
+      "title": "Windows için kripto fiyat şeritleri: fiyatları ekranda tutmanın 6 yolu",
+      "desc": "BitTab, BTC Widget Pro, Coin & Stock Monitor, Finance Toolbar, FloatCrypto+ ve TrenchHQ karşılaştırması: fiyatlar ekranın neresinde durur, uyarılar, veri kaynakları ve neler ücretsiz.",
+      "intro": "Her pencerenin üstünde tek satırlık ince bir coin fiyat şeridi, fiyat uyarıları ve grafikler istiyorsanız FloatCrypto+'ı seçin. Zincir üstü token'lar, cüzdan hareketleri ve birden fazla panel için ücretsiz ve açık kaynaklı TrenchHQ'yu seçin. Fiyatları doğrudan Windows 11 görev çubuğunda istiyorsanız Coin & Stock Monitor modunu kullanın. Daha çok hisse takip ediyor ve ekran genişliğinde kayan bir çubuk istiyorsanız Finance Toolbar'a bakın.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki araçlardan biri olan FloatCrypto+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler Microsoft Store sayfalarından, resmi web sitelerinden ve yayımlanan kaynak kod sayfalarından alındı, 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama alfabetiktir. Bu araçların hepsindeki fiyatlar yalnızca bilgi amaçlıdır ve buradaki hiçbir şey yatırım tavsiyesi değildir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Araç",
+              "Fiyatlar nerede durur",
+              "Neyi takip eder",
+              "Fiyat alarmları",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "BitTab",
+                "Ekranın üstünde veya altında bir çubuk ya da istediğiniz yere koyduğunuz bir kutu",
+                "60'tan fazla borsadan coin'ler, NFT fiyatları",
+                "Var",
+                "Reklamlı ve öğe sınırlı ücretsiz sürüm, yıllık Pro lisansı"
+              ],
+              [
+                "BTC Widget Pro",
+                "Diğer pencerelerin üstünde yüzen pencereye dönüşebilen bir masaüstü widget'ı",
+                "Yüzlerce kripto paritesi",
+                "Var",
+                "Ücretli"
+              ],
+              [
+                "Coin & Stock Monitor",
+                "Windows 11 görev çubuğunun sol tarafında",
+                "En fazla 4 coin veya hisse",
+                "Belirtilmemiş",
+                "Ücretsiz, açık kaynak, Windhawk içinde çalışır"
+              ],
+              [
+                "Finance Toolbar",
+                "Üste sabitleyebileceğiniz kayan veya sabit bir çubuk",
+                "Yahoo Finance'ten hisseler, dövizler ve kripto",
+                "Var",
+                "Ücretli"
+              ],
+              [
+                "FloatCrypto+ (bizim)",
+                "Her pencerenin üstünde tek satırlık bir şerit",
+                "Binance'teki coin'ler, altın, petrol ve ABD hisse token'ları",
+                "Var",
+                "Ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "TrenchHQ",
+                "Yüzen katmanlar veya ekran kenarlarında paneller",
+                "13 borsadaki coin'ler, zincir üstü havuzlar, cüzdanlar, X akışları",
+                "Belirtilmemiş",
+                "Ücretsiz, açık kaynak"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Yazmanızı bölmeyen küçük bir şerit: FloatCrypto+. İmleci kullandığınız programdan asla almaz ve onu ekran kenarında küçük bir simgeye küçültebilirsiniz.",
+            "Büyük borsalarda olmayan yeni token'lar: TrenchHQ. Solana, Ethereum, Base, BNB Smart Chain ve Robinhood Chain üzerindeki havuzları takip eder. Bu akışların bazıları için kendi veri sağlayıcı anahtarınız gerekir.",
+            "Yüzen hiçbir şey istemiyorsanız: Coin & Stock Monitor fiyatları görev çubuğuna koyar. Yalnızca ana monitörün yatay görev çubuğunda çalışır.",
+            "Önce hisse, sonra kripto: Finance Toolbar.",
+            "Elinizdekilerin kâr ve zararı: BitTab ya da hisse listesi için Finance Toolbar.",
+            "Aynı izleme listesi telefonunuzda: FloatCrypto+'ın Android uygulaması da vardır. Pro, izleme listesini ve fiyat uyarılarını ikisinde de aynı tutar; birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir.",
+            "Mac: Finance Toolbar'ın Mac sürümü vardır."
+          ]
+        },
+        {
+          "h": "FloatCrypto+'ın zayıf kaldığı yerler",
+          "p": [
+            "Fiyatlar Binance'ten, yedek olarak da CoinGecko'dan gelir; bu yüzden başka bir borsa seçemezsiniz ve Binance'te işlem görmeyen bir coin listede olmayabilir. Zincir üstü havuzları, cüzdanları veya NFT'leri takip etmez; portföyü ya da kâr hesabı yoktur. Fiyatlar ücretsiz sürümde her 30 saniyede, Pro'da her 10 saniyede bir kontrol edilir. Ücretsiz sürümde en fazla 5, Pro'da en fazla 10 öğe takip eder; ücretsiz sürümde 1 fiyat uyarısı ve 1 günlük grafik vardır. Tıklamalar şeridin altına geçmez, bu yüzden onu boş bir yere sürükleyin. Mac sürümü yoktur."
+          ]
+        },
+        {
+          "h": "Windows bunu kendi başına yapabilir mi?",
+          "p": [
+            "Windows'ta diğer pencerelerin üstünde kalan yerleşik bir fiyat şeridi yoktur. Microsoft'un ücretsiz PowerToys'u buna yaklaşır: borsanızın grafiğini ayrı, küçük bir tarayıcı penceresinde açıp Win+Ctrl+T tuşlarına basın; o pencere üstte kalır. Bir şeritten daha çok yer kaplar ve kendine ait fiyat uyarıları yoktur, ama zaten kullandığınız sayfanın aynısını görürsünüz."
+          ]
+        },
+        {
+          "h": "FloatCrypto+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatCrypto+'ı Microsoft Store'dan yükleyin ve takip etmek istediğiniz coin'leri ekleyin.",
+            "Şeridi göstermek için Ctrl+Alt+B tuşlarına basın, ardından istediğiniz yere sürükleyin.",
+            "Fiyat uyarısı almak için izleme listesinde bir coin'in ⋮ menüsünü açın ve güncel fiyatın üstünde veya altında bir hedef belirleyin."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Windows'ta Bitcoin fiyatını nasıl her zaman üstte tutarım?",
+          "a": "FloatCrypto+, TrenchHQ veya BTC Widget Pro gibi diğer pencerelerin üstünde kalan bir fiyat şeridi kullanın. FloatCrypto+'ta Bitcoin'i ekleyin; şeridi göstermek veya gizlemek için Ctrl+Alt+B tuşlarına basın."
+        },
+        {
+          "q": "Kripto fiyatlarını Windows 11 görev çubuğunda gösterebilir miyim?",
+          "a": "Windows'ta bunun için bir ayar yoktur. Windhawk için Coin & Stock Monitor modu, görev çubuğunun sol tarafında en fazla 4 fiyat gösterir. Bir FloatCrypto+ veya TrenchHQ şeridini görev çubuğunun hemen üstüne de yerleştirebilirsiniz."
+        },
+        {
+          "q": "Windows için ücretsiz bir kripto fiyat şeridi var mı?",
+          "a": "TrenchHQ ve Coin & Stock Monitor ücretsiz ve açık kaynaklıdır. FloatCrypto+ ve BitTab'ın ücretsiz sürümü ve ücretli Pro'su vardır. FloatCrypto+'ın Windows sürümünde reklam yoktur."
+        },
+        {
+          "q": "Bu araçlar borsa hesabımı ister mi?",
+          "a": "FloatCrypto+, TrenchHQ ve BitTab, fiyatlar için borsa girişi gerekmediğini belirtiyor. Bir fiyat şeridine asla borsa şifrenizi veya cüzdan kurtarma ifadenizi girmeyin."
+        }
+      ]
+    },
+    "compare-photo-redaction-apps-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "Android'de fotoğraflardaki kişisel bilgileri gizleme uygulamaları: 7 seçenek karşılaştırması",
+      "desc": "Google Fotoğraflar, Blur Face, PrivacyBlur, Pixelate, Redactify, PhotoCleaner+ ve Mask Shot karşılaştırması: her biri neyi kendiliğinden bulur, nasıl gizler, hangileri PDF açar.",
+      "intro": "Bir ekran görüntüsündeki bir iki öğe için birçok telefonda zaten bulunan Google Fotoğraflar'ın “Redact” aracıyla başlayın. Yalnızca yüzler için Blur Face veya PrivacyBlur, kapsamlı bir karartma uygulamasından daha basittir. Kimlik kartı, banka ekstresi veya PDF gönderiyor ve numaraların sizin için bulunmasını istiyorsanız PhotoCleaner+ ya da Redactify'a bakın. Hangi uygulamayı kullanırsanız kullanın, metin ve numaralar için bulanıklık yerine düz renkli bir örtü seçin.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan PhotoCleaner+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından ve Google'ın kendi yardım sayfasından alındı, 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Kendiliğinden bulduğu",
+              "Gizleme yolları",
+              "PDF",
+              "Reklam",
+              "Ücretli sürüm"
+            ],
+            "rows": [
+              [
+                "Google Fotoğraflar",
+                "10 Mr+",
+                "Belirtilmemiş",
+                "İşaretleme bölümünde bulanıklaştırmak veya kaldırmak için “Redact” aracı",
+                "Belirtilmemiş",
+                "Yok",
+                "Belirtilmemiş"
+              ],
+              [
+                "Blur Face (Double Ape)",
+                "1 Mn+",
+                "Yüzler",
+                "Bulanıklaştırma, mozaik, emoji",
+                "Belirtilmemiş",
+                "Var",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "PrivacyBlur",
+                "1 Mn+",
+                "Yüzler",
+                "Bulanıklaştırma, mozaik",
+                "Belirtilmemiş",
+                "Yok",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "Pixelate",
+                "50 B+",
+                "Yüzler, metin blokları",
+                "Mozaik, bulanıklaştırma, karartma ve diğer filtreler",
+                "Belirtilmemiş",
+                "Var, Pro'da kaldırılır",
+                "Pro, tek seferlik"
+              ],
+              [
+                "Redactify",
+                "1.000+",
+                "Yüzler, kart ve telefon numarası gibi metinler",
+                "Siyah bantlar, bulanıklaştırma, mozaik",
+                "Evet, birden fazla sayfa",
+                "Yok",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "PhotoCleaner+ (bizim)",
+                "100+",
+                "Kimlik, kart, hesap ve telefon numaraları, e-postalar, yüzler, QR kodları",
+                "İstediğiniz renkte düz örtü, mozaik, bulanıklaştırma",
+                "Evet, birden fazla sayfa; PDF olarak kaydetme Pro'da",
+                "Ücretsiz sürümde var",
+                "Pro"
+              ],
+              [
+                "Mask Shot",
+                "50+",
+                "E-postalar, bağlantılar, kart numaraları, API anahtarları ve token'lar",
+                "Bulanıklaştırma, mozaik, karartma",
+                "Belirtilmemiş",
+                "Yok",
+                "Premium"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Hemen şimdi tek bir ekran görüntüsü: Google Fotoğraflar. Fotoğrafı açın, Düzenle > İşaretleme > Redact'e dokunun. Bazı telefonlarda Düzenle > Araçlar > İşaretleme altındadır.",
+            "Grup fotoğrafındaki yüzler: Blur Face her yüzü bulur, üzerlerini emojiyle kapatabilir ve birkaç fotoğrafı aynı anda düzenler. PrivacyBlur aynı temel işi reklamsız yapar.",
+            "İçinde numaralar olan bir kimlik kartı, banka ekstresi veya sohbet: PhotoCleaner+ ya da Redactify. İkisi de neyin örtüleceğini önerir, sonucu siz kontrol edersiniz.",
+            "Çok sayfalı bir PDF: Redactify veya PhotoCleaner+. Bu listede PDF açtığını belirten iki uygulama bunlardır.",
+            "Kod veya geliştirici aracı ekran görüntüsü: API anahtarlarını ve erişim token'larını arayan Mask Shot.",
+            "Konum verileri de: PhotoCleaner+ ve Redactify, kaydedilen kopyalarda GPS ve kamera bilgilerinin bulunmadığını belirtir. PhotoCleaner+ hiçbir şeyi örtmeden yalnızca bu bilgileri de kaldırabilir.",
+            "Hem telefon hem bilgisayar: PhotoCleaner+'ın Windows sürümü vardır ve birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir."
+          ]
+        },
+        {
+          "h": "Metin için düz örtü neden bulanıklıktan daha güvenli",
+          "p": [
+            "Bulanıklaştırma ve mozaik, harflerin renklerini karıştırır; yani sonuç hâlâ orada ne yazdığına bağlıdır. Güvenlik şirketi Bishop Fox, Unredacter adlı ücretsiz bir araç yayımladı: harfleri tek tek tahmin ediyor, tahmini mozaikliyor ve resimle karşılaştırıyor. Şirketin tavsiyesi, metnin tamamını siyah bantlarla kapatmak ve başka hiçbir yöntem kullanmamaktır. Bu, bulanık her fotoğrafın okunabileceği anlamına gelmez; ama düz bir örtü kimseye bu fırsatı vermez.",
+            "Fosforlu kalem veya keçeli kalem de siyah göründüğü halde saydam olabilir. 9to5Mac bunu iPhone'daki kalemle gösterdi: resmi aydınlatmak metni geri getirdi. Bir şeyi elle örtüyorsanız tamamen opak bir kalem ya da içi dolu bir şekil kullanın.",
+            "PhotoCleaner+'ta da mozaik ve bulanıklaştırma vardır ve güçlü ayarlanmıştır, ama aynı kural geçerlidir: metin ve kimlik numaraları için varsayılan olan “Düz” seçeneğinde kalın."
+          ]
+        },
+        {
+          "h": "PhotoCleaner+'ın zayıf kaldığı yerler",
+          "p": [
+            "Diğerlerinin çoğundan çok daha az indirilmiş yeni bir uygulamadır. Ücretsiz sürüm reklam gösterir; PDF olarak kaydetme, yazdırma ve her zaman gizlenecek kelimeler listesi Pro'dadır. Her şeyi bulmaz: örneğin sokak adreslerini elle örtmek en iyisidir. Bir seferde bir fotoğrafı veya bir PDF'i maskelersiniz, emoji örtüsü yoktur ve video düzenlemez. Her sayfa bir resme dönüştüğü için kaydedilen PDF'teki metin artık seçilemez ve aranamaz. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "PhotoCleaner+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "PhotoCleaner+'ı Google Play'den yükleyip “Dosya aç”a dokunun ya da galerinizden bir fotoğrafı veya PDF'i uygulamayla paylaşın.",
+            "Önerilen maskeleri kontrol edin. Taşıyın, boyutlandırın veya silin; gözden kaçan her şeyin üstüne “Kutu” ya da “Kalem” ile çizin.",
+            "“Dışa aktar”a dokunun, sonuca bakın, ardından kopyayı kaydedin veya paylaşın. Orijinaliniz olduğu gibi kalır."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android'de fotoğraftaki kişisel bilgileri karartmak için en iyi uygulama hangisi?",
+          "a": "Hızlı bir iş için Google Fotoğraflar'daki “Redact” aracını kullanın. Kart, kimlik ve telefon numaralarının sizin için bulunmasını istiyorsanız ya da bir PDF'i örtmeniz gerekiyorsa PhotoCleaner+ veya Redactify'ı kullanın. Metin için bulanıklık değil, düz bir örtü seçin."
+        },
+        {
+          "q": "Biri ekran görüntümdeki bulanıklığı kaldırabilir mi?",
+          "a": "Metinde bazen evet. Bishop Fox, yazı tipi ve boyutu bilindiğinde mozaiklenmiş harflerin çözülebildiğini gösterdi. Bu her resimde kolay değildir, ama düz bir örtü riski ortadan kaldırır. Google, Google Fotoğraflar'da karartılmış bir fotoğrafı paylaştığınızda başkalarının düzenlemeyi geri alamayacağını ve gizlenen pikselleri ortaya çıkaramayacağını belirtiyor."
+        },
+        {
+          "q": "Hangi uygulamalar fotoğraflarımı yüklemeden kişisel bilgileri gizler?",
+          "a": "PhotoCleaner+, Redactify, Mask Shot ve Blur Face, sayfalarında fotoğrafların telefonda işlendiğini ve yüklenmediğini belirtiyor. PrivacyBlur bunu yüz algılaması için söylüyor. Google Fotoğraflar'a yedekleme yapıyorsanız orijinal hâlâ hesabınızda olabilir; bu yüzden hangi kopyayı paylaştığınızı kontrol edin."
+        },
+        {
+          "q": "Kimlik kartımın fotoğrafını göndermeden önce üzerindeki numarayı nasıl gizlerim?",
+          "a": "Fotoğrafı bir karartma uygulamasında açın, numaranın üstüne düz bir kutu koyun, kenarları kontrol etmek için yakınlaştırın ve orijinal yerine yeni kopyayı gönderin. PhotoCleaner+ kimlik numarası için bir kutu önerir; yüzünüzün veya adresinizin üstüne kendi kutunuzu da ekleyebilirsiniz. Önce karşı tarafın hangi bölümleri görmesi gerektiğini sorun."
+        }
+      ]
+    },
+    "compare-redaction-tools-windows": {
+      "app": "photocleanerwin",
+      "updated": "2026-12-30",
+      "title": "Windows'ta ekran görüntüsü ve PDF karartma araçları: 7 seçenek karşılaştırması",
+      "desc": "Greenshot, PDF24 Creator, PDFgear, PhotoCleaner+, ShareX, Snagit ve Ekran Alıntısı Aracı karşılaştırması: her biri neyi kendiliğinden bulur, PDF ile çalışır mı, ücreti nedir.",
+      "intro": "Bir ekran görüntüsündeki e-postalar ve telefon numaraları için Ekran Alıntısı Aracı “Quick redact” ile bu işi zaten yapar. Gün boyu ekran görüntüsü alıyorsanız bir yakalama programı kullanın: ShareX veya Greenshot ücretsizdir, Snagit ise hassas verileri kendiliğinden bulur. Metnin geri kalanının aranabilir kalması gereken PDF'ler için PDFgear ile başlayın. Fotoğraf, tarama ve PDF'leriniz bir aradaysa ve numaraların, yüzlerin ve QR kodlarının bilgisayarınızda bulunmasını istiyorsanız PhotoCleaner+ size uyar.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki araçlardan biri olan PhotoCleaner+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler resmi web sitelerinden ve yardım sayfalarından alındı, 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama alfabetiktir. PDF'ler için Adobe Acrobat Pro da sık önerilir. Adobe'nin yardım sayfasını açıp kontrol edemediğimiz için tabloda yer almıyor."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Araç",
+              "Neyle çalışır",
+              "Kendiliğinden bulduğu",
+              "Gizleme yolları",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "Greenshot",
+                "Ekran görüntüleri",
+                "Belirtilmemiş",
+                "Bulanıklaştırma, mozaik",
+                "Ücretsiz, açık kaynak"
+              ],
+              [
+                "PDF24 Creator",
+                "PDF'ler",
+                "Aradığınız kelimenin tüm eşleşmeleri",
+                "Kutular; sayfa resme dönüştürülür",
+                "Ücretsiz"
+              ],
+              [
+                "PDFgear",
+                "PDF'ler",
+                "Aradığınız kelimeler",
+                "Siyah veya başka bir renk; içerik kaldırılır",
+                "Ücretsiz"
+              ],
+              [
+                "PhotoCleaner+ (bizim)",
+                "Fotoğraflar, ekran görüntüleri, PDF'ler",
+                "Kimlik, kart, hesap ve telefon numaraları, e-postalar, yüzler, QR kodları",
+                "İstediğiniz renkte düz örtü, mozaik, bulanıklaştırma",
+                "Ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "ShareX",
+                "Ekran görüntüleri",
+                "Belirtilmemiş",
+                "Bulanıklaştırma, mozaik, akıllı silgi, dolu şekiller",
+                "Ücretsiz, açık kaynak"
+              ],
+              [
+                "Snagit",
+                "Ekran görüntüleri, resimler",
+                "E-postalar, telefon ve kart numaraları, yüzler, adresler, tarihler ve daha fazlası",
+                "Düz şekiller, bulanıklaştırma, mozaik",
+                "Abonelik, 15 günlük denemeyle"
+              ],
+              [
+                "Ekran Alıntısı Aracı",
+                "Ekran görüntüleri",
+                "E-postalar ve telefon numaraları",
+                "“Quick redact”; şekil de çizebilirsiniz",
+                "Windows'ta yerleşik"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "İçinde e-posta veya telefon numarası olan hızlı bir ekran görüntüsü: Ekran Alıntısı Aracı. “Text actions” > “Quick redact”i seçin, geri kalanını kendiniz örtün.",
+            "Kılavuzlar veya destek işleri için çok sayıda ekran görüntüsü: verilerin sizin için bulunmasını istiyorsanız Snagit, ücretsiz bir araç istiyorsanız ShareX veya Greenshot.",
+            "Gerçek bir belge olarak kalmasını istediğiniz bir PDF: PDFgear. İşaretlenen metni veya görselleri yalnızca örtmek yerine dosyadan sildiğini belirtiyor.",
+            "Bir PDF'te defalarca geçen tek bir kelime: onu arayabilen PDF24 Creator veya PDFgear.",
+            "Kimlik kartları, taramalar, fotoğraflar ve PDF'ler tek yerde: PhotoCleaner+. Dosya Gezgini'nde bir dosyaya sağ tıklayıp “PhotoCleaner+ ile temizle”yi de seçebilirsiniz.",
+            "Telefonda da: PhotoCleaner+'ın Android uygulaması vardır ve birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir. PDFgear'ın da bir Android uygulaması vardır."
+          ]
+        },
+        {
+          "h": "Gizlenen metnin geri gelmesinin iki yolu",
+          "p": [
+            "PDF'te metnin üstüne çizilen siyah bir şekil, metni dosyanın içinde bırakabilir. Herkes onu seçebilir, kopyalayabilir veya arayabilir. Gerçek bir karartma aracı kullanın, sonra kaydedilen dosyayı test edin: gizlenen kelimeyi arayın ve o alanı Not Defteri'ne kopyalayın.",
+            "Bulanık veya mozaiklenmiş metin bazen çözülebilir. Güvenlik şirketi Bishop Fox, mozaiklenmiş harfleri tek tek tahmin eden ücretsiz Unredacter aracını yayımladı ve yalnızca siyah bantları öneriyor. Snagit'in geliştiricisi TechSmith de bazı araçların bulanıklaştırmayı ve mozaiği geri çevirebildiği konusunda uyarıyor ve kendi düz şekillerini öneriyor. ShareX'te düz seçenek, içi dolu dikdörtgendir."
+          ]
+        },
+        {
+          "h": "PhotoCleaner+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ekran görüntüsü almaz. Başka bir araçla yakalar ve Ctrl+V ile yapıştırırsınız. PDF olarak kaydetme, yazdırma ve her zaman gizlenecek kelimeler listesi Pro'dadır; ücretsiz sürüm sayfaları görsel olarak kaydeder. Her sayfa bir resme dönüştüğü için kaydedilen PDF'teki metin artık seçilemez ve aranamaz. Parola korumalı PDF'leri açamaz. Metni Windows'ta yüklü dillerle okur; yani eksik bir dil, gözden kaçan metin demektir ve her şeyi bulmaz. Mac sürümü yoktur."
+          ]
+        },
+        {
+          "h": "PhotoCleaner+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "PhotoCleaner+'ı Microsoft Store'dan yükleyin; bir fotoğraf veya PDF açın, pencereye sürükleyip bırakın ya da Ctrl+V ile bir ekran görüntüsü yapıştırın.",
+            "Önerilen maskeleri kontrol edin. Açmak veya kapatmak için birine tıklayın, gözden kaçan her şeyin üstüne çizin.",
+            "“Dışa aktar”a tıklayın, sonuca bakın, ardından kopyayı kaydedin, kopyalayın veya paylaşın. Orijinaliniz değişmez."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Windows'ta ekran görüntüsündeki metni nasıl karartırım?",
+          "a": "Ekran Alıntısı Aracı'nda ekran görüntüsünü açın ve e-postalarla telefon numaralarını gizlemek için “Text actions” > “Quick redact”i seçin. Adları, kart numaralarını veya yüzleri ShareX'te içi dolu bir şekille örtün ya da bunları arayan Snagit veya PhotoCleaner+'ı kullanın. Paylaşmadan önce yakınlaştırıp bakın."
+        },
+        {
+          "q": "Windows'ta bir PDF'i çevrimdışı ve ücretsiz nasıl karartabilirim?",
+          "a": "PDFgear ve PDF24 Creator ücretsizdir ve dosyaların bilgisayarınızda kaldığını belirtir. PDFgear işaretlenen içeriği kaldırır. PDF24 karartılan sayfaları resme dönüştürür. PDF24 web sitesi ise farklı çalışır: orada bitmiş dosyayı Almanya'daki bir sunucu oluşturur."
+        },
+        {
+          "q": "Ekran Alıntısı Aracı her şeyi karartabilir mi?",
+          "a": "Hayır. Microsoft, “Quick redact”in e-posta adreslerini ve telefon numaralarını gizlediğini belirtiyor. Adların, adreslerin, kart numaralarının ve yüzlerin elle ya da bunları arayan bir araçla örtülmesi gerekir. Hiçbir araç her şeyi bulmaz; bu yüzden resmi her zaman kendiniz kontrol edin."
+        },
+        {
+          "q": "Hem Windows'ta hem Android'de çalışan bir karartma aracı var mı?",
+          "a": "PhotoCleaner+, ikisinde de fotoğraflarda, ekran görüntülerinde ve PDF'lerde kişisel bilgileri gizlemek için yapıldı. Birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir."
+        }
+      ]
+    },
+    "compare-floating-browsers-android": {
+      "app": "floatweb",
+      "updated": "2026-12-30",
+      "title": "Android için yüzen tarayıcılar: 7 uygulama ve telefonunuzun zaten yapabildikleri",
+      "desc": "Floating Apps, Overlays, Float Browser, Overlay Web, FloatWeb+, Orbit ve Floating Browser karşılaştırması; ayrıca Samsung açılır pencere görünümü ve Android 17 baloncukları: pencereler, reklamlar ve ücretli sürümler.",
+      "intro": "Başka bir uygulamanın üzerinde web sayfasına yalnızca arada sırada ihtiyaç duyuyorsanız telefonunuzda zaten olanı deneyin: Samsung Galaxy'de açılır pencere görünümü ya da Android 17'de baloncuklar. Aynı siteleri tekrar tekrar açıyor ve her birinin kendi yerinde ve boyutunda geri gelmesini istiyorsanız FloatWeb+ size uyar. Daha çok sohbetlerdeki bağlantılara dokunup sonra okumak istiyorsanız Orbit'e bakın. Yüzen hesap makinesi, notlar veya widget'lar da istiyorsanız Floating Apps ya da Overlays bir tarayıcıdan fazlasını yapar.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan FloatWeb+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından, Samsung ve Android ile ilgili olanlar Samsung'un ve Google'ın kendi sayfalarından alındı; hepsi 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, sayfada bu bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Aynı anda birden fazla sayfa",
+              "Neye küçülür",
+              "Saydam pencere",
+              "Reklam",
+              "Ücretli sürüm"
+            ],
+            "rows": [
+              [
+                "Floating Apps",
+                "10 Mn+",
+                "Evet, birden fazla yüzen pencere",
+                "Küçültülür, biçimi belirtilmemiş",
+                "Var",
+                "Var",
+                "Evet, ayrı bir ücretli uygulama olarak da"
+              ],
+              [
+                "Overlays",
+                "1 Mn+",
+                "Evet, birden fazla yüzen pencere",
+                "Baloncuk",
+                "Var",
+                "Var",
+                "Pro"
+              ],
+              [
+                "Float Browser",
+                "500 B+",
+                "Belirtilmemiş",
+                "Ekranın sol veya sağ kenarı",
+                "Belirtilmemiş",
+                "Var",
+                "Görünmüyor"
+              ],
+              [
+                "Overlay Web",
+                "100 B+",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Var",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "FloatWeb+ (bizim)",
+                "1.000+",
+                "Ücretsiz sürümde bir pencere, Pro ile daha fazla",
+                "Simge veya başlık etiketi",
+                "Var",
+                "Var, ama yüzen pencerede asla gösterilmez",
+                "Pro"
+              ],
+              [
+                "Orbit",
+                "1.000+",
+                "Evet, tek baloncukta birden fazla bağlantı",
+                "Baloncuk",
+                "Belirtilmemiş",
+                "Var",
+                "Premium ve Pro"
+              ],
+              [
+                "Floating Browser - Multitask",
+                "500+",
+                "Evet, birden fazla baloncuk",
+                "Baloncuk",
+                "Evet, %50 ile %100 arası",
+                "Var",
+                "Görünmüyor"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Her gün aynı birkaç site: FloatWeb+. Kaydedilen her site bıraktığınız yerde yeniden açılır ve bir siteyi kendi simgesiyle ana ekrana koyabilirsiniz.",
+            "Oyunun üzerinde oyun wiki'si, harita veya rehber: FloatWeb+ ya da Floating Browser - Multitask. Ekranın tamamına ihtiyacınız olduğunda ikisi de sayfayı küçültür.",
+            "Sohbetlerdeki bağlantıları sonra okumak: Orbit. Siz sohbette kalırken bağlantıları sessizce bir baloncukta açabilir. Sayfasına göre girişleri, ödemeleri ve indirmeleri ana tarayıcınıza devreder.",
+            "Bir tarayıcıdan fazlası: Floating Apps; notlar, hesap makinesi ve PDF görüntüleyici gibi 41'den fazla küçük uygulamayla gelir. Overlays ise yüzen widget'lar, kısayollar ve otomatik tetikleyiciler ekler.",
+            "Pencerenin altındaki uygulamaya geçen dokunuşlar: Overlays (click through) veya FloatWeb+ (“Dokunuşları geçir”).",
+            "Aynı site listesi Windows bilgisayarda: FloatWeb+'ın Windows sürümü vardır. Listeyi senkronize etmek bir Pro özelliğidir.",
+            "Hiçbir şey yüklemeden: aşağıda anlatılan Samsung açılır pencere görünümü, bölünmüş ekran veya Android 17 baloncukları."
+          ]
+        },
+        {
+          "h": "FloatWeb+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürüm bir yüzen pencereyi açık tutar ve en fazla 5 site kaydeder. Pencerenin içinde sekme ve okuyucu modu yoktur; ana tarayıcınızın yerini almak için yapılmamıştır. Ücretsiz sürümde uygulamanın kendi ekranlarında reklam gösterilir; Pro reklamları kaldırır. Floating Apps ve Overlays'ten çok daha az indirilmiştir. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "Telefonunuzun uygulama yüklemeden yapabildikleri",
+          "p": [
+            "Samsung Galaxy: Son uygulamalar'ı açın, tarayıcınızın simgesine dokunun ve “Open in pop-up view” (açılır pencere görünümünde aç) seçeneğini seçin. Pencereyi taşıyabilir, boyutlandırabilir ya da yüzen bir simgeye küçültebilirsiniz. Samsung, bunun Galaxy Z Fold ve Z Flip'in ön ekranında çalışmadığını belirtiyor.",
+            "Bölünmüş ekran: iki uygulama ekranı paylaşır; yani hiçbir şey yüzmez ve her biri yalnızca bir bölüm alır. Pixel telefonlarda son uygulamaları açın, uygulamanın simgesine dokunun ve “Bölünmüş ekran”ı seçin. Her uygulama bunu desteklemez.",
+            "Android 17 baloncukları: bir uygulama simgesine uzun basın ve baloncuk seçeneğini seçin. Uygulama yüzen bir pencerede açılır; en fazla beş tane açabilirsiniz. Dışına dokunduğunuzda bir simgeye küçülür; yani alttaki uygulamayı kullanırken sayfa açık kalmaz. Google, bunun önce Pixel'e geldiğini, diğer telefonların 2026 boyunca izleyeceğini belirtiyor.",
+            "Üçünde de adres çubuğu ve düğmeleriyle birlikte tarayıcının tamamı pencereye girer. Yüzen tarayıcı sayfaya daha çok yer bırakır ve sitelerinizi hatırlar."
+          ]
+        },
+        {
+          "h": "FloatWeb+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatWeb+'ı Google Play'den yükleyin ve bir web adresi girmek için “Site ekle”ye dokunun.",
+            "Siteye dokunun ve istendiğinde “Diğer uygulamaların üzerinde göster” iznini verin. Site yüzen bir pencerede açılır.",
+            "Taşımak için başlık çubuğunu, boyutlandırmak için köşeyi sürükleyin. Başlık çubuğunu gizlemek ya da pencereyi bir simgeye veya başlık etiketine küçültmek için ⌄ simgesine dokunun."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android için en iyi yüzen tarayıcı hangisi?",
+          "a": "Ne açtığınıza bağlı. Her gün döndüğünüz siteler için FloatWeb+ bir liste tutar ve her pencereyi hatırlar. Sonra okumak istediğiniz bağlantıları Orbit bir baloncukta toplar. İçinde tarayıcı da bulunan bir yüzen araç seti için Floating Apps veya Overlays'e bakın."
+        },
+        {
+          "q": "Android'de bir web sitesini diğer uygulamaların üzerinde nasıl açık tutarım?",
+          "a": "FloatWeb+ gibi yüzen bir tarayıcı kullanın ya da Samsung Galaxy'de tarayıcınızı Son uygulamalar'dan açılır pencere görünümünde açın. Yüzen tarayıcı “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar. Android 17 baloncukları da bir uygulamayı yüzdürür, ama dışına dokunduğunuzda küçülür."
+        },
+        {
+          "q": "Hem Android'de hem Windows'ta çalışan bir yüzen tarayıcı var mı?",
+          "a": "FloatWeb+'ın bir Android uygulaması ve bir Windows uygulaması vardır. Pro ile kaydettiğiniz siteler, kendi Google Drive'ınız üzerinden ikisi arasında senkronize olur. Oturumlar ve pencere konumları her cihazın kendisinde kalır."
+        },
+        {
+          "q": "Yüzen tarayıcım neden diğer uygulamaların üzerinde görünmüyor?",
+          "a": "Genellikle “Diğer uygulamaların üzerinde göster” izni kapalıdır. Telefonunuzun Ayarlar bölümünden uygulama için açın. Belleği düşük bazı Android Go telefonlar buna hiç izin vermez ve yüzen tarayıcılar bu telefonlarda çalışmaz."
+        }
+      ]
+    },
+    "compare-always-on-top-browsers-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Windows'ta bir web sayfası nasıl her zaman üstte tutulur: 7 yolun karşılaştırması",
+      "desc": "PowerToys, tarayıcıda pencere içinde pencere, FloatWeb+, Flōt, Overlay Browser, Transparent Browser ve WindowTop karşılaştırması: ne üstte kalır, opaklık, tıklama geçirme ve ücret.",
+      "intro": "Zaten kullandığınız tarayıcıyı üstte tutmak istiyorsanız Microsoft PowerToys'u yükleyip Win+Ctrl+T tuşlarına basın. Ücretsizdir. Yalnızca video izlemek istiyorsanız tarayıcınızın pencere içinde pencere düğmesi yeterlidir ve hiçbir şey yüklemeniz gerekmez. Belirli siteleri kendi küçük pencerelerinde, saydam veya tıklamaları alta geçirecek şekilde istiyorsanız FloatWeb+'ı seçin. Oyunun üzerinde wiki için yapılmış araç ise Overlay Browser'dır.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki araçlardan biri olan FloatWeb+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler Microsoft'un yardım sayfalarından, Microsoft Store sayfalarından ve her aracın kendi web sitesinden veya GitHub sayfasından alındı, 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama alfabetiktir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Araç",
+              "Ne üstte kalır",
+              "Saydamlık",
+              "Tıklamaları geçirir mi",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "Tarayıcıda pencere içinde pencere (Chrome, Edge, Firefox, Opera)",
+                "Yalnızca video",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Ücretsiz, tarayıcıda zaten var"
+              ],
+              [
+                "FloatWeb+ (bizim)",
+                "“Her zaman üstte”yi açtığınızda, kendi penceresindeki her web sitesi",
+                "Evet, %30'a kadar",
+                "Var",
+                "Ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "Flōt",
+                "Bir web sitesi",
+                "Var",
+                "Var",
+                "Açık kaynak"
+              ],
+              [
+                "Overlay Browser",
+                "Her oyun için listelenen, sekmeler halinde web siteleri",
+                "Var",
+                "Belirtilmemiş",
+                "Ücretsiz, açık kaynak"
+              ],
+              [
+                "PowerToys Always On Top (Her Zaman Üstte)",
+                "Kendi tarayıcınız dahil her pencere",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Ücretsiz, Microsoft'tan"
+              ],
+              [
+                "Transparent Browser",
+                "Sekmeler halinde web siteleri",
+                "Evet, %10'a kadar",
+                "Belirtilmemiş",
+                "Reklamlı ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "WindowTop",
+                "Kendi tarayıcınız dahil her pencere",
+                "Var",
+                "Var",
+                "Web sitesinden kişisel kullanım için ücretsiz, ayrıca ücretli Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Sekmeleri, şifreleri ve uzantılarıyla her zamanki tarayıcınız: PowerToys ya da pencereyi saydam da yapmak istiyorsanız WindowTop.",
+            "Çalışırken tek bir video: pencere içinde pencere. Edge'de videonun üzerine gelip simgeye tıklayın. Chrome'da sağ üstteki medya kontrolü simgesine tıklayıp “Pencere içinde pencere moduna gir”i seçin.",
+            "Her biri kendi küçük penceresinde birkaç site: FloatWeb+. Her biri son konumu, boyutu ve opaklığıyla yeniden açılır; bir simgeye veya başlık etiketine küçültülebilir. Aynı anda birden fazlasını açık tutmak için Pro gerekir.",
+            "Yazarken belgenizin üzerine serilen bir sayfa: FloatWeb+, Flōt veya WindowTop. Üçü de saydam olabilir ve tıklamaları alta geçirebilir.",
+            "Oyunun üzerinde wiki veya harita: Overlay Browser bir tuşla gösterilir ve gizlenir, her oyun için ayrı bir site listesi tutar.",
+            "Aynı site listesi telefonunuzda: FloatWeb+'ın Android uygulaması da vardır. Listeyi senkronize etmek bir Pro özelliğidir."
+          ]
+        },
+        {
+          "h": "FloatWeb+'ın zayıf kaldığı yerler",
+          "p": [
+            "Yalnızca web sitelerini üstte tutar, diğer programları değil. Ayrı bir tarayıcıdır; bu yüzden sitelere yeniden giriş yaparsınız ve her zamanki tarayıcınızın yer işaretleri, kayıtlı şifreleri ve uzantıları orada bulunmaz. Pencerede sekme yoktur. Ücretsiz sürüm bir pencereyi açık tutar ve en fazla 5 site kaydeder. Mac sürümü yoktur."
+          ]
+        },
+        {
+          "h": "Önce bilmeniz gereken iki şey",
+          "p": [
+            "Tam ekran oyunlar her şeyin üstünü kapatabilir. Overlay Browser'ın kendi sayfası, özel tam ekran modundaki oyunların her pencereyi gizleyebileceğini belirtiyor ve oyunu kenarlıksız pencere moduna almayı öneriyor.",
+            "Eski rehberler sık sık GitHub'daki ücretsiz saydam tarayıcı Glass Browser'ı önerir. Orada görünen en son değişiklik Temmuz 2018 tarihlidir. Flōt'un geliştiricisi, bazı web korumalarını kapattığı için içinde şifre yazılmamasını ve bankacılık için kullanılmamasını istiyor. Giriş yaptığınız siteler için başka bir araç kullanın."
+          ]
+        },
+        {
+          "h": "FloatWeb+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatWeb+'ı Microsoft Store'dan yükleyin, bir web sitesi adresi yazın ve “Ekle”ye tıklayın.",
+            "Siteye tıklayın. Kendi penceresinde açılır.",
+            "⋮ simgesine tıklayıp “Her zaman üstte”yi seçin. “Opaklık” ve “Tıklama geçirme” de aynı menüdedir; ⌄ ise başlık çubuğunu gizler veya pencereyi küçültür."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Windows 11'de tarayıcı penceresini nasıl her zaman üstte tutarım?",
+          "a": "Microsoft PowerToys'u yükleyin, tarayıcı penceresine tıklayın ve Win+Ctrl+T tuşlarına basın. Sabitlemeyi kaldırmak için tekrar basın. Tüm tarayıcı yerine küçük bir pencerede tek bir site istiyorsanız FloatWeb+ gibi yüzen bir tarayıcı kullanın."
+        },
+        {
+          "q": "Windows için tıklamaları alta geçiren saydam bir tarayıcı var mı?",
+          "a": "FloatWeb+ ve Flōt, tıklama geçirme moduna sahip saydam bir web penceresi sunar. WindowTop aynısını zaten kullandığınız tarayıcı için yapar. FloatWeb+'ta tıklama geçirmeyi pencerenin başlık çubuğundan veya sistem tepsisinden kapatırsınız."
+        },
+        {
+          "q": "Çalışırken bir yapay zekâ sohbetini veya gösterge panelini nasıl görünür tutabilirim?",
+          "a": "Pencere içinde pencere videolar için yapılmıştır; bu yüzden sayfanın tamamını üstte tutan bir araç kullanın. PowerToys tarayıcı pencerenizi sabitler. FloatWeb+ sayfayı kendi küçük penceresinde açar ve bir dahaki sefere aynı yerde geri getirir."
+        },
+        {
+          "q": "Tam ekran bir oyunun üzerinde web sitesi gösterebilir miyim?",
+          "a": "Oyun kenarlıksız pencere modunda çalışıyorsa çoğu zaman evet. Özel tam ekran modunda oyun diğer tüm pencerelerin üstünü kapatabilir. Overlay Browser oyunlar için yapılmıştır ve onda da aynı sınır vardır. Sayfası kenarlıksız pencere modunu önerir."
+        }
+      ]
+    },
+    "compare-autostart-apps-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Android'de açılışta diğer uygulamaları başlatan uygulamalar: telefon, araç ekranı ve kiosk için 7 seçenek",
+      "desc": "AutoStart App Manager, AutoStart+, Boot Apps, Fully Kiosk, MacroDroid, OnStartApps ve Tasker karşılaştırması: yeniden başlatmadan sonra veya ekran uyandığında uygulama açma, kiosk kullanımı, reklamlar ve ücret.",
+      "intro": "Her yeniden başlatmadan sonra ödeme yapmadan birkaç uygulamanın açılmasını istiyorsanız AutoStart App Manager ile başlayın: sayfasına göre açılışta başlatma ücretsizdir ve uygulama sayısı sınırı yoktur. Yeniden başlamak yerine uykuya geçen bir araç multimedya cihazı için, tam da bunun için “Araç modu” bulunan AutoStart+'ı seçin. Yalnızca tek bir uygulama göstermesi gereken bir duvar tableti için Fully Kiosk Browser'ı kullanın. Uygulama açmak daha uzun bir rutinin yalnızca bir adımıysa MacroDroid veya Tasker kullanın.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan AutoStart+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından ve kendi yardım sayfalarından alındı, 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir; indirme sayısı aynı olanlar alfabetik sıradadır."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Uygulamaları ne açabilir",
+              "Sırayla birden fazla uygulama",
+              "Reklam",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "MacroDroid",
+                "10 Mn+",
+                "Açılış, ekranın açılması, Bluetooth, saat ve daha birçok tetikleyici",
+                "Evet, adımları siz kurarsınız",
+                "Var, Pro'da kaldırılır",
+                "5 makroya kadar ücretsiz, tek seferlik Pro"
+              ],
+              [
+                "Tasker",
+                "1 Mn+",
+                "Açılış ve daha birçok olay",
+                "Evet, adımları siz kurarsınız",
+                "Yok",
+                "Ücretli, 7 günlük denemeyle"
+              ],
+              [
+                "Fully Kiosk Browser",
+                "500 B+",
+                "Açılış",
+                "Single App Mode'da tek bir ana uygulama; fazlası deneysel",
+                "Yok",
+                "Ücretsiz, kiosk özellikleri için ücretli PLUS lisansı"
+              ],
+              [
+                "AutoStart App Manager",
+                "100 B+",
+                "Açılış, ilk kilit açma, belirlenen saat, şarj, Wi-Fi",
+                "Var",
+                "Var, Premium'da kaldırılır",
+                "Açılış ücretsiz; diğer tetikleyiciler Premium gerektirir"
+              ],
+              [
+                "Boot Apps",
+                "100 B+",
+                "Açılış",
+                "Var",
+                "Var",
+                "Ücretsiz"
+              ],
+              [
+                "AutoStart+ (bizim)",
+                "10 B+",
+                "Açılış; Araç modu ile ekranın uyanması",
+                "Evet, Pro'da",
+                "Ücretsiz sürümde var",
+                "1 uygulama için ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "OnStartApps",
+                "10 B+",
+                "Açılış, ekranın açılması, kilit açma",
+                "Belirtilmemiş",
+                "Yok",
+                "Ücretsiz"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Telefon veya tablette, çok sayıda uygulama, ödeme yok: AutoStart App Manager veya Boot Apps. İkisi de reklam gösterir.",
+            "Kontağı kapattığınızda uykuya geçen bir araç multimedya cihazı: AutoStart+. Araç modu, ekran 3 dakika veya daha uzun süre kapalı kaldıktan sonra uyandığında uygulamalarınızı açar; böylece ekranın kısa süre kapanması onları yeniden başlatmaz. OnStartApps da ekran açıldığında uygulama açabilir.",
+            "Açılıştan sonra zamana ihtiyacı olan yavaş bir cihaz: AutoStart App Manager uygulamalar arasında bekleyebilir. AutoStart+ bunu Pro'da yapabilir; MacroDroid ve Tasker'da da bekleme adımı vardır.",
+            "Tek bir uygulamada kalması gereken bir ev paneli veya mağaza tableti: Fully Kiosk Browser. Ana ekran uygulaması olabilir ve ekranı PIN ile tek bir uygulamaya kilitleyebilir.",
+            "Android TV kutusu: AutoStart App Manager veya OnStartApps. İkisinin sayfasında da Android TV'nin adı geçiyor. AutoStart+ telefonlar, tabletler ve araç multimedya cihazları için yapılmıştır.",
+            "Bluetooth bağlandığında veya bir yere vardığınızda uygulama açmak: MacroDroid veya Tasker."
+          ]
+        },
+        {
+          "h": "AutoStart+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürüm yeniden başlatmadan sonra bir uygulama açar; AutoStart App Manager ve Boot Apps ise birkaçını ücretsiz açar. Başlatma gecikmesi ve başlatma bandı için Pro gerekir. AutoStart+'ta belirlenen saat, şarj, Wi-Fi veya Bluetooth tetikleyicisi yoktur. Tableti tek bir uygulamaya kilitlemez ve Android TV için yapılmamıştır. Ücretsiz sürüm reklam gösterir; Pro reklamları kaldırır."
+          ]
+        },
+        {
+          "h": "Hangi uygulamayı seçerseniz seçin, Android'in izin verdikleri",
+          "p": [
+            "Android 10'dan beri arka plandaki bir uygulama kendiliğinden ekran açamaz. “Diğer uygulamaların üzerinde göster” izni istisnalardan biridir; açılışta başlatma uygulamalarının çoğu bu yüzden bu izni ister. OnStartApps bunun yerine Erişilebilirlik hizmetini kullanır.",
+            "PIN, desen veya şifre bulunan bir cihazda bu tür uygulamalar işe kilit ekranında değil, kilit ilk kez açıldıktan sonra başlar. Panel veya kiosk tabletinde ekran kilidini “Yok” olarak ayarlamak bu beklemeyi ortadan kaldırır. Bunu yalnızca tableti herkesin kullanmasının güvenli olduğu yerlerde yapın.",
+            "Bazı markalar kendi engellerini ekler. Xiaomi, OPPO, vivo ve HUAWEI telefonlarda, başlatma uygulamasına telefonun otomatik başlatma ekranından da izin vermeniz gerekebilir. Hiçbir uygulama her cihazda aynı sonucu vaat edemez; bu yüzden bir kez yeniden başlatıp kontrol edin.",
+            "Ana ekran uygulaması farklıdır: onu sistem kendiliğinden açar. Kiosk uygulamaları bu yüzden Ana ekran uygulaması olmak ister; tabletin her zaman aynı ekrana dönmesi gerekiyorsa bu daha iyi bir yöntemdir."
+          ]
+        },
+        {
+          "h": "AutoStart+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "AutoStart+'ı Google Play'den yükleyin ve açmak istediğiniz uygulamayı seçin.",
+            "“Diğer uygulamaların üzerinde göster” iznini verin. Uykuya geçen bir araç multimedya cihazında “Araç modu”nu da açın.",
+            "Yeniden başlatmadan denemek için “Şimdi dene”ye dokunun. Ardından gerçek sonucu görmek için bir kez yeniden başlatıp cihazın kilidini açın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android'de yeniden başlatmadan sonra uygulamaları otomatik açan en iyi uygulama hangisi?",
+          "a": "Cihaza bağlı. Telefonda ücretsiz olarak birkaç uygulama için AutoStart App Manager'ı deneyin. Yeniden başlamak yerine uykuya geçen bir araç multimedya cihazı için AutoStart+'ta Araç modu vardır. Tek uygulamaya kilitlenmiş bir tablet için Fully Kiosk Browser'ı kullanın."
+        },
+        {
+          "q": "Android, hiçbir şey yüklemeden açılışta bir uygulama açabilir mi?",
+          "a": "Android'de bunun için genel bir ayar yoktur. Bazı araç cihazlarının kendi otomatik başlatma listesi vardır; bu yüzden önce cihazın ayarlarına bakın. Yoksa bir başlatma uygulamasına ya da Ana ekran uygulaması olarak ayarladığınız bir başlatıcıya veya kiosk uygulamasına ihtiyacınız vardır."
+        },
+        {
+          "q": "Arabayı çalıştırdığımda navigasyon uygulamam neden açılmıyor?",
+          "a": "Araç multimedya cihazınız yeniden başlamak yerine uykudan uyanıyor olabilir; yalnızca açılışa tepki veren bir uygulama bu durumda hiçbir şey yapmaz. Araç modu açık AutoStart+ veya OnStartApps gibi, ekranın açılmasına tepki veren bir uygulama kullanın."
+        },
+        {
+          "q": "Elektrik kesintisinden sonra duvar tabletinin panelimi açmasını nasıl sağlarım?",
+          "a": "Önce tabletin kendiliğinden açılması gerekir ve bu cihaza bağlıdır. Sonrasında Fully Kiosk Browser tabletle birlikte başlayıp bir web paneli gösterebilir. Paneliniz normal bir uygulamaysa Fully'nin Single App Mode'unu veya bir başlatma uygulamasını kullanın; güvenliyse ekran kilidini “Yok” olarak ayarlayın."
+        }
+      ]
+    },
+    "compare-screen-rotation-apps-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "Android için ekran döndürme uygulamaları: 6 uygulama, uygulamaya özel kurallar ve Android 16 tabletler",
+      "desc": "Rotate+, Rotation, Rotation Control, Screen Orientation Control ve Screen Orientation & Rotation karşılaştırması: hangileri her uygulamaya ayrı yön verir, hangileri Android 16 tabletlerde çalışır, neler ücretsiz.",
+      "intro": "Ödeme yapmadan birçok uygulama için kural istiyorsanız Screen Orientation & Rotation'ı seçin: reklamlı ve ücretsizdir, ücretli sürümü yoktur. Android 16 tablet veya açılmış katlanabilir telefon için, orada nasıl çalıştığını belirten bir uygulama seçin: Rotate+ ya da Screen Orientation & Rotation. Oyunlar gibi bütün bir kategori için tek kural ya da belirli saatlerde veya katlanabilir telefon kapatıldığında farklı bir yön de istiyorsanız Rotate+'ı seçin. Samsung Galaxy telefonda bir şey yüklemeden önce yerleşik Rutinler'e bakın.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan Rotate+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, sayfada bu bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir; indirme sayısı aynı olanlar alfabetik sıradadır. Uygulamalardan ikisinin adı neredeyse aynı olduğu için geliştiricisini de ekledik."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Uygulamaya özel yön",
+              "Android 16 tabletler",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "Rotation Control (org.crape)",
+                "10 Mn+",
+                "Mağaza sayfasında geçmiyor",
+                "Belirtilmemiş; son güncelleme Ekim 2023",
+                "Ücretsiz"
+              ],
+              [
+                "Rotation Control: Auto Rotate (snowlife01)",
+                "1 Mn+",
+                "Evet, kategoriye göre de",
+                "Belirtilmemiş",
+                "2 günlük deneme, sonra tek seferlik"
+              ],
+              [
+                "Rotation: Orientation Manager",
+                "1 Mn+",
+                "Var",
+                "Belirtilmemiş",
+                "Reklamlı ücretsiz sürüm ve ücretli Premium"
+              ],
+              [
+                "Screen Orientation Control",
+                "1 Mn+",
+                "Var",
+                "Ayarları bazılarında uygulanmayabilir",
+                "Reklamlı, ücretsiz"
+              ],
+              [
+                "Screen Orientation & Rotation",
+                "100 B+",
+                "Var",
+                "Dört kilit modu sistem ayarı üzerinden çalışır",
+                "Reklamlı, ücretsiz"
+              ],
+              [
+                "Rotate+ (bizim)",
+                "5.000+",
+                "Evet, Pro'da kategoriye göre de",
+                "Sistem ayarı üzerinden çalışır",
+                "Reklamlı ve 1 uygulama kurallı ücretsiz sürüm, ücretli Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Birçok uygulama için ücretsiz olarak farklı yönler: Screen Orientation & Rotation veya Screen Orientation Control.",
+            "Android 16 veya üstü bir tablet ya da katlanabilir telefon: Rotate+ veya Screen Orientation & Rotation.",
+            "Sonradan yükledikleriniz dahil tüm oyunlar veya tüm video uygulamaları için tek kural: Pro'da Rotate+ ya da Rotation Control: Auto Rotate.",
+            "Erişilebilirlik izni olmadan: Screen Orientation & Rotation bu izni kullanmaz. Rotate+ bunun yerine “Kullanım erişimi”ni kullanabilir.",
+            "Kilit ekranı da: Rotation Control: Auto Rotate ve Rotation bunu erişilebilirlik izniyle ayarlayabilir. Rotate+'ta bu bir seçenek olarak bulunur.",
+            "Yatakta okumak: tablodaki her uygulama ekranı dikeye kilitleyebilir. Rotation Control (org.crape) ve Rotation dışındakilerin hepsinde yan yatarken kullanmak için modlar da listeleniyor.",
+            "Daha büyük bir rutinin bir adımı olarak döndürme: MacroDroid'de Force Screen Rotation eylemi vardır ve bunu bir uygulama açıldığında çalıştırabilir."
+          ]
+        },
+        {
+          "h": "Rotate+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürümde bir uygulama kuralı vardır. Daha fazla kural, kategori kuralları, koşullar, yüzen düğme, Hızlı Ayarlar kutucukları, widget'lar ve uygulama kısayolları Pro'ya dahildir. Screen Orientation & Rotation ücretli sürümü olmadan uygulamaya özel kurallar, bir kutucuk, bir widget ve yüzen bir kontrol sunar. Rotate+ ayrıca daha yenidir ve diğerlerinden çok daha az indirilmiştir. Ücretsiz sürüm reklam gösterir; Pro reklamları kaldırır."
+          ]
+        },
+        {
+          "h": "Hiçbir döndürme uygulamasının vaat edemeyeceği şey",
+          "p": [
+            "Bu uygulamaların çoğu, Android'den belirli bir yön isteyen küçücük, görünmez bir pencere yerleştirerek çalışır. Yalnızca dikey için yapılmış bir uygulama bu durumda yatayda gerilmiş, kesilmiş veya kullanımı zor görünebilir. Bu, döndürme uygulamasından değil, uygulamanın kendisinden kaynaklanır.",
+            "Android 16 ve sonrasında, kısa kenarı en az 600dp genişliğinde olan ekranlar, yani çoğu tablet ve açılmış katlanabilir telefon, Android 16 için güncellenmiş uygulamaların yön isteklerini yok sayar. Döndürme uygulaması orada bunun yerine sistemin döndürme ayarını değiştirmek zorundadır. Çoğu telefon bundan etkilenmez.",
+            "Bunun iyi bir yanı da var. Bu tabletlerde, eskiden dikey kalan güncellenmiş uygulamalar artık yatayda ekranı kendiliğinden doldurur; yani otomatik döndürme size yetebilir. Oyunlar bir istisnadır ve kendi yönlerini hâlâ koruyabilir. Uygulama geliştiricileri de şimdilik bunun dışında kalmayı seçebilir.",
+            "Bazı sistem ekranları, ne seçerseniz seçin kendi yönünü korur."
+          ]
+        },
+        {
+          "h": "Önce bu yerleşik seçenekleri deneyin",
+          "p": [
+            "Hızlı Ayarlar: otomatik döndürmeyi kapatın ve telefonu çevirin. Birçok telefonda küçük bir döndürme düğmesi belirir; tek dokunuş ekranı yalnızca o seferlik çevirir.",
+            "Samsung Galaxy: Modlar ve Rutinler'de koşulu bir uygulamanın açılması, eylemi Ekran > Ekran yönü olan bir rutin oluşturun. BGR ve Android Police rehberleri bunu anlatıyor. Yalnızca dikey için yapılmış bir uygulamayı çevirip çeviremediğini kontrol etmedik.",
+            "Uygulama en boy oranı menüsü olan tabletler ve katlanabilir telefonlar: Android 14 veya üstü bazı cihazlar, ayarlardan bir uygulamayı tam ekran yapmanıza izin verir. Bu, ekranın yönünü değil uygulamanın şeklini değiştirir, ama yanlardaki siyah bantları kaldırabilir."
+          ]
+        },
+        {
+          "h": "Rotate+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "Rotate+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
+            "“Yatay”, “Dikey” veya başka bir moda dokunun. Hemen tüm telefona uygulanır.",
+            "Yalnızca bir uygulama için “Uygulama kuralları” altında bir kural ekleyin, istendiğinde “Kullanım erişimi” veya “Erişilebilirlik” izni verin ve kontrol etmek için o uygulamayı açın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Yalnızca dikey çalışan bir uygulamayı nasıl yataya zorlayabilirim?",
+          "a": "Rotate+, Screen Orientation Control veya Screen Orientation & Rotation gibi uygulamanın kendi yönünü geçersiz kılan bir döndürme uygulaması kullanın ve o uygulamayı yataya ayarlayın. Çoğu uygulamada işe yarar, ama uygulama bunun için yapılmadığından düzen bozuk görünebilir."
+        },
+        {
+          "q": "Döndürme uygulamam Android 16'dan sonra tabletimde neden çalışmıyor?",
+          "a": "Android 16 veya üstü büyük ekranlar, çoğu döndürme uygulamasının kullandığı isteği yok sayar. Uygulamanızda sistemin döndürme ayarını kullanan bir mod olup olmadığına bakın. Rotate+ buna kendiliğinden geçer; Screen Orientation & Rotation ise dört kilit modunun bu şekilde çalıştığını belirtiyor."
+        },
+        {
+          "q": "Her uygulama için ekran yönünü ayarlayan en iyi ücretsiz uygulama hangisi?",
+          "a": "Birçok uygulama için ücretsiz olarak Screen Orientation & Rotation veya Screen Orientation Control'ü deneyin. İkisi de reklamlı ve ücretsizdir. Rotate+ bir uygulama kuralı için ücretsizdir, fazlası için Pro gerekir."
+        },
+        {
+          "q": "Araç multimedya cihazını yatay tutabilir miyim?",
+          "a": "Genellikle evet. Bir döndürme uygulamasıyla tüm cihaz için yatayı ayarlayın ve uygulamanın cihazla birlikte başlamasını sağlayın. Bir uygulama hâlâ yan açılıyorsa o uygulama için kural ekleyin. Araç cihazları birbirinden çok farklıdır; bu yüzden kullandığınız uygulamalarla park halindeyken deneyin."
+        }
+      ]
+    },
+    "compare-volume-booster-apps-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "Android için ses yükseltici uygulamaları: 8 uygulama ve gerçekte neler yapabildikleri",
+      "desc": "Volume Booster GOODEV, EZ Booster, Music Volume EQ, Flat Equalizer, Precise Volume, Wavelet, VolumeBooster+ ve Google'ın Sound Amplifier uygulaması karşılaştırması: yükseltme, sınırlayıcı, ekolayzır ve reklamlar.",
+      "intro": "Sorun kısık sesli videolar veya zayıf bir telefon hoparlörüyse ses yükseltmek için yapılmış bir uygulama seçin. Volume Booster GOODEV işi basit tutar; VolumeBooster+ ise bir sınırlayıcı ve seviye yükseldiğinde sizi uyaran bir renk ekler. Asıl istediğiniz kulaklıkta daha iyi sesse Wavelet veya Music Volume EQ gibi bir ekolayzır daha uygundur. Kulaklıkla konuşmaları anlamak zor geliyorsa önce Google'ın ücretsiz Sound Amplifier uygulamasını deneyin. Hiçbir uygulama bir hoparlörü donanımının izin verdiğinden daha yüksek sesle çaldıramaz.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan VolumeBooster+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, sayfada bu bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Ne için yapıldı",
+              "Belirtilen üst sınır",
+              "Sınırlayıcı",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "Sound Amplifier (Google)",
+                "100 Mn+",
+                "Daha net konuşma ve medya, kulaklık gerekir",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Ücretsiz, reklamsız"
+              ],
+              [
+                "Volume Booster GOODEV",
+                "50 Mn+",
+                "Hoparlör veya kulaklık için basit bir yükseltme",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Ücretsiz, reklamlı"
+              ],
+              [
+                "Volume Booster - Sound Booster (EZ Booster)",
+                "50 Mn+",
+                "Tek dokunuşluk seviyeler ve müzik kontrolleriyle yükseltme",
+                "200%",
+                "Belirtilmemiş",
+                "Reklamlı ve ücretsiz, uygulama içi satın alma"
+              ],
+              [
+                "Music Volume EQ",
+                "50 Mn+",
+                "Ses yüksekliği efektli 10 bantlı ekolayzır",
+                "Belirtilmemiş",
+                "Var",
+                "Reklamlı ve ücretsiz, abonelikle veya tek seferlik Premium"
+              ],
+              [
+                "Flat Equalizer",
+                "10 Mn+",
+                "Ses kaydırıcılı 10 bantlı ekolayzır",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Reklamlı ve ücretsiz, uygulama içi satın alma"
+              ],
+              [
+                "Precise Volume 2.0",
+                "5 Mn+",
+                "Daha ince ses adımları, ekolayzır ve otomasyon",
+                "Belirtilmemiş",
+                "Var",
+                "Reklamlı ve ücretsiz, aboneliksiz Pro"
+              ],
+              [
+                "Wavelet",
+                "5 Mn+",
+                "Kulaklık düzeltmesi ve ekolayzır",
+                "Sayfasında ses yükseltme geçmiyor",
+                "Var",
+                "Reklamsız ve ücretsiz, uygulama içi satın alma"
+              ],
+              [
+                "VolumeBooster+ (bizim)",
+                "10 B+",
+                "Sınırlayıcı ve güvenlik renkleriyle yükseltme",
+                "%225 (+15 dB), tam aralık Pro'da",
+                "Var, her zaman açık",
+                "Reklamlı ve ücretsiz, Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Olabildiğince az ayarla, sadece daha yüksek ses: Volume Booster GOODEV. Sayfasında bazı kullanıcıların hoparlör ve kulaklıklarının bozulduğunu bildirdiği de açıkça yazıyor; bu yüzden sesi yavaş yavaş yükseltin.",
+            "Daha yüksek ses ve fazla yükselmeden önce uyarı: VolumeBooster+. Tek dokunuş önce cihaz ses düzeyini açar, sonra yükseltmeyi ekler; seviye Güvenli, Dikkat veya Tehlike olarak işaretlenir.",
+            "Bir video veya oyun açıkken yükseltmeyi ayarlamak: VolumeBooster+'ta yüzen bir panel vardır. EZ Booster'da widget ve bildirim kontrolleri bulunur.",
+            "Kulaklıkta yalnızca daha yüksek değil, daha iyi ses: 5.000'den fazla AutoEq profiliyle Wavelet ya da 10 bantlı ekolayzır için Music Volume EQ ve Flat Equalizer.",
+            "Her uygulama için farklı ses ayarı: Music Volume EQ Premium ya da Precise Volume Pro'daki uygulama otomasyonu.",
+            "İki ses düzeyi arasındaki adım fazla büyükse: Precise Volume.",
+            "Kulaklıkta konuşmaları anlamak zorsa: Sound Amplifier. Gürültüyü azaltıp kısık sesleri yükseltebilir; kulaklık gerektirir."
+          ]
+        },
+        {
+          "h": "Ses yükseltici neyi yapabilir, neyi yapamaz",
+          "p": [
+            "Ses yükseltici, ses sinyalini hoparlöre ulaşmadan önce güçlendirir. Hoparlörün kendisine güç katmaz. En çok kısık kayıtlar, podcast'ler ve diyaloglar kazanır, çünkü yükselecek yerleri vardır.",
+            "Zaten yüksek olan ses pek bir şey kazanmaz. Android'in kendi ses yüksekliği efekti, üst sınırı aşacak her şeyi sıkıştırır; bu yüzden yüksek sesli müzik cansız gelebilir, hatta bozulabilir. Sınırlayıcı tepe noktalarını kontrol altında tutar, ama telefonun çalabileceğinden daha yüksek ses üretemez.",
+            "Yüzdeler ortak bir ölçek değildir. Bir uygulamadaki %225, başka bir uygulamadaki %200'den mutlaka daha yüksek değildir."
+          ]
+        },
+        {
+          "h": "Hoparlörünüze ve işitmenize dikkat edin",
+          "p": [
+            "Çıtırtı veya bozulma duyarsanız seviyeyi hemen düşürün. Bu, hoparlörün fazla zorlandığı anlamına gelebilir.",
+            "Dünya Sağlık Örgütü'ne göre 80 dB'de haftada 40 saate kadar dinleyebilirsiniz, 90 dB'de ise yalnızca yaklaşık dört saat. Örgüt, cihaz ses düzeyini üst sınırın en fazla %60'ında tutmayı da öneriyor. Yükseltici ve kulaklıkla birlikte, işe yarayan en düşük yükseltmeyi kullanın ve ara verin."
+          ]
+        },
+        {
+          "h": "VolumeBooster+'ın zayıf kaldığı yerler",
+          "p": [
+            "Buradaki diğer uygulamalardan çok daha az indirilmiştir. Ücretsiz sürüm reklam gösterir; %225'lik tam aralık ve tüm AutoEQ kulaklık profilleri Pro'ya dahildir. Ekolayzır 5 bantlıdır; Music Volume EQ, Flat Equalizer ve Precise Volume'da 10 bant vardır. Wavelet daha çok kulaklık profili listeler. Her uygulama için ayrı bir hazır ayarı yoktur. Uyumluluk modu gereken telefonlarda bazı video uygulamalarının ve tarayıcıların sesi yükselmez. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "VolumeBooster+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "VolumeBooster+'ı Google Play'den yükleyin ve Başla'ya dokunun. Cihaz ses düzeyi yükselir ve yükseltme %150'de açılır.",
+            "Sesi çok kısık olan videoyu veya şarkıyı oynatın; Güvenli, Dikkat ve Tehlike renklerini izleyerek daha düşük veya daha yüksek bir seviye seçin.",
+            "Ses yükselmediyse yerleşik yardımı açın. Cihaz ses düzeyinizi kontrol eder ve uyumluluk moduna geçebilir."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android için en iyi ses yükseltici uygulaması hangisi?",
+          "a": "Soruna bağlı. Sade bir yükseltme için Volume Booster GOODEV basittir ve yaygın olarak kullanılır. Sınırlayıcı, güvenlik renkleri ve yüzen panelle yükseltme için VolumeBooster+'ı seçin. Kulaklıkta ses kalitesi için Wavelet veya Music Volume EQ'yu seçin."
+        },
+        {
+          "q": "Ses yükseltici telefonumun hoparlörüne veya işitmeme zarar verebilir mi?",
+          "a": "Evet, çok yüksek ses ikisine de zarar verebilir. Seviyeyi küçük adımlarla artırın, ses bozulur bozulmaz düşürün ve kulaklıkla uzun süre yüksek sesle dinlemekten kaçının. Sınırlayıcı bozulmaya karşı yardımcı olur, ama yüksek bir seviyeyi kulaklarınız için güvenli hale getirmez."
+        },
+        {
+          "q": "Android telefonumun sesini uygulama olmadan nasıl yükseltebilirim?",
+          "a": "Bir şey oynarken medya sesini açın ve hoparlörü kapatan bir şey olmadığını kontrol edin. Bluetooth kulaklıkta, kulaklığın kendi sesini de açın. Kulaklık takılı bir Samsung telefonda Ayarlar > “Sounds and vibration” > “Volume” > “More options” > “Media volume limit” bölümünü kontrol edin."
+        },
+        {
+          "q": "Ses yükselticiler telefon görüşmelerinin sesini açar mı?",
+          "a": "Buna güvenmeyin. Bu uygulamalar müzik, video ve oyunlar için yapılmıştır; GOODEV sayfasında aramalar için olmadığı yazıyor. Bunun yerine görüşme sırasında ses düğmeleriyle arama sesini açın."
+        }
+      ]
+    },
+    "compare-floating-calculator-apps-android": {
+      "app": "floatcalc",
+      "updated": "2026-12-30",
+      "title": "Android için yüzen hesap makinesi uygulamaları: 8 uygulama, çeviriciler, reklamlar ve yerleşik seçenekler",
+      "desc": "FloatCalc+, MiniCalculator, QuickCalc, FloatCalculator, Floating Apps ve üç uygulama daha: hangileri döviz çevirir, hangileri reklamsızdır, telefonunuzun kendi açılır penceresi ne zaman yeterlidir.",
+      "intro": "Sekiz uygulamanın hepsi, hesap makinesini kullandığınız uygulamanın üstünde tutar. Fiyatları ve birimleri aynı pencerede çevirmek için FloatCalc+ veya FloatCalculator'ı seçin. Tamamen ücretsiz ve reklamsız bir hesap makinesi için Floating Calculator: Popup'ı seçin. Bilimsel işlevler için QuickCalc'ı, kendi tuş takımınızı tasarlamak için MiniCalculator'ı seçin. Buna yalnızca arada sırada ihtiyaç duyuyorsanız önce Samsung telefonda açılır pencere görünümünü ya da Android 17'de uygulama baloncuklarını deneyin. İkisi de ek uygulama gerektirmez.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan FloatCalc+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, sayfada bu bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Öne çıkan yanı",
+              "Çeviriciler",
+              "Reklam",
+              "Ücretli sürüm"
+            ],
+            "rows": [
+              [
+                "Floating Apps (multitasking)",
+                "10 Mn+",
+                "41 yüzen mini uygulama arasında bir hesap makinesi",
+                "Belirtilmemiş",
+                "Var",
+                "Ayrı tam sürüm"
+              ],
+              [
+                "Calculator - Floating Widget",
+                "1 Mn+",
+                "Vergi, indirim ve bellek tuşları, geçmiş, yüzen widget",
+                "Belirtilmemiş",
+                "Var",
+                "Reklamları kaldıran eklenti"
+              ],
+              [
+                "Floating Calculator (AptApps)",
+                "100 B+",
+                "Küçük ve basit, boyutlandırılabilir; son güncelleme 2019",
+                "Belirtilmemiş",
+                "Yok",
+                "Yok"
+              ],
+              [
+                "MiniCalculator: Floating Popup",
+                "10 B+",
+                "Kendi tuş takımınızı tasarlama, şerit modu, iki parmakla boyutlandırma",
+                "Birimler, 8 kategori",
+                "Var",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "FloatCalc+ (bizim)",
+                "1.000+",
+                "Tek pencerede hesap makinesi, birim ve döviz; seçtiğiniz bir sayıyla başlar",
+                "Birimler ve 30'dan fazla para birimi",
+                "Ücretsiz sürümde var",
+                "Pro, abonelikle veya tek seferlik"
+              ],
+              [
+                "Floating Calculator: Popup (Ounce Works)",
+                "1.000+",
+                "2 ila 4 ürünün birim fiyatını karşılaştırır",
+                "Belirtilmemiş",
+                "Yok",
+                "Yok, tüm özellikler ücretsiz"
+              ],
+              [
+                "QuickCalc: Floating Calculator",
+                "500+",
+                "Temel, alışveriş ve bilimsel hesap makineleri, birkaçı aynı anda açık",
+                "Belirtilmemiş",
+                "Var, ama yüzen hesap makinesinde değil",
+                "Yok"
+              ],
+              [
+                "FloatCalculator (Morrowware)",
+                "100+",
+                "Çeviriciler, geçmiş ve notlar içeren hesap makinesi",
+                "Birimler, döviz ve saat dilimleri",
+                "Yok",
+                "Pro, abonelikle veya tek seferlik"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Alışveriş veya rezervasyon yaparken başka para biriminde fiyatlar: FloatCalc+ veya FloatCalculator. FloatCalculator'ın ücretsiz sürümü hazır çiftleri kullanır, Pro seçmenize izin verir. FloatCalc+'ta bazı para birimleri ve birim kategorileri Pro'ya dahildir.",
+            "Sayı zaten ekrandaysa: FloatCalc+. Başka bir uygulamada sayıyı seçin, “FloatCalc+ ile hesapla”ya dokunun; hesap makinesi o sayıyla açılır.",
+            "Hangi paket daha ucuz: Floating Calculator: Popup en fazla dört ürünü birim fiyatına göre karşılaştırır.",
+            "Hiç reklam olmasın: Floating Calculator: Popup, FloatCalculator veya AptApps hesap makinesi.",
+            "Sinüs, logaritma ve üsler: QuickCalc.",
+            "Kendi renkleriniz, fotoğraf arka planı ve tuş düzeni: MiniCalculator ya da tuşlar için QuickCalc.",
+            "Yüzen pencerelerde ayrıca notlar, tarayıcı ve PDF görüntüleyici: Floating Apps."
+          ]
+        },
+        {
+          "h": "Önce yerleşik yolu deneyin",
+          "p": [
+            "Samsung Galaxy: Son uygulamalar'ı açın, Hesap Makinesi uygulamasının simgesine dokunun ve “Open in pop-up view” (açılır pencere görünümünde aç) seçeneğini seçin. Pencereyi taşıyabilir ve boyutlandırabilirsiniz.",
+            "Android 17: Hesap Makinesi simgesine basılı tutun ve baloncuk olarak açma seçeneğini seçin. Google, güncellemenin cihazlara farklı zamanlarda ulaştığını belirtiyor. Baloncuk, dışına dokunduğunuzda küçük bir simgeye küçülür; bu yüzden her hesap için onu yeniden açarsınız.",
+            "Uygulamalar arasında çok gidip geliyorsanız yüzen bir hesap makinesi uygulaması yüklemeye değer; çünkü siz alttaki uygulamada kaydırıp dokunurken penceresi açık kalır."
+          ]
+        },
+        {
+          "h": "FloatCalc+'ın zayıf kaldığı yerler",
+          "p": [
+            "Ücretsiz sürüm reklam gösterir; bazı para birimleri, birim kategorileri, temalar ve tüm geçmiş Pro'ya dahildir. Sinüs veya logaritma gibi bilimsel işlevleri ve birim fiyat karşılaştırması yoktur; aynı anda bir hesap makinesi gösterir. Döviz kurları canlı piyasa kurları değil, Avrupa Merkez Bankası'nın günlük referans kurlarıdır. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "FloatCalc+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatCalc+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
+            "Kayan hesap makinesini uygulamadan, Hızlı Ayarlar kutucuğundan veya ana ekran widget'ından açın ve ihtiyacınız olan hiçbir şeyi kapatmadığı bir yere sürükleyin.",
+            "Yere ihtiyacınız olduğunda, onu bir simgeye ya da güncel sonucu gösteren bir başlık etiketine küçültmek için ⌄ simgesine dokunun."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android için en iyi yüzen hesap makinesi uygulaması hangisi?",
+          "a": "Ne hesapladığınıza göre seçin. FloatCalc+ ve FloatCalculator birim ve döviz çeviricilerini aynı uygulamada sunar; Floating Calculator: Popup reklamsız ve ücretsizdir, fiyatları karşılaştırır; QuickCalc'ta ise bilimsel işlevler vardır."
+        },
+        {
+          "q": "Samsung telefonda hiçbir şey yüklemeden hesap makinesini diğer uygulamaların üstünde tutabilir miyim?",
+          "a": "Evet. Hesap Makinesi'ni açın, Son uygulamalar'a gidin, simgesine dokunun ve “Open in pop-up view” (açılır pencere görünümünde aç) seçeneğini seçin. Pencere taşınabilir ve boyutlandırılabilir. Yalnızca çeviriciler, geçmiş veya seçtiğiniz metinden açılan bir pencere istiyorsanız uygulama yükleyin."
+        },
+        {
+          "q": "Reklamsız bir yüzen hesap makinesi var mı?",
+          "a": "Evet. Google Play'de Floating Calculator: Popup, FloatCalculator ve AptApps hesap makinesi için reklam etiketi görünmüyor. QuickCalc'ta reklam vardır, ancak yüzen hesap makinesinde gösterilmediğini belirtiyor. FloatCalc+ reklamları Pro'da kaldırır."
+        },
+        {
+          "q": "Yüzen hesap makinem neden bir uygulamanın üzerinde görünmüyor?",
+          "a": "Önce telefonunuzun ayarlarında “Diğer uygulamaların üzerinde göster” iznini kontrol edin. Diğer uygulamalarda çalışıyorsa, bulunduğunuz uygulama ekran katmanlarını gizliyor olabilir. Android 12'den beri bir uygulama bunu güvenlik için kendi ekranlarında, örneğin ödeme bilgisi girdiğiniz yerde yapabilir."
+        }
+      ]
+    },
+    "compare-teleprompter-apps-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "Android için teleprompter uygulamaları: 8 uygulama, yüzen pencere, kayıt ve sesle kaydırma",
+      "desc": "Elegant Teleprompter, BIGVU, Teleprompter for Video, Nano, Floaty, FloatPrompter+ ve diğerlerinin karşılaştırması: hangileri kamera uygulamanızın üzerinde yüzer, hangileri video kaydeder, hangileri sesle kayar.",
+      "intro": "Önce hangi kamerayı kullanacağınıza karar verin. Telefonunuzun kendi kamera uygulamasını, TikTok'u veya bir canlı yayın uygulamasını kullanmaya devam etmek için yüzen bir teleprompter gerekir: Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty ve FloatPrompter+ bunu yapar. Kaydı, altyazıyı ve düzenlemeyi tek yerde yapmak istiyorsanız BIGVU veya Teleprompter for Video daha uygundur. Siz konuştukça kayan metin için Teleprompter.com, Teleprompter: Vlog & Scripts veya FloatPrompter+'a bakın; ama önce aşağıdaki mikrofon notunu okuyun.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan FloatPrompter+'ı biz geliştiriyoruz. Diğer uygulamalarla ilgili bilgiler Google Play sayfalarından, Teleprompter.com için ayrıca web sitesinden alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Diğer uygulamaların üzerinde yüzer mi",
+              "Video kaydeder mi",
+              "Sesle kayar mı",
+              "Reklam",
+              "Ücretli sürüm"
+            ],
+            "rows": [
+              [
+                "Elegant Teleprompter",
+                "5 Mn+",
+                "Var",
+                "Belirtilmemiş",
+                "Belirtilmemiş",
+                "Var",
+                "Ayrı pro uygulaması"
+              ],
+              [
+                "BIGVU",
+                "5 Mn+",
+                "“Floating teleprompter” (yüzen teleprompter), diğer uygulamalardan söz edilmiyor",
+                "Evet, altyazı ve düzenlemeyle",
+                "Adı geçiyor, ayrıntı yok",
+                "Yok",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "Teleprompter for Video",
+                "1 Mn+",
+                "Evet, Premium'da",
+                "Evet, altyazı ve düzenlemeyle",
+                "Belirtilmemiş",
+                "Yok",
+                "Abonelik"
+              ],
+              [
+                "Teleprompter: Vlog & Scripts",
+                "1 Mn+",
+                "Var",
+                "Evet, full HD",
+                "Evet, siz konuştukça başlar ve durur",
+                "Yok",
+                "Uygulama içi satın alma"
+              ],
+              [
+                "Teleprompter.com",
+                "500 B+",
+                "Belirtilmemiş",
+                "Var",
+                "Var",
+                "Yok",
+                "Pro aboneliği"
+              ],
+              [
+                "Nano Teleprompter",
+                "50 B+",
+                "Var",
+                "Kendi kamera uygulamanızı kullanır",
+                "Belirtilmemiş",
+                "Yok",
+                "Tek seferlik, ücretsiz sürüm yok"
+              ],
+              [
+                "Floaty",
+                "1.000+",
+                "Var",
+                "Kendi kamera uygulamanızı kullanır",
+                "Belirtilmemiş",
+                "Yok",
+                "Abonelik veya tek seferlik"
+              ],
+              [
+                "FloatPrompter+ (bizim)",
+                "500+",
+                "Var",
+                "Evet, 1080p",
+                "Evet, Pro'da, Android 13 veya üstünde",
+                "Var, ama prompter ve kayıt ekranında değil",
+                "Pro, abonelikle veya tek seferlik"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Tüm ayarlarıyla kendi kamera uygulamanız: Nano Teleprompter, Floaty, FloatPrompter+ veya Elegant Teleprompter. Metni yüzdürün ve her zamanki gibi kaydedin.",
+            "Canlı yayın: yüzen uygulamalardan herhangi biri. Pencereyi yayın uygulamasının üzerinde, merceğin hemen altına yerleştirin.",
+            "Kayıttan sonra altyazı ve düzenleme: BIGVU veya Teleprompter for Video. FloatPrompter+ Pro'da kendi kayıtlarına altyazı ekleyebilir, ama düzenleyicisi yoktur.",
+            "Bilgisayarda yazılan metinler: Nano Teleprompter, Google Drive ile iki yönlü senkronize olur. Teleprompter: Vlog & Scripts ve Teleprompter.com cihazlarınız arasında senkronize eder.",
+            "PDF, Word veya PowerPoint notları: FloatPrompter+ üçünü de içe aktarır. Elegant Teleprompter ücretsiz sürümünde yalnızca .txt dosyalarını açar.",
+            "Ödeme yapmadan uzun metinler: önce sınıra bakın. Teleprompter for Video 750 karaktere, Floaty 1.001 karaktere kadar olan metinler için ücretsizdir. FloatPrompter+'ın ücretsiz sürümünde metin uzunluğu sınırı yoktur.",
+            "Teleprompter camı: Elegant Teleprompter, Teleprompter for Video, Teleprompter: Vlog & Scripts, Teleprompter.com, Nano Teleprompter ve FloatPrompter+ metni aynalayabilir."
+          ]
+        },
+        {
+          "h": "Sesle kaydırma başka bir kamera uygulamasının üzerinde neden durabilir",
+          "p": [
+            "Android, iki sıradan uygulamanın mikrofonu aynı anda kullanmasına izin vermez ve video kaydeden uygulamanın önceliği vardır. Kamera uygulamanız kayıt yaparken üzerinde yüzen teleprompter genellikle yalnızca sessizlik duyar. Bu tek bir uygulamanın kusuru değil, Android'in kuralıdır.",
+            "Metnin sesinizi izlemesini istiyorsanız kaydı teleprompter uygulamasının içinde yapın. Kendi kamera uygulamanızı kullanmaya devam etmek istiyorsanız sabit bir kaydırma hızı kullanın. Mağaza sayfası ne vaat ederse etsin, önemli bir çekimden önce kendi telefonunuzla kısa bir deneme kaydı yapın."
+          ]
+        },
+        {
+          "h": "FloatPrompter+'ın zayıf kaldığı yerler",
+          "p": [
+            "Buradaki uygulamalar arasında en az indirilen odur. “Ses takibi” Pro'ya dahildir ve diğer kamera uygulamalarının üzerinde değil, tam ekranda ve uygulama içi kayıtta çalışır. Ücretsiz sürümde kaydedilen videolarda filigran bulunur. Uygulama içi kayıt en fazla 1080p'dir; video düzenleyici ve cihazlar arası senkronizasyon yoktur, yalnızca yedek dosyası vardır. Eski .doc dosyaları ve taranmış PDF'ler içe aktarılamaz. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "FloatPrompter+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "FloatPrompter+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
+            "Metninizi yazın veya yapıştırın ya da bir PDF, Word, PowerPoint veya metin dosyası içe aktarın.",
+            "“Yüzdür”e dokunun, kamera uygulamanızı açın, pencereyi merceğin hemen altına sürükleyin ve oynat düğmesine basın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android'de kamera uygulamasının üzerinde çalışan en iyi teleprompter uygulaması hangisi?",
+          "a": "Bu sekiz uygulamadan Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty ve FloatPrompter+ diğer uygulamaların üzerinde yüzer; Teleprompter for Video bunu Premium'da yapar. Google Drive senkronizasyonu için Nano'yu, reklamsız küçük bir uygulama için Floaty'yi, dosya içe aktarma ve yüzdürme ile uygulama içinde kayıt arasında seçim yapmak için FloatPrompter+'ı seçin."
+        },
+        {
+          "q": "Ben konuştukça kayan bir teleprompter uygulaması var mı?",
+          "a": "Evet. Teleprompter.com, Teleprompter: Vlog & Scripts ve FloatPrompter+ bunu sunar. FloatPrompter+'ta adı “Ses takibi”dir. Android 13 veya üstünü gerektirir ve tam ekranda ya da uygulamanın içinde kayıt yaparken çalışır."
+        },
+        {
+          "q": "TikTok veya Instagram'da canlı yayın yaparken teleprompter kullanabilir miyim?",
+          "a": "Evet, diğer uygulamaların üzerinde yüzen bir uygulamayla. İzleyiciler ekranınızdaki pencereyi değil, kameranın gördüğünü görür. Ekranın kendisini paylaşıyor veya kaydediyorsanız durum farklıdır."
+        },
+        {
+          "q": "Uzun metinler için ücretsiz bir teleprompter uygulaması var mı?",
+          "a": "FloatPrompter+'ın ücretsiz sürümünde uzunluk sınırı yoktur; reklamlar prompter dışında gösterilir. Elegant Teleprompter da reklamlı ve ücretsizdir; sayfasında uzunluk sınırından söz edilmiyor. Teleprompter for Video ve Floaty ücretsiz metinlerin uzunluğunu sınırlar."
         }
       ]
     }

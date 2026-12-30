@@ -63,7 +63,7 @@
     },
     "open-app-automatically-after-reboot-android": {
       "app": "autostart",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Cách tự động mở ứng dụng sau khi khởi động lại Android (không cần root)",
       "desc": "Android không có cài đặt nào để mở ứng dụng khi điện thoại khởi động. Đây là cách để ứng dụng tự mở sau khi khởi động lại mà không cần root — và cách thử mà không cần khởi động lại.",
       "intro": "Android không có cài đặt để mở ứng dụng khi điện thoại khởi động. Nếu sau mỗi lần khởi động lại bạn đều mở cùng những ứng dụng — ứng dụng dẫn đường trên ô tô, launcher trên máy tính bảng kiosk, ứng dụng nghe nhạc trên màn hình ô tô — một ứng dụng tự khởi động có thể làm việc đó thay bạn.",
@@ -77,18 +77,18 @@
         {
           "h": "Trước khi bắt đầu: điều gì đang khởi động lại điện thoại của bạn?",
           "p": [
-            "Nếu sáng nào các ứng dụng cũng bị đóng, nguyên nhân có thể là tính năng tự khởi động lại trên điện thoại Samsung Galaxy, vốn khởi động lại máy vào ban đêm. Có khi chỉ cần tắt nó là đủ: vào Settings > Device care > Automatic optimization và tắt “Restart when needed” (“Auto restart” ở một số phiên bản). Tên trình đơn khác nhau tùy phiên bản One UI, và việc khởi động lại cũng giúp điện thoại chạy mượt, nên tắt nó không phải lúc nào cũng là lựa chọn đúng.",
+            "Nếu sáng nào các ứng dụng cũng bị đóng, nguyên nhân có thể là tính năng tự khởi động lại trên điện thoại Samsung Galaxy, vốn khởi động lại máy khi bạn không dùng đến. Có khi chỉ cần tắt nó là đủ: vào Cài đặt > Chăm sóc thiết bị > Tối ưu hóa tự động > Tự động khởi động lại và tắt “Khởi động lại khi cần” (Restart when needed) cùng “Khởi động lại theo lịch” (Restart on schedule). Tên trình đơn khác nhau tùy mẫu máy và phiên bản phần mềm. Samsung nói rằng điện thoại đôi khi vẫn có thể khởi động lại dù đã tắt cả hai, và việc khởi động lại cũng giúp điện thoại chạy mượt, nên tắt nó không phải lúc nào cũng là lựa chọn đúng.",
             "Nếu bạn cần dẫn đường hoặc nghe nhạc trên ô tô, trước hết hãy kiểm tra xe có hỗ trợ Android Auto không: kết nối điện thoại là chúng hiện lên màn hình xe. Nếu xe không hỗ trợ, hoặc bạn đặt điện thoại trên giá đỡ, thì nên dùng ứng dụng tự khởi động."
           ]
         },
         {
           "h": "Thiết lập bằng AutoStart+",
           "p": [
-            "AutoStart+ (ứng dụng của chúng tôi) mở các ứng dụng bạn chọn sau mỗi lần khởi động lại, ngay khi bạn mở khóa điện thoại. Không cần root."
+            "AutoStart+ (ứng dụng của chúng tôi) mở các ứng dụng bạn chọn sau mỗi lần khởi động lại, ngay khi bạn mở khóa điện thoại. Không cần root. Bản miễn phí mở một ứng dụng; Pro mở bao nhiêu ứng dụng tùy thích."
           ],
           "steps": [
             "Cài AutoStart+ từ Google Play và mở nó.",
-            "Chạm Thêm ứng dụng và chọn các ứng dụng muốn mở sau khi khởi động lại. Kéo các hàng để quyết định ứng dụng nào mở trước.",
+            "Chọn các ứng dụng muốn mở sau khi khởi động lại. Bạn có thể thêm sau bằng nút +. Kéo các hàng để quyết định ứng dụng nào mở trước.",
             "Cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi — nếu không, Android sẽ chặn việc mở ứng dụng.",
             "Chạm Thử ngay để xem điều gì sẽ xảy ra mà không cần khởi động lại điện thoại.",
             "Khởi động lại điện thoại và mở khóa: các ứng dụng sẽ mở theo thứ tự bạn đã đặt."
@@ -97,14 +97,14 @@
         {
           "h": "Màn hình ô tô và thiết bị ngủ",
           "p": [
-            "Nhiều màn hình Android ô tô không thật sự khởi động lại — chúng chuyển sang chế độ ngủ khi tắt máy xe. AutoStart+ có Chế độ ô tô, mở lại các ứng dụng của bạn mỗi khi màn hình thức dậy."
+            "Nhiều màn hình Android ô tô không thật sự khởi động lại — chúng chuyển sang chế độ ngủ khi tắt máy xe. Bật “Chế độ ô tô” trong AutoStart+, các ứng dụng của bạn sẽ mở lại khi màn hình thức dậy sau khi đã tắt từ 3 phút trở lên. Hãy để tắt trên điện thoại bạn mang theo người."
           ]
         }
       ],
       "faq": [
         {
           "q": "Có cần root để tự khởi động ứng dụng trên Android không?",
-          "a": "Không. AutoStart+ hoạt động không cần root; nó chỉ cần quyền “Hiển thị trên các ứng dụng khác”."
+          "a": "Không. AutoStart+ hoạt động không cần root; nó cần quyền “Hiển thị trên các ứng dụng khác”. Trên điện thoại Xiaomi, OPPO, vivo và HUAWEI, hãy cho phép thêm ở màn hình Tự khởi động của máy. AutoStart+ sẽ đưa bạn tới đó."
         },
         {
           "q": "Vì sao ứng dụng không mở trước khi tôi mở khóa điện thoại?",
@@ -112,7 +112,7 @@
         },
         {
           "q": "Vì sao sáng nào ứng dụng trên điện thoại Galaxy của tôi cũng bị đóng?",
-          "a": "Tính năng tự khởi động lại của Samsung có thể đang khởi động lại máy vào ban đêm. Bạn có thể tắt nó trong Settings > Device care > Automatic optimization, hoặc giữ nguyên và để AutoStart+ mở lại ứng dụng của bạn sau mỗi lần khởi động lại."
+          "a": "Tính năng tự khởi động lại của Samsung có thể đang khởi động lại máy trong lúc bạn ngủ. Bạn có thể tắt nó trong Cài đặt > Chăm sóc thiết bị > Tối ưu hóa tự động > Tự động khởi động lại, hoặc giữ nguyên và để AutoStart+ mở lại ứng dụng của bạn sau mỗi lần khởi động lại."
         }
       ]
     },
@@ -179,7 +179,7 @@
     },
     "floating-timer-over-other-apps-android": {
       "app": "floattimer",
-      "updated": "2026-11-11",
+      "updated": "2026-12-30",
       "title": "Cách giữ bộ hẹn giờ trên màn hình khi dùng ứng dụng khác trên Android",
       "desc": "Bộ hẹn giờ của ứng dụng Đồng hồ biến mất khi bạn chuyển ứng dụng. Đây là cách giữ đếm ngược, đồng hồ bấm giờ hoặc bộ đếm nổi trên mọi ứng dụng.",
       "intro": "Bộ hẹn giờ trong ứng dụng Đồng hồ chạy ở chế độ nền, nhưng bạn không thấy nó khi đang ở ứng dụng khác — phải kéo thanh thông báo xuống hoặc chuyển về. Khi vừa học vừa nghe bài giảng, canh giờ thuyết trình hay chơi game, có thời gian luôn hiện trên màn hình sẽ tiện hơn nhiều.",
@@ -211,7 +211,7 @@
         {
           "h": "Nhiều cái cùng lúc",
           "p": [
-            "Bạn có thể tạo bao nhiêu bộ hẹn giờ, bộ đếm và đồng hồ bấm giờ tùy thích, cho nổi bao nhiêu cái tùy thích cùng lúc, và tất cả vẫn tiếp tục chạy."
+            "Bạn có thể tạo bao nhiêu bộ hẹn giờ, bộ đếm và đồng hồ bấm giờ tùy thích, và tất cả vẫn tiếp tục chạy. Bản miễn phí cho nổi mỗi lần một bộ trên ứng dụng khác; Pro cho nổi nhiều bộ cùng lúc."
           ]
         }
       ],
@@ -232,44 +232,48 @@
     },
     "hide-personal-info-in-screenshots": {
       "app": "photocleaner",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cách che thông tin cá nhân trong ảnh chụp màn hình trước khi chia sẻ",
-      "desc": "Làm mờ, nét bút nhạt hay bút dạ quang có thể vẫn để lộ chữ. Đây là cách che số điện thoại, số thẻ và khuôn mặt để không ai khôi phục được — ngay trên điện thoại, không tải gì lên.",
+      "desc": "Làm mờ, nét bút nhạt hay bút dạ quang có thể vẫn để lộ chữ. Đây là cách che số điện thoại, số thẻ và khuôn mặt cho đúng ngay trên điện thoại, không tải gì lên.",
       "intro": "Ảnh chụp màn hình và ảnh chụp giấy tờ thường chứa nhiều hơn những gì bạn định chia sẻ: số điện thoại, số giấy tờ hay số thẻ, địa chỉ, khuôn mặt, mã QR. Trước khi đăng hoặc gửi, hãy che những thông tin đó cho đúng cách.",
       "sections": [
         {
           "h": "Những điều nên tránh",
           "p": [
-            "Bút dạ quang bán trong suốt hoặc nét bút mảnh có thể vẫn để lộ chữ khi ai đó tăng độ tương phản, còn làm mờ hay mosaic trên chữ nhỏ đôi khi có thể đoán ra được. Hãy dùng một ô đặc, không trong suốt để che mọi thứ riêng tư, và chia sẻ một bản sao thay vì bản gốc."
+            "Bút dạ quang bán trong suốt hoặc nét bút mảnh có thể vẫn để lộ chữ khi ai đó đổi độ sáng hoặc độ tương phản, còn chữ bị khảm hay làm mờ đôi khi có thể suy ra được. Hãy dùng một ô đặc, không trong suốt để che mọi thứ riêng tư, và chia sẻ một bản sao thay vì bản gốc."
           ]
         },
         {
-          "h": "Cách 1: trình chỉnh sửa ảnh trên điện thoại",
+          "h": "Cách 1: Google Photos hoặc trình chỉnh sửa ảnh trên điện thoại",
           "p": [
-            "Hầu hết ứng dụng thư viện ảnh đều có công cụ đánh dấu hoặc vẽ. Nếu dùng nó, hãy chọn hình đặc hoặc bút hoàn toàn không trong suốt, che kín từng mục, và phóng to để kiểm tra các mép trước khi lưu."
+            "Trong Google Photos, mở ảnh và chạm Chỉnh sửa > Đánh dấu (Markup) > Redact (trên một số điện thoại là Chỉnh sửa > Công cụ > Đánh dấu (Markup)). Google nói rằng người nhận ảnh đã che không thể hoàn tác chỉnh sửa hay làm lộ các điểm ảnh đã ẩn. Trong ứng dụng thư viện ảnh khác, hãy chọn hình tô đặc hoặc bút hoàn toàn không trong suốt, che kín từng mục, và phóng to để kiểm tra các mép trước khi lưu."
           ]
         },
         {
           "h": "Cách 2: PhotoCleaner+",
           "p": [
-            "PhotoCleaner+ (ứng dụng của chúng tôi) được làm cho đúng việc này. Ứng dụng gợi ý những chỗ có thể là thông tin cá nhân, bạn xem lại từng ô, rồi nó xuất một bản sao với lớp che đặc — mọi thứ chạy trên điện thoại của bạn, không có gì được tải lên."
+            "PhotoCleaner+ (ứng dụng của chúng tôi) được làm cho đúng việc này. Ứng dụng gợi ý những chỗ có thể là thông tin cá nhân, bạn xem lại từng ô, rồi nó xuất một bản sao với lớp che đặc. Ứng dụng cũng có khảm và làm mờ, nhưng “Màu đặc” là an toàn nhất cho chữ và số giấy tờ. Mọi thứ chạy trên điện thoại của bạn, không có gì được tải lên."
           ],
           "steps": [
             "Mở ảnh, ảnh chụp màn hình hoặc PDF trong PhotoCleaner+.",
-            "Kiểm tra các ô được gợi ý — số điện thoại, email, số thẻ và văn bản tương tự — và tự vẽ thêm ô của bạn.",
+            "Kiểm tra các ô được gợi ý (số giấy tờ, số thẻ, số tài khoản và số điện thoại, email, khuôn mặt, mã QR) và tự thêm ô của bạn bằng “Khung” hoặc “Bút”. Hãy che địa chỉ nhà bằng tay.",
             "Di chuyển, đổi kích thước hoặc xóa các ô cho đến khi mọi thông tin riêng tư được che hết.",
-            "Xuất bản sao đã che và chia sẻ bản đó. Bản gốc không bị thay đổi, và các bản sao đã lưu không chứa dữ liệu EXIF hay GPS."
+            "Chạm “Xuất”, rồi lưu hoặc chia sẻ bản sao đã che. Bản gốc không bị thay đổi, và các bản sao đã lưu không chứa dữ liệu EXIF hay GPS."
           ]
         }
       ],
       "faq": [
         {
           "q": "Làm mờ có đủ để che số điện thoại không?",
-          "a": "Không phải lúc nào cũng đủ. Làm mờ nhẹ trên chữ nhỏ đôi khi vẫn đọc hoặc đoán được. Lớp che đặc, không trong suốt là lựa chọn an toàn."
+          "a": "Không phải lúc nào cũng đủ. Chữ bị làm mờ hoặc khảm đôi khi vẫn đọc hoặc suy ra được. Lớp che đặc, không trong suốt là lựa chọn an toàn."
         },
         {
           "q": "PhotoCleaner+ có tải ảnh của tôi lên không?",
           "a": "Không. Việc phát hiện và che chạy trên điện thoại của bạn, ảnh và tài liệu không bao giờ được tải lên."
+        },
+        {
+          "q": "Có thể chỉ xóa vị trí khỏi ảnh không?",
+          "a": "Có. Trong PhotoCleaner+, chạm “Xóa vị trí & thông tin máy ảnh” và chọn ảnh của bạn. Ứng dụng lưu các bản sao sạch, không có vị trí GPS, ngày chụp hay kiểu máy ảnh, và ảnh gốc vẫn giữ nguyên."
         }
       ]
     },
@@ -383,7 +387,7 @@
     },
     "timer-always-on-top-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cách giữ bộ hẹn giờ luôn nằm trên các cửa sổ khác trên Windows",
       "desc": "Giữ đồng hồ đếm ngược luôn hiện khi làm việc ở các cửa sổ khác — bằng “Keep on top” của ứng dụng Clock, hoặc bằng bộ hẹn giờ nổi dưới dạng thẻ nhỏ trên mọi thứ.",
       "intro": "Canh giờ thuyết trình, phiên tập trung hay cuộc gọi sẽ dễ hơn khi thời gian luôn trong tầm mắt. Windows có sẵn một cách, còn ứng dụng bộ hẹn giờ nổi cho bạn thêm nhiều lựa chọn.",
@@ -409,7 +413,7 @@
         {
           "h": "Những gì bạn có",
           "p": [
-            "Bạn có thể tạo bao nhiêu bộ hẹn giờ, bộ đếm và đồng hồ bấm giờ tùy thích và cho nổi bao nhiêu thẻ tùy thích cùng lúc, kèm bộ hẹn giờ lặp lại và cảnh báo tùy chỉnh."
+            "Bạn có thể tạo bao nhiêu bộ hẹn giờ, bộ đếm và đồng hồ bấm giờ tùy thích. Bản miễn phí cho nổi mỗi lần một thẻ; Pro cho nổi nhiều thẻ cùng lúc, kèm bộ hẹn giờ lặp lại và cảnh báo tùy chỉnh."
           ]
         }
       ],
@@ -512,33 +516,35 @@
     },
     "floating-calculator-over-other-apps-android": {
       "app": "floatcalc",
-      "updated": "2026-10-24",
+      "updated": "2026-12-30",
       "title": "Cách dùng máy tính nổi trên các ứng dụng khác trên Android",
       "desc": "Tính giá sau giảm hay quy đổi giá mà không rời màn hình mua sắm, ngân hàng hay trình duyệt: máy tính nổi luôn ở trên mọi ứng dụng, kèm bộ đổi đơn vị và tiền tệ.",
       "intro": "Xem giá trong ứng dụng mua sắm, chia tiền trong nhóm chat, đổi tiền tệ khi đặt chỗ — chuyển sang ứng dụng Máy tính rồi quay lại khiến bạn mất chỗ đang xem và phải nhớ số trong đầu. Máy tính nổi luôn ở trên màn hình, bên trên ứng dụng bạn đang dùng.",
       "sections": [
         {
-          "h": "Cách 1: chia đôi màn hình",
+          "h": "Cách 1: các kiểu cửa sổ điện thoại đã có sẵn",
           "p": [
-            "Android có thể hiển thị hai ứng dụng cùng lúc ở chế độ chia đôi màn hình. Mở màn hình ứng dụng gần đây, chọn chia đôi màn hình cho một ứng dụng rồi chọn Máy tính cho nửa còn lại. Cách này dùng được, nhưng mỗi ứng dụng chỉ có một nửa màn hình."
+            "Chia đôi màn hình: mở màn hình ứng dụng gần đây, chọn chia đôi màn hình cho một ứng dụng rồi chọn Máy tính cho nửa còn lại. Cách này dùng được, nhưng mỗi ứng dụng chỉ có một nửa màn hình.",
+            "Chế độ xem pop-up trên Samsung Galaxy: mở Ứng dụng gần đây, chạm vào biểu tượng của Máy tính và chọn mở ở chế độ xem pop-up (“Open in pop-up view”).",
+            "Bong bóng ứng dụng trên Android 17: chạm và giữ biểu tượng Máy tính rồi chọn tùy chọn mở dưới dạng bong bóng. Nó thu lại thành biểu tượng nhỏ khi bạn chạm ra ngoài."
           ]
         },
         {
           "h": "Cách 2: máy tính nổi",
           "p": [
-            "FloatCalc+ (ứng dụng của chúng tôi) là cửa sổ máy tính nổi trên mọi ứng dụng. Máy tính, bộ đổi đơn vị và bộ đổi tiền tệ dùng chung một cửa sổ và một bàn phím; kéo nó đi bất cứ đâu, và thu thành biểu tượng ở mép màn hình khi cần chỗ."
+            "FloatCalc+ (ứng dụng của chúng tôi) là cửa sổ máy tính nổi trên mọi ứng dụng và vẫn mở trong lúc bạn dùng ứng dụng bên dưới. Máy tính, bộ đổi đơn vị và bộ đổi tiền tệ dùng chung một cửa sổ và một bàn phím. Kéo nó đi bất cứ đâu, và khi cần chỗ thì thu thành biểu tượng ở mép màn hình hoặc thẻ tiêu đề hiện kết quả."
           ],
           "steps": [
             "Cài FloatCalc+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
             "Mở máy tính nổi từ ứng dụng, ô Cài đặt nhanh hoặc tiện ích trên màn hình chính, rồi kéo nó tới chỗ không che phần bạn cần xem.",
-            "Nhập phép tính trên bàn phím — kết quả hiện ngay khi bạn gõ. Muốn dùng con số từ ứng dụng khác, hãy chọn nó rồi chạm “Tính bằng FloatCalc+”; sao chép kết quả từ menu ⋮.",
+            "Nhập phép tính trên bàn phím. Kết quả hiện ngay khi bạn gõ. Muốn dùng con số từ ứng dụng khác, hãy chọn nó rồi chạm “Tính bằng FloatCalc+”. Nhấn giữ kết quả để sao chép.",
             "Chuyển sang bộ đổi đơn vị hoặc tiền tệ ngay trong cửa sổ đó. Tỷ giá lấy từ Ngân hàng Trung ương châu Âu, cập nhật hằng ngày và vẫn dùng được khi ngoại tuyến."
           ]
         },
         {
           "h": "Những gì bạn có",
           "p": [
-            "Ngoài máy tính, FloatCalc+ quy đổi giữa hơn 30 loại tiền tệ và trong mọi danh mục đơn vị — chiều dài, khối lượng, nhiệt độ, diện tích, thể tích, tốc độ và thời gian — kèm 8 giao diện màu."
+            "Ngoài máy tính, FloatCalc+ quy đổi giữa hơn 30 loại tiền tệ và các đơn vị chiều dài, khối lượng, nhiệt độ, diện tích, thể tích, tốc độ và thời gian, kèm 8 giao diện màu. Bạn có thể chọn số chữ số thập phân của kết quả. Một số loại tiền tệ, danh mục đơn vị và giao diện cùng toàn bộ lịch sử thuộc bản Pro, bản này cũng không có quảng cáo."
           ]
         }
       ],
@@ -555,159 +561,162 @@
     },
     "crypto-price-ticker-over-other-apps-android": {
       "app": "floatcrypto",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cách xem giá crypto khi đang dùng ứng dụng khác trên Android",
-      "desc": "Giữ thanh giá crypto trực tiếp trên màn hình khi xem video, đọc hay trò chuyện, và nhận thông báo khi một đồng coin vượt qua mức giá mục tiêu của bạn.",
-      "intro": "Ứng dụng sàn giao dịch hiển thị giá bên trong ứng dụng hoặc trong tiện ích màn hình chính, nên muốn xem thị trường là phải bỏ dở việc đang làm. Thanh giá nổi giữ giá những đồng bạn theo dõi trên màn hình, bên trên mọi ứng dụng.",
+      "desc": "Giữ thanh giá crypto trên màn hình khi xem video, đọc hay trò chuyện, và nhận thông báo khi một đồng coin vượt qua mức giá mục tiêu của bạn.",
+      "intro": "Tiện ích màn hình chính biến mất ngay khi bạn mở ứng dụng khác, nên muốn xem thị trường là phải bỏ dở việc đang làm. Thanh giá nổi giữ giá những đồng bạn theo dõi trên màn hình, bên trên mọi ứng dụng. Một số app sàn có sẵn tính năng này. Bài này hướng dẫn cách làm mà không cần app sàn.",
       "sections": [
         {
           "h": "Thiết lập thanh giá nổi bằng FloatCrypto+",
           "p": [
-            "FloatCrypto+ (ứng dụng của chúng tôi) cho thanh giá nổi trên mọi ứng dụng — YouTube, tin tức, trò chơi, ứng dụng chat. Kéo nó tới bất cứ đâu, đổi kích thước và làm nó trong suốt hơn để không che phần bạn đang đọc."
+            "FloatCrypto+ (ứng dụng của chúng tôi) cho thanh giá nổi trên mọi ứng dụng, như YouTube, tin tức, trò chơi hay ứng dụng chat. Kéo nó tới bất cứ đâu, đổi cỡ chữ và làm nó trong suốt hơn để không che phần bạn đang đọc. Thanh giá có thể hiện giá, biến động 24 giờ hoặc cả hai."
           ],
           "steps": [
             "Cài FloatCrypto+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
-            "Thêm những đồng bạn theo dõi vào danh sách theo dõi và kéo để sắp xếp theo thứ tự bạn muốn.",
-            "Bật thanh giá nổi và đặt nó ở chỗ bạn thích.",
+            "Thêm những đồng bạn theo dõi vào danh sách theo dõi và kéo để sắp xếp theo thứ tự bạn muốn. Vàng, dầu và token cổ phiếu Mỹ cũng nằm trong danh sách này.",
+            "Bật “Hiện giá coin trên màn hình” và kéo thanh giá tới chỗ bạn thích.",
             "Đặt cảnh báo giá theo ngưỡng trên hoặc dưới từ menu ⋮ của một đồng để được báo khi thị trường vượt qua mức đó."
           ]
         },
         {
           "h": "Điều cần biết",
           "p": [
-            "Giá lấy từ Binance, có nguồn dự phòng tự động, và có thể trễ tới 10 giây. Giá chỉ mang tính tham khảo; ứng dụng không giao dịch và không kết nối với tài khoản sàn. Không nội dung nào ở đây là lời khuyên đầu tư.",
-            "Theo dõi tới 10 đồng, với cảnh báo không giới hạn và biểu đồ dài hơn."
+            "Giá lấy từ Binance, có nguồn dự phòng tự động. Giá được cập nhật 30 giây một lần ở bản miễn phí và 10 giây một lần ở bản Pro. Giá chỉ mang tính tham khảo; ứng dụng không giao dịch và không kết nối với tài khoản sàn. Không nội dung nào ở đây là lời khuyên đầu tư.",
+            "Bản miễn phí theo dõi tối đa 5 mục, có 1 cảnh báo giá và biểu đồ 1 ngày. Pro theo dõi tối đa 10 mục, thêm cảnh báo không giới hạn, biểu đồ 7 ngày và 30 ngày, và không có quảng cáo.",
+            "Ngoài ra còn có hai tiện ích màn hình chính, một cho cả danh sách và một cho một giá duy nhất. Ứng dụng chỉ có giao diện tối."
           ]
         }
       ],
       "faq": [
         {
           "q": "Tôi có xem được giá crypto trên YouTube hoặc trò chơi không?",
-          "a": "Có. Thanh giá nổi trên mọi ứng dụng sau khi bạn cho phép “Hiển thị trên các ứng dụng khác”."
+          "a": "Có. Thanh giá nổi trên các ứng dụng khác sau khi bạn cho phép “Hiển thị trên các ứng dụng khác”."
         },
         {
           "q": "Giá có theo thời gian thực không?",
-          "a": "Giá có thể trễ tới 10 giây và chỉ mang tính tham khảo."
+          "a": "Không hẳn. Giá được cập nhật 30 giây một lần ở bản miễn phí và 10 giây một lần ở bản Pro, và chỉ mang tính tham khảo."
         }
       ]
     },
     "make-android-phone-louder": {
       "app": "volumebooster",
-      "updated": "2026-10-23",
+      "updated": "2026-12-30",
       "title": "Cách làm điện thoại Android to tiếng hơn",
       "desc": "Điện thoại vẫn nhỏ tiếng dù đã để âm lượng tối đa? Hãy kiểm tra các cài đặt này trước, rồi xem cách một ứng dụng tăng âm lượng nâng âm lượng thiết bị và tăng âm hầu hết ứng dụng chỉ với một chạm.",
-      "intro": "Nếu video, cuộc gọi loa ngoài hay nhạc quá nhỏ, hãy bắt đầu với vài cài đặt — đôi khi chính điện thoại đang tự giới hạn. Nếu vẫn chưa đủ, ứng dụng tăng âm lượng có thể nâng đầu ra lên thêm.",
+      "intro": "Nếu video, nhạc hay trò chơi quá nhỏ, hãy bắt đầu với vài cài đặt. Đôi khi chỉ vì điện thoại hoặc tai nghe đang đặt quá thấp. Nếu vẫn chưa đủ, ứng dụng tăng âm lượng có thể nâng đầu ra lên thêm.",
       "sections": [
         {
           "h": "Kiểm tra những điều này trước",
           "p": [
-            "Hãy chắc rằng bạn đang tăng âm lượng phương tiện chứ không phải nhạc chuông: nhấn nút âm lượng khi video đang phát, hoặc mở bảng âm lượng và kéo thanh phương tiện lên.",
-            "Một số điện thoại có giới hạn âm lượng phương tiện. Trên điện thoại Samsung, hãy tìm “Media volume limiter” trong cài đặt âm lượng. Bạn cũng có thể thử hiệu ứng âm thanh hoặc bộ chỉnh âm có sẵn của điện thoại nếu có, và kiểm tra xem ốp lưng có che loa không."
+            "Hãy chắc rằng bạn đang tăng âm lượng phương tiện chứ không phải nhạc chuông: nhấn nút âm lượng khi video đang phát, hoặc mở bảng âm lượng và kéo thanh phương tiện lên. Cũng hãy kiểm tra xem ốp lưng có che loa không.",
+            "Với tai nghe hoặc loa Bluetooth, hãy tăng cả âm lượng trên thiết bị đó. Điện thoại Samsung có giới hạn cho tai nghe và loa Bluetooth: Cài đặt > Âm thanh và rung > Âm lượng > Tùy chọn khác > Giới hạn âm lượng phương tiện. Giới hạn này không ảnh hưởng đến loa của điện thoại.",
+            "Nếu điện thoại có bộ cân bằng hoặc hiệu ứng âm thanh như Dolby Atmos, hãy so sánh âm thanh khi bật và khi tắt."
           ]
         },
         {
           "h": "Nâng đầu ra bằng VolumeBooster+",
           "p": [
-            "VolumeBooster+ (ứng dụng của chúng tôi) nâng đầu ra hệ thống chứ không chỉ âm lượng của một ứng dụng, nên video, nhạc và game đều to hơn. Mức tăng âm chỉ cộng thêm trên âm lượng thiết bị, nên các nút mức sẽ nâng âm lượng thiết bị trước rồi mới thêm mức tăng âm — và màn hình chính hiển thị cả hai."
+            "VolumeBooster+ (ứng dụng của chúng tôi) nâng đầu ra hệ thống chứ không chỉ âm lượng của một ứng dụng, nên hầu hết video, nhạc và game đều to hơn. Mức tăng âm chỉ cộng thêm trên âm lượng thiết bị, nên các nút mức sẽ nâng âm lượng thiết bị trước rồi mới thêm mức tăng âm, và màn hình chính hiển thị cả hai."
           ],
           "steps": [
             "Cài VolumeBooster+ từ Google Play và chạm “Bắt đầu”: âm lượng thiết bị tăng lên và tăng âm bật ở 150%.",
-            "Phát một nội dung và chọn mức khác nếu cần — 100%, 125%, 150% hoặc Tối đa — hoặc tinh chỉnh bằng thanh trượt, đồng thời để ý các màu An toàn, Thận trọng và Nguy hiểm.",
-            "Dùng preset của bộ chỉnh âm, tăng bass hoặc AutoEQ cho tai nghe của bạn để âm thanh rõ hơn, chứ không chỉ to hơn.",
-            "Giảm mức tăng âm khi không cần — tai và loa của bạn sẽ cảm ơn bạn."
+            "Phát một nội dung và chọn mức khác nếu cần, hoặc tinh chỉnh bằng thanh trượt, đồng thời để ý các màu An toàn, Thận trọng và Nguy hiểm.",
+            "Dùng preset của bộ cân bằng hoặc AutoEQ cho tai nghe của bạn để âm thanh rõ hơn, chứ không chỉ to hơn.",
+            "Nếu không có gì to hơn, hãy mở phần trợ giúp có sẵn. Phần này kiểm tra âm lượng thiết bị và có thể chuyển sang chế độ tương thích."
           ]
         },
         {
           "h": "To đến mức nào, và thính lực của bạn",
           "p": [
-            "VolumeBooster+ tăng âm lượng lên đến 225% (+15 dB). Giá trị dB là ước tính, và ứng dụng không phải thiết bị y tế — nếu bạn thấy đau tai hoặc ù tai, hãy giảm âm lượng."
+            "VolumeBooster+ tăng âm lượng lên đến 225% (+15 dB). Toàn bộ dải thuộc bản Pro; bản miễn phí dừng ở mức thấp hơn. Không ứng dụng nào khiến loa phát to hơn mức phần cứng cho phép, nên bản ghi nhỏ tiếng được lợi nhiều hơn nhạc to.",
+            "Giá trị dB là ước tính, và ứng dụng không phải thiết bị y tế. Nếu bạn thấy đau tai hoặc ù tai, hãy giảm âm lượng."
           ]
         }
       ],
       "faq": [
         {
           "q": "Ứng dụng tăng âm lượng có làm hỏng loa hoặc thính lực không?",
-          "a": "Âm lượng rất lớn thì có thể. Hãy tăng mức dần dần, để ý các màu An toàn/Thận trọng/Nguy hiểm, và giảm xuống nếu âm thanh bị méo hoặc tai bạn bị đau."
+          "a": "Âm lượng rất lớn thì có thể. Hãy tăng mức dần dần, để ý các màu An toàn, Thận trọng và Nguy hiểm, và giảm xuống nếu âm thanh bị méo hoặc tai bạn bị đau."
         },
         {
           "q": "Có thể to hơn bao nhiêu?",
-          "a": "Lên đến 225% (+15 dB), cộng thêm trên âm lượng thiết bị. Độ lớn thực tế thay đổi theo thiết bị, tai nghe và nội dung."
+          "a": "Lên đến 225% (+15 dB) với Pro, cộng thêm trên âm lượng thiết bị. Độ lớn thực tế thay đổi theo thiết bị, tai nghe và nội dung."
         }
       ]
     },
     "hide-personal-info-in-screenshots-windows": {
       "app": "photocleanerwin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cách che thông tin cá nhân trong ảnh chụp màn hình và PDF trên Windows",
-      "desc": "Trước khi chia sẻ ảnh chụp màn hình hay tài liệu scan từ máy tính, hãy che số điện thoại, số thẻ, số giấy tờ và khuôn mặt bằng lớp che đặc — không cần tải gì lên.",
+      "desc": "Trước khi chia sẻ ảnh chụp màn hình hay tài liệu scan từ máy tính, hãy che số điện thoại, số thẻ, số giấy tờ và khuôn mặt bằng lớp che đặc, không cần tải gì lên.",
       "intro": "Ảnh chụp màn hình và tài liệu scan thường chứa số điện thoại, email, số thẻ hoặc số giấy tờ, địa chỉ hay khuôn mặt. Trước khi gửi hoặc đăng từ máy tính, hãy che những thông tin đó để không ai khôi phục được.",
       "sections": [
         {
           "h": "Cách 1: Snipping Tool",
           "p": [
-            "Các phiên bản Snipping Tool gần đây trên Windows 11 có thể ẩn địa chỉ email và số điện thoại trong ảnh chụp màn hình qua “Text actions”, và bạn có thể vẽ đè lên những thứ khác. Đừng dùng bút dạ quang cho việc này — nó bán trong suốt — mà hãy dùng nét đặc che kín từng mục."
+            "Mở ảnh chụp màn hình trong Snipping Tool và chọn “Text actions” > “Quick redact”. Tính năng này ẩn địa chỉ email và số điện thoại, và chữ được đọc ngay trên PC của bạn. Những thứ khác, hãy tự che bằng một hình hoặc bút nét đặc. Đừng dùng bút dạ quang cho việc này, vì nó bán trong suốt."
           ]
         },
         {
           "h": "Cách 2: PhotoCleaner+ for Windows",
           "p": [
-            "PhotoCleaner+ for Windows (ứng dụng của chúng tôi) tìm những chỗ có thể là thông tin cá nhân trong ảnh, ảnh chụp màn hình và PDF — số điện thoại, email, số thẻ, IBAN, số hộ chiếu, tên, địa chỉ, biển số xe, khuôn mặt và mã QR — rồi xuất một bản sao với lớp che đặc. Mọi thứ chạy trên PC của bạn; không có gì được tải lên."
+            "PhotoCleaner+ for Windows (ứng dụng của chúng tôi) tìm những chỗ có thể là thông tin cá nhân trong ảnh, ảnh chụp màn hình và PDF: số giấy tờ tùy thân, số hộ chiếu, số thẻ và số tài khoản ngân hàng, số điện thoại, email, khuôn mặt và mã QR. Sau đó ứng dụng xuất một bản sao với lớp che đặc. Chữ được đọc bằng các ngôn ngữ đã cài trong Windows, nên muốn tìm số giấy tờ, tên và địa chỉ Hàn Quốc thì phải cài tiếng Hàn. Mọi thứ chạy trên PC của bạn; không có gì được tải lên."
           ],
           "steps": [
             "Mở tệp, dán bằng Ctrl+V, kéo thả vào cửa sổ, hoặc nhấp chuột phải vào tệp trong File Explorer và chọn “Clean with PhotoCleaner+”.",
             "Kiểm tra các ô: nhấp để bật hoặc tắt, kéo để di chuyển hay đổi kích thước, và tự vẽ thêm ô che những chỗ còn sót.",
-            "Xuất bản sao đã che — lưu, sao chép, chia sẻ hoặc lưu thành PDF. Tệp gốc không bao giờ bị ghi đè, và bản sao đã lưu không chứa siêu dữ liệu."
+            "Nhấp “Xuất”, rồi lưu, sao chép hoặc chia sẻ bản sao đã che. Tệp gốc không bao giờ bị thay đổi, và bản sao đã lưu không chứa thông tin EXIF, GPS hay máy ảnh."
           ]
         },
         {
           "h": "Những gì bạn có",
           "p": [
-            "Tìm thông tin cá nhân và xuất bản sao đã che đều không giới hạn, và bạn còn có thể lưu thành PDF và in. Tệp xuất không có hình mờ."
+            "Có bản miễn phí và bản Pro trả phí. Tìm thông tin cá nhân, che bằng màu bất kỳ, bút vẽ, và các kiểu khảm và làm mờ đều có trong bản miễn phí. “Lưu PDF”, “In” và danh sách từ luôn che thuộc bản Pro. Tệp xuất không có hình mờ."
           ]
         }
       ],
       "faq": [
         {
           "q": "Ứng dụng có tìm được mọi thông tin cá nhân không?",
-          "a": "Không công cụ nào có thể hứa điều đó. Phát hiện chỉ là điểm khởi đầu — hãy luôn kiểm tra các ô trước khi xuất và tự vẽ che những chỗ còn sót."
+          "a": "Không công cụ nào có thể hứa điều đó. Phát hiện chỉ là điểm khởi đầu. Hãy luôn kiểm tra các ô trước khi xuất và tự vẽ che những chỗ còn sót."
         },
         {
           "q": "Tệp của tôi có bị tải lên không?",
-          "a": "Không. Phát hiện, che và xuất đều chạy trên PC của bạn, không cần tài khoản và không tải lên gì cả."
+          "a": "Không. Phát hiện, che và xuất đều chạy trên PC của bạn, không có gì được tải lên, và bạn không cần tài khoản."
         }
       ]
     },
     "crypto-price-ticker-on-top-windows": {
       "app": "floatcryptowin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Cách giữ thanh giá crypto trực tiếp trên các cửa sổ khác trên Windows",
-      "desc": "Theo dõi những đồng coin bạn quan tâm trong lúc làm việc: một thanh giá mảnh trên mọi cửa sổ, cảnh báo giá bằng thông báo trên màn hình, và biểu đồ chỉ với một cú nhấp đúp.",
+      "desc": "Theo dõi những đồng coin bạn quan tâm trong lúc làm việc: một thanh giá mảnh trên mọi cửa sổ, cảnh báo giá bằng thông báo trên màn hình, và biểu đồ từ 1 ngày đến 30 ngày.",
       "intro": "Mở sẵn một tab sàn giao dịch nghĩa là mỗi lần muốn xem giá lại phải chuyển sang đó. Thanh giá nổi giữ những đồng bạn theo dõi luôn trong tầm mắt, bên trên mọi cửa sổ.",
       "sections": [
         {
           "h": "Thiết lập FloatCrypto+ for Windows",
           "p": [
-            "FloatCrypto+ for Windows (ứng dụng của chúng tôi) giữ một thanh giá mảnh trên mọi cửa sổ, hiển thị ký hiệu và biến động 24 giờ của từng đồng coin. Nó không bao giờ chiếm tiêu điểm, nên con trỏ vẫn ở chỗ bạn đang gõ."
+            "FloatCrypto+ for Windows (ứng dụng của chúng tôi) giữ một thanh giá mảnh trên mọi cửa sổ, hiển thị giá và biến động 24 giờ của từng đồng coin. Bạn cũng có thể chỉ hiện một trong hai. Nó không bao giờ chiếm tiêu điểm, nên con trỏ vẫn ở chỗ bạn đang gõ."
           ],
           "steps": [
             "Cài FloatCrypto+ từ Microsoft Store; ứng dụng nằm ở khay hệ thống.",
-            "Chọn coin từ các cặp giao dịch trên Binance và kéo để sắp xếp theo thứ tự bạn muốn.",
-            "Đặt thanh giá ở bất cứ đâu, chỉnh độ trong suốt và cỡ chữ — hoặc thu gọn thành bong bóng ở mép màn hình.",
-            "Đặt mục tiêu cao hơn hoặc thấp hơn giá hiện tại để nhận thông báo trên màn hình khi thị trường vượt qua. Nhấp đúp vào một coin để xem biểu đồ."
+            "Chọn coin từ các cặp giao dịch trên Binance, hoặc vàng, dầu và token cổ phiếu Mỹ, rồi kéo để sắp xếp theo thứ tự bạn muốn.",
+            "Nhấn Ctrl+Alt+B để hiện thanh giá và đặt nó ở bất cứ đâu. Chỉnh độ trong suốt và cỡ chữ, hoặc thu gọn thành một biểu tượng nhỏ ở mép màn hình.",
+            "Đặt mục tiêu cao hơn hoặc thấp hơn giá hiện tại để nhận thông báo trên màn hình khi thị trường vượt qua. Nhấp đúp vào một coin trong danh sách theo dõi để xem biểu đồ."
           ]
         },
         {
           "h": "Điều cần biết",
           "p": [
-            "Di chuột lên biểu tượng ở khay hệ thống để xem bảng giá đầy đủ, và ẩn thanh giá bằng Ctrl+Alt+T. Giá lấy từ dữ liệu thị trường công khai của Binance, tự động chuyển nguồn dự phòng, và có thể trễ tới 10 giây; ứng dụng không giao dịch và không kết nối với tài khoản sàn, và không nội dung nào trong ứng dụng là lời khuyên đầu tư.",
-            "Theo dõi tới 10 đồng, với cảnh báo không giới hạn và biểu đồ dài hơn."
+            "Di chuột lên biểu tượng ở khay hệ thống để xem bảng giá, và hiện hoặc ẩn thanh giá bằng Ctrl+Alt+B. Bạn có thể đổi phím tắt trong Cài đặt. Giá lấy từ dữ liệu thị trường công khai của Binance, có nguồn dự phòng tự động, và được cập nhật 30 giây một lần ở bản miễn phí và 10 giây một lần ở bản Pro. Giá chỉ mang tính tham khảo; ứng dụng không giao dịch và không kết nối với tài khoản sàn, và không nội dung nào trong ứng dụng là lời khuyên đầu tư.",
+            "Bản miễn phí theo dõi tối đa 5 mục, có 1 cảnh báo giá và biểu đồ 1 ngày. Pro theo dõi tối đa 10 mục, thêm cảnh báo không giới hạn cùng biểu đồ 7 ngày và 30 ngày. Ứng dụng chỉ có giao diện tối và không có quảng cáo."
           ]
         }
       ],
       "faq": [
         {
           "q": "Thanh giá có cản trở việc tôi đang làm không?",
-          "a": "Không. Nó không bao giờ chiếm tiêu điểm; bạn có thể làm nó trong suốt hơn, thu gọn thành bong bóng, hoặc ẩn bằng Ctrl+Alt+T."
+          "a": "Nó không bao giờ chiếm tiêu điểm. Nếu thanh giá che mất thứ gì, hãy làm nó trong suốt hơn, thu gọn thành một biểu tượng nhỏ, hoặc ẩn bằng Ctrl+Alt+B."
         },
         {
           "q": "Ứng dụng có cần tài khoản sàn của tôi không?",
@@ -717,7 +726,7 @@
     },
     "floating-stopwatch-windows": {
       "app": "floattimerwin",
-      "updated": "2026-10-30",
+      "updated": "2026-12-30",
       "title": "Cách giữ đồng hồ bấm giờ luôn hiện trên màn hình PC Windows",
       "desc": "Giữ đồng hồ bấm giờ đang chạy luôn hiện trên game, trình duyệt hay tài liệu — bằng “Keep on top” của ứng dụng Clock, hoặc bằng đồng hồ bấm giờ nổi dưới dạng thẻ nhỏ trên mọi cửa sổ.",
       "intro": "Bấm giờ speedrun, buổi tập, một công việc hay cuộc họp sẽ dễ hơn khi đồng hồ bấm giờ luôn trong tầm mắt thay vì bị che sau cửa sổ bạn đang dùng. Windows có sẵn một cách, còn ứng dụng bộ hẹn giờ nổi cho bạn thêm nhiều lựa chọn.",
@@ -759,7 +768,7 @@
         },
         {
           "q": "Có chạy nhiều đồng hồ bấm giờ cùng lúc được không?",
-          "a": "Với FloatTimer+, bạn tạo được bao nhiêu tùy thích, mỗi cái chạy riêng, và cho tất cả cùng nổi một lúc."
+          "a": "Với FloatTimer+, bạn tạo được bao nhiêu tùy thích, mỗi cái chạy riêng. Bản miễn phí cho nổi mỗi lần một bộ trong khi các bộ khác vẫn chạy; Pro cho nổi nhiều bộ cùng lúc."
         }
       ]
     },
@@ -832,7 +841,7 @@
     },
     "force-screen-rotation-per-app-android": {
       "app": "rotate",
-      "updated": "2026-11-03",
+      "updated": "2026-12-30",
       "title": "Cách ép xoay màn hình theo từng ứng dụng trên Android (không cần root)",
       "desc": "Tự động xoay của Android là một công tắc chung cho cả điện thoại, và có ứng dụng không chịu xoay. Đây là cách giữ video ở hướng ngang và trò chuyện ở hướng dọc, theo từng ứng dụng, không cần root.",
       "intro": "Android chỉ có một cài đặt xoay cho cả điện thoại. Có ứng dụng vẫn đứng dọc dù đã bật tự động xoay, có ứng dụng lại xoay ngay khi bạn nằm xuống. Nếu bạn muốn video và game xoay ngang nhưng trò chuyện và đọc để dọc, bạn cần một quy tắc cho từng ứng dụng.",
@@ -841,19 +850,19 @@
           "h": "Android tự làm được gì",
           "p": [
             "“Tự động xoay” trong cài đặt nhanh xoay màn hình theo điện thoại, cho mọi ứng dụng cùng lúc. Khi tắt, màn hình đứng yên; trên nhiều điện thoại, lúc đó một nút xoay nhỏ sẽ hiện trên thanh điều hướng khi bạn xoay điện thoại, để bạn xoay riêng lần đó.",
-            "Điều Android không làm được là ghi nhớ một hướng riêng cho từng ứng dụng, và ứng dụng chỉ làm cho hướng dọc thì vẫn ở hướng dọc dù cài đặt thế nào."
+            "Bản thân Android không có cài đặt nào ghi nhớ một hướng riêng cho từng ứng dụng. Trên điện thoại Samsung Galaxy, một thói quen trong Chế độ và Thói quen (Modes and Routines) có thể đổi hướng màn hình khi một ứng dụng mở ra. Trên điện thoại, ứng dụng chỉ làm cho hướng dọc thì vẫn ở hướng dọc ngay cả khi bật tự động xoay."
           ]
         },
         {
           "h": "Máy tính bảng và màn hình lớn chạy Android 16",
           "p": [
-            "Trên Android 16, màn hình lớn như máy tính bảng bỏ qua yêu cầu xoay thông thường của ứng dụng — chính yêu cầu mà các ứng dụng xoay màn hình vẫn dùng để ép hướng. Rotate+ nhận ra điều này và tự chuyển sang dùng cài đặt xoay của hệ thống, nên vẫn hoạt động ở đó."
+            "Trên Android 16 trở lên, màn hình lớn như máy tính bảng và điện thoại gập đang mở ra bỏ qua yêu cầu xoay thông thường của ứng dụng — chính yêu cầu mà các ứng dụng xoay màn hình vẫn dùng để ép hướng. Rotate+ nhận ra điều này và tự chuyển sang dùng cài đặt xoay của hệ thống, nên vẫn hoạt động ở đó. Nhiều ứng dụng trước đây chỉ nằm ở hướng dọc nay tự xoay trên những màn hình này, nhưng trò chơi vẫn có thể giữ hướng riêng."
           ]
         },
         {
           "h": "Thiết lập bằng Rotate+",
           "p": [
-            "Rotate+ (ứng dụng của chúng tôi) ép hướng màn hình cho cả điện thoại hoặc cho từng ứng dụng chỉ bằng một chạm, không cần root."
+            "Rotate+ (ứng dụng của chúng tôi) ép hướng màn hình cho cả điện thoại hoặc cho từng ứng dụng chỉ bằng một chạm, không cần root. Bản miễn phí có một quy tắc ứng dụng; Pro không giới hạn."
           ],
           "steps": [
             "Cài Rotate+ từ Google Play, mở nó và cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi.",
@@ -865,21 +874,21 @@
         {
           "h": "Khi ứng dụng xoay màn hình trở lại",
           "p": [
-            "Một số ứng dụng tự đặt lại hướng của chúng. “Giữ hướng màn hình” đưa về lựa chọn của bạn và ngừng thử nếu ứng dụng cứ chống lại, nên màn hình không xoay liên tục.",
-            "Khi chỉ cần một lần, “Xoay một lần” chỉ xoay ứng dụng đang mở sang hướng còn lại và tự hủy khi bạn chuyển ứng dụng hoặc tắt màn hình. Hai ô cài đặt nhanh, tiện ích màn hình chính và lối tắt ứng dụng giúp việc này chỉ cách một chạm."
+            "Một số ứng dụng tự đặt lại hướng của chúng. “Giữ hướng màn hình” đưa về lựa chọn của bạn và ngừng thử nếu ứng dụng cứ chống lại, nên màn hình không xoay liên tục. Nếu màn hình hoàn toàn không xoay trên thiết bị của bạn, Rotate+ sẽ báo cho bạn và có nút “Đổi” để đổi cách xoay.",
+            "Khi chỉ cần một lần, “Xoay ứng dụng này” chỉ xoay ứng dụng đang mở sang hướng còn lại và tự hủy khi bạn chuyển ứng dụng hoặc tắt màn hình. Ở bản Pro, hai ô Cài đặt nhanh, tiện ích màn hình chính và lối tắt ứng dụng giúp việc điều khiển chỉ cách một chạm."
           ]
         },
         {
           "h": "Điều kiện và nút xoay nổi",
           "p": [
-            "Rotate+ còn cho đặt bao nhiêu quy tắc theo ứng dụng tùy cần, điều kiện tự đổi hướng (khi sạc, khi cắm tai nghe, thiết bị Bluetooth, đế xe hơi hoặc đế bàn, trong cuộc gọi hay vào khung giờ đã đặt) và nút xoay nổi trên các ứng dụng khác."
+            "Pro còn cho đặt bao nhiêu quy tắc theo ứng dụng tùy cần, quy tắc theo danh mục cho mọi trò chơi hoặc ứng dụng video, điều kiện tự đổi hướng (khi sạc, khi cắm tai nghe, thiết bị Bluetooth, đế xe hơi hoặc đế bàn, trong cuộc gọi, vào khung giờ đã đặt, hoặc khi gập hay mở điện thoại gập) và nút xoay nổi trên các ứng dụng khác."
           ]
         }
       ],
       "faq": [
         {
           "q": "Tôi có thể ép hướng ngang trong ứng dụng chỉ hỗ trợ hướng dọc không?",
-          "a": "Thường là được — Rotate+ được làm ra chính để làm việc đó. Nó giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel, không cần root. Nếu ứng dụng xoay màn hình trở lại, “Giữ hướng màn hình” sẽ đưa về lựa chọn của bạn; nếu ứng dụng cứ chống lại, Rotate+ ngừng thử nên màn hình không xoay liên tục."
+          "a": "Thường là được — Rotate+ được làm ra chính để làm việc đó. Nó giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel, không cần root. Ứng dụng có thể trông bị kéo giãn hoặc bị cắt mất nếu nó chỉ được làm cho hướng dọc. Nếu ứng dụng xoay màn hình trở lại, “Giữ hướng màn hình” sẽ đưa về lựa chọn của bạn; nếu ứng dụng cứ chống lại, Rotate+ ngừng thử nên màn hình không xoay liên tục."
         },
         {
           "q": "Có cần root không?",
@@ -887,7 +896,7 @@
         },
         {
           "q": "Vì sao Rotate+ cần Trợ năng?",
-          "a": "Chỉ để biết ứng dụng nào đang trên màn hình (cho quy tắc theo ứng dụng) và giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel. Rotate+ không bao giờ đọc nội dung màn hình, văn bản hay mật khẩu. Bạn có thể dùng quyền truy cập dữ liệu sử dụng thay thế, và không có dữ liệu nào được gửi đi đâu."
+          "a": "Chỉ để biết ứng dụng nào đang trên màn hình (cho quy tắc theo ứng dụng) và giữ hướng bạn chọn bằng một cửa sổ vô hình 1 pixel. Rotate+ không bao giờ đọc nội dung màn hình, văn bản hay mật khẩu. Bạn có thể dùng quyền “Dữ liệu sử dụng” thay thế."
         },
         {
           "q": "Nó có hoạt động trên mọi màn hình không?",
@@ -897,7 +906,7 @@
     },
     "teleprompter-over-camera-app-android": {
       "app": "floatprompter",
-      "updated": "2026-11-12",
+      "updated": "2026-12-30",
       "title": "Cách dùng máy nhắc chữ ngay trên ứng dụng camera trên Android",
       "desc": "Đọc kịch bản trong khi vẫn nhìn vào ống kính. Cách cho máy nhắc chữ nổi trên ứng dụng camera hoặc livestream trên Android, đặt sao cho giữ được ánh mắt và cuộn với tốc độ vừa phải.",
       "intro": "Khi tự quay bằng điện thoại, mắt bạn cứ liếc sang ghi chú bên cạnh và người xem nhận ra ngay. Máy nhắc chữ đặt lời thoại ngay cạnh ống kính. Trên Android, bạn có thể cho nó nổi trên ứng dụng camera đang dùng, hoặc trên ứng dụng livestream, thay vì mua thiết bị riêng.",
@@ -932,20 +941,20 @@
           "h": "Chỉnh tốc độ cho đúng",
           "p": [
             "Dưới con số tốc độ, FloatPrompter+ cho biết phần kịch bản còn lại cần bao lâu ở tốc độ hiện tại. Hãy chỉnh sao cho thời gian đó khớp với độ dài video bạn muốn.",
-            "Chạm vào chữ để tạm dừng và kéo để lùi lại hoặc nhảy tới. Khi không cần cửa sổ, hãy thu nó thành một bong bóng nhỏ."
+            "Chạm vào chữ để tạm dừng và kéo để lùi lại hoặc nhảy tới. Khi không cần cửa sổ, hãy chạm ⌄ để thu nó thành biểu tượng nhỏ hay thẻ tiêu đề, hoặc chỉ ẩn thanh tiêu đề."
           ]
         },
         {
           "h": "Quay ngay trong ứng dụng, hoặc để chữ theo giọng bạn",
           "p": [
-            "Bạn cũng có thể quay ngay trong FloatPrompter+ với kịch bản trên màn hình: camera trước hoặc sau, 1080p, chạm để lấy nét và chỉnh độ sáng. Video được lưu vào Movies/FloatPrompter và hiện trong thư viện ảnh.",
-            "Ở chế độ toàn màn hình và khi quay trong ứng dụng, Theo giọng nói sẽ cuộn kịch bản theo lời bạn nói (Android 13 trở lên, dùng tính năng nhận dạng giọng nói của điện thoại). Tính năng này không có khi nổi trên ứng dụng camera khác, vì Android chỉ cấp micro cho ứng dụng đang ghi hình — lúc đó hãy dùng điều chỉnh tốc độ."
+            "Bạn cũng có thể quay ngay trong FloatPrompter+ với kịch bản trên màn hình: camera trước hoặc sau, 1080p theo hướng dọc hoặc ngang, chạm để lấy nét và chỉnh độ sáng. Video được lưu vào Movies/FloatPrompter và hiện trong thư viện ảnh. Video quay ở bản miễn phí có hình mờ. Pro bỏ hình mờ, có thể đưa phụ đề vào video và lưu tệp phụ đề (.srt).",
+            "Ở chế độ toàn màn hình và khi quay trong ứng dụng, “Theo giọng nói” sẽ cuộn kịch bản theo lời bạn nói (thuộc bản Pro; Android 13 trở lên, dùng tính năng nhận dạng giọng nói của điện thoại). Tính năng này không có khi nổi trên ứng dụng camera khác, vì Android chỉ cấp micro cho ứng dụng đang ghi hình. Lúc đó hãy dùng điều chỉnh tốc độ."
           ]
         },
         {
           "h": "Dùng với kính nhắc chữ hoặc điều khiển từ xa",
           "p": [
-            "Nếu đặt điện thoại dưới kính nhắc chữ, hãy dùng toàn màn hình với Chế độ gương, lật trái–phải hoặc lật ngược. Ở toàn màn hình, điều khiển Bluetooth hoặc bàn phím có thể phát, tạm dừng, di chuyển trong kịch bản và đổi tốc độ, nên bạn không cần chạm vào điện thoại."
+            "Nếu đặt điện thoại dưới kính nhắc chữ, hãy dùng toàn màn hình với Chế độ gương, lật trái–phải hoặc lật ngược. Ở toàn màn hình và khi quay trong ứng dụng, điều khiển Bluetooth hoặc bàn phím có thể phát, tạm dừng, di chuyển trong kịch bản và đổi tốc độ, nên bạn không cần chạm vào điện thoại."
           ]
         }
       ],
@@ -970,7 +979,7 @@
     },
     "floating-browser-over-other-apps-android": {
       "app": "floatweb",
-      "updated": "2026-12-02",
+      "updated": "2026-12-30",
       "title": "Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android",
       "desc": "Giữ một trang web hoặc video trên màn hình trong khi dùng ứng dụng khác. Ba cách cho cửa sổ trình duyệt nổi trên Android: chế độ xem pop-up, hình trong hình và trình duyệt nổi.",
       "intro": "Bạn đang trò chuyện và muốn có bản đồ hay trang sản phẩm bên cạnh cuộc trò chuyện, hoặc bạn đang ghi chép và muốn video bài giảng luôn trên màn hình. Chuyển ứng dụng là thay cả màn hình, và mỗi lần như vậy bạn lại mất chỗ đang xem. Android có vài cách để giữ một trang web nổi trên ứng dụng khác. Dưới đây là các cách đó, từ những cách không cần cài gì đến trình duyệt nổi.",
@@ -989,13 +998,13 @@
         {
           "h": "Những gì chế độ xem pop-up không làm được",
           "p": [
-            "Cách này không cần cài gì, nhưng cả trình duyệt nằm trong cửa sổ, kèm thanh địa chỉ và thanh công cụ, nên cửa sổ nhỏ chỉ còn ít chỗ cho trang web. Không có danh sách trang để mở bằng một chạm, và tên trình đơn hơi khác nhau giữa các mẫu máy và phiên bản One UI. Các điện thoại Android khác có thể có chia đôi màn hình thay thế, cắt màn hình làm đôi chứ không cho cửa sổ nổi."
+            "Cách này không cần cài gì, nhưng cả trình duyệt nằm trong cửa sổ, kèm thanh địa chỉ và thanh công cụ, nên cửa sổ nhỏ chỉ còn ít chỗ cho trang web. Không có danh sách trang để mở bằng một chạm, và tên trình đơn hơi khác nhau giữa các mẫu máy và phiên bản One UI. Các điện thoại Android khác có chia đôi màn hình, chia màn hình ra chứ không cho cửa sổ nổi. Android 17 có thêm bong bóng, trên Pixel trước: nhấn giữ biểu tượng ứng dụng để mở ứng dụng trong một cửa sổ nổi. Bong bóng thu lại thành biểu tượng khi bạn chạm ra ngoài."
           ]
         },
         {
           "h": "Cách 2: hình trong hình trong ứng dụng YouTube",
           "p": [
-            "Nếu bạn chỉ cần một video YouTube trên màn hình, hãy nhấn nút Màn hình chính khi video đang phát, video sẽ thu nhỏ thành một cửa sổ hình trong hình nhỏ. Cách này có dùng được hay không tùy vào gói và khu vực của bạn, và nó chỉ áp dụng cho video YouTube, không áp dụng cho trang web hay các trang video khác."
+            "Nếu bạn chỉ cần một video YouTube trên màn hình, hãy nhấn nút Màn hình chính khi video đang phát, video sẽ thu nhỏ thành một cửa sổ hình trong hình nhỏ. Nếu không có gì xảy ra, hãy kiểm tra xem hình trong hình đã được cho phép với YouTube trong cài đặt điện thoại và đã bật trong ứng dụng YouTube chưa. YouTube nói rằng nội dung âm nhạc cần gói Premium. Cách này chỉ áp dụng cho video YouTube, không áp dụng cho trang web hay các trang video khác."
           ]
         },
         {
@@ -1021,7 +1030,7 @@
           "h": "Chỉ xem video, hoặc mở liên kết từ bất kỳ ứng dụng nào",
           "p": [
             "Trên trang video, chọn “Chỉ xem video” trong trình đơn ⋮: cửa sổ chỉ còn trình phát, vừa với khung hình của video, và video tiếp tục phát từ chỗ đang xem. Bạn vẫn có thể đổi kích thước cửa sổ khi video đang phát.",
-            "Trong ứng dụng khác, hãy chia sẻ một liên kết và chọn “Cửa sổ nổi” (FloatWeb+). Liên kết mở trong một cửa sổ trên ứng dụng bạn đang dùng; liên kết video mở thẳng ở chế độ chỉ xem video. Bạn cũng có thể mở nhiều trang trong các cửa sổ riêng, và đặt một trang lên màn hình chính với biểu tượng riêng để mở nổi chỉ bằng một chạm. Nếu không muốn cửa sổ vô tình bị xê dịch, hãy bật “Khóa cửa sổ” trong trình đơn ⋮."
+            "Trong ứng dụng khác, hãy chia sẻ một liên kết và chọn “Cửa sổ nổi” (FloatWeb+). Liên kết mở trong một cửa sổ trên ứng dụng bạn đang dùng; liên kết video mở thẳng ở chế độ chỉ xem video. Với Pro, bạn cũng có thể mở nhiều trang trong các cửa sổ riêng; bản miễn phí giữ mở một cửa sổ. Bạn có thể đặt một trang lên màn hình chính với biểu tượng riêng để mở nổi chỉ bằng một chạm. Nếu không muốn cửa sổ vô tình bị xê dịch, hãy chạm vào biểu tượng ổ khóa trên thanh tiêu đề."
           ]
         }
       ],
@@ -1040,7 +1049,7 @@
         },
         {
           "q": "FloatWeb+ có thấy các trang tôi truy cập không?",
-          "a": "Không. Không có tài khoản và không có máy chủ. Các trang đã lưu, cookie và thông tin đăng nhập của bạn nằm trên điện thoại của bạn."
+          "a": "Không. Ứng dụng không thu thập địa chỉ các trang bạn mở, và cookie cùng thông tin đăng nhập của bạn nằm trên điện thoại của bạn. Nếu bạn bật đồng bộ, một tính năng Pro, các trang đã lưu và cài đặt của chúng được giữ trong một thư mục ứng dụng riêng tư trên Google Drive của chính bạn. Các trang web bạn mở tuân theo chính sách quyền riêng tư của riêng họ."
         }
       ]
     },
@@ -1724,6 +1733,1823 @@
         {
           "q": "Có thước đọc miễn phí nào cho Windows không?",
           "a": "Reading Mask miễn phí trên Microsoft Store, và Dismantle miễn phí cho mục đích cá nhân. ReadFocus+ có bản miễn phí và bản Pro trả phí."
+        }
+      ]
+    },
+    "compare-floating-timer-apps-android": {
+      "app": "floattimer",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 ứng dụng hẹn giờ nổi cho Android: hiện được bao nhiêu bộ cùng lúc và quảng cáo",
+      "desc": "So sánh Floating Stopwatch Timer, Floating Timer, Floty, Floating Multi Timer, Floating Clock & Timer Overlay, FloatTimer+ và Over Timer: cho nổi những gì, bao nhiêu bộ cùng lúc, và những gì miễn phí.",
+      "intro": "Trước hết, hãy xem bạn cần bao nhiêu bộ hẹn giờ trên màn hình cùng lúc. Nếu cần nhiều bộ mà không muốn trả tiền, hãy xem Floating Multi Timer Stopwatch: ứng dụng này cho nổi tới 10 bộ và có quảng cáo. Nếu chỉ cần một bộ hẹn giờ hoặc đồng hồ bấm giờ đơn giản, không quảng cáo, Floating Timer hoặc Over Timer là đủ. Hãy chọn FloatTimer+ nếu bạn muốn thao tác chạm đi xuyên qua bộ hẹn giờ tới game hoặc video bên dưới, muốn có bộ đếm số lần bên cạnh bộ hẹn giờ, hoặc muốn dùng cùng những bộ hẹn giờ đó trên PC Windows. Bản miễn phí của ứng dụng này cho nổi mỗi lần một bảng.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatTimer+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là trang ứng dụng không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Cho nổi những gì",
+              "Bao nhiêu bộ cùng lúc",
+              "Quảng cáo",
+              "Bản trả phí"
+            ],
+            "rows": [
+              [
+                "Floating Stopwatch Timer",
+                "Hơn 1 triệu",
+                "Đồng hồ bấm giờ, đếm ngược",
+                "Nhiều bộ; không nêu giới hạn của bản miễn phí",
+                "Có",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "Floating Timer",
+                "Hơn 100.000",
+                "Đếm ngược, đồng hồ bấm giờ",
+                "Tối đa 2; nhiều hơn với Premium",
+                "Không",
+                "Premium"
+              ],
+              [
+                "Floty",
+                "Hơn 100.000",
+                "Hẹn giờ, bấm giờ, đồng hồ, Pomodoro",
+                "Một bộ hẹn giờ, một đồng hồ bấm giờ và một đồng hồ; không giới hạn với Pro",
+                "Có, bản Pro thì không",
+                "Pro"
+              ],
+              [
+                "Floating Clock & Timer Overlay",
+                "Hơn 10.000",
+                "Đồng hồ, hẹn giờ, bấm giờ, Pomodoro",
+                "Nhiều bộ với Premium",
+                "Có",
+                "Premium"
+              ],
+              [
+                "Floating Multi Timer Stopwatch",
+                "Hơn 10.000",
+                "Hẹn giờ, bấm giờ, đồng hồ, bộ đếm",
+                "Tối đa 10",
+                "Có",
+                "Trả một lần, bỏ quảng cáo"
+              ],
+              [
+                "FloatTimer+ (của chúng tôi)",
+                "Hơn 1.000",
+                "Hẹn giờ, bấm giờ, bộ đếm, đồng hồ",
+                "Một; nhiều bộ với Pro",
+                "Có, bản Pro thì không",
+                "Pro"
+              ],
+              [
+                "Over Timer",
+                "Hơn 1.000",
+                "Các bộ hẹn giờ và một đồng hồ bấm giờ trong một bong bóng",
+                "Nhiều bộ cùng chạy; chạm vào mép bong bóng để chuyển",
+                "Không",
+                "Không có"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Nhiều bộ hẹn giờ trên màn hình mà không mất tiền: Floating Multi Timer Stopwatch.",
+            "Một bộ hẹn giờ không quảng cáo: Over Timer, hoặc Floating Timer, ứng dụng này còn là mã nguồn mở.",
+            "Bộ hẹn giờ nằm trên game hoặc video mà không cản thao tác chạm: FloatTimer+. Khi bật “Cho chạm xuyên qua”, thao tác chạm sẽ tới ứng dụng bên dưới. Tính năng này dùng được với bộ hẹn giờ, đồng hồ bấm giờ, bộ đếm và đồng hồ.",
+            "Bộ hẹn giờ bỏ qua những lần chạm nhầm: Floty. Safe Mode của ứng dụng này, thuộc bản Pro, yêu cầu nhấn giữ thì mới tạm dừng.",
+            "Ghi thời gian từng vòng: Over Timer, Floating Multi Timer Stopwatch hoặc Floating Clock & Timer Overlay.",
+            "Pomodoro có thời gian tập trung và nghỉ: Floty hoặc Floating Clock & Timer Overlay.",
+            "Đếm số lần tập hoặc điểm số: FloatTimer+ hoặc Floating Multi Timer Stopwatch.",
+            "Dùng cùng những bộ hẹn giờ đó trên PC Windows: FloatTimer+. Bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google, và Pro còn đồng bộ các bộ hẹn giờ giữa hai bên."
+          ]
+        },
+        {
+          "h": "FloatTimer+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí chỉ cho nổi mỗi lần một bảng. Bạn vẫn tạo và chạy được bao nhiêu bộ hẹn giờ tùy thích; các bộ còn lại tiếp tục đếm trong ứng dụng. Cảnh báo toàn màn hình, âm báo của riêng bạn và tự động lặp lại là tính năng Pro. Đồng hồ bấm giờ không ghi từng vòng, và không có chế độ Pomodoro tự chuyển giữa tập trung và nghỉ. Bản miễn phí có quảng cáo. Lượt tải ít hơn Floating Stopwatch Timer rất nhiều, và không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Điều mọi bộ hẹn giờ nổi đều cần ở Android",
+          "p": [
+            "Ứng dụng nào muốn nổi trên ứng dụng khác cũng cần quyền “Hiển thị trên các ứng dụng khác”. Nếu bộ hẹn giờ không hiện ra, hãy kiểm tra quyền này trước, trong Cài đặt > Ứng dụng.",
+            "Việc cho chạm xuyên qua cũng có giới hạn. Trên Android 12 trở lên, thao tác chạm chỉ tới được ứng dụng bên dưới nếu bảng hơi trong suốt, với độ đậm khoảng 80% trở xuống. Vì vậy bộ hẹn giờ cho chạm xuyên qua lúc nào trông cũng hơi mờ."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatTimer+",
+          "p": [],
+          "steps": [
+            "Cài FloatTimer+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
+            "Thêm một bộ hẹn giờ, chọn mức có sẵn như 5 hoặc 25 phút, rồi chạm “Lưu và bắt đầu”.",
+            "Mở ứng dụng bạn muốn dùng và kéo bảng tới chỗ bạn thích. Chạm ⌄ trên bảng để ẩn thanh tiêu đề hoặc thu nhỏ thành biểu tượng."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng hẹn giờ nổi nào tốt nhất cho Android?",
+          "a": "Còn tùy bạn cần bao nhiêu bộ trên màn hình. Floating Multi Timer Stopwatch cho nổi tới 10 bộ, có quảng cáo. Over Timer và Floating Timer không có quảng cáo, hợp khi dùng mỗi lần một bộ. FloatTimer+ phù hợp nếu bạn muốn chạm xuyên qua bộ hẹn giờ, cần thêm bộ đếm hoặc cần phiên bản Windows."
+        },
+        {
+          "q": "Làm sao để chạy nhiều bộ hẹn giờ cùng lúc trên màn hình Android trong khi dùng ứng dụng khác?",
+          "a": "Floating Multi Timer Stopwatch cho nổi tới 10 bộ. Floating Timer hiện tối đa 2 bộ, và nhiều hơn với Premium. FloatTimer+ cho nổi nhiều bộ với Pro; ở bản miễn phí, một bộ hiện trên màn hình còn các bộ khác vẫn chạy trong ứng dụng."
+        },
+        {
+          "q": "Có bộ hẹn giờ nổi nào cho game Android mà không cản thao tác chạm không?",
+          "a": "Có. FloatTimer+ có “Cho chạm xuyên qua”, chuyển thao tác chạm tới game nằm dưới bộ hẹn giờ. Muốn di chuyển bộ hẹn giờ, hãy kéo tay nắm nhỏ ở phía trên. Nếu chỉ muốn tránh vô tình tạm dừng, Floty có Safe Mode trong bản Pro."
+        },
+        {
+          "q": "Có ứng dụng hẹn giờ nào dùng được trên cả Android và Windows không?",
+          "a": "FloatTimer+ có ứng dụng Android và ứng dụng Windows. Pro dùng được ở cả hai bên với cùng tài khoản Google và có thể đồng bộ các bộ hẹn giờ của bạn. Bạn cũng có thể chuyển chúng bằng tệp sao lưu."
+        }
+      ]
+    },
+    "compare-always-on-top-timers-windows": {
+      "app": "floattimerwin",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 bộ hẹn giờ luôn ở trên cùng cho Windows: từ ứng dụng Clock đến thẻ nổi",
+      "desc": "So sánh Windows Clock, Hourglass, SnapTimer, MultiTimer, Hot Alarm Clock, Timing = Everything và FloatTimer+: thứ gì nằm trên cùng, bao nhiêu bộ cùng lúc, và những gì miễn phí.",
+      "intro": "Hãy thử ứng dụng Clock có sẵn trong Windows trước. Nút “Keep on top” đưa một bộ hẹn giờ hoặc đồng hồ bấm giờ vào một cửa sổ nhỏ nằm trên mọi thứ khác, và không tốn tiền. Nếu muốn nhiều đồng hồ đếm ngược trên màn hình mà vẫn miễn phí, hãy chọn Hourglass. Nếu muốn bộ hẹn giờ, đồng hồ bấm giờ, bộ đếm và đồng hồ dưới dạng thẻ nhỏ không chiếm tiêu điểm và có thể cho nhấp xuyên qua, hãy chọn FloatTimer+. Bản miễn phí của ứng dụng này cho nổi mỗi lần một thẻ.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatTimer+, một trong các công cụ dưới đây. Thông tin về các công cụ khác lấy từ trang Microsoft Store hoặc Steam và trang web của chính họ, được kiểm tra ngày 30 tháng 12 năm 2026. Các trang trợ giúp của Microsoft mà chúng tôi đọc không nhắc đến “Keep on top”, nên về nút này chúng tôi dựa vào một bài hướng dẫn của Windows Central. Thứ tự xếp theo bảng chữ cái."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Công cụ",
+              "Thứ gì nằm trên cùng",
+              "Bao nhiêu bộ cùng lúc",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "FloatTimer+ (của chúng tôi)",
+                "Bộ hẹn giờ, đồng hồ bấm giờ, bộ đếm và đồng hồ dạng thẻ",
+                "Một; nhiều bộ với Pro",
+                "Bản miễn phí, và bản Pro trả phí"
+              ],
+              [
+                "Hot Alarm Clock",
+                "Bộ hẹn giờ, đồng hồ bấm giờ và đồng hồ trong cửa sổ nổi",
+                "Nhiều bộ",
+                "Trả phí, dùng thử 30 ngày"
+              ],
+              [
+                "Hourglass",
+                "Đồng hồ đếm ngược",
+                "Nhiều bộ, mỗi bộ một cửa sổ riêng",
+                "Miễn phí"
+              ],
+              [
+                "MultiTimer",
+                "Chế độ xem thu nhỏ các bộ hẹn giờ đang chạy và đã xong",
+                "Tất cả trong một cửa sổ nhỏ",
+                "Tải về miễn phí"
+              ],
+              [
+                "SnapTimer",
+                "Một đồng hồ đếm ngược, hoặc một đồng hồ bấm giờ",
+                "Một; trang web khuyên tắt chế độ nằm trên cùng nếu dùng nhiều hơn",
+                "Miễn phí"
+              ],
+              [
+                "Timing = Everything",
+                "Đồng hồ bấm giờ và đếm ngược",
+                "Bao nhiêu tùy bạn cần",
+                "Trả phí, trên Steam"
+              ],
+              [
+                "Windows Clock",
+                "Một bộ hẹn giờ hoặc đồng hồ bấm giờ",
+                "Một cửa sổ nhỏ",
+                "Miễn phí, có sẵn trong Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Cần ngay một bộ hẹn giờ mà không cài gì: Windows Clock.",
+            "Nhiều đồng hồ đếm ngược miễn phí: Hourglass. Gõ “5 minutes” hoặc một giờ trong ngày rồi nhấn Enter.",
+            "Bạn đang gõ hoặc thuyết trình và bộ hẹn giờ không được chiếm tiêu điểm: FloatTimer+. Khi nhấp vào thẻ, con trỏ vẫn ở nguyên chỗ cũ, và “Nhấp xuyên qua” chuyển cú nhấp tới cửa sổ bên dưới.",
+            "Nhiều đồng hồ bấm giờ trong lúc chơi game, mỗi đồng hồ một phím riêng: Timing = Everything.",
+            "Các bước tự bắt đầu nối tiếp nhau: MultiTimer.",
+            "Cần cả báo thức, lời nhắc và danh sách việc cần làm: Hot Alarm Clock.",
+            "Công cụ chạy từ ổ USB: SnapTimer, hoặc phiên bản portable của Hourglass.",
+            "Dùng cùng những bộ hẹn giờ đó trên điện thoại Android: FloatTimer+ cũng có ứng dụng Android. Bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google và đồng bộ các bộ hẹn giờ của bạn."
+          ]
+        },
+        {
+          "h": "Windows có sẵn những gì",
+          "p": [
+            "Trong ứng dụng Clock, mở Timer hoặc Stopwatch, bắt đầu chạy rồi nhấp “Keep on top”. Nhấp “Back to full view” để quay lại. Chừng này là đủ cho một cuộc họp hoặc một bài thi.",
+            "Bạn cũng có thể ghim một bộ hẹn giờ không có sẵn tùy chọn nằm trên cùng. PowerToys miễn phí của Microsoft có Always On Top: nhấp vào cửa sổ hẹn giờ rồi nhấn Win+Ctrl+T. Nhấn lại đúng tổ hợp đó để bỏ ghim.",
+            "Không cửa sổ hẹn giờ nào che được một game đang ở chế độ toàn màn hình độc quyền (exclusive full-screen). Hãy chuyển game sang chế độ không viền (borderless) hoặc cửa sổ (windowed), bộ hẹn giờ sẽ hiện lại."
+          ]
+        },
+        {
+          "h": "FloatTimer+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí chỉ cho nổi mỗi lần một thẻ, trong khi Hourglass hiện nhiều bộ miễn phí. Bạn vẫn tạo và chạy được bao nhiêu bộ hẹn giờ tùy thích trong ứng dụng. Tự động lặp lại, cảnh báo toàn màn hình và âm báo của riêng bạn là tính năng Pro. Đồng hồ bấm giờ không ghi từng vòng. Ứng dụng không có một bộ hẹn giờ lớn phủ kín màn hình cho lớp học; nếu bạn chỉ cần đếm ngược, Hourglass và SnapTimer đơn giản hơn. Không có phiên bản cho Mac."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatTimer+",
+          "p": [],
+          "steps": [
+            "Cài FloatTimer+ từ Microsoft Store. Ứng dụng nằm trên khay hệ thống.",
+            "Thêm một bộ hẹn giờ, đồng hồ bấm giờ, bộ đếm hoặc đồng hồ, rồi cho nổi.",
+            "Kéo thẻ tới chỗ bạn muốn. Nhấn Ctrl+Alt+P để bắt đầu hoặc tạm dừng, và Ctrl+Alt+K để ẩn các thẻ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Có bộ hẹn giờ nào cho Windows luôn nằm trên các cửa sổ khác không?",
+          "a": "Có. Ứng dụng Clock trong Windows có nút “Keep on top” cho một bộ hẹn giờ hoặc đồng hồ bấm giờ. Hourglass, SnapTimer, Hot Alarm Clock và FloatTimer+ cũng có thể nằm trên các cửa sổ khác."
+        },
+        {
+          "q": "Đồng hồ bấm giờ luôn ở trên cùng nào tốt cho PC Windows?",
+          "a": "Nếu chỉ cần một đồng hồ bấm giờ, hãy dùng Stopwatch trong Windows Clock với “Keep on top”. Nếu cần nhiều đồng hồ, mỗi cái một phím riêng, hãy xem Timing = Everything. FloatTimer+ cho đồng hồ bấm giờ nổi thành một thẻ nhỏ không chiếm tiêu điểm của chương trình bạn đang dùng."
+        },
+        {
+          "q": "Làm sao để đồng hồ đếm ngược luôn hiện trên PC khi thuyết trình hoặc thi?",
+          "a": "Nếu chỉ mình bạn cần nhìn, hãy dùng Windows Clock với “Keep on top”, hoặc một thẻ FloatTimer+ ở góc màn hình. Nếu cả phòng cần nhìn, hãy dùng bộ hẹn giờ phủ kín màn hình. Hourglass và Hot Alarm Clock có chế độ toàn màn hình."
+        },
+        {
+          "q": "Có thể nhấp xuyên qua một bộ hẹn giờ nằm trên cùng không?",
+          "a": "Với FloatTimer+ thì có. Bật “Nhấp xuyên qua” trong trình đơn ⋮ của thẻ, cú nhấp sẽ tới cửa sổ bên dưới. Để tắt, hãy dùng trình đơn ⋮ hoặc ⌄ trên thanh tiêu đề hay tay nắm phía trên của thẻ. Hot Alarm Clock chỉ làm được điều này với đồng hồ kim trong suốt, khi bạn khóa nó. Chúng tôi không thấy tùy chọn này trên trang của năm công cụ còn lại."
+        }
+      ]
+    },
+    "compare-crypto-ticker-apps-android": {
+      "app": "floatcrypto",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 ứng dụng thanh giá crypto nổi cho Android: lớp nổi, tiện ích và cảnh báo giá",
+      "desc": "So sánh FloatCrypto+, FloatDot, OKX, Gate, CoinMarketCap, Bitcoin Ticker Widget và Simple Crypto Widget: ứng dụng nào cho giá nổi trên ứng dụng khác, và ứng dụng nào cần app sàn giao dịch.",
+      "intro": "Nếu bạn đã dùng OKX hoặc Gate, hãy thử cửa sổ giá nổi trong chính ứng dụng đó trước: nó miễn phí và hiện giá của chính sàn đó. Nếu muốn một thanh giá nổi mà không cần app sàn hay tài khoản, hãy chọn FloatCrypto+. Nếu chỉ cần xem giá trên màn hình chính, một tiện ích màn hình chính như Simple Crypto Widget đơn giản hơn và không che gì cả.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatCrypto+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play và trang trợ giúp của chính họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi. Giá trong tất cả các ứng dụng này chỉ để tham khảo, và không nội dung nào ở đây là lời khuyên đầu tư."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Nổi trên ứng dụng khác",
+              "Là loại ứng dụng gì",
+              "Cảnh báo giá",
+              "Quảng cáo"
+            ],
+            "rows": [
+              [
+                "CoinMarketCap",
+                "Hơn 10 triệu",
+                "Có tiện ích giá nổi cho danh sách theo dõi; bài hướng dẫn chỉ mô tả việc dùng nó ở các phần khác của CoinMarketCap",
+                "Theo dõi giá, có tin tức và danh mục đầu tư",
+                "Có",
+                "Có"
+              ],
+              [
+                "Gate",
+                "Hơn 10 triệu",
+                "Có, bật trong ứng dụng",
+                "App sàn giao dịch",
+                "Không nêu",
+                "Không thấy ghi trên trang ứng dụng"
+              ],
+              [
+                "OKX",
+                "Hơn 10 triệu",
+                "Có, bật trong ứng dụng",
+                "App sàn giao dịch",
+                "Không nêu",
+                "Không thấy ghi trên trang ứng dụng"
+              ],
+              [
+                "Bitcoin Ticker Widget",
+                "Hơn 1 triệu",
+                "Không nêu; có tiện ích màn hình chính và màn hình khóa",
+                "Theo dõi giá, có biểu đồ",
+                "Có",
+                "Có, bản Pro thì không"
+              ],
+              [
+                "Simple Crypto Widget",
+                "Hơn 100.000",
+                "Không, tiện ích màn hình chính",
+                "Chỉ có tiện ích, mã nguồn mở",
+                "Không nêu",
+                "Không thấy ghi trên trang ứng dụng"
+              ],
+              [
+                "FloatCrypto+ (của chúng tôi)",
+                "500+",
+                "Có",
+                "Thanh giá, không giao dịch",
+                "Có",
+                "Có, ở bản miễn phí"
+              ],
+              [
+                "FloatDot",
+                "100+",
+                "Có, dạng chữ chạy trên một chấm nhỏ",
+                "Nhiều công cụ nhỏ, crypto là một trong số đó",
+                "Có cho cổ phiếu, vàng và bạc; không nêu với crypto",
+                "Không thấy ghi trên trang ứng dụng"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Bạn giao dịch trên OKX: tiện ích nổi của ứng dụng này hiện được các cặp bạn chọn, và cả lãi hoặc lỗ của các vị thế đang mở.",
+            "Bạn giao dịch trên Gate: cửa sổ nổi hiện 3 đến 8 thị trường mỗi trang và có thể tự chuyển trang. Bạn chỉnh được cỡ chữ và độ trong suốt.",
+            "Bạn không muốn app sàn, cũng không muốn đăng ký: FloatCrypto+. Ứng dụng hiện nhiều coin trên một dòng với giá, biến động 24 giờ hoặc cả hai, và có cả tiện ích màn hình chính.",
+            "Vàng, dầu và token cổ phiếu Mỹ bên cạnh coin của bạn: FloatCrypto+. Giá cổ phiếu lấy từ các token trên Binance, không phải từ chính sàn chứng khoán.",
+            "Chỉ cần xem giá trên màn hình chính: Simple Crypto Widget hiện giá từ hơn 80 sàn. FloatCrypto+ và Bitcoin Ticker Widget cũng có tiện ích.",
+            "Sổ lệnh, giao dịch trực tiếp và danh mục đầu tư: Bitcoin Ticker Widget.",
+            "Thời tiết, lời nhắc và tin tức trong cùng một chấm nổi: FloatDot.",
+            "Dùng cùng thanh giá đó trên PC: FloatCrypto+ cũng có ứng dụng Windows, và bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google."
+          ]
+        },
+        {
+          "h": "FloatCrypto+ còn thua kém ở đâu",
+          "p": [
+            "Đây chỉ là thanh giá. Bạn không thể giao dịch, xem vị thế hay theo dõi danh mục đầu tư. Giá được kiểm tra theo chu kỳ, 30 giây một lần ở bản miễn phí và 10 giây một lần ở bản Pro, nên khi cần giao dịch nhanh, hãy dùng ứng dụng của chính sàn. Ứng dụng theo dõi tối đa 5 mục ở bản miễn phí và tối đa 10 mục ở bản Pro. Bản miễn phí có 1 cảnh báo giá và có quảng cáo. Coin không giao dịch trên Binance có thể không có trong danh sách. Lượt tải ít hơn các app sàn rất nhiều. Không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Vì sao thanh giá nổi có thể dừng hoặc đứng yên trên Android",
+          "p": [
+            "Mọi cửa sổ nổi đều cần quyền “Hiển thị trên các ứng dụng khác”. Một số điện thoại gọi là “Hiện trên cùng” (Appear on top). Ứng dụng cũng phải được chạy liên tục trong nền. Cả Gate và OKX đều nói điều này trên trang trợ giúp, và OKX gợi ý tắt tính năng tối ưu hóa pin cho ứng dụng. Với bất kỳ ứng dụng nào ở đây, nếu giá ngừng cập nhật thì bạn cũng nên kiểm tra các cài đặt này."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatCrypto+",
+          "p": [],
+          "steps": [
+            "Cài FloatCrypto+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
+            "Thêm những coin bạn theo dõi và bật “Hiện giá coin trên màn hình”.",
+            "Kéo thanh giá tới chỗ bạn muốn. Trong Cài đặt, chọn hiện giá, % biến động hoặc cả hai, rồi chỉnh cỡ chữ và độ mờ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng nào tốt nhất để hiện giá Bitcoin trên các ứng dụng khác trên Android?",
+          "a": "Nếu bạn dùng OKX hoặc Gate, cửa sổ nổi của chính ứng dụng đó là lựa chọn tự nhiên. Nếu không muốn app sàn hay tài khoản, FloatCrypto+ cho giá Bitcoin và các coin khác nổi trên mọi ứng dụng và có cảnh báo giá."
+        },
+        {
+          "q": "Có thể xem giá crypto trong khi xem YouTube hoặc chơi game không?",
+          "a": "Có, với một ứng dụng nổi được trên ứng dụng khác, như FloatCrypto+, OKX, Gate hoặc FloatDot. Tiện ích màn hình chính sẽ bị che ngay khi bạn mở ứng dụng khác."
+        },
+        {
+          "q": "Có thể nhận cảnh báo giá Bitcoin mà không cần tài khoản sàn không?",
+          "a": "Có. FloatCrypto+ không cần tài khoản và báo cho bạn khi một coin lên trên hoặc xuống dưới mức mục tiêu. CoinMarketCap và Bitcoin Ticker Widget cũng ghi là có cảnh báo giá."
+        },
+        {
+          "q": "Giá trong các ứng dụng này có phải thời gian thực không?",
+          "a": "Không hẳn. Mỗi ứng dụng dùng nguồn và chu kỳ cập nhật riêng, nên cùng một coin có thể hiện giá hơi khác nhau. Hãy coi đó là thông tin tham khảo và xem lại trên sàn của bạn trước khi hành động theo một mức giá."
+        }
+      ]
+    },
+    "compare-crypto-tickers-windows": {
+      "app": "floatcryptowin",
+      "updated": "2026-12-30",
+      "title": "So sánh thanh giá crypto cho Windows: 6 cách giữ giá luôn trên màn hình",
+      "desc": "So sánh BitTab, BTC Widget Pro, Coin & Stock Monitor, Finance Toolbar, FloatCrypto+ và TrenchHQ: giá nằm ở đâu trên màn hình, cảnh báo, nguồn dữ liệu và những gì miễn phí.",
+      "intro": "Nếu muốn một dòng giá coin mảnh nằm trên mọi cửa sổ, có cảnh báo giá và biểu đồ, hãy chọn FloatCrypto+. Nếu cần token on-chain, hoạt động ví và nhiều bảng, hãy chọn TrenchHQ, miễn phí và mã nguồn mở. Nếu muốn giá nằm ngay trên thanh tác vụ của Windows 11, hãy dùng mod Coin & Stock Monitor. Nếu chủ yếu theo dõi cổ phiếu và muốn một thanh chạy ngang hết màn hình, hãy xem Finance Toolbar.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatCrypto+, một trong các công cụ dưới đây. Thông tin về các công cụ khác lấy từ trang Microsoft Store, trang web chính thức và trang mã nguồn đã công bố của họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo bảng chữ cái. Giá trong tất cả các công cụ này chỉ để tham khảo, và không nội dung nào ở đây là lời khuyên đầu tư."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Công cụ",
+              "Giá nằm ở đâu",
+              "Theo dõi những gì",
+              "Cảnh báo giá",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "BitTab",
+                "Một thanh ở đầu hoặc cuối màn hình, hoặc một ô đặt ở bất cứ đâu",
+                "Coin từ hơn 60 sàn, giá NFT",
+                "Có",
+                "Bản miễn phí có quảng cáo và giới hạn số mục, và giấy phép Pro theo năm"
+              ],
+              [
+                "BTC Widget Pro",
+                "Tiện ích trên màn hình nền, có thể thành cửa sổ nổi trên các cửa sổ khác",
+                "Hàng trăm cặp crypto",
+                "Có",
+                "Trả phí"
+              ],
+              [
+                "Coin & Stock Monitor",
+                "Ở bên trái thanh tác vụ của Windows 11",
+                "Tối đa 4 coin hoặc cổ phiếu",
+                "Không nêu",
+                "Miễn phí, mã nguồn mở, chạy trong Windhawk"
+              ],
+              [
+                "Finance Toolbar",
+                "Một thanh chạy hoặc đứng yên, ghim được lên trên cùng",
+                "Cổ phiếu, tiền tệ và crypto từ Yahoo Finance",
+                "Có",
+                "Trả phí"
+              ],
+              [
+                "FloatCrypto+ (của chúng tôi)",
+                "Thanh giá một dòng nằm trên mọi cửa sổ",
+                "Coin trên Binance, vàng, dầu và token cổ phiếu Mỹ",
+                "Có",
+                "Bản miễn phí, và bản Pro trả phí"
+              ],
+              [
+                "TrenchHQ",
+                "Lớp nổi hoặc bảng ở các cạnh màn hình",
+                "Coin trên 13 sàn, pool on-chain, ví, bảng tin X",
+                "Không nêu",
+                "Miễn phí, mã nguồn mở"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Một thanh giá nhỏ không làm gián đoạn việc gõ: FloatCrypto+. Nó không bao giờ lấy con trỏ khỏi chương trình bạn đang dùng, và bạn có thể thu nó thành một biểu tượng nhỏ ở cạnh màn hình.",
+            "Token mới chưa có trên các sàn lớn: TrenchHQ. Công cụ này theo dõi các pool trên Solana, Ethereum, Base, BNB Smart Chain và Robinhood Chain. Một số nguồn dữ liệu cần khóa của riêng bạn từ nhà cung cấp.",
+            "Không muốn thứ gì nổi cả: Coin & Stock Monitor đặt giá lên thanh tác vụ. Nó chỉ hoạt động trên thanh tác vụ nằm ngang của màn hình chính.",
+            "Cổ phiếu trước, crypto sau: Finance Toolbar.",
+            "Lãi và lỗ của những gì bạn nắm giữ: BitTab, hoặc Finance Toolbar nếu là danh sách cổ phiếu.",
+            "Dùng cùng danh sách theo dõi trên điện thoại: FloatCrypto+ cũng có ứng dụng Android. Pro giữ danh sách theo dõi và cảnh báo giá giống nhau ở cả hai bên, và bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google.",
+            "Dùng máy Mac: Finance Toolbar có phiên bản Mac."
+          ]
+        },
+        {
+          "h": "FloatCrypto+ còn thua kém ở đâu",
+          "p": [
+            "Giá lấy từ Binance, với CoinGecko làm nguồn dự phòng, nên bạn không thể chọn sàn khác, và coin không giao dịch trên Binance có thể không có trong danh sách. Ứng dụng không theo dõi pool on-chain, ví hay NFT, và không có danh mục đầu tư hay phần tính lãi. Giá được kiểm tra 30 giây một lần ở bản miễn phí và 10 giây một lần ở bản Pro. Ứng dụng theo dõi tối đa 5 mục ở bản miễn phí và tối đa 10 mục ở bản Pro, và bản miễn phí có 1 cảnh báo giá cùng biểu đồ 1 ngày. Cú nhấp không xuyên qua được thanh giá, nên hãy kéo nó tới chỗ trống. Không có phiên bản cho Mac."
+          ]
+        },
+        {
+          "h": "Windows có tự làm được việc này không?",
+          "p": [
+            "Windows không có sẵn thanh giá nào nằm trên các cửa sổ khác. PowerToys miễn phí của Microsoft làm được gần như vậy: mở biểu đồ của sàn bạn dùng trong một cửa sổ trình duyệt nhỏ riêng rồi nhấn Win+Ctrl+T, cửa sổ đó sẽ nằm trên cùng. Cách này chiếm nhiều chỗ hơn thanh giá và không có cảnh báo giá riêng, nhưng bạn thấy đúng trang mình vẫn dùng."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatCrypto+",
+          "p": [],
+          "steps": [
+            "Cài FloatCrypto+ từ Microsoft Store và thêm những coin bạn muốn theo dõi.",
+            "Nhấn Ctrl+Alt+B để hiện thanh giá, rồi kéo tới chỗ bạn thích.",
+            "Để nhận cảnh báo giá, mở trình đơn ⋮ của một coin trong danh sách theo dõi và đặt mục tiêu cao hơn hoặc thấp hơn giá hiện tại."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Làm sao để giá Bitcoin luôn ở trên cùng trong Windows?",
+          "a": "Hãy dùng một thanh giá nằm trên các cửa sổ khác, như FloatCrypto+, TrenchHQ hoặc BTC Widget Pro. Trong FloatCrypto+, thêm Bitcoin rồi nhấn Ctrl+Alt+B để hiện hoặc ẩn thanh giá."
+        },
+        {
+          "q": "Có thể hiện giá crypto trên thanh tác vụ của Windows 11 không?",
+          "a": "Windows không có cài đặt cho việc này. Mod Coin & Stock Monitor cho Windhawk hiện tối đa 4 giá ở bên trái thanh tác vụ. Bạn cũng có thể đặt thanh giá FloatCrypto+ hoặc TrenchHQ ngay phía trên thanh tác vụ."
+        },
+        {
+          "q": "Có thanh giá crypto miễn phí nào cho Windows không?",
+          "a": "TrenchHQ và Coin & Stock Monitor miễn phí và là mã nguồn mở. FloatCrypto+ và BitTab có bản miễn phí và bản Pro trả phí. Phiên bản Windows của FloatCrypto+ không có quảng cáo."
+        },
+        {
+          "q": "Các thanh giá này có cần tài khoản sàn của tôi không?",
+          "a": "FloatCrypto+, TrenchHQ và BitTab đều nói không cần đăng nhập sàn để xem giá. Đừng bao giờ nhập mật khẩu sàn hay cụm từ khôi phục ví vào một ứng dụng xem giá."
+        }
+      ]
+    },
+    "compare-photo-redaction-apps-android": {
+      "app": "photocleaner",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 ứng dụng che thông tin cá nhân trong ảnh trên Android",
+      "desc": "So sánh Google Photos, Blur Face, PrivacyBlur, Pixelate, Redactify, PhotoCleaner+ và Mask Shot: mỗi ứng dụng tự tìm được gì, che bằng cách nào, và ứng dụng nào mở được PDF.",
+      "intro": "Nếu chỉ có một hai chỗ cần che trong ảnh chụp màn hình, hãy bắt đầu với công cụ Redact trong Google Photos, ứng dụng có sẵn trên nhiều điện thoại. Nếu chỉ cần che khuôn mặt, Blur Face hoặc PrivacyBlur đơn giản hơn một ứng dụng che thông tin. Nếu bạn gửi giấy tờ tùy thân, sao kê ngân hàng hay PDF và muốn ứng dụng tự tìm các con số, hãy xem PhotoCleaner+ hoặc Redactify. Với chữ và số, dù dùng ứng dụng nào cũng nên che bằng màu đặc thay vì làm mờ.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra PhotoCleaner+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ và trang trợ giúp của Google, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Tự tìm được gì",
+              "Các cách che",
+              "PDF",
+              "Quảng cáo",
+              "Bản trả phí"
+            ],
+            "rows": [
+              [
+                "Google Photos",
+                "Hơn 10 tỷ",
+                "Không nêu",
+                "Công cụ Redact trong phần Đánh dấu (Markup), để làm mờ hoặc xóa",
+                "Không nêu",
+                "Không",
+                "Không nêu"
+              ],
+              [
+                "Blur Face (Double Ape)",
+                "Hơn 1 triệu",
+                "Khuôn mặt",
+                "Làm mờ, khảm, emoji",
+                "Không nêu",
+                "Có",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "PrivacyBlur",
+                "Hơn 1 triệu",
+                "Khuôn mặt",
+                "Làm mờ, khảm",
+                "Không nêu",
+                "Không",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "Pixelate",
+                "Hơn 50.000",
+                "Khuôn mặt, khối chữ",
+                "Khảm, làm mờ, bôi đen và các bộ lọc khác",
+                "Không nêu",
+                "Có, bản Pro thì không",
+                "Pro, trả một lần"
+              ],
+              [
+                "Redactify",
+                "Hơn 1.000",
+                "Khuôn mặt, chữ như số thẻ và số điện thoại",
+                "Thanh đen, làm mờ, khảm",
+                "Có, nhiều trang",
+                "Không",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "PhotoCleaner+ (của chúng tôi)",
+                "100+",
+                "Số giấy tờ, số thẻ, số tài khoản và số điện thoại, email, khuôn mặt, mã QR",
+                "Màu đặc với màu bất kỳ, khảm, làm mờ",
+                "Có, nhiều trang; lưu thành PDF thuộc bản Pro",
+                "Có, ở bản miễn phí",
+                "Pro"
+              ],
+              [
+                "Mask Shot",
+                "50+",
+                "Email, liên kết, số thẻ, khóa API và token",
+                "Làm mờ, khảm, bôi đen",
+                "Không nêu",
+                "Không",
+                "Premium"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Một ảnh chụp màn hình, cần ngay: Google Photos. Mở ảnh, chạm Chỉnh sửa > Đánh dấu (Markup) > Redact. Trên một số điện thoại, công cụ này nằm ở Chỉnh sửa > Công cụ > Đánh dấu (Markup).",
+            "Khuôn mặt trong ảnh nhóm: Blur Face tìm mọi khuôn mặt, có thể che bằng emoji và chỉnh nhiều ảnh cùng lúc. PrivacyBlur làm cùng việc cơ bản đó mà không có quảng cáo.",
+            "Giấy tờ tùy thân, sao kê ngân hàng hoặc đoạn chat có số: PhotoCleaner+ hoặc Redactify. Cả hai gợi ý chỗ cần che, và bạn kiểm tra kết quả.",
+            "PDF nhiều trang: Redactify hoặc PhotoCleaner+. Trong danh sách này, đây là hai ứng dụng nói rằng mở được PDF.",
+            "Ảnh chụp mã nguồn hoặc công cụ lập trình: Mask Shot, ứng dụng tìm khóa API và token truy cập.",
+            "Cần bỏ cả dữ liệu vị trí: PhotoCleaner+ và Redactify nói rằng bản sao đã lưu không kèm thông tin GPS và máy ảnh. PhotoCleaner+ còn có thể chỉ xóa những thông tin đó mà không che gì.",
+            "Dùng cả điện thoại và PC: PhotoCleaner+ có phiên bản Windows, và bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google."
+          ]
+        },
+        {
+          "h": "Vì sao che bằng màu đặc an toàn hơn làm mờ khi che chữ",
+          "p": [
+            "Làm mờ và khảm chỉ trộn màu của các chữ cái, nên kết quả vẫn phụ thuộc vào nội dung đã viết. Công ty bảo mật Bishop Fox đã công bố một công cụ miễn phí tên là Unredacter: nó đoán từng chữ cái, khảm phần đoán rồi so với bức ảnh. Lời khuyên của họ là dùng thanh đen che toàn bộ chữ, không dùng cách nào khác. Điều này không có nghĩa là ảnh nào bị làm mờ cũng đọc được, nhưng che bằng màu đặc thì không cho ai cơ hội đó.",
+            "Bút dạ quang hoặc bút đánh dấu cũng có thể bị nhìn xuyên qua dù trông đen kịt. 9to5Mac đã cho thấy điều này với bút đánh dấu trên iPhone: chỉ cần làm sáng ảnh là chữ hiện lại. Nếu che bằng tay, hãy dùng bút hoàn toàn không trong suốt hoặc hình tô đặc.",
+            "PhotoCleaner+ cũng có khảm và làm mờ, và chúng được đặt ở mức mạnh, nhưng nguyên tắc vẫn vậy: với chữ và số giấy tờ, hãy giữ “Màu đặc”, kiểu mặc định."
+          ]
+        },
+        {
+          "h": "PhotoCleaner+ còn thua kém ở đâu",
+          "p": [
+            "Đây là ứng dụng mới, lượt tải ít hơn hầu hết các ứng dụng khác rất nhiều. Bản miễn phí có quảng cáo; lưu thành PDF, in và danh sách từ luôn che thuộc bản Pro. Ứng dụng không tìm được mọi thứ: địa chỉ nhà chẳng hạn, tốt nhất nên che bằng tay. Mỗi lần bạn che một ảnh hoặc một PDF, không có kiểu che bằng emoji, và ứng dụng không chỉnh sửa video. Chữ trong PDF đã lưu không còn chọn hay tìm kiếm được, vì mỗi trang trở thành một hình ảnh. Không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "Cài PhotoCleaner+ từ Google Play và chạm “Mở tệp”, hoặc chia sẻ ảnh hay PDF từ thư viện ảnh sang ứng dụng.",
+            "Kiểm tra các lớp che được gợi ý. Di chuyển, đổi kích thước hoặc xóa chúng, rồi vẽ che những chỗ còn sót bằng “Khung” hoặc “Bút”.",
+            "Chạm “Xuất”, xem kết quả, rồi lưu hoặc chia sẻ bản sao. Bản gốc của bạn vẫn giữ nguyên."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng nào tốt nhất để bôi đen thông tin cá nhân trong ảnh trên Android?",
+          "a": "Nếu cần làm nhanh, hãy dùng Redact trong Google Photos. Nếu muốn ứng dụng tự tìm số thẻ, số giấy tờ và số điện thoại, hoặc cần che PDF, hãy dùng PhotoCleaner+ hoặc Redactify. Với chữ, hãy che bằng màu đặc, đừng làm mờ."
+        },
+        {
+          "q": "Người khác có thể gỡ phần làm mờ khỏi ảnh chụp màn hình của tôi không?",
+          "a": "Đôi khi được, nếu là chữ. Bishop Fox đã cho thấy chữ bị khảm có thể suy ra được khi biết phông chữ và cỡ chữ. Không phải ảnh nào cũng dễ làm, nhưng che bằng màu đặc thì tránh được rủi ro này. Google nói rằng khi bạn chia sẻ ảnh đã che bằng Redact trong Google Photos, người khác không thể hoàn tác chỉnh sửa hay làm lộ các điểm ảnh đã ẩn."
+        },
+        {
+          "q": "Ứng dụng nào che thông tin cá nhân mà không tải ảnh của tôi lên mạng?",
+          "a": "PhotoCleaner+, Redactify, Mask Shot và Blur Face nói trên trang ứng dụng rằng ảnh được xử lý trên điện thoại và không tải lên. PrivacyBlur nói điều này về tính năng nhận diện khuôn mặt của mình. Nếu bạn sao lưu lên Google Photos, bản gốc có thể vẫn nằm trong tài khoản, nên hãy kiểm tra xem bạn đang chia sẻ bản nào."
+        },
+        {
+          "q": "Làm sao để che số trên giấy tờ tùy thân trước khi gửi ảnh?",
+          "a": "Mở ảnh trong một ứng dụng che thông tin, đặt một khung màu đặc lên con số, phóng to để kiểm tra các mép, rồi gửi bản sao mới thay vì bản gốc. PhotoCleaner+ gợi ý sẵn khung cho số giấy tờ, và bạn có thể tự thêm khung lên khuôn mặt hoặc địa chỉ. Trước đó, hãy hỏi bên nhận cần xem những phần nào."
+        }
+      ]
+    },
+    "compare-redaction-tools-windows": {
+      "app": "photocleanerwin",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 công cụ che thông tin trong ảnh chụp màn hình và PDF trên Windows",
+      "desc": "So sánh Greenshot, PDF24 Creator, PDFgear, PhotoCleaner+, ShareX, Snagit và Snipping Tool: mỗi công cụ tự tìm được gì, có xử lý PDF không, và chi phí bao nhiêu.",
+      "intro": "Với email và số điện thoại trong ảnh chụp màn hình, Snipping Tool đã làm được bằng “Quick redact”. Nếu bạn chụp màn hình cả ngày, hãy dùng một chương trình chụp: ShareX hoặc Greenshot miễn phí, còn Snagit tự tìm dữ liệu nhạy cảm. Với PDF mà phần chữ còn lại vẫn phải tìm kiếm được, hãy bắt đầu với PDFgear. Nếu bạn có cả ảnh, bản quét và PDF, và muốn tìm số, khuôn mặt và mã QR ngay trên PC, PhotoCleaner+ là lựa chọn phù hợp.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra PhotoCleaner+, một trong các công cụ dưới đây. Thông tin về các công cụ khác lấy từ trang web chính thức và trang trợ giúp của họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo bảng chữ cái. Adobe Acrobat Pro cũng thường được khuyên dùng cho PDF. Công cụ này không có trong bảng vì chúng tôi không mở được trang trợ giúp của Adobe để kiểm tra."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Công cụ",
+              "Dùng cho",
+              "Tự tìm được gì",
+              "Các cách che",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "Greenshot",
+                "Ảnh chụp màn hình",
+                "Không nêu",
+                "Làm mờ, khảm",
+                "Miễn phí, mã nguồn mở"
+              ],
+              [
+                "PDF24 Creator",
+                "Tệp PDF",
+                "Mọi chỗ khớp với từ bạn tìm",
+                "Khung che; trang được chuyển thành hình ảnh",
+                "Miễn phí"
+              ],
+              [
+                "PDFgear",
+                "Tệp PDF",
+                "Các từ bạn tìm",
+                "Màu đen hoặc màu khác; nội dung bị xóa hẳn",
+                "Miễn phí"
+              ],
+              [
+                "PhotoCleaner+ (của chúng tôi)",
+                "Ảnh, ảnh chụp màn hình, PDF",
+                "Số giấy tờ, số thẻ, số tài khoản và số điện thoại, email, khuôn mặt, mã QR",
+                "Màu đặc với màu bất kỳ, khảm, làm mờ",
+                "Bản miễn phí, và bản Pro trả phí"
+              ],
+              [
+                "ShareX",
+                "Ảnh chụp màn hình",
+                "Không nêu",
+                "Làm mờ, khảm, tẩy thông minh, hình tô đặc",
+                "Miễn phí, mã nguồn mở"
+              ],
+              [
+                "Snagit",
+                "Ảnh chụp màn hình, hình ảnh",
+                "Email, số điện thoại và số thẻ, khuôn mặt, địa chỉ, ngày tháng và nhiều thứ khác",
+                "Hình đặc, làm mờ, khảm",
+                "Đăng ký thuê bao, dùng thử 15 ngày"
+              ],
+              [
+                "Snipping Tool",
+                "Ảnh chụp màn hình",
+                "Email và số điện thoại",
+                "“Quick redact”; bạn cũng có thể vẽ hình",
+                "Có sẵn trong Windows"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Một ảnh chụp nhanh có email hoặc số điện thoại: Snipping Tool. Chọn “Text actions” > “Quick redact”, rồi tự che phần còn lại.",
+            "Nhiều ảnh chụp màn hình để viết hướng dẫn hoặc hỗ trợ khách hàng: Snagit nếu muốn công cụ tự tìm dữ liệu, ShareX hoặc Greenshot nếu muốn công cụ miễn phí.",
+            "PDF bạn muốn giữ là tài liệu thực sự: PDFgear. Công cụ này nói rằng nó xóa chữ hoặc hình đã đánh dấu khỏi tệp chứ không chỉ che lên.",
+            "Một từ xuất hiện nhiều lần trong PDF: PDF24 Creator hoặc PDFgear, cả hai đều tìm được từ đó.",
+            "Giấy tờ, bản quét, ảnh và PDF ở cùng một nơi: PhotoCleaner+. Bạn cũng có thể nhấp chuột phải vào tệp trong File Explorer và chọn “Làm sạch với PhotoCleaner+”.",
+            "Dùng cả trên điện thoại: PhotoCleaner+ có ứng dụng Android, và bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google. PDFgear cũng có ứng dụng Android."
+          ]
+        },
+        {
+          "h": "Hai cách khiến chữ đã che lộ trở lại",
+          "p": [
+            "Một hình đen vẽ đè lên chữ trong PDF có thể vẫn để chữ nằm trong tệp. Bất kỳ ai cũng có thể chọn, sao chép hoặc tìm ra chữ đó. Hãy dùng công cụ che thông tin thực sự, rồi thử tệp đã lưu: tìm từ đã che, và sao chép vùng đó vào Notepad.",
+            "Chữ bị làm mờ hoặc khảm đôi khi có thể suy ra được. Công ty bảo mật Bishop Fox đã công bố một công cụ miễn phí, Unredacter, đoán từng chữ cái bị khảm, và họ khuyên chỉ dùng thanh đen. TechSmith, nhà sản xuất Snagit, cũng cảnh báo rằng một số công cụ có thể đảo ngược phần làm mờ và khảm, và khuyên dùng hình đặc của mình. Trong ShareX, hình chữ nhật tô đặc là lựa chọn chắc chắn."
+          ]
+        },
+        {
+          "h": "PhotoCleaner+ còn thua kém ở đâu",
+          "p": [
+            "Ứng dụng không chụp màn hình. Bạn chụp bằng công cụ khác rồi dán bằng Ctrl+V. Lưu thành PDF, in và danh sách từ luôn che thuộc bản Pro; bản miễn phí lưu các trang thành hình ảnh. Chữ trong PDF đã lưu không còn chọn hay tìm kiếm được, vì mỗi trang trở thành một hình ảnh. Ứng dụng không mở được PDF có mật khẩu. Ứng dụng đọc chữ bằng các ngôn ngữ đã cài trong Windows, nên thiếu ngôn ngữ nào thì sẽ bỏ sót chữ của ngôn ngữ đó, và ứng dụng không tìm được mọi thứ. Không có phiên bản cho Mac."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với PhotoCleaner+",
+          "p": [],
+          "steps": [
+            "Cài PhotoCleaner+ từ Microsoft Store rồi mở ảnh hoặc PDF, thả tệp vào cửa sổ, hoặc dán ảnh chụp màn hình bằng Ctrl+V.",
+            "Kiểm tra các lớp che được gợi ý. Nhấp vào một lớp để bật hoặc tắt, và vẽ che những chỗ còn sót.",
+            "Nhấp “Xuất”, xem kết quả, rồi lưu, sao chép hoặc chia sẻ bản sao. Bản gốc của bạn không bị thay đổi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Làm sao để bôi đen chữ trong ảnh chụp màn hình trên Windows?",
+          "a": "Trong Snipping Tool, mở ảnh chụp màn hình và chọn “Text actions” > “Quick redact” để ẩn email và số điện thoại. Với tên, số thẻ hoặc khuôn mặt, hãy che bằng hình tô đặc trong ShareX, hoặc dùng Snagit hay PhotoCleaner+, hai công cụ tự tìm những thứ này. Hãy phóng to để kiểm tra trước khi chia sẻ."
+        },
+        {
+          "q": "Có cách miễn phí nào để che thông tin trong PDF ngoại tuyến trên Windows không?",
+          "a": "PDFgear và PDF24 Creator đều miễn phí và nói rằng tệp vẫn nằm trên PC của bạn. PDFgear xóa hẳn nội dung đã đánh dấu. PDF24 chuyển các trang đã che thành hình ảnh. Trang web PDF24 hoạt động khác: ở đó, một máy chủ tại Đức tạo ra tệp hoàn chỉnh."
+        },
+        {
+          "q": "Snipping Tool có che được mọi thứ không?",
+          "a": "Không. Microsoft nói “Quick redact” ẩn địa chỉ email và số điện thoại. Tên, địa chỉ, số thẻ và khuôn mặt phải che bằng tay, hoặc bằng công cụ tự tìm chúng. Không công cụ nào tìm được mọi thứ, nên hãy luôn tự kiểm tra lại ảnh."
+        },
+        {
+          "q": "Có công cụ che thông tin nào dùng được trên cả Windows và Android không?",
+          "a": "PhotoCleaner+ được làm để che thông tin cá nhân trên cả hai, trong ảnh, ảnh chụp màn hình và PDF. Bản Pro mua ở bên này dùng được ở bên kia với cùng tài khoản Google."
+        }
+      ]
+    },
+    "compare-floating-browsers-android": {
+      "app": "floatweb",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 trình duyệt nổi cho Android và những gì điện thoại của bạn đã làm được",
+      "desc": "So sánh Floating Apps, Overlays, Float Browser, Overlay Web, FloatWeb+, Orbit và Floating Browser, cùng chế độ xem pop-up của Samsung và bong bóng của Android 17: cửa sổ, quảng cáo và bản trả phí.",
+      "intro": "Nếu thỉnh thoảng bạn mới cần một trang web nằm trên ứng dụng khác, hãy thử những gì điện thoại đã có: chế độ xem pop-up trên Samsung Galaxy, hoặc bong bóng trên Android 17. Nếu bạn mở đi mở lại cùng những trang web và muốn mỗi trang trở lại đúng vị trí và kích thước của nó, FloatWeb+ là lựa chọn phù hợp. Nếu bạn chủ yếu chạm vào liên kết trong đoạn chat và muốn đọc sau, hãy xem Orbit. Nếu muốn có thêm máy tính, ghi chú hoặc tiện ích nổi, Floating Apps hoặc Overlays làm được nhiều hơn một trình duyệt.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatWeb+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, còn thông tin về Samsung và Android lấy từ trang của chính Samsung và Google, tất cả được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là trang ứng dụng không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Nhiều trang cùng lúc",
+              "Thu gọn thành",
+              "Cửa sổ trong suốt",
+              "Quảng cáo",
+              "Bản trả phí"
+            ],
+            "rows": [
+              [
+                "Floating Apps",
+                "Hơn 10 triệu",
+                "Có, nhiều cửa sổ nổi",
+                "Thu nhỏ được, không nêu dạng nào",
+                "Có",
+                "Có",
+                "Có, cũng có ứng dụng trả phí riêng"
+              ],
+              [
+                "Overlays",
+                "Hơn 1 triệu",
+                "Có, nhiều cửa sổ nổi",
+                "Bong bóng",
+                "Có",
+                "Có",
+                "Pro"
+              ],
+              [
+                "Float Browser",
+                "Hơn 500.000",
+                "Không nêu",
+                "Cạnh trái hoặc phải màn hình",
+                "Không nêu",
+                "Có",
+                "Không thấy ghi"
+              ],
+              [
+                "Overlay Web",
+                "Hơn 100.000",
+                "Không nêu",
+                "Không nêu",
+                "Không nêu",
+                "Có",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "FloatWeb+ (của chúng tôi)",
+                "Hơn 1.000",
+                "Một cửa sổ ở bản miễn phí, nhiều hơn với Pro",
+                "Biểu tượng hoặc thẻ tiêu đề",
+                "Có",
+                "Có, nhưng không bao giờ hiện trong cửa sổ nổi",
+                "Pro"
+              ],
+              [
+                "Orbit",
+                "Hơn 1.000",
+                "Có, nhiều liên kết trong một bong bóng",
+                "Bong bóng",
+                "Không nêu",
+                "Có",
+                "Premium và Pro"
+              ],
+              [
+                "Floating Browser - Multitask",
+                "500+",
+                "Có, nhiều bong bóng",
+                "Bong bóng",
+                "Có, từ 50% đến 100%",
+                "Có",
+                "Không thấy ghi"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Vài trang web quen thuộc mỗi ngày: FloatWeb+. Mỗi trang đã lưu mở lại đúng chỗ bạn để nó lần trước, và bạn có thể đặt một trang lên màn hình chính với biểu tượng riêng.",
+            "Wiki, bản đồ hoặc hướng dẫn game nằm trên game: FloatWeb+ hoặc Floating Browser - Multitask. Cả hai đều thu gọn được trang khi bạn cần cả màn hình.",
+            "Liên kết từ đoạn chat để đọc sau: Orbit. Ứng dụng có thể lặng lẽ mở liên kết trong bong bóng trong khi bạn vẫn ở lại đoạn chat. Trang ứng dụng nói rằng việc đăng nhập, thanh toán và tải xuống được chuyển sang trình duyệt chính của bạn.",
+            "Nhiều hơn một trình duyệt: Floating Apps có hơn 41 ứng dụng nhỏ, như ghi chú, máy tính và trình xem PDF. Overlays có thêm tiện ích nổi, lối tắt và trình kích hoạt tự động.",
+            "Chạm xuyên qua cửa sổ tới ứng dụng bên dưới: Overlays (click through) hoặc FloatWeb+ (“Cho chạm xuyên qua”).",
+            "Dùng cùng danh sách trang trên PC Windows: FloatWeb+ có phiên bản Windows. Đồng bộ danh sách là tính năng Pro.",
+            "Không cần cài gì: chế độ xem pop-up của Samsung, chia đôi màn hình hoặc bong bóng của Android 17, được mô tả bên dưới."
+          ]
+        },
+        {
+          "h": "FloatWeb+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí giữ mở một cửa sổ nổi và lưu tối đa 5 trang. Trong cửa sổ không có thẻ, không có chế độ đọc, và ứng dụng không nhằm thay thế trình duyệt chính của bạn. Các màn hình của chính ứng dụng có quảng cáo ở bản miễn phí; bản Pro thì không. Lượt tải ít hơn Floating Apps hay Overlays rất nhiều. Không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Điện thoại của bạn làm được gì mà không cần ứng dụng",
+          "p": [
+            "Samsung Galaxy: mở Ứng dụng gần đây, chạm vào biểu tượng trình duyệt của bạn và chọn mở ở chế độ xem pop-up (“Open in pop-up view”). Bạn có thể di chuyển và đổi kích thước cửa sổ, hoặc thu nhỏ thành biểu tượng nổi. Samsung nói tính năng này không dùng được trên màn hình ngoài của Galaxy Z Fold và Z Flip.",
+            "Chia đôi màn hình: hai ứng dụng dùng chung màn hình, nên không có gì nổi cả và mỗi ứng dụng chỉ được một phần. Trên điện thoại Pixel, mở màn hình ứng dụng gần đây, chạm vào biểu tượng của ứng dụng và chọn “Chia đôi màn hình”. Không phải ứng dụng nào cũng hỗ trợ.",
+            "Bong bóng của Android 17: nhấn giữ biểu tượng ứng dụng và chọn tùy chọn bong bóng. Ứng dụng mở trong một cửa sổ nổi, và bạn có thể có tối đa năm cái. Khi bạn chạm ra ngoài, nó thu lại thành biểu tượng, nên trang web không mở sẵn trong lúc bạn dùng ứng dụng bên dưới. Google nói tính năng này có trên Pixel trước, các điện thoại khác sẽ có dần trong năm 2026.",
+            "Ở cả ba cách, cả trình duyệt nằm trong cửa sổ, kèm thanh địa chỉ và các nút. Trình duyệt nổi dành nhiều chỗ hơn cho trang web và nhớ các trang của bạn."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatWeb+",
+          "p": [],
+          "steps": [
+            "Cài FloatWeb+ từ Google Play và chạm “Thêm trang” để nhập địa chỉ web.",
+            "Chạm vào trang và cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi. Trang sẽ mở trong một cửa sổ nổi.",
+            "Kéo thanh tiêu đề để di chuyển và kéo góc để đổi kích thước. Chạm ⌄ để ẩn thanh tiêu đề, hoặc thu nhỏ cửa sổ thành biểu tượng hay thẻ tiêu đề."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Trình duyệt nổi nào tốt nhất cho Android?",
+          "a": "Còn tùy bạn mở gì. Với những trang bạn quay lại mỗi ngày, FloatWeb+ giữ một danh sách và nhớ từng cửa sổ. Với những liên kết muốn đọc sau, Orbit gom chúng vào một bong bóng. Nếu muốn một bộ công cụ nổi có kèm trình duyệt, hãy xem Floating Apps hoặc Overlays."
+        },
+        {
+          "q": "Làm sao để một trang web luôn mở trên các ứng dụng khác trên Android?",
+          "a": "Hãy dùng một trình duyệt nổi như FloatWeb+, hoặc trên Samsung Galaxy, mở trình duyệt ở chế độ xem pop-up từ Ứng dụng gần đây. Trình duyệt nổi cần quyền “Hiển thị trên các ứng dụng khác”. Bong bóng của Android 17 cũng cho ứng dụng nổi, nhưng nó thu lại khi bạn chạm ra ngoài."
+        },
+        {
+          "q": "Có trình duyệt nổi nào dùng được trên cả Android và Windows không?",
+          "a": "FloatWeb+ có ứng dụng Android và ứng dụng Windows. Với Pro, các trang đã lưu được đồng bộ giữa hai bên qua Google Drive của chính bạn. Thông tin đăng nhập và vị trí cửa sổ nằm lại trên từng thiết bị."
+        },
+        {
+          "q": "Vì sao trình duyệt nổi của tôi không hiện trên ứng dụng khác?",
+          "a": "Thường là do quyền “Hiển thị trên các ứng dụng khác” đang tắt. Hãy bật quyền này cho ứng dụng trong Cài đặt của điện thoại. Một số điện thoại Android Go ít bộ nhớ hoàn toàn không cho phép quyền này, và trình duyệt nổi không hoạt động trên đó."
+        }
+      ]
+    },
+    "compare-always-on-top-browsers-windows": {
+      "app": "floatwebwin",
+      "updated": "2026-12-30",
+      "title": "Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách",
+      "desc": "So sánh PowerToys, hình trong hình của trình duyệt, FloatWeb+, Flōt, Overlay Browser, Transparent Browser và WindowTop: thứ gì nằm trên cùng, độ trong suốt, nhấp xuyên qua và chi phí.",
+      "intro": "Nếu muốn giữ chính trình duyệt đang dùng ở trên cùng, hãy cài Microsoft PowerToys và nhấn Win+Ctrl+T. Công cụ này miễn phí. Nếu chỉ muốn xem video, nút hình trong hình của trình duyệt là đủ và không cần cài gì. Nếu muốn một số trang nằm trong cửa sổ nhỏ riêng, trong suốt hoặc cho nhấp xuyên qua, hãy chọn FloatWeb+. Nếu cần wiki nằm trên game, Overlay Browser được làm cho việc đó.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatWeb+, một trong các công cụ dưới đây. Thông tin về các công cụ khác lấy từ trang trợ giúp của Microsoft, các trang trên Microsoft Store và trang web hoặc trang GitHub của từng công cụ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo bảng chữ cái."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Công cụ",
+              "Thứ gì nằm trên cùng",
+              "Trong suốt",
+              "Nhấp xuyên qua được",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "Hình trong hình của trình duyệt (Chrome, Edge, Firefox, Opera)",
+                "Chỉ có video",
+                "Không nêu",
+                "Không nêu",
+                "Miễn phí, có sẵn trong trình duyệt"
+              ],
+              [
+                "FloatWeb+ (của chúng tôi)",
+                "Trang web bất kỳ trong cửa sổ riêng, khi bạn bật “Luôn ở trên cùng”",
+                "Có, xuống tới 30%",
+                "Có",
+                "Bản miễn phí, và bản Pro trả phí"
+              ],
+              [
+                "Flōt",
+                "Một trang web",
+                "Có",
+                "Có",
+                "Mã nguồn mở"
+              ],
+              [
+                "Overlay Browser",
+                "Các trang web trong thẻ, có danh sách riêng cho từng game",
+                "Có",
+                "Không nêu",
+                "Miễn phí, mã nguồn mở"
+              ],
+              [
+                "PowerToys Always On Top",
+                "Cửa sổ bất kỳ, kể cả trình duyệt của bạn",
+                "Không nêu",
+                "Không nêu",
+                "Miễn phí, của Microsoft"
+              ],
+              [
+                "Transparent Browser",
+                "Các trang web trong thẻ",
+                "Có, xuống tới 10%",
+                "Không nêu",
+                "Miễn phí có quảng cáo, và bản Pro trả phí"
+              ],
+              [
+                "WindowTop",
+                "Cửa sổ bất kỳ, kể cả trình duyệt của bạn",
+                "Có",
+                "Có",
+                "Miễn phí cho cá nhân khi tải từ trang web của họ, và bản Pro trả phí"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Trình duyệt quen thuộc với đủ thẻ, mật khẩu và tiện ích mở rộng: PowerToys, hoặc WindowTop nếu bạn còn muốn cửa sổ trong suốt.",
+            "Một video trong lúc làm việc: hình trong hình. Trong Edge, di chuột lên video và nhấp vào biểu tượng. Trong Chrome, nhấp vào biểu tượng điều khiển nội dung nghe nhìn ở góc trên bên phải và chọn chế độ hình trong hình (“Enter picture-in-picture”).",
+            "Nhiều trang, mỗi trang trong một cửa sổ nhỏ riêng: FloatWeb+. Mỗi cửa sổ mở lại với vị trí, kích thước và độ đục lần trước, và có thể thu gọn thành biểu tượng hoặc thẻ tiêu đề. Muốn mở nhiều cửa sổ cùng lúc thì cần Pro.",
+            "Một trang phủ lên tài liệu trong khi bạn gõ: FloatWeb+, Flōt hoặc WindowTop. Cả ba đều có thể trong suốt và cho nhấp xuyên qua.",
+            "Wiki hoặc bản đồ nằm trên game: Overlay Browser hiện và ẩn bằng một phím, và giữ danh sách trang riêng cho từng game.",
+            "Dùng cùng danh sách trang trên điện thoại: FloatWeb+ cũng có ứng dụng Android. Đồng bộ danh sách là tính năng Pro."
+          ]
+        },
+        {
+          "h": "FloatWeb+ còn thua kém ở đâu",
+          "p": [
+            "Ứng dụng chỉ giữ trang web ở trên cùng, không giữ được chương trình khác. Đây là một trình duyệt riêng, nên bạn phải đăng nhập lại vào các trang, và dấu trang, mật khẩu đã lưu cùng tiện ích mở rộng của trình duyệt quen thuộc không có ở đây. Cửa sổ không có thẻ. Bản miễn phí giữ mở một cửa sổ và lưu tối đa 5 trang. Không có phiên bản cho Mac."
+          ]
+        },
+        {
+          "h": "Hai điều nên biết trước",
+          "p": [
+            "Game toàn màn hình có thể che mọi thứ. Trang của chính Overlay Browser nói rằng game ở chế độ toàn màn hình độc quyền (exclusive full-screen) có thể che mọi cửa sổ, và gợi ý đặt game ở chế độ cửa sổ không viền (borderless windowed).",
+            "Các bài hướng dẫn cũ thường giới thiệu Glass Browser, một trình duyệt trong suốt miễn phí trên GitHub. Thay đổi mới nhất ghi ở đó là từ tháng Bảy năm 2018. Tác giả của Flōt khuyên mọi người không nhập mật khẩu trong đó và không dùng cho việc ngân hàng, vì nó tắt một số lớp bảo vệ web. Với những trang cần đăng nhập, hãy dùng công cụ khác."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatWeb+",
+          "p": [],
+          "steps": [
+            "Cài FloatWeb+ từ Microsoft Store, nhập địa chỉ trang web rồi nhấp “Thêm”.",
+            "Nhấp vào trang. Trang sẽ mở trong cửa sổ riêng.",
+            "Nhấp ⋮ và chọn “Luôn ở trên cùng”. “Độ đục” và “Nhấp xuyên qua” nằm trong cùng trình đơn, còn ⌄ để ẩn thanh tiêu đề hoặc thu gọn cửa sổ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Làm sao để cửa sổ trình duyệt luôn ở trên cùng trong Windows 11?",
+          "a": "Cài Microsoft PowerToys, nhấp vào cửa sổ trình duyệt rồi nhấn Win+Ctrl+T. Nhấn lại để bỏ ghim cửa sổ. Nếu muốn một trang duy nhất trong cửa sổ nhỏ thay vì cả trình duyệt, hãy dùng một trình duyệt nổi như FloatWeb+."
+        },
+        {
+          "q": "Có trình duyệt trong suốt nào cho Windows mà nhấp xuyên qua được không?",
+          "a": "FloatWeb+ và Flōt đều có cửa sổ web trong suốt với chế độ nhấp xuyên qua. WindowTop làm được điều tương tự với trình duyệt bạn đang dùng. Trong FloatWeb+, bạn tắt nhấp xuyên qua từ thanh tiêu đề của cửa sổ hoặc từ khay hệ thống."
+        },
+        {
+          "q": "Làm sao để cuộc trò chuyện AI hoặc bảng điều khiển luôn hiện khi tôi làm việc?",
+          "a": "Hình trong hình được làm cho video, nên hãy dùng công cụ giữ được cả trang ở trên cùng. PowerToys ghim cửa sổ trình duyệt của bạn. FloatWeb+ mở trang trong một cửa sổ nhỏ riêng và lần sau đưa nó trở lại đúng chỗ cũ."
+        },
+        {
+          "q": "Có thể hiện trang web trên game toàn màn hình không?",
+          "a": "Thường là được, nếu game chạy ở chế độ cửa sổ không viền (borderless windowed). Ở chế độ toàn màn hình độc quyền, game có thể che mọi cửa sổ khác. Overlay Browser được làm cho game, và cũng có giới hạn này. Trang của ứng dụng gợi ý dùng chế độ cửa sổ không viền."
+        }
+      ]
+    },
+    "compare-autostart-apps-android": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "So sánh 7 ứng dụng tự mở ứng dụng khác khi khởi động trên Android: cho điện thoại, màn hình ô tô và kiosk",
+      "desc": "So sánh AutoStart App Manager, AutoStart+, Boot Apps, Fully Kiosk, MacroDroid, OnStartApps và Tasker: mở ứng dụng sau khi khởi động lại hoặc khi màn hình sáng lên, dùng làm kiosk, quảng cáo và chi phí.",
+      "intro": "Nếu muốn nhiều ứng dụng tự mở sau mỗi lần khởi động lại mà không trả tiền, hãy bắt đầu với AutoStart App Manager: trang ứng dụng nói rằng việc mở khi khởi động là miễn phí và không giới hạn số ứng dụng. Với màn hình ô tô chuyển sang ngủ thay vì khởi động lại, hãy chọn AutoStart+, ứng dụng có Chế độ ô tô cho đúng trường hợp này. Với máy tính bảng treo tường chỉ cần hiện một ứng dụng duy nhất, hãy dùng Fully Kiosk Browser. Nếu mở ứng dụng chỉ là một bước trong chuỗi thao tác dài hơn, hãy dùng MacroDroid hoặc Tasker.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra AutoStart+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play và trang trợ giúp của chính họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi, và theo bảng chữ cái khi lượt tải bằng nhau."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Điều gì khiến ứng dụng được mở",
+              "Mở nhiều ứng dụng theo thứ tự",
+              "Quảng cáo",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "MacroDroid",
+                "Hơn 10 triệu",
+                "Khởi động, bật màn hình, Bluetooth, thời gian và nhiều trình kích hoạt khác",
+                "Có, bạn tự tạo các bước",
+                "Có, bản Pro thì không",
+                "Miễn phí tối đa 5 macro, bản Pro trả một lần"
+              ],
+              [
+                "Tasker",
+                "Hơn 1 triệu",
+                "Khởi động và nhiều sự kiện khác",
+                "Có, bạn tự tạo các bước",
+                "Không",
+                "Trả phí, dùng thử 7 ngày"
+              ],
+              [
+                "Fully Kiosk Browser",
+                "Hơn 500.000",
+                "Khởi động",
+                "Một ứng dụng chính trong Single App Mode; nhiều hơn thì còn là thử nghiệm",
+                "Không",
+                "Miễn phí, có giấy phép PLUS trả phí cho các tính năng kiosk"
+              ],
+              [
+                "AutoStart App Manager",
+                "Hơn 100.000",
+                "Khởi động, mở khóa lần đầu, giờ đã đặt, sạc pin, Wi-Fi",
+                "Có",
+                "Có, bản Premium thì không",
+                "Mở khi khởi động miễn phí; các trình kích hoạt khác cần Premium"
+              ],
+              [
+                "Boot Apps",
+                "Hơn 100.000",
+                "Khởi động",
+                "Có",
+                "Có",
+                "Miễn phí"
+              ],
+              [
+                "AutoStart+ (của chúng tôi)",
+                "Hơn 10.000",
+                "Khởi động; khi màn hình sáng lên với Chế độ ô tô",
+                "Có, ở bản Pro",
+                "Có, ở bản miễn phí",
+                "Bản miễn phí cho 1 ứng dụng, và bản Pro trả phí"
+              ],
+              [
+                "OnStartApps",
+                "Hơn 10.000",
+                "Khởi động, bật màn hình, mở khóa",
+                "Không nêu",
+                "Không",
+                "Miễn phí"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Điện thoại hoặc máy tính bảng, nhiều ứng dụng, không trả tiền: AutoStart App Manager hoặc Boot Apps. Cả hai đều có quảng cáo.",
+            "Màn hình ô tô chuyển sang ngủ khi bạn tắt máy xe: AutoStart+. Chế độ ô tô mở ứng dụng của bạn khi màn hình sáng lên sau khi đã tắt từ 3 phút trở lên, nên tắt màn hình một lát sẽ không khiến chúng mở lại. OnStartApps cũng mở được ứng dụng khi màn hình bật.",
+            "Thiết bị chậm, cần thời gian sau khi khởi động: AutoStart App Manager có thể chờ giữa các ứng dụng. AutoStart+ cũng làm được ở bản Pro, còn MacroDroid và Tasker có bước chờ.",
+            "Bảng điều khiển trong nhà hoặc máy tính bảng ở cửa hàng phải luôn ở một ứng dụng: Fully Kiosk Browser. Nó có thể trở thành ứng dụng Màn hình chính và khóa màn hình vào một ứng dụng bằng mã PIN.",
+            "Hộp Android TV: AutoStart App Manager hoặc OnStartApps. Trang của cả hai đều nhắc đến Android TV. AutoStart+ được làm cho điện thoại, máy tính bảng và màn hình ô tô.",
+            "Mở ứng dụng khi Bluetooth kết nối hoặc khi bạn đến một nơi nào đó: MacroDroid hoặc Tasker."
+          ]
+        },
+        {
+          "h": "AutoStart+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí mở một ứng dụng sau khi khởi động lại, trong khi AutoStart App Manager và Boot Apps mở nhiều ứng dụng miễn phí. Độ trễ khi mở và biểu ngữ khi mở cần Pro. AutoStart+ không có trình kích hoạt theo giờ đã đặt, sạc pin, Wi-Fi hay Bluetooth. Ứng dụng không khóa máy tính bảng vào một ứng dụng, và không được làm cho Android TV. Bản miễn phí có quảng cáo; bản Pro thì không."
+          ]
+        },
+        {
+          "h": "Android cho phép những gì, dù bạn chọn ứng dụng nào",
+          "p": [
+            "Từ Android 10, ứng dụng chạy nền không được tự mở một màn hình. “Hiển thị trên các ứng dụng khác” là một trong các ngoại lệ, nên hầu hết ứng dụng tự khởi động đều xin quyền này. OnStartApps thì dùng dịch vụ Hỗ trợ tiếp cận.",
+            "Trên thiết bị có mã PIN, hình mở khóa hoặc mật khẩu, các ứng dụng loại này bắt đầu làm việc sau lần mở khóa đầu tiên, không phải ở màn hình khóa. Với máy tính bảng làm bảng điều khiển hoặc kiosk, đặt khóa màn hình thành Không sẽ bỏ được bước chờ đó. Chỉ làm vậy ở nơi mà ai dùng máy cũng an toàn.",
+            "Một số hãng có thêm lớp chặn riêng. Trên điện thoại Xiaomi, OPPO, vivo và HUAWEI, bạn có thể còn phải cho phép ứng dụng ở màn hình Tự khởi động của máy. Không ứng dụng nào hứa được kết quả giống nhau trên mọi thiết bị, nên hãy khởi động lại một lần để kiểm tra.",
+            "Ứng dụng Màn hình chính thì khác: hệ thống tự mở nó. Vì vậy các ứng dụng kiosk xin được làm ứng dụng Màn hình chính, và đó là cách tốt hơn khi máy tính bảng phải luôn quay về cùng một màn hình."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với AutoStart+",
+          "p": [],
+          "steps": [
+            "Cài AutoStart+ từ Google Play và chọn ứng dụng bạn muốn mở.",
+            "Cho phép “Hiển thị trên các ứng dụng khác”. Trên màn hình ô tô có chế độ ngủ, hãy bật thêm “Chế độ ô tô”.",
+            "Chạm “Thử ngay” để thử mà không cần khởi động lại. Sau đó khởi động lại một lần và mở khóa thiết bị để xem kết quả thật."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng nào tốt nhất để tự động mở ứng dụng sau khi khởi động lại trên Android?",
+          "a": "Còn tùy thiết bị. Nếu muốn mở nhiều ứng dụng trên điện thoại miễn phí, hãy thử AutoStart App Manager. Với màn hình ô tô chuyển sang ngủ thay vì khởi động lại, AutoStart+ có Chế độ ô tô. Với máy tính bảng khóa vào một ứng dụng, hãy dùng Fully Kiosk Browser."
+        },
+        {
+          "q": "Android có mở được ứng dụng khi khởi động mà không cần cài gì không?",
+          "a": "Android không có cài đặt chung cho việc này. Một số màn hình ô tô có danh sách tự khởi động riêng, nên hãy xem trong cài đặt của thiết bị trước. Nếu không có, bạn cần một ứng dụng tự khởi động, hoặc một launcher hay ứng dụng kiosk được đặt làm ứng dụng Màn hình chính."
+        },
+        {
+          "q": "Vì sao ứng dụng dẫn đường không mở khi tôi nổ máy xe?",
+          "a": "Có thể màn hình ô tô đang thức dậy từ chế độ ngủ chứ không khởi động lại, và khi đó ứng dụng chỉ phản ứng với việc khởi động sẽ không làm gì. Hãy dùng ứng dụng phản ứng khi màn hình bật, như AutoStart+ với Chế độ ô tô hoặc OnStartApps."
+        },
+        {
+          "q": "Làm sao để máy tính bảng treo tường tự mở bảng điều khiển sau khi mất điện?",
+          "a": "Trước hết máy tính bảng phải tự bật lên, và điều đó tùy vào thiết bị. Sau đó, Fully Kiosk Browser có thể khởi động cùng máy và hiện bảng điều khiển dạng web. Nếu bảng điều khiển của bạn là một ứng dụng thông thường, hãy dùng Single App Mode của Fully hoặc một ứng dụng tự khởi động, và đặt khóa màn hình thành Không nếu làm vậy là an toàn."
+        }
+      ]
+    },
+    "compare-screen-rotation-apps-android": {
+      "app": "rotate",
+      "updated": "2026-12-30",
+      "title": "So sánh 6 ứng dụng xoay màn hình cho Android: quy tắc theo ứng dụng và máy tính bảng Android 16",
+      "desc": "So sánh Rotate+, Rotation, Rotation Control, Screen Orientation Control và Screen Orientation & Rotation: ứng dụng nào đặt hướng riêng cho từng ứng dụng, ứng dụng nào chạy được trên máy tính bảng Android 16, và những gì miễn phí.",
+      "intro": "Nếu muốn đặt quy tắc cho nhiều ứng dụng mà không trả tiền, hãy chọn Screen Orientation & Rotation: miễn phí, có quảng cáo và không có bản trả phí. Với máy tính bảng Android 16 hoặc điện thoại gập đang mở ra, hãy chọn ứng dụng có nói rõ cách hoạt động trên đó: Rotate+ hoặc Screen Orientation & Rotation. Hãy chọn Rotate+ nếu bạn còn muốn một quy tắc cho cả một danh mục như trò chơi, hoặc muốn đổi hướng vào giờ đã đặt hay khi gập máy. Trên điện thoại Samsung Galaxy, hãy xem tính năng Thói quen (Routines) có sẵn trước khi cài thêm gì.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra Rotate+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là trang ứng dụng không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi, và theo bảng chữ cái khi lượt tải bằng nhau. Có hai ứng dụng tên gần như giống hệt nhau, nên chúng tôi ghi thêm nhà phát triển."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Hướng riêng cho từng ứng dụng",
+              "Máy tính bảng Android 16",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "Rotation Control (org.crape)",
+                "Hơn 10 triệu",
+                "Không thấy nêu trên trang ứng dụng",
+                "Không nêu; cập nhật lần cuối vào tháng Mười năm 2023",
+                "Miễn phí"
+              ],
+              [
+                "Rotation Control: Auto Rotate (snowlife01)",
+                "Hơn 1 triệu",
+                "Có, và theo danh mục",
+                "Không nêu",
+                "Dùng thử 2 ngày, sau đó trả một lần"
+              ],
+              [
+                "Rotation: Orientation Manager",
+                "Hơn 1 triệu",
+                "Có",
+                "Không nêu",
+                "Miễn phí có quảng cáo, và bản Premium trả phí"
+              ],
+              [
+                "Screen Orientation Control",
+                "Hơn 1 triệu",
+                "Có",
+                "Cài đặt có thể không có tác dụng trên một số máy",
+                "Miễn phí có quảng cáo"
+              ],
+              [
+                "Screen Orientation & Rotation",
+                "Hơn 100.000",
+                "Có",
+                "Bốn chế độ khóa hoạt động được, qua cài đặt hệ thống",
+                "Miễn phí có quảng cáo"
+              ],
+              [
+                "Rotate+ (của chúng tôi)",
+                "Hơn 5.000",
+                "Có, và theo danh mục ở bản Pro",
+                "Hoạt động được, qua cài đặt hệ thống",
+                "Bản miễn phí có quảng cáo và 1 quy tắc ứng dụng, và bản Pro trả phí"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Mỗi ứng dụng một hướng, cho nhiều ứng dụng và miễn phí: Screen Orientation & Rotation hoặc Screen Orientation Control.",
+            "Máy tính bảng hoặc điện thoại gập chạy Android 16 trở lên: Rotate+ hoặc Screen Orientation & Rotation.",
+            "Một quy tắc cho mọi trò chơi hoặc mọi ứng dụng video, kể cả những ứng dụng bạn cài sau này: Rotate+ ở bản Pro, hoặc Rotation Control: Auto Rotate.",
+            "Không muốn cấp quyền hỗ trợ tiếp cận: Screen Orientation & Rotation không dùng quyền này. Rotate+ có thể dùng quyền “Dữ liệu sử dụng” thay thế.",
+            "Cả màn hình khóa: Rotation Control: Auto Rotate và Rotation đặt được hướng cho màn hình khóa khi có quyền hỗ trợ tiếp cận. Rotate+ có tùy chọn này.",
+            "Đọc trên giường: mọi ứng dụng trong bảng đều khóa được hướng dọc. Trừ Rotation Control (org.crape) và Rotation, tất cả còn có các chế độ dành cho lúc nằm nghiêng.",
+            "Xoay màn hình là một bước trong chuỗi thao tác lớn hơn: MacroDroid có hành động Force Screen Rotation và có thể chạy khi một ứng dụng mở ra."
+          ]
+        },
+        {
+          "h": "Rotate+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí có một quy tắc ứng dụng. Thêm quy tắc, quy tắc theo danh mục, điều kiện, nút nổi, cùng các ô Cài đặt nhanh, tiện ích và lối tắt ứng dụng thuộc bản Pro. Screen Orientation & Rotation có quy tắc theo ứng dụng, một ô cài đặt nhanh, một tiện ích và nút điều khiển nổi mà không cần bản trả phí. Rotate+ cũng mới hơn và có lượt tải ít hơn các ứng dụng khác rất nhiều. Bản miễn phí có quảng cáo; bản Pro thì không."
+          ]
+        },
+        {
+          "h": "Điều không ứng dụng xoay màn hình nào hứa được",
+          "p": [
+            "Hầu hết các ứng dụng này hoạt động bằng cách đặt một cửa sổ vô hình rất nhỏ để yêu cầu Android xoay theo một hướng. Khi đó, ứng dụng chỉ làm cho hướng dọc có thể trông bị kéo giãn, bị cắt mất hoặc khó dùng ở hướng ngang. Đó là do ứng dụng ấy, không phải do ứng dụng xoay màn hình.",
+            "Trên Android 16 trở lên, các màn hình có cạnh ngắn rộng từ 600dp, tức là hầu hết máy tính bảng và điện thoại gập đang mở ra, bỏ qua yêu cầu xoay từ những ứng dụng đã cập nhật cho Android 16. Ở đó, ứng dụng xoay màn hình phải đổi cài đặt xoay của hệ thống. Hầu hết điện thoại không bị ảnh hưởng.",
+            "Điều này cũng có mặt tốt. Trên những máy tính bảng đó, các ứng dụng đã cập nhật trước đây chỉ nằm ở hướng dọc nay tự phủ kín màn hình ở hướng ngang, nên có khi bạn chỉ cần bật tự động xoay. Trò chơi là ngoại lệ và vẫn có thể giữ hướng riêng. Hiện tại nhà phát triển cũng có thể chọn không áp dụng.",
+            "Một số màn hình hệ thống giữ hướng riêng dù bạn chọn thế nào."
+          ]
+        },
+        {
+          "h": "Hãy thử những tùy chọn có sẵn này trước",
+          "p": [
+            "Cài đặt nhanh: tắt tự động xoay rồi xoay điện thoại. Trên nhiều điện thoại, một nút xoay nhỏ sẽ hiện ra, và một chạm sẽ xoay màn hình đúng lần đó.",
+            "Samsung Galaxy: trong Chế độ và Thói quen (Modes and Routines), tạo một thói quen với điều kiện là mở ứng dụng (App opened) và hành động là Màn hình > Hướng màn hình. Các bài hướng dẫn của BGR và Android Police có mô tả cách này. Chúng tôi chưa kiểm tra xem nó có xoay được ứng dụng chỉ làm cho hướng dọc hay không.",
+            "Máy tính bảng và điện thoại gập có trình đơn tỷ lệ khung hình của ứng dụng: một số thiết bị chạy Android 14 trở lên cho phép đặt ứng dụng thành toàn màn hình trong phần cài đặt. Cách này đổi hình dạng của ứng dụng chứ không đổi hướng màn hình, nhưng có thể bỏ được các dải đen hai bên."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với Rotate+",
+          "p": [],
+          "steps": [
+            "Cài Rotate+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
+            "Chạm “Ngang”, “Dọc” hoặc một chế độ khác. Chế độ này áp dụng ngay cho cả điện thoại.",
+            "Nếu chỉ cần cho một ứng dụng, hãy thêm quy tắc trong “Quy tắc ứng dụng”, cho phép “Dữ liệu sử dụng” hoặc “Hỗ trợ tiếp cận” khi được hỏi, rồi mở ứng dụng đó để kiểm tra."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Làm sao để ép hướng ngang trong ứng dụng chỉ chạy ở hướng dọc?",
+          "a": "Hãy dùng ứng dụng xoay màn hình có thể ghi đè hướng của chính ứng dụng đó, như Rotate+, Screen Orientation Control hoặc Screen Orientation & Rotation, rồi đặt ứng dụng đó sang hướng ngang. Cách này dùng được với hầu hết ứng dụng, nhưng bố cục có thể trông không đúng vì ứng dụng không được làm cho hướng ngang."
+        },
+        {
+          "q": "Vì sao ứng dụng xoay màn hình ngừng hoạt động trên máy tính bảng của tôi sau khi lên Android 16?",
+          "a": "Màn hình lớn chạy Android 16 trở lên bỏ qua yêu cầu mà hầu hết ứng dụng xoay màn hình sử dụng. Hãy xem ứng dụng của bạn có chế độ dùng cài đặt xoay của hệ thống không. Rotate+ tự chuyển sang cách đó, còn Screen Orientation & Rotation nói rằng bốn chế độ khóa của mình hoạt động theo cách này."
+        },
+        {
+          "q": "Ứng dụng miễn phí nào tốt nhất để đặt hướng xoay riêng cho từng ứng dụng?",
+          "a": "Nếu cần cho nhiều ứng dụng mà không tốn tiền, hãy thử Screen Orientation & Rotation hoặc Screen Orientation Control. Cả hai đều miễn phí, có quảng cáo. Rotate+ miễn phí cho một quy tắc ứng dụng và cần Pro nếu muốn thêm."
+        },
+        {
+          "q": "Có thể giữ màn hình ô tô luôn ở hướng ngang không?",
+          "a": "Thường là được. Hãy đặt hướng ngang cho cả thiết bị bằng một ứng dụng xoay màn hình và cho nó tự chạy khi thiết bị khởi động. Nếu vẫn có ứng dụng mở ra bị nghiêng, hãy thêm quy tắc cho ứng dụng đó. Các màn hình ô tô rất khác nhau, nên hãy thử với những ứng dụng bạn dùng khi xe đang đỗ."
+        }
+      ]
+    },
+    "compare-volume-booster-apps-android": {
+      "app": "volumebooster",
+      "updated": "2026-12-30",
+      "title": "So sánh 8 ứng dụng tăng âm lượng cho Android và những gì chúng thật sự làm được",
+      "desc": "So sánh Volume Booster GOODEV, EZ Booster, Music Volume EQ, Flat Equalizer, Precise Volume, Wavelet, VolumeBooster+ và Sound Amplifier của Google: mức tăng âm, bộ giới hạn, bộ cân bằng và quảng cáo.",
+      "intro": "Nếu vấn đề là video nhỏ tiếng hoặc loa điện thoại yếu, hãy chọn ứng dụng được làm để tăng âm. Volume Booster GOODEV giữ mọi thứ đơn giản, còn VolumeBooster+ có thêm bộ giới hạn và màu cảnh báo khi mức âm lên cao. Nếu chủ yếu muốn âm thanh hay hơn trong tai nghe, một bộ cân bằng như Wavelet hoặc Music Volume EQ hợp hơn. Nếu khó nghe rõ lời nói qua tai nghe, hãy thử Sound Amplifier miễn phí của Google trước. Không ứng dụng nào khiến loa phát to hơn mức phần cứng cho phép.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra VolumeBooster+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là trang ứng dụng không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Được làm để",
+              "Mức tối đa được nêu",
+              "Bộ giới hạn",
+              "Chi phí"
+            ],
+            "rows": [
+              [
+                "Sound Amplifier (Google)",
+                "Hơn 100 triệu",
+                "Nghe rõ lời nói và nội dung hơn, cần tai nghe",
+                "Không nêu",
+                "Không nêu",
+                "Miễn phí, không quảng cáo"
+              ],
+              [
+                "Volume Booster GOODEV",
+                "Hơn 50 triệu",
+                "Tăng âm đơn giản cho loa hoặc tai nghe",
+                "Không nêu",
+                "Không nêu",
+                "Miễn phí, có quảng cáo"
+              ],
+              [
+                "Volume Booster - Sound Booster (EZ Booster)",
+                "Hơn 50 triệu",
+                "Tăng âm với các mức một chạm và nút điều khiển nhạc",
+                "200%",
+                "Không nêu",
+                "Miễn phí có quảng cáo, có mua trong ứng dụng"
+              ],
+              [
+                "Music Volume EQ",
+                "Hơn 50 triệu",
+                "Bộ cân bằng 10 băng tần với hiệu ứng tăng độ lớn",
+                "Không nêu",
+                "Có",
+                "Miễn phí có quảng cáo, Premium theo thuê bao hoặc trả một lần"
+              ],
+              [
+                "Flat Equalizer",
+                "Hơn 10 triệu",
+                "Bộ cân bằng 10 băng tần với thanh trượt âm lượng",
+                "Không nêu",
+                "Không nêu",
+                "Miễn phí có quảng cáo, có mua trong ứng dụng"
+              ],
+              [
+                "Precise Volume 2.0",
+                "Hơn 5 triệu",
+                "Các nấc âm lượng nhỏ hơn, bộ cân bằng và tự động hóa",
+                "Không nêu",
+                "Có",
+                "Miễn phí có quảng cáo, Pro không cần thuê bao"
+              ],
+              [
+                "Wavelet",
+                "Hơn 5 triệu",
+                "Hiệu chỉnh tai nghe và bộ cân bằng",
+                "Trang ứng dụng không nói đến tăng âm lượng",
+                "Có",
+                "Miễn phí không quảng cáo, có mua trong ứng dụng"
+              ],
+              [
+                "VolumeBooster+ (của chúng tôi)",
+                "Hơn 10.000",
+                "Tăng âm với bộ giới hạn và màu an toàn",
+                "225% (+15 dB), toàn bộ dải ở bản Pro",
+                "Có, luôn bật",
+                "Miễn phí có quảng cáo, Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Chỉ cần to hơn, càng ít nút càng tốt: Volume Booster GOODEV. Trang ứng dụng cũng nói thẳng rằng một số người dùng đã báo hỏng loa và tai nghe, nên hãy tăng từ từ.",
+            "To hơn, có cảnh báo trước khi quá to: VolumeBooster+. Một chạm sẽ nâng âm lượng thiết bị rồi thêm mức tăng âm, và mức âm được ghi là An toàn, Thận trọng hoặc Nguy hiểm.",
+            "Chỉnh mức tăng âm khi đang mở video hoặc game: VolumeBooster+ có bảng nổi. EZ Booster có tiện ích và nút điều khiển trong thông báo.",
+            "Âm thanh tai nghe hay hơn chứ không chỉ to hơn: Wavelet, với hơn 5.000 cấu hình AutoEq, hoặc Music Volume EQ và Flat Equalizer nếu cần bộ cân bằng 10 băng tần.",
+            "Mỗi ứng dụng một preset âm thanh riêng: Music Volume EQ Premium, hoặc tính năng tự động hóa theo ứng dụng trong Precise Volume Pro.",
+            "Khoảng cách giữa hai nấc âm lượng quá lớn: Precise Volume.",
+            "Khó nghe rõ lời nói trong tai nghe: Sound Amplifier. Ứng dụng có thể giảm tiếng ồn và tăng những âm nhỏ, và cần có tai nghe."
+          ]
+        },
+        {
+          "h": "Ứng dụng tăng âm lượng làm được gì và không làm được gì",
+          "p": [
+            "Ứng dụng tăng âm làm tín hiệu âm thanh mạnh hơn trước khi tới loa. Nó không tăng công suất của chính chiếc loa. Bản ghi nhỏ tiếng, podcast và lời thoại được lợi nhiều nhất, vì chúng còn khoảng trống để tăng.",
+            "Âm thanh vốn đã to thì tăng thêm chẳng bao nhiêu. Hiệu ứng tăng độ lớn của chính Android nén mọi thứ vượt quá mức tối đa, nên nhạc to có thể nghe bẹt đi, thậm chí bị méo. Bộ giới hạn giữ các đỉnh âm trong tầm kiểm soát, nhưng không thể tạo ra độ lớn vượt quá mức điện thoại phát được.",
+            "Các con số phần trăm không theo một thang đo chung. 225% ở ứng dụng này chưa chắc to hơn 200% ở ứng dụng khác."
+          ]
+        },
+        {
+          "h": "Giữ gìn loa và thính giác của bạn",
+          "p": [
+            "Nếu nghe tiếng rè hoặc méo, hãy giảm mức ngay. Đó có thể là dấu hiệu loa đang bị ép quá sức.",
+            "Tổ chức Y tế Thế giới nói rằng bạn có thể nghe ở mức 80 dB tối đa 40 giờ một tuần, nhưng ở mức 90 dB chỉ khoảng bốn giờ. Tổ chức này cũng khuyên giữ âm lượng thiết bị không quá 60% mức tối đa. Khi dùng ứng dụng tăng âm với tai nghe, hãy dùng mức tăng nhỏ nhất đủ nghe và nghỉ giữa chừng."
+          ]
+        },
+        {
+          "h": "VolumeBooster+ còn thua kém ở đâu",
+          "p": [
+            "Lượt tải ít hơn các ứng dụng khác ở đây rất nhiều. Bản miễn phí có quảng cáo; toàn bộ dải 225% và mọi cấu hình tai nghe AutoEQ thuộc bản Pro. Bộ cân bằng có 5 băng tần, trong khi Music Volume EQ, Flat Equalizer và Precise Volume có 10. Wavelet có nhiều cấu hình tai nghe hơn. Ứng dụng không có preset riêng cho từng ứng dụng. Trên những điện thoại cần chế độ tương thích, một số ứng dụng video và trình duyệt không to hơn. Không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với VolumeBooster+",
+          "p": [],
+          "steps": [
+            "Cài VolumeBooster+ từ Google Play và chạm “Bắt đầu”. Âm lượng thiết bị tăng lên và tăng âm bật ở mức 150%.",
+            "Phát video hoặc bài hát trước đó quá nhỏ, rồi chọn mức thấp hơn hoặc cao hơn, đồng thời để ý các màu An toàn, Thận trọng và Nguy hiểm.",
+            "Nếu không to hơn, hãy mở phần trợ giúp có sẵn. Phần này kiểm tra âm lượng thiết bị và có thể chuyển sang chế độ tương thích."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng tăng âm lượng nào tốt nhất cho Android?",
+          "a": "Còn tùy vấn đề của bạn. Nếu chỉ cần tăng âm, Volume Booster GOODEV đơn giản và được nhiều người dùng. Nếu muốn tăng âm có bộ giới hạn, màu an toàn và bảng nổi, hãy chọn VolumeBooster+. Nếu cần chất lượng âm thanh tai nghe, hãy chọn Wavelet hoặc Music Volume EQ."
+        },
+        {
+          "q": "Ứng dụng tăng âm lượng có làm hỏng loa điện thoại hay hại tai không?",
+          "a": "Có, âm thanh rất to có thể gây hại cho cả hai. Hãy tăng từng bước nhỏ, giảm ngay khi âm thanh bị méo, và tránh nghe lâu ở âm lượng lớn bằng tai nghe. Bộ giới hạn giúp giảm méo tiếng, nhưng không khiến mức âm lớn trở nên an toàn cho tai bạn."
+        },
+        {
+          "q": "Làm sao để điện thoại Android to hơn mà không cần ứng dụng?",
+          "a": "Hãy tăng âm lượng phương tiện khi đang phát nội dung, và kiểm tra xem có gì che loa không. Với tai nghe Bluetooth, hãy tăng cả âm lượng trên tai nghe. Trên điện thoại Samsung khi dùng tai nghe, hãy xem Cài đặt > Âm thanh và rung > Âm lượng > Tùy chọn khác > Giới hạn âm lượng phương tiện."
+        },
+        {
+          "q": "Ứng dụng tăng âm lượng có làm cuộc gọi to hơn không?",
+          "a": "Đừng trông chờ vào điều đó. Các ứng dụng này được làm cho nhạc, video và trò chơi, và trang của GOODEV nói rằng ứng dụng không dành cho cuộc gọi. Thay vào đó, hãy tăng âm lượng cuộc gọi bằng nút âm lượng trong lúc gọi."
+        }
+      ]
+    },
+    "compare-floating-calculator-apps-android": {
+      "app": "floatcalc",
+      "updated": "2026-12-30",
+      "title": "So sánh 8 ứng dụng máy tính nổi cho Android: bộ chuyển đổi, quảng cáo và tùy chọn có sẵn",
+      "desc": "So sánh FloatCalc+, MiniCalculator, QuickCalc, FloatCalculator, Floating Apps và ba ứng dụng khác: ứng dụng nào đổi được tiền tệ, ứng dụng nào không có quảng cáo, và khi nào cửa sổ bật lên có sẵn của điện thoại là đủ.",
+      "intro": "Cả tám ứng dụng đều giữ máy tính ở trên ứng dụng bạn đang dùng. Nếu muốn đổi giá và đơn vị trong cùng một cửa sổ, hãy chọn FloatCalc+ hoặc FloatCalculator. Nếu muốn máy tính hoàn toàn miễn phí, không quảng cáo, hãy chọn Floating Calculator: Popup. Nếu cần hàm khoa học, hãy chọn QuickCalc, và nếu muốn tự thiết kế bàn phím, hãy chọn MiniCalculator. Nếu chỉ thỉnh thoảng mới cần, hãy thử chế độ xem pop-up trên điện thoại Samsung hoặc bong bóng ứng dụng trên Android 17 trước. Cả hai đều không cần cài thêm ứng dụng.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatCalc+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là trang ứng dụng không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Điểm nổi bật",
+              "Bộ chuyển đổi",
+              "Quảng cáo",
+              "Bản trả phí"
+            ],
+            "rows": [
+              [
+                "Floating Apps (multitasking)",
+                "Hơn 10 triệu",
+                "Máy tính trong bộ 41 ứng dụng nổi nhỏ",
+                "Không nêu",
+                "Có",
+                "Bản đầy đủ là ứng dụng riêng"
+              ],
+              [
+                "Calculator - Floating Widget",
+                "Hơn 1 triệu",
+                "Phím thuế, giảm giá và bộ nhớ, lịch sử, tiện ích nổi",
+                "Không nêu",
+                "Có",
+                "Tiện ích bổ sung để bỏ quảng cáo"
+              ],
+              [
+                "Floating Calculator (AptApps)",
+                "Hơn 100.000",
+                "Nhỏ và đơn giản, đổi được kích thước; cập nhật lần cuối năm 2019",
+                "Không nêu",
+                "Không",
+                "Không có"
+              ],
+              [
+                "MiniCalculator: Floating Popup",
+                "Hơn 10.000",
+                "Tự thiết kế bàn phím, chế độ băng giấy, chụm để đổi kích thước",
+                "Đơn vị, 8 danh mục",
+                "Có",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "FloatCalc+ (của chúng tôi)",
+                "Hơn 1.000",
+                "Máy tính, đơn vị và tiền tệ trong một cửa sổ; bắt đầu từ con số bạn chọn",
+                "Đơn vị và hơn 30 loại tiền tệ",
+                "Có, ở bản miễn phí",
+                "Pro, theo thuê bao hoặc trả một lần"
+              ],
+              [
+                "Floating Calculator: Popup (Ounce Works)",
+                "Hơn 1.000",
+                "So sánh đơn giá của 2 đến 4 sản phẩm",
+                "Không nêu",
+                "Không",
+                "Không có, mọi tính năng đều miễn phí"
+              ],
+              [
+                "QuickCalc: Floating Calculator",
+                "500+",
+                "Máy tính cơ bản, mua sắm và khoa học, mở nhiều cái cùng lúc",
+                "Không nêu",
+                "Có, nhưng không hiện trên máy tính nổi",
+                "Không có"
+              ],
+              [
+                "FloatCalculator (Morrowware)",
+                "100+",
+                "Máy tính có bộ chuyển đổi, lịch sử và ghi chú",
+                "Đơn vị, tiền tệ và múi giờ",
+                "Không",
+                "Pro, theo thuê bao hoặc trả một lần"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Xem giá bằng tiền tệ khác khi mua sắm hoặc đặt chỗ: FloatCalc+ hoặc FloatCalculator. Với FloatCalculator, bản miễn phí dùng các cặp đặt sẵn và bản Pro cho bạn tự chọn. Với FloatCalc+, một số loại tiền tệ và danh mục đơn vị thuộc bản Pro.",
+            "Con số đã có sẵn trên màn hình: FloatCalc+. Chọn con số trong ứng dụng khác, chạm “Tính bằng FloatCalc+”, và máy tính mở ra với con số đó.",
+            "Gói nào rẻ hơn: Floating Calculator: Popup so sánh tối đa bốn sản phẩm theo đơn giá.",
+            "Hoàn toàn không quảng cáo: Floating Calculator: Popup, FloatCalculator hoặc máy tính của AptApps.",
+            "Sin, logarit và lũy thừa: QuickCalc.",
+            "Màu sắc, ảnh nền và cách xếp phím của riêng bạn: MiniCalculator, hoặc QuickCalc nếu chỉ cần xếp phím.",
+            "Có thêm ghi chú, trình duyệt và trình xem PDF trong cửa sổ nổi: Floating Apps."
+          ]
+        },
+        {
+          "h": "Hãy thử cách có sẵn trước",
+          "p": [
+            "Samsung Galaxy: mở Ứng dụng gần đây, chạm vào biểu tượng của ứng dụng Máy tính và chọn mở ở chế độ xem pop-up (“Open in pop-up view”). Bạn có thể di chuyển và đổi kích thước cửa sổ.",
+            "Android 17: chạm và giữ biểu tượng Máy tính rồi chọn tùy chọn mở dưới dạng bong bóng. Google nói bản cập nhật đến các thiết bị vào những thời điểm khác nhau. Bong bóng thu lại thành biểu tượng nhỏ khi bạn chạm ra ngoài, nên mỗi lần tính bạn phải mở lại.",
+            "Ứng dụng máy tính nổi đáng cài khi bạn phải chuyển qua chuyển lại nhiều, vì cửa sổ của nó vẫn mở trong lúc bạn cuộn và chạm ở ứng dụng bên dưới."
+          ]
+        },
+        {
+          "h": "FloatCalc+ còn thua kém ở đâu",
+          "p": [
+            "Bản miễn phí có quảng cáo; một số loại tiền tệ, danh mục đơn vị, giao diện và toàn bộ lịch sử thuộc bản Pro. Ứng dụng không có hàm khoa học như sin hay logarit, không so sánh đơn giá, và mỗi lần chỉ hiện một máy tính. Tỷ giá là tỷ giá tham chiếu hằng ngày của Ngân hàng Trung ương châu Âu, không phải tỷ giá thị trường trực tiếp. Không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatCalc+",
+          "p": [],
+          "steps": [
+            "Cài FloatCalc+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
+            "Bật máy tính nổi trong ứng dụng, hoặc từ ô Cài đặt nhanh hay tiện ích màn hình chính, rồi kéo nó tới chỗ không che phần bạn cần.",
+            "Khi cần chỗ trống, chạm ⌄ để thu gọn thành biểu tượng, hoặc thành thẻ tiêu đề hiện kết quả hiện tại."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng máy tính nổi nào tốt nhất cho Android?",
+          "a": "Hãy chọn theo thứ bạn cần tính. FloatCalc+ và FloatCalculator có bộ đổi đơn vị và tiền tệ trong cùng ứng dụng, Floating Calculator: Popup miễn phí, không quảng cáo và so sánh được giá, còn QuickCalc có hàm khoa học."
+        },
+        {
+          "q": "Có thể giữ máy tính trên các ứng dụng khác trên điện thoại Samsung mà không cài gì không?",
+          "a": "Có. Mở Máy tính, vào Ứng dụng gần đây, chạm vào biểu tượng của nó và chọn mở ở chế độ xem pop-up (“Open in pop-up view”). Cửa sổ có thể di chuyển và đổi kích thước. Chỉ cần cài ứng dụng nếu bạn muốn có bộ chuyển đổi, lịch sử hoặc cửa sổ mở ra từ phần chữ bạn chọn."
+        },
+        {
+          "q": "Có máy tính nổi nào không có quảng cáo không?",
+          "a": "Có. Google Play không ghi nhãn quảng cáo cho Floating Calculator: Popup, FloatCalculator và máy tính của AptApps. QuickCalc có quảng cáo nhưng nói rằng không hiện trên máy tính nổi. FloatCalc+ bỏ quảng cáo ở bản Pro."
+        },
+        {
+          "q": "Vì sao máy tính nổi của tôi không hiện trên một ứng dụng?",
+          "a": "Trước hết hãy kiểm tra quyền “Hiển thị trên các ứng dụng khác” trong cài đặt điện thoại. Nếu nó hiện được trên các ứng dụng khác, có thể ứng dụng bạn đang mở đang ẩn các lớp nổi. Từ Android 12, một ứng dụng có thể làm vậy trên màn hình của chính nó vì lý do bảo mật, chẳng hạn ở chỗ bạn nhập thông tin thanh toán."
+        }
+      ]
+    },
+    "compare-teleprompter-apps-android": {
+      "app": "floatprompter",
+      "updated": "2026-12-30",
+      "title": "So sánh 8 ứng dụng máy nhắc chữ cho Android: cửa sổ nổi, quay video và cuộn theo giọng nói",
+      "desc": "So sánh Elegant Teleprompter, BIGVU, Teleprompter for Video, Nano, Floaty, FloatPrompter+ và các ứng dụng khác: ứng dụng nào nổi trên app camera, ứng dụng nào quay video, và ứng dụng nào cuộn theo giọng nói.",
+      "intro": "Trước hết, hãy quyết định bạn sẽ dùng camera nào. Nếu muốn giữ ứng dụng camera của điện thoại, TikTok hay ứng dụng livestream, bạn cần máy nhắc chữ nổi được: Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty và FloatPrompter+ đều làm được. Nếu muốn quay, thêm phụ đề và chỉnh sửa ở cùng một nơi, BIGVU hoặc Teleprompter for Video hợp hơn. Nếu muốn chữ cuộn theo lời bạn nói, hãy xem Teleprompter.com, Teleprompter: Vlog & Scripts hoặc FloatPrompter+, và đọc phần lưu ý về micro bên dưới trước.",
+      "sections": [
+        {
+          "h": "Ai viết bài này",
+          "p": [
+            "Chúng tôi làm ra FloatPrompter+, một trong các ứng dụng dưới đây. Thông tin về các ứng dụng khác lấy từ trang Google Play của họ, riêng Teleprompter.com lấy thêm từ trang web, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo lượt tải, không theo ý thích của chúng tôi."
+          ]
+        },
+        {
+          "h": "So sánh nhanh",
+          "p": [],
+          "table": {
+            "head": [
+              "Ứng dụng",
+              "Lượt tải xuống",
+              "Nổi trên ứng dụng khác",
+              "Quay video",
+              "Cuộn theo giọng nói",
+              "Quảng cáo",
+              "Bản trả phí"
+            ],
+            "rows": [
+              [
+                "Elegant Teleprompter",
+                "Hơn 5 triệu",
+                "Có",
+                "Không nêu",
+                "Không nêu",
+                "Có",
+                "Ứng dụng pro riêng"
+              ],
+              [
+                "BIGVU",
+                "Hơn 5 triệu",
+                "“Floating teleprompter”, không nhắc đến ứng dụng khác",
+                "Có, kèm phụ đề và chỉnh sửa",
+                "Có nhắc tên, không có chi tiết",
+                "Không",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "Teleprompter for Video",
+                "Hơn 1 triệu",
+                "Có, ở bản Premium",
+                "Có, kèm phụ đề và chỉnh sửa",
+                "Không nêu",
+                "Không",
+                "Đăng ký thuê bao"
+              ],
+              [
+                "Teleprompter: Vlog & Scripts",
+                "Hơn 1 triệu",
+                "Có",
+                "Có, full HD",
+                "Có, chạy và dừng theo lời bạn nói",
+                "Không",
+                "Mua trong ứng dụng"
+              ],
+              [
+                "Teleprompter.com",
+                "Hơn 500.000",
+                "Không nêu",
+                "Có",
+                "Có",
+                "Không",
+                "Pro theo thuê bao"
+              ],
+              [
+                "Nano Teleprompter",
+                "Hơn 50.000",
+                "Có",
+                "Dùng ứng dụng camera của bạn",
+                "Không nêu",
+                "Không",
+                "Trả một lần, không có bản miễn phí"
+              ],
+              [
+                "Floaty",
+                "Hơn 1.000",
+                "Có",
+                "Dùng ứng dụng camera của bạn",
+                "Không nêu",
+                "Không",
+                "Đăng ký hoặc mua một lần"
+              ],
+              [
+                "FloatPrompter+ (của chúng tôi)",
+                "500+",
+                "Có",
+                "Có, 1080p",
+                "Có, ở bản Pro, trên Android 13 trở lên",
+                "Có, nhưng không hiện trên máy nhắc chữ hay màn hình quay",
+                "Pro, theo thuê bao hoặc trả một lần"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ứng dụng nào hợp với bạn",
+          "p": [
+            "Ứng dụng camera của bạn với đầy đủ cài đặt: Nano Teleprompter, Floaty, FloatPrompter+ hoặc Elegant Teleprompter. Cho kịch bản nổi lên rồi quay như bình thường.",
+            "Livestream: bất kỳ ứng dụng nào nổi được. Đặt cửa sổ trên ứng dụng livestream, ngay dưới ống kính.",
+            "Thêm phụ đề và chỉnh sửa sau khi quay: BIGVU hoặc Teleprompter for Video. FloatPrompter+ có thể thêm phụ đề vào video quay trong ứng dụng ở bản Pro, nhưng không có trình chỉnh sửa.",
+            "Kịch bản viết trên PC: Nano Teleprompter đồng bộ hai chiều với Google Drive. Teleprompter: Vlog & Scripts và Teleprompter.com đồng bộ giữa các thiết bị của bạn.",
+            "Ghi chú dạng PDF, Word hoặc PowerPoint: FloatPrompter+ nhập được cả ba. Elegant Teleprompter chỉ mở tệp .txt ở bản miễn phí.",
+            "Kịch bản dài mà không trả tiền: hãy xem giới hạn trước. Teleprompter for Video miễn phí cho kịch bản tối đa 750 ký tự, còn Floaty tối đa 1.001 ký tự. FloatPrompter+ không giới hạn độ dài kịch bản ở bản miễn phí.",
+            "Kính nhắc chữ: Elegant Teleprompter, Teleprompter for Video, Teleprompter: Vlog & Scripts, Teleprompter.com, Nano Teleprompter và FloatPrompter+ đều lật gương được chữ."
+          ]
+        },
+        {
+          "h": "Vì sao cuộn theo giọng nói có thể dừng khi nổi trên ứng dụng camera khác",
+          "p": [
+            "Android không cho hai ứng dụng thông thường dùng micro cùng lúc, và ứng dụng đang quay video được ưu tiên. Khi ứng dụng camera đang quay, máy nhắc chữ nổi trên nó thường chỉ nghe thấy im lặng. Đây là quy tắc của Android, không phải lỗi của riêng ứng dụng nào.",
+            "Nếu muốn chữ chạy theo giọng nói, hãy quay ngay trong ứng dụng nhắc chữ. Nếu muốn giữ ứng dụng camera của mình, hãy dùng tốc độ cuộn đều. Dù trang ứng dụng hứa gì, hãy quay thử một đoạn ngắn bằng chính điện thoại của bạn trước cảnh quay quan trọng."
+          ]
+        },
+        {
+          "h": "FloatPrompter+ còn thua kém ở đâu",
+          "p": [
+            "Đây là ứng dụng có ít lượt tải nhất trong số này. “Theo giọng nói” thuộc bản Pro và hoạt động ở chế độ toàn màn hình và khi quay trong ứng dụng, không hoạt động khi nổi trên ứng dụng camera khác. Video quay ở bản miễn phí có hình mờ. Quay trong ứng dụng tối đa 1080p, không có trình chỉnh sửa video và không đồng bộ giữa các thiết bị, chỉ có tệp sao lưu. Không nhập được tệp .doc cũ và PDF quét. Không có phiên bản cho iPhone."
+          ]
+        },
+        {
+          "h": "Cách bắt đầu với FloatPrompter+",
+          "p": [],
+          "steps": [
+            "Cài FloatPrompter+ từ Google Play và cho phép “Hiển thị trên các ứng dụng khác”.",
+            "Viết hoặc dán kịch bản, hoặc nhập tệp PDF, Word, PowerPoint hay tệp văn bản.",
+            "Chạm “Cho nổi”, mở ứng dụng camera, kéo cửa sổ tới ngay dưới ống kính rồi nhấn phát."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng máy nhắc chữ nào tốt nhất cho Android và dùng được trên app camera?",
+          "a": "Trong tám ứng dụng này, Elegant Teleprompter, Teleprompter: Vlog & Scripts, Nano Teleprompter, Floaty và FloatPrompter+ nổi được trên ứng dụng khác, còn Teleprompter for Video làm được ở bản Premium. Hãy chọn Nano nếu cần đồng bộ Google Drive, Floaty nếu muốn ứng dụng nhỏ gọn không quảng cáo, và FloatPrompter+ nếu muốn nhập tệp và được chọn giữa cho nổi và quay trong ứng dụng."
+        },
+        {
+          "q": "Có ứng dụng máy nhắc chữ nào cuộn theo lời tôi nói không?",
+          "a": "Có. Teleprompter.com, Teleprompter: Vlog & Scripts và FloatPrompter+ có tính năng này. Trong FloatPrompter+, tính năng có tên “Theo giọng nói”. Nó cần Android 13 trở lên và hoạt động ở chế độ toàn màn hình hoặc khi bạn quay trong ứng dụng."
+        },
+        {
+          "q": "Có thể dùng máy nhắc chữ khi livestream trên TikTok hoặc Instagram không?",
+          "a": "Có, với ứng dụng nổi được trên ứng dụng khác. Người xem thấy những gì camera thấy, không thấy cửa sổ trên màn hình của bạn. Nếu bạn chia sẻ hoặc quay chính màn hình thì khác."
+        },
+        {
+          "q": "Có ứng dụng máy nhắc chữ miễn phí nào cho kịch bản dài không?",
+          "a": "FloatPrompter+ không giới hạn độ dài ở bản miễn phí, bản này có quảng cáo ở ngoài màn hình nhắc chữ. Elegant Teleprompter cũng miễn phí, có quảng cáo, và trang ứng dụng không nhắc đến giới hạn độ dài. Teleprompter for Video và Floaty giới hạn độ dài kịch bản miễn phí."
         }
       ]
     }

@@ -63,8 +63,8 @@
   "headline": "안드로이드 앱별로 화면 회전 고정하는 법 (루팅 없이)",
   "description": "안드로이드 자동 회전은 휴대폰 전체에 스위치 하나뿐이고, 아예 돌지 않는 앱도 있습니다. 루팅 없이 동영상은 가로로, 채팅은 세로로 앱마다 따로 두는 법을 정리했습니다.",
   "inLanguage": "ko",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/ko/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "세로만 지원하는 앱도 가로로 강제할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "대부분 됩니다. Rotate+가 바로 그걸 위한 앱입니다. 루팅 없이, 보이지 않는 1픽셀 창으로 고른 방향을 지킵니다. 앱이 화면을 다시 돌려 놓으면 방향 지키기가 고른 방향으로 되돌리고, 계속 버티면 Rotate+가 더 시도하지 않아 화면이 반복해서 돌지 않습니다."
+        "text": "대부분 됩니다. Rotate+가 바로 그걸 위한 앱입니다. 루팅 없이, 보이지 않는 1픽셀 창으로 고른 방향을 지킵니다. 세로 전용으로 만든 앱은 늘어나거나 잘려 보일 수 있습니다. 앱이 화면을 다시 돌려 놓으면 방향 지키기가 고른 방향으로 되돌리고, 계속 버티면 Rotate+가 더 시도하지 않아 화면이 반복해서 돌지 않습니다."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Rotate+는 왜 접근성 권한을 요청하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "앱별 규칙을 위해 지금 화면에 떠 있는 앱이 무엇인지 알아내고, 보이지 않는 1픽셀 창으로 고른 방향을 지키는 데만 씁니다. Rotate+는 화면 내용, 글자, 비밀번호를 절대 읽지 않습니다. 사용 기록 접근으로 대신할 수도 있고, 어디로도 아무것도 전송하지 않습니다."
+        "text": "앱별 규칙을 위해 지금 화면에 떠 있는 앱이 무엇인지 알아내고, 보이지 않는 1픽셀 창으로 고른 방향을 지키는 데만 씁니다. Rotate+는 화면 내용, 글자, 비밀번호를 절대 읽지 않습니다. 사용 기록 접근으로 대신할 수도 있습니다."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/ko/guides/">가이드</a>
       </nav>
       <h1>안드로이드 앱별로 화면 회전 고정하는 법 (루팅 없이)</h1>
-      <p class="guide-meta">업데이트 <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">업데이트 <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>안드로이드만으로 할 수 있는 것</h2>
         <p>빠른 설정의 '자동 회전'은 휴대폰을 돌리는 대로 화면을 돌리는데, 모든 앱에 한꺼번에 적용됩니다. 끄면 화면이 그대로 있고, 많은 휴대폰에서는 이때 휴대폰을 돌리면 내비게이션 바에 작은 회전 버튼이 나타나 그 한 번만 돌릴 수 있습니다.</p>
-        <p>안드로이드가 못 하는 것은 앱마다 다른 방향을 기억하는 일입니다. 또 세로 전용으로 만든 앱은 설정이 어떻든 세로로 남습니다.</p>
+        <p>안드로이드 자체에는 앱마다 다른 방향을 기억하는 설정이 없습니다. 삼성 갤럭시에서는 모드 및 루틴의 루틴으로 앱이 열릴 때 화면 방향을 바꿀 수 있습니다. 휴대폰에서 세로 전용으로 만든 앱은 자동 회전을 켜도 세로로 남습니다.</p>
 
         <h2>안드로이드 16 태블릿과 큰 화면</h2>
-        <p>안드로이드 16에서는 태블릿 같은 큰 화면이 앱의 일반 회전 요청을 무시합니다. 회전 앱이 보통 방향을 강제할 때 쓰는 바로 그 요청입니다. Rotate+는 이를 감지해 시스템 회전 설정 방식으로 알아서 바꾸므로, 큰 화면에서도 계속 동작합니다.</p>
+        <p>안드로이드 16부터는 태블릿이나 펼친 폴더블 같은 큰 화면이 앱의 일반 회전 요청을 무시합니다. 회전 앱이 보통 방향을 강제할 때 쓰는 바로 그 요청입니다. Rotate+는 이를 감지해 시스템 회전 설정 방식으로 알아서 바꾸므로, 큰 화면에서도 계속 동작합니다. 이런 화면에서는 세로로만 있던 앱도 저절로 도는 경우가 많지만, 게임은 자기 방향을 그대로 지킬 수 있습니다.</p>
 
         <h2>Rotate+로 설정하기</h2>
-        <p>Rotate+(저희 앱)는 휴대폰 전체나 앱마다 화면 방향을 한 번 눌러 고정합니다. 루팅이 필요 없습니다.</p>
+        <p>Rotate+(저희 앱)는 휴대폰 전체나 앱마다 화면 방향을 한 번 눌러 고정합니다. 루팅이 필요 없습니다. 무료판에는 앱별 규칙 1개가 들어 있고, Pro에는 개수 제한이 없습니다.</p>
         <ol class="guide-steps">
           <li>Google Play에서 Rotate+를 설치하고 실행한 뒤, 요청이 나오면 '다른 앱 위에 표시'를 허용합니다.</li>
           <li>모드를 하나 누릅니다. 자동, 세로, 가로, 거꾸로 세로, 거꾸로 가로, 지금 방향 고정 중에서 고르면 휴대폰 전체에 바로 적용됩니다.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>앱이 화면을 다시 돌려 놓을 때</h2>
-        <p>어떤 앱은 자기 방향을 다시 정해 버립니다. 방향 지키기가 고른 방향으로 되돌리고, 계속 버티는 앱과는 더 싸우지 않아 화면이 반복해서 돌지 않습니다.</p>
-        <p>잠깐만 필요할 때는 이 앱만 돌리기가 보고 있는 앱만 반대 방향으로 돌렸다가, 다른 앱으로 가거나 화면을 끄면 저절로 풀립니다. 빠른 설정 타일 2개, 홈 화면 위젯, 앱 바로가기로 언제든 한 번에 조작할 수 있습니다.</p>
+        <p>어떤 앱은 자기 방향을 다시 정해 버립니다. 방향 지키기가 고른 방향으로 되돌리고, 계속 버티는 앱과는 더 싸우지 않아 화면이 반복해서 돌지 않습니다. 기기에서 화면이 아예 돌지 않으면 Rotate+가 알려 주고, [바꾸기] 버튼으로 회전 방식을 바꿀 수 있습니다.</p>
+        <p>잠깐만 필요할 때는 이 앱만 돌리기가 보고 있는 앱만 반대 방향으로 돌렸다가, 다른 앱으로 가거나 화면을 끄면 저절로 풀립니다. Pro에서는 빠른 설정 타일 2개, 홈 화면 위젯, 앱 바로가기로 언제든 한 번에 조작할 수 있습니다.</p>
 
         <h2>조건과 플로팅 버튼</h2>
-        <p>Rotate+는 앱 규칙을 필요한 만큼 만들 수 있고, 충전 중·이어폰 연결·블루투스 기기·차량·책상 거치대·통화 중·정한 시간대에 방향을 알아서 바꾸는 조건과 다른 앱 위에 뜨는 플로팅 회전 버튼도 있습니다.</p>
+        <p>Pro에서는 앱별 규칙을 필요한 만큼 만들 수 있고, 게임이나 동영상 앱 전체에 쓰는 카테고리 규칙, 충전 중·이어폰 연결·블루투스 기기·차량이나 책상 거치대·통화 중·정한 시간대·폴더블을 접거나 펼 때 방향을 알아서 바꾸는 조건, 다른 앱 위에 뜨는 플로팅 회전 버튼도 쓸 수 있습니다.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">자주 묻는 질문</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">세로만 지원하는 앱도 가로로 강제할 수 있나요?</p><p class="faq-a">대부분 됩니다. Rotate+가 바로 그걸 위한 앱입니다. 루팅 없이, 보이지 않는 1픽셀 창으로 고른 방향을 지킵니다. 앱이 화면을 다시 돌려 놓으면 방향 지키기가 고른 방향으로 되돌리고, 계속 버티면 Rotate+가 더 시도하지 않아 화면이 반복해서 돌지 않습니다.</p></div>
+        <div class="faq-item"><p class="faq-q">세로만 지원하는 앱도 가로로 강제할 수 있나요?</p><p class="faq-a">대부분 됩니다. Rotate+가 바로 그걸 위한 앱입니다. 루팅 없이, 보이지 않는 1픽셀 창으로 고른 방향을 지킵니다. 세로 전용으로 만든 앱은 늘어나거나 잘려 보일 수 있습니다. 앱이 화면을 다시 돌려 놓으면 방향 지키기가 고른 방향으로 되돌리고, 계속 버티면 Rotate+가 더 시도하지 않아 화면이 반복해서 돌지 않습니다.</p></div>
         <div class="faq-item"><p class="faq-q">루팅이 필요한가요?</p><p class="faq-a">아니요. Rotate+는 루팅 없이 동작합니다. 앱의 일반 회전 요청을 무시하는 안드로이드 16 큰 화면에서는 시스템 회전 설정 방식으로 알아서 바꿉니다.</p></div>
-        <div class="faq-item"><p class="faq-q">Rotate+는 왜 접근성 권한을 요청하나요?</p><p class="faq-a">앱별 규칙을 위해 지금 화면에 떠 있는 앱이 무엇인지 알아내고, 보이지 않는 1픽셀 창으로 고른 방향을 지키는 데만 씁니다. Rotate+는 화면 내용, 글자, 비밀번호를 절대 읽지 않습니다. 사용 기록 접근으로 대신할 수도 있고, 어디로도 아무것도 전송하지 않습니다.</p></div>
+        <div class="faq-item"><p class="faq-q">Rotate+는 왜 접근성 권한을 요청하나요?</p><p class="faq-a">앱별 규칙을 위해 지금 화면에 떠 있는 앱이 무엇인지 알아내고, 보이지 않는 1픽셀 창으로 고른 방향을 지키는 데만 씁니다. Rotate+는 화면 내용, 글자, 비밀번호를 절대 읽지 않습니다. 사용 기록 접근으로 대신할 수도 있습니다.</p></div>
         <div class="faq-item"><p class="faq-q">모든 화면에서 동작하나요?</p><p class="faq-a">전부는 아닙니다. Samsung 휴대폰의 일부 설정 화면처럼 몇몇 시스템 화면은 고른 방향을 따르지 않을 수 있습니다. 그 화면에서 나오면 바로 돌아옵니다.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/ko/guides/compare-clipboard-managers-android.html">안드로이드 클립보드 관리 앱 6가지 비교: 무료 제한과 PC 동기화</a></li>
         <li><a href="/ko/guides/compare-reading-ruler-apps-android.html">안드로이드 읽기 자 앱 5가지 비교: 다른 앱 위 표시, 광고, 유료판</a></li>
         <li><a href="/ko/guides/compare-reading-rulers-windows.html">윈도우 읽기 자 7가지 비교: 모든 프로그램 위에서 쓰는 도구</a></li>
+        <li><a href="/ko/guides/compare-floating-timer-apps-android.html">안드로이드 플로팅 타이머 앱 7가지 비교: 동시에 몇 개, 광고, 유료판</a></li>
+        <li><a href="/ko/guides/compare-always-on-top-timers-windows.html">윈도우 항상 위 타이머 7가지 비교: 시계 앱부터 떠 있는 카드까지</a></li>
+        <li><a href="/ko/guides/compare-crypto-ticker-apps-android.html">안드로이드 코인 시세 띄우기 앱 7가지 비교: 플로팅 티커, 위젯, 가격 알림</a></li>
+        <li><a href="/ko/guides/compare-crypto-tickers-windows.html">윈도우 코인 시세 프로그램 6가지 비교: 화면에 시세를 계속 띄우는 방법</a></li>
+        <li><a href="/ko/guides/compare-photo-redaction-apps-android.html">안드로이드 사진 개인정보 가리기 앱 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-redaction-tools-windows.html">윈도우에서 캡처·PDF 개인정보 가리는 도구 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-floating-browsers-android.html">안드로이드 플로팅 브라우저 앱 7가지 비교: 휴대폰 기본 기능까지</a></li>
+        <li><a href="/ko/guides/compare-always-on-top-browsers-windows.html">윈도우에서 웹 페이지를 항상 위에 띄우는 방법 7가지 비교</a></li>
+        <li><a href="/ko/guides/compare-autostart-apps-android.html">안드로이드를 켤 때 앱을 자동으로 여는 앱 7가지 비교: 휴대폰, 차량 화면, 키오스크</a></li>
+        <li><a href="/ko/guides/compare-screen-rotation-apps-android.html">안드로이드 화면 회전 앱 6가지 비교: 앱별 규칙과 안드로이드 16 태블릿</a></li>
+        <li><a href="/ko/guides/compare-volume-booster-apps-android.html">안드로이드 볼륨 부스터 앱 8가지 비교: 실제로 어디까지 커지나</a></li>
+        <li><a href="/ko/guides/compare-floating-calculator-apps-android.html">안드로이드 플로팅 계산기 앱 8가지 비교: 환율·단위 변환, 광고, 기본 기능</a></li>
+        <li><a href="/ko/guides/compare-teleprompter-apps-android.html">안드로이드 텔레프롬프터 앱 8가지 비교: 카메라 위에 띄우기, 녹화, 음성 스크롤</a></li>
       </ul>
     </div>
   </section>

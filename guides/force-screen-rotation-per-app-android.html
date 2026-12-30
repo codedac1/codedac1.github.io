@@ -64,8 +64,8 @@
   "headline": "How to force screen rotation per app on Android (no root)",
   "description": "Android's auto-rotate is one switch for the whole phone, and some apps refuse to turn. Here is how to keep videos in landscape and chat in portrait, app by app, without root.",
   "inLanguage": "en",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -121,7 +121,7 @@
       "name": "Can I force landscape in an app that only supports portrait?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually, yes — that is what Rotate+ is for. It holds your chosen orientation with an invisible 1-pixel window, without root. If the app turns the screen back, Keep orientation puts your choice back; if it keeps fighting, Rotate+ stops trying so the screen does not loop."
+        "text": "Usually, yes — that is what Rotate+ is for. It holds your chosen orientation with an invisible 1-pixel window, without root. The app may look stretched or cut off if it was made only for portrait. If the app turns the screen back, Keep orientation puts your choice back; if it keeps fighting, Rotate+ stops trying so the screen does not loop."
       }
     },
     {
@@ -137,7 +137,7 @@
       "name": "Why does Rotate+ ask for Accessibility?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only to know which app is on screen, for per-app rules, and to hold your chosen orientation with an invisible 1-pixel window. Rotate+ never reads screen content, text or passwords. You can use Usage access instead, and nothing is sent anywhere."
+        "text": "Only to know which app is on screen, for per-app rules, and to hold your chosen orientation with an invisible 1-pixel window. Rotate+ never reads screen content, text or passwords. You can use Usage access instead."
       }
     },
     {
@@ -211,7 +211,7 @@
         <a href="/guides/">Guides</a>
       </nav>
       <h1>How to force screen rotation per app on Android (no root)</h1>
-      <p class="guide-meta">Updated <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Updated <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -222,13 +222,13 @@
 
         <h2>What Android can do on its own</h2>
         <p>Auto-rotate in Quick Settings turns the screen with the phone, for every app at once. With it off, the screen stays put; on many phones a small rotate button then appears in the navigation bar when you turn the phone, so you can rotate just that once.</p>
-        <p>What Android cannot do is remember a different orientation for each app, and an app made for portrait only stays in portrait whatever the setting says.</p>
+        <p>Android itself has no setting that remembers a different orientation for each app. On Samsung Galaxy phones, a routine in Modes and Routines can change the screen orientation when an app opens. On phones, an app made for portrait only stays in portrait even with auto-rotate on.</p>
 
         <h2>Android 16 tablets and large screens</h2>
-        <p>On Android 16, large screens such as tablets ignore the usual app rotation request — the same request a rotation app normally uses to force an orientation. Rotate+ detects this and switches to the system rotation setting automatically, so it keeps working there.</p>
+        <p>On Android 16 and later, large screens such as tablets and unfolded foldables ignore the usual app rotation request — the same request a rotation app normally uses to force an orientation. Rotate+ detects this and switches to the system rotation setting automatically, so it keeps working there. Many apps that used to stay in portrait now turn by themselves on these screens, but games can still keep their own orientation.</p>
 
         <h2>Set it up with Rotate+</h2>
-        <p>Rotate+ (our app) forces the screen orientation for the whole phone or for each app, with one tap and no root.</p>
+        <p>Rotate+ (our app) forces the screen orientation for the whole phone or for each app, with one tap and no root. The free version includes one app rule; Pro has no limit.</p>
         <ol class="guide-steps">
           <li>Install Rotate+ from Google Play, open it and allow "Display over other apps" when asked.</li>
           <li>Tap a mode — Auto, Portrait, Landscape, Upside down, Reverse landscape or Lock current. It applies right away to the whole phone.</li>
@@ -237,11 +237,11 @@
         </ol>
 
         <h2>When an app turns the screen back</h2>
-        <p>Some apps set their own orientation again. Keep orientation puts your choice back, and stops trying if an app keeps fighting, so nothing loops.</p>
-        <p>For a one-off, Rotate once turns just the current app to the other orientation and releases by itself when you switch apps or turn the screen off. Two Quick Settings tiles, home screen widgets and app shortcuts keep it one tap away.</p>
+        <p>Some apps set their own orientation again. Keep orientation puts your choice back, and stops trying if an app keeps fighting, so nothing loops. If the screen does not turn at all on your device, Rotate+ tells you and a Switch button changes the rotation method.</p>
+        <p>For a one-off, Rotate this app turns just the current app to the other orientation and releases by itself when you switch apps or turn the screen off. In Pro, two Quick Settings tiles, home screen widgets and app shortcuts keep the controls one tap away.</p>
 
         <h2>Conditions and a floating button</h2>
-        <p>Rotate+ also takes as many per-app rules as you need, conditions that change the orientation automatically (while charging, with headphones, a Bluetooth device, a car or desk dock, during a call or at set times), and a floating rotate button over other apps.</p>
+        <p>Pro also adds as many per-app rules as you need, category rules for all games or video apps, conditions that change the orientation automatically (while charging, with headphones, a Bluetooth device, a car or desk dock, during a call, at set times, or when a foldable is folded or unfolded), and a floating rotate button over other apps.</p>
       </article>
     </div>
   </section>
@@ -267,9 +267,9 @@
     <div class="container">
       <h2 class="detail-title">Questions</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Can I force landscape in an app that only supports portrait?</p><p class="faq-a">Usually, yes — that is what Rotate+ is for. It holds your chosen orientation with an invisible 1-pixel window, without root. If the app turns the screen back, Keep orientation puts your choice back; if it keeps fighting, Rotate+ stops trying so the screen does not loop.</p></div>
+        <div class="faq-item"><p class="faq-q">Can I force landscape in an app that only supports portrait?</p><p class="faq-a">Usually, yes — that is what Rotate+ is for. It holds your chosen orientation with an invisible 1-pixel window, without root. The app may look stretched or cut off if it was made only for portrait. If the app turns the screen back, Keep orientation puts your choice back; if it keeps fighting, Rotate+ stops trying so the screen does not loop.</p></div>
         <div class="faq-item"><p class="faq-q">Do I need root?</p><p class="faq-a">No. Rotate+ works without root. On Android 16 large screens, which ignore the usual app rotation request, it switches to the system rotation setting automatically.</p></div>
-        <div class="faq-item"><p class="faq-q">Why does Rotate+ ask for Accessibility?</p><p class="faq-a">Only to know which app is on screen, for per-app rules, and to hold your chosen orientation with an invisible 1-pixel window. Rotate+ never reads screen content, text or passwords. You can use Usage access instead, and nothing is sent anywhere.</p></div>
+        <div class="faq-item"><p class="faq-q">Why does Rotate+ ask for Accessibility?</p><p class="faq-a">Only to know which app is on screen, for per-app rules, and to hold your chosen orientation with an invisible 1-pixel window. Rotate+ never reads screen content, text or passwords. You can use Usage access instead.</p></div>
         <div class="faq-item"><p class="faq-q">Does it work on every screen?</p><p class="faq-a">Not quite. A few system screens, such as some settings pages on Samsung phones, may not follow the orientation you chose. It comes back as soon as you leave them.</p></div>
       </div>
     </div>
@@ -304,6 +304,19 @@
         <li><a href="/guides/compare-clipboard-managers-android.html">Clipboard managers for Android compared: 6 apps, free limits and PC sync</a></li>
         <li><a href="/guides/compare-reading-ruler-apps-android.html">Reading ruler apps for Android compared: 5 apps, overlays, ads and paid versions</a></li>
         <li><a href="/guides/compare-reading-rulers-windows.html">Reading rulers for Windows compared: 7 tools that work over any program</a></li>
+        <li><a href="/guides/compare-floating-timer-apps-android.html">Floating timer apps for Android compared: 7 apps, how many at once and ads</a></li>
+        <li><a href="/guides/compare-always-on-top-timers-windows.html">Always-on-top timers for Windows compared: 7 tools, from the Clock app to floating cards</a></li>
+        <li><a href="/guides/compare-crypto-ticker-apps-android.html">Floating crypto price tickers for Android compared: 7 apps, overlays, widgets and alerts</a></li>
+        <li><a href="/guides/compare-crypto-tickers-windows.html">Crypto price tickers for Windows compared: 6 ways to keep prices on screen</a></li>
+        <li><a href="/guides/compare-photo-redaction-apps-android.html">Apps to hide personal info in photos on Android compared: 7 options</a></li>
+        <li><a href="/guides/compare-redaction-tools-windows.html">Tools to redact screenshots and PDFs on Windows compared: 7 options</a></li>
+        <li><a href="/guides/compare-floating-browsers-android.html">Floating browsers for Android compared: 7 apps and what your phone already does</a></li>
+        <li><a href="/guides/compare-always-on-top-browsers-windows.html">How to keep a web page always on top in Windows: 7 ways compared</a></li>
+        <li><a href="/guides/compare-autostart-apps-android.html">Apps that open other apps at startup on Android: 7 compared for phones, car screens and kiosks</a></li>
+        <li><a href="/guides/compare-screen-rotation-apps-android.html">Screen rotation apps for Android compared: 6 apps, per-app rules and Android 16 tablets</a></li>
+        <li><a href="/guides/compare-volume-booster-apps-android.html">Volume booster apps for Android compared: 8 apps and what they can really do</a></li>
+        <li><a href="/guides/compare-floating-calculator-apps-android.html">Floating calculator apps for Android compared: 8 apps, converters, ads and built-in options</a></li>
+        <li><a href="/guides/compare-teleprompter-apps-android.html">Teleprompter apps for Android compared: 8 apps, floating windows, recording and voice scroll</a></li>
       </ul>
     </div>
   </section>

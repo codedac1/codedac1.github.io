@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',functionality_storage:'granted',personalization_storage:'granted',security_storage:'granted'});gtag('js',new Date());gtag('config',"G-RVR49V8M2Z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVR49V8M2Z"></script>
+  <script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
+  <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
+  <title>Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách | CodeDAC</title>
+  <meta name="description" content="So sánh PowerToys, hình trong hình của trình duyệt, FloatWeb+, Flōt, Overlay Browser, Transparent Browser và WindowTop: thứ gì nằm trên cùng, độ trong suốt, nhấp xuyên qua và chi phí." />
+  <meta name="author" content="CodeDAC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F3B59" />
+  <link rel="canonical" href="https://codedac.com/vi/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ko" href="https://codedac.com/ko/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="en" href="https://codedac.com/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ja" href="https://codedac.com/ja/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="es" href="https://codedac.com/es/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://codedac.com/pt/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="de" href="https://codedac.com/de/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="fr" href="https://codedac.com/fr/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="id" href="https://codedac.com/id/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="hi" href="https://codedac.com/hi/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="vi" href="https://codedac.com/vi/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://codedac.com/zh/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ru" href="https://codedac.com/ru/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="tr" href="https://codedac.com/tr/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="it" href="https://codedac.com/it/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="pl" href="https://codedac.com/pl/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="th" href="https://codedac.com/th/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="tl" href="https://codedac.com/fil/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ar" href="https://codedac.com/ar/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="nl" href="https://codedac.com/nl/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="uk" href="https://codedac.com/uk/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="ms" href="https://codedac.com/ms/guides/compare-always-on-top-browsers-windows.html" />
+  <link rel="alternate" hreflang="x-default" href="https://codedac.com/guides/compare-always-on-top-browsers-windows.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CodeDAC" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách | CodeDAC" />
+  <meta property="og:description" content="So sánh PowerToys, hình trong hình của trình duyệt, FloatWeb+, Flōt, Overlay Browser, Transparent Browser và WindowTop: thứ gì nằm trên cùng, độ trong suốt, nhấp xuyên qua và chi phí." />
+  <meta property="og:url" content="https://codedac.com/vi/guides/compare-always-on-top-browsers-windows.html" />
+  <meta property="og:image" content="https://codedac.com/images/icons/floatwebwin.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách | CodeDAC" />
+  <meta name="twitter:description" content="So sánh PowerToys, hình trong hình của trình duyệt, FloatWeb+, Flōt, Overlay Browser, Transparent Browser và WindowTop: thứ gì nằm trên cùng, độ trong suốt, nhấp xuyên qua và chi phí." />
+  <meta name="twitter:image" content="https://codedac.com/images/icons/floatwebwin.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css?v=150" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách",
+  "description": "So sánh PowerToys, hình trong hình của trình duyệt, FloatWeb+, Flōt, Overlay Browser, Transparent Browser và WindowTop: thứ gì nằm trên cùng, độ trong suốt, nhấp xuyên qua và chi phí.",
+  "inLanguage": "vi",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://codedac.com/vi/guides/compare-always-on-top-browsers-windows.html",
+  "image": "https://codedac.com/images/icons/floatwebwin.png",
+  "author": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CodeDAC",
+    "url": "https://codedac.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "FloatWeb+ for Windows",
+    "url": "https://codedac.com/vi/apps/floatwebwin.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CodeDAC",
+      "item": "https://codedac.com/vi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FloatWeb+ for Windows",
+      "item": "https://codedac.com/vi/apps/floatwebwin.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách",
+      "item": "https://codedac.com/vi/guides/compare-always-on-top-browsers-windows.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Làm sao để cửa sổ trình duyệt luôn ở trên cùng trong Windows 11?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cài Microsoft PowerToys, nhấp vào cửa sổ trình duyệt rồi nhấn Win+Ctrl+T. Nhấn lại để bỏ ghim cửa sổ. Nếu muốn một trang duy nhất trong cửa sổ nhỏ thay vì cả trình duyệt, hãy dùng một trình duyệt nổi như FloatWeb+."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có trình duyệt trong suốt nào cho Windows mà nhấp xuyên qua được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FloatWeb+ và Flōt đều có cửa sổ web trong suốt với chế độ nhấp xuyên qua. WindowTop làm được điều tương tự với trình duyệt bạn đang dùng. Trong FloatWeb+, bạn tắt nhấp xuyên qua từ thanh tiêu đề của cửa sổ hoặc từ khay hệ thống."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Làm sao để cuộc trò chuyện AI hoặc bảng điều khiển luôn hiện khi tôi làm việc?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hình trong hình được làm cho video, nên hãy dùng công cụ giữ được cả trang ở trên cùng. PowerToys ghim cửa sổ trình duyệt của bạn. FloatWeb+ mở trang trong một cửa sổ nhỏ riêng và lần sau đưa nó trở lại đúng chỗ cũ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có thể hiện trang web trên game toàn màn hình không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Thường là được, nếu game chạy ở chế độ cửa sổ không viền (borderless windowed). Ở chế độ toàn màn hình độc quyền, game có thể che mọi cửa sổ khác. Overlay Browser được làm cho game, và cũng có giới hạn này. Trang của ứng dụng gợi ý dùng chế độ cửa sổ không viền."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/vi/" class="logo"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></a>
+      <nav class="nav" id="nav">
+        <a class="nav-exs" href="/vi/examscan.html">Máy dò gian lận</a>
+        <a href="/vi/#apps">Ứng dụng</a>
+        <a href="/vi/#reviews">Đánh giá</a>
+        <a href="/vi/guides/">Hướng dẫn</a>
+        <a href="/vi/#about">Giới thiệu</a>
+        <a href="/vi/#contact">Hợp tác</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Chuyển chế độ tối" title="Chuyển chế độ tối">
+          <span class="ti-dark" aria-hidden="true">🌙</span><span class="ti-light" aria-hidden="true">☀️</span>
+        </button>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Tiếng Việt"><span class="lang-name">Tiếng Việt</span><span class="lang-code" aria-hidden="true">VI</span> <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="lang-menu" id="langMenu" role="menu">
+        <a class="lang-item" data-lang="ko" href="/ko/guides/compare-always-on-top-browsers-windows.html" hreflang="ko" lang="ko">한국어</a>
+        <a class="lang-item" data-lang="en" href="/guides/compare-always-on-top-browsers-windows.html" hreflang="en" lang="en">English</a>
+        <a class="lang-item" data-lang="ja" href="/ja/guides/compare-always-on-top-browsers-windows.html" hreflang="ja" lang="ja">日本語</a>
+        <a class="lang-item" data-lang="es" href="/es/guides/compare-always-on-top-browsers-windows.html" hreflang="es" lang="es">Español</a>
+        <a class="lang-item" data-lang="pt" href="/pt/guides/compare-always-on-top-browsers-windows.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a class="lang-item" data-lang="de" href="/de/guides/compare-always-on-top-browsers-windows.html" hreflang="de" lang="de">Deutsch</a>
+        <a class="lang-item" data-lang="fr" href="/fr/guides/compare-always-on-top-browsers-windows.html" hreflang="fr" lang="fr">Français</a>
+        <a class="lang-item" data-lang="id" href="/id/guides/compare-always-on-top-browsers-windows.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+        <a class="lang-item" data-lang="hi" href="/hi/guides/compare-always-on-top-browsers-windows.html" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="lang-item is-active" data-lang="vi" href="/vi/guides/compare-always-on-top-browsers-windows.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+        <a class="lang-item" data-lang="zh" href="/zh/guides/compare-always-on-top-browsers-windows.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a class="lang-item" data-lang="ru" href="/ru/guides/compare-always-on-top-browsers-windows.html" hreflang="ru" lang="ru">Русский</a>
+        <a class="lang-item" data-lang="tr" href="/tr/guides/compare-always-on-top-browsers-windows.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="lang-item" data-lang="it" href="/it/guides/compare-always-on-top-browsers-windows.html" hreflang="it" lang="it">Italiano</a>
+        <a class="lang-item" data-lang="pl" href="/pl/guides/compare-always-on-top-browsers-windows.html" hreflang="pl" lang="pl">Polski</a>
+        <a class="lang-item" data-lang="th" href="/th/guides/compare-always-on-top-browsers-windows.html" hreflang="th" lang="th">ไทย</a>
+        <a class="lang-item" data-lang="fil" href="/fil/guides/compare-always-on-top-browsers-windows.html" hreflang="tl" lang="fil">Filipino</a>
+        <a class="lang-item" data-lang="ar" href="/ar/guides/compare-always-on-top-browsers-windows.html" hreflang="ar" lang="ar">العربية</a>
+        <a class="lang-item" data-lang="nl" href="/nl/guides/compare-always-on-top-browsers-windows.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a class="lang-item" data-lang="uk" href="/uk/guides/compare-always-on-top-browsers-windows.html" hreflang="uk" lang="uk">Українська</a>
+        <a class="lang-item" data-lang="ms" href="/ms/guides/compare-always-on-top-browsers-windows.html" hreflang="ms" lang="ms">Bahasa Melayu</a>
+        </div>
+      </div>
+        <button class="nav-toggle" id="navToggle" aria-label="menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-hero-d app-hero-windows guide-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="/vi/">Trang chủ</a>
+        <span class="sep">/</span>
+        <a href="/vi/apps/floatwebwin.html"><bdi>FloatWeb+ for Windows</bdi></a>
+        <span class="sep">/</span>
+        <a href="/vi/guides/">Hướng dẫn</a>
+      </nav>
+      <h1>Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách</h1>
+      <p class="guide-meta">Cập nhật <time datetime="2026-12-30">2026-12-30</time></p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <article class="guide-body">
+        <p class="guide-intro">Nếu muốn giữ chính trình duyệt đang dùng ở trên cùng, hãy cài Microsoft PowerToys và nhấn Win+Ctrl+T. Công cụ này miễn phí. Nếu chỉ muốn xem video, nút hình trong hình của trình duyệt là đủ và không cần cài gì. Nếu muốn một số trang nằm trong cửa sổ nhỏ riêng, trong suốt hoặc cho nhấp xuyên qua, hãy chọn FloatWeb+. Nếu cần wiki nằm trên game, Overlay Browser được làm cho việc đó.</p>
+
+        <h2>Ai viết bài này</h2>
+        <p>Chúng tôi làm ra FloatWeb+, một trong các công cụ dưới đây. Thông tin về các công cụ khác lấy từ trang trợ giúp của Microsoft, các trang trên Microsoft Store và trang web hoặc trang GitHub của từng công cụ, được kiểm tra ngày 30 tháng 12 năm 2026. “Không nêu” nghĩa là các trang đó không nói đến. Thứ tự xếp theo bảng chữ cái.</p>
+
+        <h2>So sánh nhanh</h2>
+
+        <div class="guide-table"><table>
+          <thead><tr><th scope="col">Công cụ</th><th scope="col">Thứ gì nằm trên cùng</th><th scope="col">Trong suốt</th><th scope="col">Nhấp xuyên qua được</th><th scope="col">Chi phí</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hình trong hình của trình duyệt (Chrome, Edge, Firefox, Opera)</th><td>Chỉ có video</td><td>Không nêu</td><td>Không nêu</td><td>Miễn phí, có sẵn trong trình duyệt</td></tr>
+            <tr><th scope="row">FloatWeb+ (của chúng tôi)</th><td>Trang web bất kỳ trong cửa sổ riêng, khi bạn bật “Luôn ở trên cùng”</td><td>Có, xuống tới 30%</td><td>Có</td><td>Bản miễn phí, và bản Pro trả phí</td></tr>
+            <tr><th scope="row">Flōt</th><td>Một trang web</td><td>Có</td><td>Có</td><td>Mã nguồn mở</td></tr>
+            <tr><th scope="row">Overlay Browser</th><td>Các trang web trong thẻ, có danh sách riêng cho từng game</td><td>Có</td><td>Không nêu</td><td>Miễn phí, mã nguồn mở</td></tr>
+            <tr><th scope="row">PowerToys Always On Top</th><td>Cửa sổ bất kỳ, kể cả trình duyệt của bạn</td><td>Không nêu</td><td>Không nêu</td><td>Miễn phí, của Microsoft</td></tr>
+            <tr><th scope="row">Transparent Browser</th><td>Các trang web trong thẻ</td><td>Có, xuống tới 10%</td><td>Không nêu</td><td>Miễn phí có quảng cáo, và bản Pro trả phí</td></tr>
+            <tr><th scope="row">WindowTop</th><td>Cửa sổ bất kỳ, kể cả trình duyệt của bạn</td><td>Có</td><td>Có</td><td>Miễn phí cho cá nhân khi tải từ trang web của họ, và bản Pro trả phí</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2>Ứng dụng nào hợp với bạn</h2>
+        <p>Trình duyệt quen thuộc với đủ thẻ, mật khẩu và tiện ích mở rộng: PowerToys, hoặc WindowTop nếu bạn còn muốn cửa sổ trong suốt.</p>
+        <p>Một video trong lúc làm việc: hình trong hình. Trong Edge, di chuột lên video và nhấp vào biểu tượng. Trong Chrome, nhấp vào biểu tượng điều khiển nội dung nghe nhìn ở góc trên bên phải và chọn chế độ hình trong hình (“Enter picture-in-picture”).</p>
+        <p>Nhiều trang, mỗi trang trong một cửa sổ nhỏ riêng: FloatWeb+. Mỗi cửa sổ mở lại với vị trí, kích thước và độ đục lần trước, và có thể thu gọn thành biểu tượng hoặc thẻ tiêu đề. Muốn mở nhiều cửa sổ cùng lúc thì cần Pro.</p>
+        <p>Một trang phủ lên tài liệu trong khi bạn gõ: FloatWeb+, Flōt hoặc WindowTop. Cả ba đều có thể trong suốt và cho nhấp xuyên qua.</p>
+        <p>Wiki hoặc bản đồ nằm trên game: Overlay Browser hiện và ẩn bằng một phím, và giữ danh sách trang riêng cho từng game.</p>
+        <p>Dùng cùng danh sách trang trên điện thoại: FloatWeb+ cũng có ứng dụng Android. Đồng bộ danh sách là tính năng Pro.</p>
+
+        <h2>FloatWeb+ còn thua kém ở đâu</h2>
+        <p>Ứng dụng chỉ giữ trang web ở trên cùng, không giữ được chương trình khác. Đây là một trình duyệt riêng, nên bạn phải đăng nhập lại vào các trang, và dấu trang, mật khẩu đã lưu cùng tiện ích mở rộng của trình duyệt quen thuộc không có ở đây. Cửa sổ không có thẻ. Bản miễn phí giữ mở một cửa sổ và lưu tối đa 5 trang. Không có phiên bản cho Mac.</p>
+
+        <h2>Hai điều nên biết trước</h2>
+        <p>Game toàn màn hình có thể che mọi thứ. Trang của chính Overlay Browser nói rằng game ở chế độ toàn màn hình độc quyền (exclusive full-screen) có thể che mọi cửa sổ, và gợi ý đặt game ở chế độ cửa sổ không viền (borderless windowed).</p>
+        <p>Các bài hướng dẫn cũ thường giới thiệu Glass Browser, một trình duyệt trong suốt miễn phí trên GitHub. Thay đổi mới nhất ghi ở đó là từ tháng Bảy năm 2018. Tác giả của Flōt khuyên mọi người không nhập mật khẩu trong đó và không dùng cho việc ngân hàng, vì nó tắt một số lớp bảo vệ web. Với những trang cần đăng nhập, hãy dùng công cụ khác.</p>
+
+        <h2>Cách bắt đầu với FloatWeb+</h2>
+
+        <ol class="guide-steps">
+          <li>Cài FloatWeb+ từ Microsoft Store, nhập địa chỉ trang web rồi nhấp “Thêm”.</li>
+          <li>Nhấp vào trang. Trang sẽ mở trong cửa sổ riêng.</li>
+          <li>Nhấp ⋮ và chọn “Luôn ở trên cùng”. “Độ đục” và “Nhấp xuyên qua” nằm trong cùng trình đơn, còn ⌄ để ẩn thanh tiêu đề hoặc thu gọn cửa sổ.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">Ứng dụng trong hướng dẫn này</h2>
+      <div class="guide-app">
+        <img class="app-icon" src="/images/icons/floatwebwin.png?v=150" alt="FloatWeb+ for Windows icon" width="64" height="64" loading="lazy" />
+        <div class="guide-app-text">
+          <p class="rc-name"><bdi>FloatWeb+ for Windows</bdi></p>
+          <p class="rc-desc">Mở bất kỳ trang web nào trong cửa sổ trình duyệt nổi luôn nằm trên các ứng dụng khác, với độ mờ, nhấp xuyên qua và chế độ hình trong hình (PiP).</p>
+          <div class="guide-app-actions">
+            <a href="https://apps.microsoft.com/detail/9PJXXPVMF4BW?cid=site-guide-vi" class="btn btn-primary" target="_blank" rel="noopener">Xem trên Microsoft Store →</a>
+            <a href="/vi/apps/floatwebwin.html" class="btn btn-ghost">Chi tiết ứng dụng</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">Câu hỏi thường gặp</h2>
+      <div class="faq-list">
+        <div class="faq-item"><p class="faq-q">Làm sao để cửa sổ trình duyệt luôn ở trên cùng trong Windows 11?</p><p class="faq-a">Cài Microsoft PowerToys, nhấp vào cửa sổ trình duyệt rồi nhấn Win+Ctrl+T. Nhấn lại để bỏ ghim cửa sổ. Nếu muốn một trang duy nhất trong cửa sổ nhỏ thay vì cả trình duyệt, hãy dùng một trình duyệt nổi như FloatWeb+.</p></div>
+        <div class="faq-item"><p class="faq-q">Có trình duyệt trong suốt nào cho Windows mà nhấp xuyên qua được không?</p><p class="faq-a">FloatWeb+ và Flōt đều có cửa sổ web trong suốt với chế độ nhấp xuyên qua. WindowTop làm được điều tương tự với trình duyệt bạn đang dùng. Trong FloatWeb+, bạn tắt nhấp xuyên qua từ thanh tiêu đề của cửa sổ hoặc từ khay hệ thống.</p></div>
+        <div class="faq-item"><p class="faq-q">Làm sao để cuộc trò chuyện AI hoặc bảng điều khiển luôn hiện khi tôi làm việc?</p><p class="faq-a">Hình trong hình được làm cho video, nên hãy dùng công cụ giữ được cả trang ở trên cùng. PowerToys ghim cửa sổ trình duyệt của bạn. FloatWeb+ mở trang trong một cửa sổ nhỏ riêng và lần sau đưa nó trở lại đúng chỗ cũ.</p></div>
+        <div class="faq-item"><p class="faq-q">Có thể hiện trang web trên game toàn màn hình không?</p><p class="faq-a">Thường là được, nếu game chạy ở chế độ cửa sổ không viền (borderless windowed). Ở chế độ toàn màn hình độc quyền, game có thể che mọi cửa sổ khác. Overlay Browser được làm cho game, và cũng có giới hạn này. Trang của ứng dụng gợi ý dùng chế độ cửa sổ không viền.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section is-alt">
+    <div class="container">
+      <h2 class="detail-title">Hướng dẫn khác</h2>
+      <ul class="guide-links">
+        <li><a href="/vi/guides/android-clipboard-history.html">Cách xem lịch sử bộ nhớ tạm (clipboard) trên Android</a></li>
+        <li><a href="/vi/guides/open-app-automatically-after-reboot-android.html">Cách tự động mở ứng dụng sau khi khởi động lại Android (không cần root)</a></li>
+        <li><a href="/vi/guides/floating-notes-over-other-apps-android.html">Cách giữ ghi chú nổi trên các ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/floating-timer-over-other-apps-android.html">Cách giữ bộ hẹn giờ trên màn hình khi dùng ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/hide-personal-info-in-screenshots.html">Cách che thông tin cá nhân trong ảnh chụp màn hình trước khi chia sẻ</a></li>
+        <li><a href="/vi/guides/sticky-notes-always-on-top-windows.html">Cách giữ ghi chú dán luôn ở trên cùng trên Windows</a></li>
+        <li><a href="/vi/guides/clipboard-history-windows.html">Cách xem lịch sử bộ nhớ tạm (clipboard) trên Windows</a></li>
+        <li><a href="/vi/guides/timer-always-on-top-windows.html">Cách giữ bộ hẹn giờ luôn nằm trên các cửa sổ khác trên Windows</a></li>
+        <li><a href="/vi/guides/reading-ruler-dyslexia-adhd-android.html">Thước đọc cho người khó đọc và ADHD trên Android: không lạc dòng khi đọc</a></li>
+        <li><a href="/vi/guides/reading-ruler-windows.html">Cách dùng thước đọc trên Windows (cho người khó đọc và ADHD)</a></li>
+        <li><a href="/vi/guides/floating-calculator-over-other-apps-android.html">Cách dùng máy tính nổi trên các ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/crypto-price-ticker-over-other-apps-android.html">Cách xem giá crypto khi đang dùng ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/make-android-phone-louder.html">Cách làm điện thoại Android to tiếng hơn</a></li>
+        <li><a href="/vi/guides/hide-personal-info-in-screenshots-windows.html">Cách che thông tin cá nhân trong ảnh chụp màn hình và PDF trên Windows</a></li>
+        <li><a href="/vi/guides/crypto-price-ticker-on-top-windows.html">Cách giữ thanh giá crypto trực tiếp trên các cửa sổ khác trên Windows</a></li>
+        <li><a href="/vi/guides/floating-stopwatch-windows.html">Cách giữ đồng hồ bấm giờ luôn hiện trên màn hình PC Windows</a></li>
+        <li><a href="/vi/guides/choose-clipboard-manager-android.html">Chọn ứng dụng quản lý bộ nhớ tạm (clipboard) cho Android: cần xem gì</a></li>
+        <li><a href="/vi/guides/force-screen-rotation-per-app-android.html">Cách ép xoay màn hình theo từng ứng dụng trên Android (không cần root)</a></li>
+        <li><a href="/vi/guides/teleprompter-over-camera-app-android.html">Cách dùng máy nhắc chữ ngay trên ứng dụng camera trên Android</a></li>
+        <li><a href="/vi/guides/floating-browser-over-other-apps-android.html">Cách mở trang web trong cửa sổ nổi trên các ứng dụng khác trên Android</a></li>
+        <li><a href="/vi/guides/sticky-notes-sync-android-windows.html">Ghi chú dán đồng bộ giữa Android và Windows: so sánh 5 ứng dụng</a></li>
+        <li><a href="/vi/guides/compare-floating-notes-apps-android.html">So sánh 5 ứng dụng ghi chú nổi cho Android: giới hạn miễn phí và đồng bộ</a></li>
+        <li><a href="/vi/guides/clipboard-sync-android-windows.html">Đồng bộ bộ nhớ tạm (clipboard) giữa Android và Windows: so sánh 6 công cụ</a></li>
+        <li><a href="/vi/guides/compare-clipboard-managers-android.html">So sánh 6 ứng dụng quản lý bộ nhớ tạm (clipboard) Android: giới hạn miễn phí, đồng bộ máy tính</a></li>
+        <li><a href="/vi/guides/compare-reading-ruler-apps-android.html">So sánh 5 ứng dụng thước đọc cho Android: hiển thị trên ứng dụng khác, quảng cáo và bản trả phí</a></li>
+        <li><a href="/vi/guides/compare-reading-rulers-windows.html">So sánh 7 thước đọc cho Windows: các công cụ dùng được trên mọi chương trình</a></li>
+        <li><a href="/vi/guides/compare-floating-timer-apps-android.html">So sánh 7 ứng dụng hẹn giờ nổi cho Android: hiện được bao nhiêu bộ cùng lúc và quảng cáo</a></li>
+        <li><a href="/vi/guides/compare-always-on-top-timers-windows.html">So sánh 7 bộ hẹn giờ luôn ở trên cùng cho Windows: từ ứng dụng Clock đến thẻ nổi</a></li>
+        <li><a href="/vi/guides/compare-crypto-ticker-apps-android.html">So sánh 7 ứng dụng thanh giá crypto nổi cho Android: lớp nổi, tiện ích và cảnh báo giá</a></li>
+        <li><a href="/vi/guides/compare-crypto-tickers-windows.html">So sánh thanh giá crypto cho Windows: 6 cách giữ giá luôn trên màn hình</a></li>
+        <li><a href="/vi/guides/compare-photo-redaction-apps-android.html">So sánh 7 ứng dụng che thông tin cá nhân trong ảnh trên Android</a></li>
+        <li><a href="/vi/guides/compare-redaction-tools-windows.html">So sánh 7 công cụ che thông tin trong ảnh chụp màn hình và PDF trên Windows</a></li>
+        <li><a href="/vi/guides/compare-floating-browsers-android.html">So sánh 7 trình duyệt nổi cho Android và những gì điện thoại của bạn đã làm được</a></li>
+        <li><a href="/vi/guides/compare-autostart-apps-android.html">So sánh 7 ứng dụng tự mở ứng dụng khác khi khởi động trên Android: cho điện thoại, màn hình ô tô và kiosk</a></li>
+        <li><a href="/vi/guides/compare-screen-rotation-apps-android.html">So sánh 6 ứng dụng xoay màn hình cho Android: quy tắc theo ứng dụng và máy tính bảng Android 16</a></li>
+        <li><a href="/vi/guides/compare-volume-booster-apps-android.html">So sánh 8 ứng dụng tăng âm lượng cho Android và những gì chúng thật sự làm được</a></li>
+        <li><a href="/vi/guides/compare-floating-calculator-apps-android.html">So sánh 8 ứng dụng máy tính nổi cho Android: bộ chuyển đổi, quảng cáo và tùy chọn có sẵn</a></li>
+        <li><a href="/vi/guides/compare-teleprompter-apps-android.html">So sánh 8 ứng dụng máy nhắc chữ cho Android: cửa sổ nổi, quay video và cuộn theo giọng nói</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo small"><img class="logo-mark" src="/images/icon-192.png" alt="" width="30" height="30" /><span class="logo-text">Code<span>DAC</span></span></span>
+        <span class="footer-based">Hàn Quốc</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-email" href="mailto:contact@codedac.com">contact@codedac.com</a>
+        <a class="footer-email" href="/vi/guides/">Hướng dẫn</a>
+        <a class="footer-email" href="/vi/privacy.html">Chính sách bảo mật</a>
+        <p>&copy; <span id="year">2026</span> CodeDAC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>window.__LANG_BANNER={"cur":"vi","alias":{"tl":"fil"},"langs":{"ko":{"t":"이 페이지를 한국어로 볼 수 있습니다.","c":"한국어로 보기","d":"닫기","u":"/ko/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"en":{"t":"This page is available in English.","c":"View in English","d":"Dismiss","u":"/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ja":{"t":"このページは日本語でご覧いただけます。","c":"日本語で見る","d":"閉じる","u":"/ja/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"es":{"t":"Esta página está disponible en español.","c":"Ver en español","d":"Cerrar","u":"/es/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"pt":{"t":"Esta página está disponível em português.","c":"Ver em português","d":"Fechar","u":"/pt/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"de":{"t":"Diese Seite ist auf Deutsch verfügbar.","c":"Auf Deutsch ansehen","d":"Schließen","u":"/de/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"fr":{"t":"Cette page est disponible en français.","c":"Voir en français","d":"Fermer","u":"/fr/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"id":{"t":"Halaman ini tersedia dalam Bahasa Indonesia.","c":"Lihat dalam Bahasa Indonesia","d":"Tutup","u":"/id/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"hi":{"t":"यह पृष्ठ हिन्दी में उपलब्ध है।","c":"हिन्दी में देखें","d":"बंद करें","u":"/hi/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"vi":{"t":"Trang này có sẵn bằng tiếng Việt.","c":"Xem bằng tiếng Việt","d":"Đóng","u":"/vi/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"zh":{"t":"本页面提供简体中文版本。","c":"查看简体中文","d":"关闭","u":"/zh/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ru":{"t":"Эта страница доступна на русском языке.","c":"Смотреть на русском","d":"Закрыть","u":"/ru/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"tr":{"t":"Bu sayfa Türkçe olarak mevcuttur.","c":"Türkçe görüntüle","d":"Kapat","u":"/tr/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"it":{"t":"Questa pagina è disponibile in italiano.","c":"Visualizza in italiano","d":"Chiudi","u":"/it/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"pl":{"t":"Ta strona jest dostępna po polsku.","c":"Zobacz po polsku","d":"Zamknij","u":"/pl/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"th":{"t":"หน้านี้มีให้บริการเป็นภาษาไทย","c":"ดูเป็นภาษาไทย","d":"ปิด","u":"/th/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"fil":{"t":"Available ang page na ito sa Filipino.","c":"Tingnan sa Filipino","d":"Isara","u":"/fil/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ar":{"t":"هذه الصفحة متوفرة باللغة العربية.","c":"عرض بالعربية","d":"إغلاق","u":"/ar/guides/compare-always-on-top-browsers-windows.html","r":"rtl"},"nl":{"t":"Deze pagina is beschikbaar in het Nederlands.","c":"In het Nederlands bekijken","d":"Sluiten","u":"/nl/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"uk":{"t":"Ця сторінка доступна українською мовою.","c":"Переглянути українською","d":"Закрити","u":"/uk/guides/compare-always-on-top-browsers-windows.html","r":"ltr"},"ms":{"t":"Halaman ini tersedia dalam Bahasa Melayu.","c":"Lihat dalam Bahasa Melayu","d":"Tutup","u":"/ms/guides/compare-always-on-top-browsers-windows.html","r":"ltr"}}};</script>
+  <script src="/js/site.js?v=150"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+{
+ "new": {
+  "compare-autostart-apps-android": {
+   "app": "autostart",
+   "updated": "2026-12-30",
+   "title": "Apps that open other apps at startup on Android: 7 compared for phones, car screens and kiosks",
+   "desc": "AutoStart App Manager, AutoStart+, Boot Apps, Fully Kiosk, MacroDroid, OnStartApps and Tasker compared: opening apps after a reboot or when the screen wakes, kiosk use, ads and cost.",
+   "intro": "If you want several apps to open after every restart without paying, start with AutoStart App Manager: its listing says startup launches are free with no limit on the number of apps. For a car head unit that sleeps instead of restarting, choose AutoStart+, which has a Car mode for exactly that. For a wall tablet that should show one app and nothing else, use Fully Kiosk Browser. If opening an app is only one step of a longer routine, use MacroDroid or Tasker.",
+   "sections": [
+    {
+     "h": "Who wrote this",
+     "p": [
+      "We make AutoStart+, one of the apps below. The facts about the other apps come from their Google Play listings and their own help pages, checked on December 30, 2026. \"Not stated\" means those pages do not say. The order is by downloads, not by our preference, and alphabetical where the download figures are the same."
+     ]
+    },
+    {
+     "h": "At a glance",
+     "p": [],
+     "table": {
+      "head": [
+       "App",
+       "Downloads",
+       "What can open the apps",
+       "Several apps in order",
+       "Ads",
+       "Cost"
+      ],
+      "rows": [
+       [
+        "MacroDroid",
+        "10M+",
+        "Startup, screen on, Bluetooth, time and many other triggers",
+        "Yes, you build the steps",
+        "Yes, removed in Pro",
+        "Free for up to 5 macros, one-time Pro"
+       ],
+       [
+        "Tasker",
+        "1M+",
+        "Startup and many other events",
+        "Yes, you build the steps",
+        "No",
+        "Paid, with a 7-day trial"
+       ],
+       [
+        "Fully Kiosk Browser",
+        "500K+",
+        "Startup",
+        "One main app in Single App Mode; more is experimental",
+        "No",
+        "Free, with a paid PLUS license for kiosk features"
+       ],
+       [
+        "AutoStart App Manager",
+        "100K+",
+        "Startup, first unlock, set time, charging, Wi-Fi",
+        "Yes",
+        "Yes, removed in Premium",
+        "Startup is free; other triggers need Premium"
+       ],
+       [
+        "Boot Apps",
+        "100K+",
+        "Startup",
+        "Yes",
+        "Yes",
+        "Free"
+       ],
+       [
+        "AutoStart+ (ours)",
+        "10K+",
+        "Startup; screen wake with Car mode",
+        "Yes, in Pro",
+        "Yes, in the free version",
+        "Free version for 1 app, and a paid Pro"
+       ],
+       [
+        "OnStartApps",
+        "10K+",
+        "Startup, screen on, unlock",
+        "Not stated",
+        "No",
+        "Free"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Which one fits you",
+     "p": [
+      "A phone or tablet, many apps, no payment: AutoStart App Manager or Boot Apps. Both show ads.",
+      "A car head unit that sleeps when you turn off the engine: AutoStart+. Car mode opens your apps when the screen wakes after being off for 3 minutes or more, so a short screen-off does not start them again. OnStartApps can also open apps when the screen turns on.",
+      "A slow device that needs time after starting: AutoStart App Manager can wait between apps. AutoStart+ can do that too in Pro, and MacroDroid and Tasker have a wait step.",
+      "A home dashboard or a shop tablet that must stay on one app: Fully Kiosk Browser. It can become the Home app and lock the screen to one app with a PIN.",
+      "An Android TV box: AutoStart App Manager or OnStartApps. Both listings name Android TV. AutoStart+ is made for phones, tablets and car head units.",
+      "Open an app when Bluetooth connects or when you arrive somewhere: MacroDroid or Tasker."
+     ]
+    },
+    {
+     "h": "Where AutoStart+ is weaker",
+     "p": [
+      "The free version opens one app after a restart, while AutoStart App Manager and Boot Apps open several for free. Launch delay and the launch banner need Pro. AutoStart+ has no triggers for a set time, charging, Wi-Fi or Bluetooth. It does not lock a tablet to one app, and it is not made for Android TV. The free version shows ads; Pro removes them."
+     ]
+    },
+    {
+     "h": "What Android allows, whichever app you choose",
+     "p": [
+      "Since Android 10, an app in the background may not open a screen on its own. \"Display over other apps\" is one of the exceptions, which is why most startup apps ask for it. OnStartApps uses the Accessibility service instead.",
+      "On a device with a PIN, pattern or password, apps like these start their work after the first unlock, not on the lock screen. For a dashboard or kiosk tablet, setting the screen lock to None removes that wait. Do this only where it is safe for anyone to use the tablet.",
+      "Some brands add their own block. On Xiaomi, OPPO, vivo and HUAWEI phones you may also have to allow the startup app on the phone's Autostart screen. No app can promise the same result on every device, so restart once and check.",
+      "The Home app is different: the system opens it by itself. That is why kiosk apps ask to become the Home app, and it is the better method when a tablet must always come back to the same screen."
+     ]
+    },
+    {
+     "h": "How to start with AutoStart+",
+     "p": [],
+     "steps": [
+      "Install AutoStart+ from Google Play and choose the app you want to open.",
+      "Allow \"Display over other apps\". On a car head unit that sleeps, also turn on Car mode.",
+      "Tap Test it now to try it without restarting. Then restart once and unlock the device to check the real result."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the best app to automatically open apps after a reboot on Android?",
+     "a": "It depends on the device. For several apps on a phone for free, try AutoStart App Manager. For a car head unit that sleeps instead of restarting, AutoStart+ has a Car mode. For a tablet locked to one app, use Fully Kiosk Browser."
+    },
+    {
+     "q": "Can Android open an app at startup without installing anything?",
+     "a": "Android has no general setting for it. Some car units have their own autostart list, so look in the unit's settings first. Otherwise you need a startup app, or a launcher or kiosk app that you set as the Home app."
+    },
+    {
+     "q": "Why doesn't my navigation app open when I start the car?",
+     "a": "Your head unit may be waking from sleep instead of restarting, and an app that only reacts to startup then does nothing. Use one that reacts to the screen turning on, such as AutoStart+ with Car mode or OnStartApps."
+    },
+    {
+     "q": "How do I make a wall tablet open my dashboard after a power cut?",
+     "a": "The tablet has to turn on by itself first, and that depends on the device. After that, Fully Kiosk Browser can start with the tablet and show a web dashboard. If your dashboard is a normal app, use Fully's Single App Mode or a startup app, and set the screen lock to None if it is safe to do so."
+    }
+   ]
+  }
+ },
+ "edit": {
+  "open-app-automatically-after-reboot-android": {
+   "updated": "2026-12-30",
+   "sections": [
+    {
+     "h": "Why it doesn't happen on its own",
+     "p": [
+      "Since Android 10, apps are not allowed to open screens from the background on their own. An app that should open others after a reboot therefore needs the \"Display over other apps\" permission, and it can only start them once the phone has been unlocked for the first time."
+     ]
+    },
+    {
+     "h": "Before you start: what is restarting your phone?",
+     "p": [
+      "If your apps are closed every morning, the cause may be the auto restart on Samsung Galaxy phones, which restarts the phone while you are not using it. Turning it off can be all you need: go to Settings > Device care > Auto optimization > Auto restart and turn off \"Restart when needed\" and \"Restart on schedule\". Menu names vary by model and software version. Samsung says the phone may still restart sometimes with both off, and restarting does help keep the phone running smoothly, so turning it off isn't always the right call.",
+      "If you need navigation or music in the car, first check whether your car supports Android Auto: connect the phone and they appear on the car's screen. If the car doesn't support it, or you keep the phone in a mount, an auto-start app is the way to go."
+     ]
+    },
+    {
+     "h": "Set it up with AutoStart+",
+     "p": [
+      "AutoStart+ (our app) opens the apps you pick after every restart, as soon as you unlock the phone. It needs no root. The free version opens one app; Pro opens as many as you like."
+     ],
+     "steps": [
+      "Install AutoStart+ from Google Play and open it.",
+      "Choose the apps you want to open after a reboot. You can add more later with the + button. Drag the rows to set which one opens first.",
+      "Allow \"Display over other apps\" when asked — without it Android blocks the launch.",
+      "Tap Test it now to see what will happen, without restarting the phone.",
+      "Restart the phone and unlock it: your apps open in the order you set."
+     ]
+    },
+    {
+     "h": "Car head units and devices that sleep",
+     "p": [
+      "Many Android head units don't really reboot — they go to sleep when the car is off. Turn on Car mode in AutoStart+ and your apps open again when the screen wakes after being off for 3 minutes or more. Leave it off on a phone you carry."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need root to auto start apps on Android?",
+     "a": "No. AutoStart+ works without root; it needs the \"Display over other apps\" permission. On Xiaomi, OPPO, vivo and HUAWEI phones, also allow it on the phone's Autostart screen. AutoStart+ takes you there."
+    },
+    {
+     "q": "Why don't my apps open before I unlock the phone?",
+     "a": "Android does not let apps open others until the phone has been unlocked once after a reboot. Your apps open right after you unlock."
+    },
+    {
+     "q": "Why are my apps closed every morning on my Galaxy phone?",
+     "a": "Samsung's auto restart may be restarting the phone while you sleep. You can turn it off in Settings > Device care > Auto optimization > Auto restart, or keep it and let AutoStart+ open your apps again after each restart."
+    }
+   ]
+  }
+ }
+}

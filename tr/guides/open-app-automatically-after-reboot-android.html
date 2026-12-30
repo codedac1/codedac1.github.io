@@ -63,8 +63,8 @@
   "headline": "Android'de yeniden başlatmadan sonra uygulama otomatik nasıl açılır (root olmadan)",
   "description": "Android'de telefon açılınca bir uygulamayı başlatan bir ayar yok. Uygulamalarınızın yeniden başlatmadan sonra root olmadan kendiliğinden açılmasını nasıl sağlayacağınızı ve bunu yeniden başlatmadan nasıl test edeceğinizi anlatıyoruz.",
   "inLanguage": "tr",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/tr/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Android'de uygulamaları otomatik başlatmak için root gerekir mi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hayır. AutoStart+ root olmadan çalışır; yalnızca “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar."
+        "text": "Hayır. AutoStart+ root olmadan çalışır; “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar. Xiaomi, OPPO, vivo ve HUAWEI telefonlarda, telefonun otomatik başlatma ekranından da izin verin. AutoStart+ sizi oraya götürür."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Galaxy telefonumda uygulamalarım neden her sabah kapalı?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Samsung'un otomatik yeniden başlatma özelliği telefonu gece yeniden başlatıyor olabilir. Bunu Ayarlar > “Device care” > “Automatic optimization” bölümünden kapatabilir ya da açık bırakıp her yeniden başlatmadan sonra uygulamalarınızı AutoStart+'ın yeniden açmasını sağlayabilirsiniz."
+        "text": "Samsung'un otomatik yeniden başlatma özelliği siz uyurken telefonu yeniden başlatıyor olabilir. Bunu Ayarlar > “Device care” > “Auto optimization” > “Auto restart” bölümünden kapatabilir ya da açık bırakıp her yeniden başlatmadan sonra uygulamalarınızı AutoStart+'ın yeniden açmasını sağlayabilirsiniz."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/tr/guides/">Rehberler</a>
       </nav>
       <h1>Android'de yeniden başlatmadan sonra uygulama otomatik nasıl açılır (root olmadan)</h1>
-      <p class="guide-meta">Güncellendi <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Güncellendi <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Android 10'dan bu yana uygulamaların arka plandan kendi başlarına ekran açmasına izin verilmez. Bu yüzden yeniden başlatmadan sonra başka uygulamaları açması gereken bir uygulamanın “Diğer uygulamaların üzerinde göster” iznine ihtiyacı vardır ve bunları ancak telefonun kilidi ilk kez açıldıktan sonra başlatabilir.</p>
 
         <h2>Başlamadan önce: telefonunuzu ne yeniden başlatıyor?</h2>
-        <p>Uygulamalarınız her sabah kapalıysa, nedeni Samsung Galaxy telefonlarda telefonu gece yeniden başlatan otomatik yeniden başlatma olabilir. Bunu kapatmak yeterli olabilir: Ayarlar &gt; “Device care” &gt; “Automatic optimization” bölümüne gidin ve “Restart when needed” (bazı sürümlerde “Auto restart”) seçeneğini kapatın. Menü adları One UI sürümüne göre değişir ve yeniden başlatma telefonun sorunsuz çalışmasına yardımcı olur; bu yüzden kapatmak her zaman doğru seçim değildir.</p>
+        <p>Uygulamalarınız her sabah kapalıysa, nedeni Samsung Galaxy telefonlarda telefonu siz kullanmazken yeniden başlatan otomatik yeniden başlatma olabilir. Bunu kapatmak yeterli olabilir: Ayarlar &gt; “Device care” &gt; “Auto optimization” &gt; “Auto restart” bölümüne gidin ve “Restart when needed” ile “Restart on schedule” seçeneklerini kapatın. Menü adları modele ve yazılım sürümüne göre değişir. Samsung, ikisi de kapalıyken telefonun bazen yine de yeniden başlayabileceğini belirtiyor; yeniden başlatma telefonun sorunsuz çalışmasına da yardımcı olur, bu yüzden kapatmak her zaman doğru seçim değildir.</p>
         <p>Araçta navigasyona veya müziğe ihtiyacınız varsa önce aracınızın Android Auto'yu destekleyip desteklemediğini kontrol edin: telefonu bağladığınızda bunlar aracın ekranında görünür. Araç desteklemiyorsa ya da telefonu bir tutucuda kullanıyorsanız otomatik başlatma uygulaması doğru seçimdir.</p>
 
         <h2>AutoStart+ ile ayarlayın</h2>
-        <p>AutoStart+ (bizim uygulamamız) seçtiğiniz uygulamaları her yeniden başlatmadan sonra, telefonun kilidini açar açmaz başlatır. Root gerekmez.</p>
+        <p>AutoStart+ (bizim uygulamamız) seçtiğiniz uygulamaları her yeniden başlatmadan sonra, telefonun kilidini açar açmaz başlatır. Root gerekmez. Ücretsiz sürüm bir uygulama açar; Pro istediğiniz kadarını açar.</p>
         <ol class="guide-steps">
           <li>AutoStart+'ı Google Play'den yükleyin ve açın.</li>
-          <li>“Uygulama ekle”ye dokunun ve yeniden başlatmadan sonra açılmasını istediğiniz uygulamaları seçin. Hangisinin önce açılacağını belirlemek için satırları sürükleyin.</li>
+          <li>Yeniden başlatmadan sonra açılmasını istediğiniz uygulamaları seçin. Daha sonra + düğmesiyle yenilerini ekleyebilirsiniz. Hangisinin önce açılacağını belirlemek için satırları sürükleyin.</li>
           <li>İstendiğinde “Diğer uygulamaların üzerinde göster” iznini verin; bu izin olmadan Android açılışı engeller.</li>
           <li>Telefonu yeniden başlatmadan ne olacağını görmek için “Şimdi test et”e dokunun.</li>
           <li>Telefonu yeniden başlatın ve kilidini açın: uygulamalarınız belirlediğiniz sırayla açılır.</li>
         </ol>
 
         <h2>Araç multimedya cihazları ve uykuya geçen cihazlar</h2>
-        <p>Birçok Android araç multimedya cihazı aslında yeniden başlamaz; kontak kapatıldığında uykuya geçer. AutoStart+'ın, ekran her uyandığında uygulamalarınızı yeniden açan bir “Araç modu” vardır.</p>
+        <p>Birçok Android araç multimedya cihazı aslında yeniden başlamaz; kontak kapatıldığında uykuya geçer. AutoStart+'ta “Araç modu”nu açın; ekran 3 dakika veya daha uzun süre kapalı kaldıktan sonra uyandığında uygulamalarınız yeniden açılır. Yanınızda taşıdığınız telefonda kapalı bırakın.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Sorular</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Android'de uygulamaları otomatik başlatmak için root gerekir mi?</p><p class="faq-a">Hayır. AutoStart+ root olmadan çalışır; yalnızca “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar.</p></div>
+        <div class="faq-item"><p class="faq-q">Android'de uygulamaları otomatik başlatmak için root gerekir mi?</p><p class="faq-a">Hayır. AutoStart+ root olmadan çalışır; “Diğer uygulamaların üzerinde göster” iznine ihtiyaç duyar. Xiaomi, OPPO, vivo ve HUAWEI telefonlarda, telefonun otomatik başlatma ekranından da izin verin. AutoStart+ sizi oraya götürür.</p></div>
         <div class="faq-item"><p class="faq-q">Uygulamalarım neden telefonun kilidini açmadan önce açılmıyor?</p><p class="faq-a">Android, yeniden başlatmadan sonra telefonun kilidi bir kez açılana kadar uygulamaların başka uygulamaları açmasına izin vermez. Uygulamalarınız kilidi açtığınız anda açılır.</p></div>
-        <div class="faq-item"><p class="faq-q">Galaxy telefonumda uygulamalarım neden her sabah kapalı?</p><p class="faq-a">Samsung'un otomatik yeniden başlatma özelliği telefonu gece yeniden başlatıyor olabilir. Bunu Ayarlar &gt; “Device care” &gt; “Automatic optimization” bölümünden kapatabilir ya da açık bırakıp her yeniden başlatmadan sonra uygulamalarınızı AutoStart+'ın yeniden açmasını sağlayabilirsiniz.</p></div>
+        <div class="faq-item"><p class="faq-q">Galaxy telefonumda uygulamalarım neden her sabah kapalı?</p><p class="faq-a">Samsung'un otomatik yeniden başlatma özelliği siz uyurken telefonu yeniden başlatıyor olabilir. Bunu Ayarlar &gt; “Device care” &gt; “Auto optimization” &gt; “Auto restart” bölümünden kapatabilir ya da açık bırakıp her yeniden başlatmadan sonra uygulamalarınızı AutoStart+'ın yeniden açmasını sağlayabilirsiniz.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/tr/guides/compare-clipboard-managers-android.html">Android pano yöneticileri karşılaştırması: 6 uygulama, ücretsiz sınırlar ve bilgisayarla senkronizasyon</a></li>
         <li><a href="/tr/guides/compare-reading-ruler-apps-android.html">Android için okuma cetveli uygulamaları: 5 uygulama, ekran katmanı, reklamlar ve ücretli sürümler</a></li>
         <li><a href="/tr/guides/compare-reading-rulers-windows.html">Windows için okuma cetvelleri: her programın üzerinde çalışan 7 aracın karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-floating-timer-apps-android.html">Android için yüzen zamanlayıcı uygulamaları: 7 uygulama, aynı anda kaç tane ve reklamlar</a></li>
+        <li><a href="/tr/guides/compare-always-on-top-timers-windows.html">Windows için her zaman üstte kalan zamanlayıcılar: Saat uygulamasından yüzen kartlara 7 araç</a></li>
+        <li><a href="/tr/guides/compare-crypto-ticker-apps-android.html">Android için yüzen kripto fiyat uygulamaları: 7 uygulama, ekran katmanı, widget ve alarmlar</a></li>
+        <li><a href="/tr/guides/compare-crypto-tickers-windows.html">Windows için kripto fiyat şeritleri: fiyatları ekranda tutmanın 6 yolu</a></li>
+        <li><a href="/tr/guides/compare-photo-redaction-apps-android.html">Android'de fotoğraflardaki kişisel bilgileri gizleme uygulamaları: 7 seçenek karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-redaction-tools-windows.html">Windows'ta ekran görüntüsü ve PDF karartma araçları: 7 seçenek karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-floating-browsers-android.html">Android için yüzen tarayıcılar: 7 uygulama ve telefonunuzun zaten yapabildikleri</a></li>
+        <li><a href="/tr/guides/compare-always-on-top-browsers-windows.html">Windows'ta bir web sayfası nasıl her zaman üstte tutulur: 7 yolun karşılaştırması</a></li>
+        <li><a href="/tr/guides/compare-autostart-apps-android.html">Android'de açılışta diğer uygulamaları başlatan uygulamalar: telefon, araç ekranı ve kiosk için 7 seçenek</a></li>
+        <li><a href="/tr/guides/compare-screen-rotation-apps-android.html">Android için ekran döndürme uygulamaları: 6 uygulama, uygulamaya özel kurallar ve Android 16 tabletler</a></li>
+        <li><a href="/tr/guides/compare-volume-booster-apps-android.html">Android için ses yükseltici uygulamaları: 8 uygulama ve gerçekte neler yapabildikleri</a></li>
+        <li><a href="/tr/guides/compare-floating-calculator-apps-android.html">Android için yüzen hesap makinesi uygulamaları: 8 uygulama, çeviriciler, reklamlar ve yerleşik seçenekler</a></li>
+        <li><a href="/tr/guides/compare-teleprompter-apps-android.html">Android için teleprompter uygulamaları: 8 uygulama, yüzen pencere, kayıt ve sesle kaydırma</a></li>
       </ul>
     </div>
   </section>

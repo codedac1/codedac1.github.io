@@ -63,8 +63,8 @@
   "headline": "安卓如何按应用强制旋转屏幕（无需 root）",
   "description": "安卓的自动旋转是整部手机共用的一个开关，而且有些应用不肯旋转。本文介绍如何在无需 root 的情况下逐个应用设置，让视频保持横屏、聊天保持竖屏。",
   "inLanguage": "zh-Hans",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/zh/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "能让只支持竖屏的应用强制横屏吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "通常可以——Rotate+ 正是为此而做的。它通过一个看不见的 1 像素窗口保持你选择的方向，无需 root。如果应用把屏幕转回去，“保持方向”会恢复你的选择；如果应用一直对抗，Rotate+ 会停止重试，屏幕不会反复旋转。"
+        "text": "通常可以——Rotate+ 正是为此而做的。它通过一个看不见的 1 像素窗口保持你选择的方向，无需 root。如果应用只为竖屏设计，画面可能会显得被拉伸或截断。如果应用把屏幕转回去，“保持方向”会恢复你的选择；如果应用一直对抗，Rotate+ 会停止重试，屏幕不会反复旋转。"
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Rotate+ 为什么需要无障碍服务？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "只为识别当前屏幕上的应用（以执行按应用规则），并通过一个看不见的 1 像素窗口保持你选择的方向。Rotate+ 不会读取屏幕内容、文字或密码。你也可以改用“使用情况访问权限”，且不会向外发送任何数据。"
+        "text": "只为识别当前屏幕上的应用（以执行按应用规则），并通过一个看不见的 1 像素窗口保持你选择的方向。Rotate+ 不会读取屏幕内容、文字或密码。你也可以改用“使用情况访问”。"
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/zh/guides/">指南</a>
       </nav>
       <h1>安卓如何按应用强制旋转屏幕（无需 root）</h1>
-      <p class="guide-meta">更新于 <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">更新于 <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>安卓自身能做到什么</h2>
         <p>快速设置中的“自动旋转”会让屏幕随手机转动，对所有应用同时生效。关闭后屏幕保持不动；在很多手机上，此时转动手机，导航栏会出现一个小小的旋转按钮，让你只旋转这一次。</p>
-        <p>安卓做不到的是为每个应用记住不同的方向；而只为竖屏设计的应用，不管设置如何都会保持竖屏。</p>
+        <p>安卓本身没有能为每个应用记住不同方向的设置。在 Samsung Galaxy 手机上，“模式和日常程序”中的日常程序可以在打开应用时更改屏幕方向。在手机上，只为竖屏设计的应用即使开启自动旋转也会保持竖屏。</p>
 
         <h2>Android 16 平板和大屏幕</h2>
-        <p>在 Android 16 上，平板等大屏幕会忽略应用通常的旋转请求——旋转类应用平时正是用这个请求来强制方向的。Rotate+ 会识别这种情况，并自动改用系统旋转设置方式，因此在这些设备上依然可用。</p>
+        <p>在 Android 16 及以上版本中，平板和展开的折叠屏等大屏幕会忽略应用通常的旋转请求——旋转类应用平时正是用这个请求来强制方向的。Rotate+ 会识别这种情况，并自动改用系统旋转设置方式，因此在这些设备上依然可用。许多以前一直保持竖屏的应用，现在在这些屏幕上会自动旋转，但游戏仍可保持自己的方向。</p>
 
         <h2>用 Rotate+ 设置</h2>
-        <p>Rotate+（我们的应用）可以一键为整部手机或每个应用强制设置屏幕方向，无需 root。</p>
+        <p>Rotate+（我们的应用）可以一键为整部手机或每个应用强制设置屏幕方向，无需 root。免费版包含一条应用规则；Pro 没有数量限制。</p>
         <ol class="guide-steps">
           <li>从 Google Play 安装 Rotate+ 并打开，出现提示时允许“显示在其他应用的上层”。</li>
           <li>点按一个模式——自动、竖屏、横屏、倒置竖屏、反向横屏或锁定当前方向。它会立即对整部手机生效。</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>应用把屏幕转回去时</h2>
-        <p>有些应用会再次设置自己的方向。“保持方向”会恢复你选的方向；遇到一直对抗的应用会停止重试，不会反复旋转。</p>
-        <p>如果只需临时一次，“仅旋转此应用”只把当前应用转到另一方向，切换应用或关闭屏幕后自动恢复。两个快速设置磁贴、桌面小部件和应用快捷方式让你随时一键操作。</p>
+        <p>有些应用会再次设置自己的方向。“保持方向”会恢复你选的方向；遇到一直对抗的应用会停止重试，不会反复旋转。如果屏幕在你的设备上完全不旋转，Rotate+ 会提示你，点按“切换”按钮即可更换旋转方式。</p>
+        <p>如果只需临时一次，“仅旋转此应用”只把当前应用转到另一方向，切换应用或关闭屏幕后自动恢复。在 Pro 中，两个快捷设置图块、主屏幕小组件和应用快捷方式让你随时一键操作。</p>
 
         <h2>条件与悬浮按钮</h2>
-        <p>Rotate+ 还支持按需设置任意多条应用规则、自动切换方向的条件（充电时、连接耳机、蓝牙设备、车载或桌面底座、通话时或设定的时间段），以及悬浮在其他应用上方的旋转按钮。</p>
+        <p>Pro 还支持按需设置任意多条应用规则、适用于所有游戏或视频应用的类别规则、自动切换方向的条件（充电时、连接耳机、蓝牙设备、车载或桌面底座、通话时、设定的时间段，或折叠屏合上或展开时），以及悬浮在其他应用上方的旋转按钮。</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">常见问题</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">能让只支持竖屏的应用强制横屏吗？</p><p class="faq-a">通常可以——Rotate+ 正是为此而做的。它通过一个看不见的 1 像素窗口保持你选择的方向，无需 root。如果应用把屏幕转回去，“保持方向”会恢复你的选择；如果应用一直对抗，Rotate+ 会停止重试，屏幕不会反复旋转。</p></div>
+        <div class="faq-item"><p class="faq-q">能让只支持竖屏的应用强制横屏吗？</p><p class="faq-a">通常可以——Rotate+ 正是为此而做的。它通过一个看不见的 1 像素窗口保持你选择的方向，无需 root。如果应用只为竖屏设计，画面可能会显得被拉伸或截断。如果应用把屏幕转回去，“保持方向”会恢复你的选择；如果应用一直对抗，Rotate+ 会停止重试，屏幕不会反复旋转。</p></div>
         <div class="faq-item"><p class="faq-q">需要 root 吗？</p><p class="faq-a">不需要。Rotate+ 无需 root 即可使用。Android 16 大屏幕会忽略应用通常的旋转请求，此时它会自动改用系统旋转设置方式。</p></div>
-        <div class="faq-item"><p class="faq-q">Rotate+ 为什么需要无障碍服务？</p><p class="faq-a">只为识别当前屏幕上的应用（以执行按应用规则），并通过一个看不见的 1 像素窗口保持你选择的方向。Rotate+ 不会读取屏幕内容、文字或密码。你也可以改用“使用情况访问权限”，且不会向外发送任何数据。</p></div>
+        <div class="faq-item"><p class="faq-q">Rotate+ 为什么需要无障碍服务？</p><p class="faq-a">只为识别当前屏幕上的应用（以执行按应用规则），并通过一个看不见的 1 像素窗口保持你选择的方向。Rotate+ 不会读取屏幕内容、文字或密码。你也可以改用“使用情况访问”。</p></div>
         <div class="faq-item"><p class="faq-q">所有界面都有效吗？</p><p class="faq-a">不完全是。少数系统界面，例如 Samsung 手机上的部分设置页面，可能不会遵循你选择的方向。一离开这些界面，方向就会恢复。</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/zh/guides/compare-clipboard-managers-android.html">安卓剪贴板管理器对比：6 款应用的免费限制与电脑同步</a></li>
         <li><a href="/zh/guides/compare-reading-ruler-apps-android.html">安卓阅读标尺应用对比：5 款应用的悬浮显示、广告与付费版</a></li>
         <li><a href="/zh/guides/compare-reading-rulers-windows.html">Windows 阅读标尺对比：7 款可在任意程序上使用的工具</a></li>
+        <li><a href="/zh/guides/compare-floating-timer-apps-android.html">安卓悬浮计时器应用对比：7 款应用的同时悬浮数量与广告</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-timers-windows.html">Windows 置顶计时器对比：7 款工具，从时钟应用到悬浮卡片</a></li>
+        <li><a href="/zh/guides/compare-crypto-ticker-apps-android.html">安卓悬浮加密货币行情应用对比：7 款应用的悬浮窗、小组件与价格提醒</a></li>
+        <li><a href="/zh/guides/compare-crypto-tickers-windows.html">Windows 加密货币行情工具对比：让价格一直显示在屏幕上的 6 种方法</a></li>
+        <li><a href="/zh/guides/compare-photo-redaction-apps-android.html">安卓照片打码、遮住个人信息的应用对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-redaction-tools-windows.html">Windows 截图和 PDF 打码工具对比：7 款选择</a></li>
+        <li><a href="/zh/guides/compare-floating-browsers-android.html">安卓悬浮浏览器对比：7 款应用，以及手机自带的功能</a></li>
+        <li><a href="/zh/guides/compare-always-on-top-browsers-windows.html">Windows 如何让网页始终置顶：7 种方法对比</a></li>
+        <li><a href="/zh/guides/compare-autostart-apps-android.html">安卓开机自动打开应用的工具对比：适合手机、车机和展示终端的 7 款应用</a></li>
+        <li><a href="/zh/guides/compare-screen-rotation-apps-android.html">安卓屏幕旋转应用对比：6 款应用的按应用规则与 Android 16 平板支持</a></li>
+        <li><a href="/zh/guides/compare-volume-booster-apps-android.html">安卓音量增强应用对比：8 款应用，以及它们真正能做到什么</a></li>
+        <li><a href="/zh/guides/compare-floating-calculator-apps-android.html">安卓悬浮计算器应用对比：8 款应用的换算、广告与系统自带功能</a></li>
+        <li><a href="/zh/guides/compare-teleprompter-apps-android.html">安卓提词器应用对比：8 款应用的悬浮窗、录制与语音滚动</a></li>
       </ul>
     </div>
   </section>

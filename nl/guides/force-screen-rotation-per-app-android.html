@@ -63,8 +63,8 @@
   "headline": "Schermrotatie per app afdwingen op Android (zonder root)",
   "description": "Automatisch draaien is op Android één schakelaar voor de hele telefoon, en sommige apps weigeren te draaien. Zo houd je video's liggend en chats staand, app voor app, zonder root.",
   "inLanguage": "nl",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/nl/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Kan ik liggend afdwingen in een app die alleen staand ondersteunt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Meestal wel — daar is Rotate+ voor. Het houdt de gekozen stand vast met een onzichtbaar venster van 1 pixel, zonder root. Draait de app het scherm terug, dan zet Stand vasthouden jouw keuze terug; blijft de app tegenwerken, dan stopt Rotate+ met proberen, zodat het scherm niet eindeloos blijft draaien."
+        "text": "Meestal wel — daar is Rotate+ voor. Het houdt de gekozen stand vast met een onzichtbaar venster van 1 pixel, zonder root. De app kan er uitgerekt of afgesneden uitzien als die alleen voor staand is gemaakt. Draait de app het scherm terug, dan zet Stand vasthouden jouw keuze terug; blijft de app tegenwerken, dan stopt Rotate+ met proberen, zodat het scherm niet eindeloos blijft draaien."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Waarom vraagt Rotate+ om toegankelijkheid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Alleen om te weten welke app op het scherm staat, voor regels per app, en om de gekozen stand vast te houden met een onzichtbaar venster van 1 pixel. Rotate+ leest nooit scherminhoud, tekst of wachtwoorden. Je kunt ook toegang tot gebruiksgegevens gebruiken, en er wordt nergens iets naartoe gestuurd."
+        "text": "Alleen om te weten welke app op het scherm staat, voor regels per app, en om de gekozen stand vast te houden met een onzichtbaar venster van 1 pixel. Rotate+ leest nooit scherminhoud, tekst of wachtwoorden. Je kunt in plaats daarvan ook Gebruikstoegang gebruiken."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/nl/guides/">Handleidingen</a>
       </nav>
       <h1>Schermrotatie per app afdwingen op Android (zonder root)</h1>
-      <p class="guide-meta">Bijgewerkt <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Bijgewerkt <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Wat Android zelf kan</h2>
         <p>‘Automatisch draaien’ in de snelle instellingen draait het scherm mee met de telefoon, voor alle apps tegelijk. Staat het uit, dan blijft het scherm zoals het is; op veel telefoons verschijnt dan een kleine draaiknop in de navigatiebalk als je de telefoon kantelt, zodat je alleen die ene keer kunt draaien.</p>
-        <p>Wat Android niet kan, is per app een andere stand onthouden, en een app die alleen voor staand is gemaakt, blijft staand, wat de instelling ook zegt.</p>
+        <p>Android zelf heeft geen instelling die per app een andere stand onthoudt. Op Samsung Galaxy-telefoons kan een routine in ‘Modi en routines’ de schermstand wijzigen als een app opent. Op telefoons blijft een app die alleen voor staand is gemaakt, staand, ook als automatisch draaien aanstaat.</p>
 
         <h2>Tablets en grote schermen met Android 16</h2>
-        <p>Op Android 16 negeren grote schermen zoals tablets het gewone draaiverzoek van apps — hetzelfde verzoek dat een draai-app normaal gebruikt om een stand af te dwingen. Rotate+ merkt dat op en gebruikt automatisch de draai-instelling van het systeem, zodat het daar blijft werken.</p>
+        <p>Vanaf Android 16 negeren grote schermen zoals tablets en opengeklapte vouwtelefoons het gewone draaiverzoek van apps — hetzelfde verzoek dat een draai-app normaal gebruikt om een stand af te dwingen. Rotate+ merkt dat op en gebruikt automatisch de draai-instelling van het systeem, zodat het daar blijft werken. Veel apps die vroeger staand bleven, draaien op deze schermen nu vanzelf mee, maar games kunnen nog steeds hun eigen stand houden.</p>
 
         <h2>Instellen met Rotate+</h2>
-        <p>Rotate+ (onze app) legt de schermstand vast voor de hele telefoon of per app, met één tik en zonder root.</p>
+        <p>Rotate+ (onze app) legt de schermstand vast voor de hele telefoon of per app, met één tik en zonder root. De gratis versie bevat één app-regel; Pro heeft geen limiet.</p>
         <ol class="guide-steps">
           <li>Installeer Rotate+ via Google Play, open de app en sta ‘Display over other apps’ toe als daarom gevraagd wordt.</li>
           <li>Tik op een stand — Auto, Staand, Liggend, Staand omgekeerd, Liggend omgekeerd of Huidige vastzetten. Die geldt direct voor de hele telefoon.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Als een app het scherm terugdraait</h2>
-        <p>Sommige apps zetten hun eigen stand opnieuw. Stand vasthouden zet jouw keuze terug en stopt met proberen als een app blijft tegenwerken, zodat er geen eindeloos gedraai ontstaat.</p>
-        <p>Voor één keer draait Eén keer draaien alleen de huidige app naar de andere stand en stopt vanzelf als je van app wisselt of het scherm uitzet. Twee tegels in snelle instellingen, widgets voor het startscherm en app-snelkoppelingen houden het binnen één tik.</p>
+        <p>Sommige apps zetten hun eigen stand opnieuw. Stand vasthouden zet jouw keuze terug en stopt met proberen als een app blijft tegenwerken, zodat er geen eindeloos gedraai ontstaat. Draait het scherm op jouw apparaat helemaal niet, dan meldt Rotate+ dat en wijzig je met de knop Wijzigen de draaimethode.</p>
+        <p>Voor één keer draait ‘Deze app draaien’ alleen de huidige app naar de andere stand en stopt vanzelf als je van app wisselt of het scherm uitzet. In Pro houden twee tegels in Snelle instellingen, widgets voor het startscherm en app-snelkoppelingen de bediening binnen één tik.</p>
 
         <h2>Voorwaarden en een zwevende knop</h2>
-        <p>Rotate+ ondersteunt ook zoveel regels per app als je nodig hebt, voorwaarden die de stand automatisch wijzigen (tijdens het opladen, met een koptelefoon, een Bluetooth-apparaat, in een auto- of bureaudock, tijdens een gesprek of op vaste tijden) en een zwevende draaiknop boven andere apps.</p>
+        <p>Pro voegt ook zoveel regels per app toe als je nodig hebt, categorieregels voor alle games of video-apps, voorwaarden die de stand automatisch wijzigen (tijdens het opladen, met een koptelefoon, een Bluetooth-apparaat, in een auto- of bureaudock, tijdens een gesprek, op vaste tijden, of als een vouwtelefoon wordt dicht- of opengeklapt) en een zwevende draaiknop boven andere apps.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Vragen</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Kan ik liggend afdwingen in een app die alleen staand ondersteunt?</p><p class="faq-a">Meestal wel — daar is Rotate+ voor. Het houdt de gekozen stand vast met een onzichtbaar venster van 1 pixel, zonder root. Draait de app het scherm terug, dan zet Stand vasthouden jouw keuze terug; blijft de app tegenwerken, dan stopt Rotate+ met proberen, zodat het scherm niet eindeloos blijft draaien.</p></div>
+        <div class="faq-item"><p class="faq-q">Kan ik liggend afdwingen in een app die alleen staand ondersteunt?</p><p class="faq-a">Meestal wel — daar is Rotate+ voor. Het houdt de gekozen stand vast met een onzichtbaar venster van 1 pixel, zonder root. De app kan er uitgerekt of afgesneden uitzien als die alleen voor staand is gemaakt. Draait de app het scherm terug, dan zet Stand vasthouden jouw keuze terug; blijft de app tegenwerken, dan stopt Rotate+ met proberen, zodat het scherm niet eindeloos blijft draaien.</p></div>
         <div class="faq-item"><p class="faq-q">Heb ik root nodig?</p><p class="faq-a">Nee. Rotate+ werkt zonder root. Op grote schermen met Android 16, die het gewone draaiverzoek van apps negeren, gebruikt het automatisch de draai-instelling van het systeem.</p></div>
-        <div class="faq-item"><p class="faq-q">Waarom vraagt Rotate+ om toegankelijkheid?</p><p class="faq-a">Alleen om te weten welke app op het scherm staat, voor regels per app, en om de gekozen stand vast te houden met een onzichtbaar venster van 1 pixel. Rotate+ leest nooit scherminhoud, tekst of wachtwoorden. Je kunt ook toegang tot gebruiksgegevens gebruiken, en er wordt nergens iets naartoe gestuurd.</p></div>
+        <div class="faq-item"><p class="faq-q">Waarom vraagt Rotate+ om toegankelijkheid?</p><p class="faq-a">Alleen om te weten welke app op het scherm staat, voor regels per app, en om de gekozen stand vast te houden met een onzichtbaar venster van 1 pixel. Rotate+ leest nooit scherminhoud, tekst of wachtwoorden. Je kunt in plaats daarvan ook Gebruikstoegang gebruiken.</p></div>
         <div class="faq-item"><p class="faq-q">Werkt het op elk scherm?</p><p class="faq-a">Niet helemaal. Een paar systeemschermen, zoals sommige instellingenpagina's op Samsung-telefoons, volgen de gekozen stand mogelijk niet. De stand komt terug zodra je ze verlaat.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/nl/guides/compare-clipboard-managers-android.html">Klembordmanagers voor Android vergeleken: 6 apps, gratis limieten en synchronisatie met je pc</a></li>
         <li><a href="/nl/guides/compare-reading-ruler-apps-android.html">Leesliniaal-apps voor Android vergeleken: 5 apps, overlays, advertenties en betaalde versies</a></li>
         <li><a href="/nl/guides/compare-reading-rulers-windows.html">Leeslinialen voor Windows vergeleken: 7 tools die boven elk programma werken</a></li>
+        <li><a href="/nl/guides/compare-floating-timer-apps-android.html">Zwevende timer-apps voor Android vergeleken: 7 apps, hoeveel tegelijk en advertenties</a></li>
+        <li><a href="/nl/guides/compare-always-on-top-timers-windows.html">Timers die altijd bovenop blijven in Windows vergeleken: 7 tools, van de Klok-app tot zwevende kaartjes</a></li>
+        <li><a href="/nl/guides/compare-crypto-ticker-apps-android.html">Zwevende cryptotickers voor Android vergeleken: 7 apps, overlays, widgets en koersmeldingen</a></li>
+        <li><a href="/nl/guides/compare-crypto-tickers-windows.html">Cryptotickers voor Windows vergeleken: 6 manieren om koersen op je scherm te houden</a></li>
+        <li><a href="/nl/guides/compare-photo-redaction-apps-android.html">Apps om persoonlijke gegevens in foto’s te verbergen op Android vergeleken: 7 opties</a></li>
+        <li><a href="/nl/guides/compare-redaction-tools-windows.html">Tools om screenshots en PDF’s onleesbaar te maken in Windows vergeleken: 7 opties</a></li>
+        <li><a href="/nl/guides/compare-floating-browsers-android.html">Zwevende browsers voor Android vergeleken: 7 apps en wat je telefoon zelf al kan</a></li>
+        <li><a href="/nl/guides/compare-always-on-top-browsers-windows.html">Een webpagina altijd op de voorgrond houden in Windows: 7 manieren vergeleken</a></li>
+        <li><a href="/nl/guides/compare-autostart-apps-android.html">Apps die andere apps openen bij het opstarten van Android: 7 vergeleken voor telefoon, autoradio en kiosk</a></li>
+        <li><a href="/nl/guides/compare-screen-rotation-apps-android.html">Apps om het scherm te draaien op Android vergeleken: 6 apps, regels per app en Android 16-tablets</a></li>
+        <li><a href="/nl/guides/compare-volume-booster-apps-android.html">Volumebooster-apps voor Android vergeleken: 8 apps en wat ze echt kunnen</a></li>
+        <li><a href="/nl/guides/compare-floating-calculator-apps-android.html">Zwevende rekenmachine-apps voor Android vergeleken: 8 apps, omzetters, advertenties en ingebouwde opties</a></li>
+        <li><a href="/nl/guides/compare-teleprompter-apps-android.html">Teleprompter-apps voor Android vergeleken: 8 apps, zwevende vensters, opnemen en scrollen met je stem</a></li>
       </ul>
     </div>
   </section>

@@ -9,7 +9,7 @@
   <meta name="google-site-verification" content="EEOUsUwfv3SoTVMdi2dL1EePYJ9cLNKexZgbojtycc0" />
   <meta name="naver-site-verification" content="109d8df332a90f3aa9a8623c76a0876131746416" />
   <title>Jak widzieć kursy kryptowalut podczas korzystania z innych aplikacji na Androidzie | CodeDAC</title>
-  <meta name="description" content="Miej na ekranie pasek kursów krypto na żywo, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę." />
+  <meta name="description" content="Miej na ekranie pasek kursów krypto, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę." />
   <meta name="author" content="CodeDAC" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#2F3B59" />
@@ -41,12 +41,12 @@
   <meta property="og:site_name" content="CodeDAC" />
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:title" content="Jak widzieć kursy kryptowalut podczas korzystania z innych aplikacji na Androidzie | CodeDAC" />
-  <meta property="og:description" content="Miej na ekranie pasek kursów krypto na żywo, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę." />
+  <meta property="og:description" content="Miej na ekranie pasek kursów krypto, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę." />
   <meta property="og:url" content="https://codedac.com/pl/guides/crypto-price-ticker-over-other-apps-android.html" />
   <meta property="og:image" content="https://codedac.com/images/icons/floatcrypto.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Jak widzieć kursy kryptowalut podczas korzystania z innych aplikacji na Androidzie | CodeDAC" />
-  <meta name="twitter:description" content="Miej na ekranie pasek kursów krypto na żywo, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę." />
+  <meta name="twitter:description" content="Miej na ekranie pasek kursów krypto, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę." />
   <meta name="twitter:image" content="https://codedac.com/images/icons/floatcrypto.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -61,10 +61,10 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Jak widzieć kursy kryptowalut podczas korzystania z innych aplikacji na Androidzie",
-  "description": "Miej na ekranie pasek kursów krypto na żywo, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę.",
+  "description": "Miej na ekranie pasek kursów krypto, gdy oglądasz filmy, czytasz lub piszesz na czacie, i dostawaj powiadomienie, gdy moneta przekroczy Twoją docelową cenę.",
   "inLanguage": "pl",
-  "datePublished": "2026-10-14",
-  "dateModified": "2026-10-14",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/pl/guides/crypto-price-ticker-over-other-apps-android.html",
   "image": "https://codedac.com/images/icons/floatcrypto.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Czy mogę widzieć kursy krypto nad YouTube albo grą?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak. Pasek kursów unosi się nad każdą aplikacją, gdy zezwolisz na „Wyświetlanie nad innymi aplikacjami”."
+        "text": "Tak. Pasek kursów unosi się nad innymi aplikacjami, gdy zezwolisz na „Wyświetlanie nad innymi aplikacjami”."
       }
     },
     {
@@ -128,7 +128,7 @@
       "name": "Czy kursy są w czasie rzeczywistym?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mogą być opóźnione do 10 sekund i mają charakter wyłącznie orientacyjny."
+        "text": "Nie do końca. Są odświeżane co 30 sekund w wersji bezpłatnej i co 10 sekund w Pro i mają charakter wyłącznie informacyjny."
       }
     }
   ]
@@ -194,27 +194,28 @@
         <a href="/pl/guides/">Poradniki</a>
       </nav>
       <h1>Jak widzieć kursy kryptowalut podczas korzystania z innych aplikacji na Androidzie</h1>
-      <p class="guide-meta">Aktualizacja <time datetime="2026-10-14">2026-10-14</time></p>
+      <p class="guide-meta">Aktualizacja <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
       <article class="guide-body">
-        <p class="guide-intro">Aplikacje giełd pokazują kursy w aplikacji albo w widżecie na ekranie głównym, więc sprawdzenie rynku oznacza oderwanie się od tego, co robisz. Pływający pasek kursów trzyma obserwowane ceny na ekranie nad każdą aplikacją.</p>
+        <p class="guide-intro">Widżet na ekranie głównym znika, gdy tylko otworzysz inną aplikację, więc sprawdzenie rynku oznacza oderwanie się od tego, co robisz. Pływający pasek kursów trzyma obserwowane ceny na ekranie nad każdą aplikacją. Niektóre aplikacje giełd mają go wbudowanego. Ten poradnik pokazuje, jak to zrobić bez aplikacji giełdy.</p>
 
         <h2>Skonfiguruj pływający pasek kursów w FloatCrypto+</h2>
-        <p>FloatCrypto+ (nasza aplikacja) wyświetla pasek kursów nad każdą aplikacją — YouTube, wiadomościami, grą, czatem. Przeciągnij go w dowolne miejsce, zmień rozmiar i zmniejsz krycie, żeby nie zasłaniał tego, co czytasz.</p>
+        <p>FloatCrypto+ (nasza aplikacja) wyświetla pasek kursów nad każdą aplikacją, na przykład YouTube, wiadomościami, grą czy czatem. Przeciągnij go w dowolne miejsce, zmień rozmiar tekstu i zmniejsz krycie, żeby nie zasłaniał tego, co czytasz. Może pokazywać cenę, zmianę 24-godzinną albo jedno i drugie.</p>
         <ol class="guide-steps">
           <li>Zainstaluj FloatCrypto+ z Google Play i zezwól na „Wyświetlanie nad innymi aplikacjami”.</li>
-          <li>Dodaj monety, które śledzisz, do listy obserwowanych i przeciągnij je w wybranej kolejności.</li>
-          <li>Włącz pływający pasek kursów i umieść go, gdzie chcesz.</li>
+          <li>Dodaj monety, które śledzisz, do listy obserwowanych i przeciągnij je w wybranej kolejności. Złoto, ropa i tokeny akcji amerykańskich są na tej samej liście.</li>
+          <li>Włącz „Pokaż ceny kryptowalut na ekranie” i przeciągnij pasek kursów tam, gdzie chcesz.</li>
           <li>Ustaw górny lub dolny alert cenowy z menu ⋮ monety, aby dostać powiadomienie, gdy rynek go przekroczy.</li>
         </ol>
 
         <h2>Warto wiedzieć</h2>
-        <p>Kursy pochodzą z Binance z automatycznym źródłem zapasowym i mogą być opóźnione do 10 sekund. Mają charakter wyłącznie orientacyjny, a aplikacja nie handluje i nie łączy się z kontem na giełdzie. Nic tutaj nie stanowi porady inwestycyjnej.</p>
-        <p>Śledź do 10 monet z nieograniczoną liczbą alertów i dłuższymi wykresami.</p>
+        <p>Kursy pochodzą z Binance z automatycznym źródłem zapasowym. Są odświeżane co 30 sekund w wersji bezpłatnej i co 10 sekund w Pro. Mają charakter wyłącznie informacyjny, a aplikacja nie handluje i nie łączy się z kontem na giełdzie. Nic tutaj nie stanowi porady inwestycyjnej.</p>
+        <p>Wersja bezpłatna śledzi do 5 pozycji i ma 1 alert cenowy oraz wykres 1-dniowy. Pro śledzi do 10 pozycji i dodaje nieograniczoną liczbę alertów, wykresy 7-dniowe i 30-dniowe oraz brak reklam.</p>
+        <p>Są też dwa widżety na ekran główny, jeden z całą listą i jeden z pojedynczym kursem. Aplikacja ma tylko ciemny motyw.</p>
       </article>
     </div>
   </section>
@@ -240,8 +241,8 @@
     <div class="container">
       <h2 class="detail-title">Pytania</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Czy mogę widzieć kursy krypto nad YouTube albo grą?</p><p class="faq-a">Tak. Pasek kursów unosi się nad każdą aplikacją, gdy zezwolisz na „Wyświetlanie nad innymi aplikacjami”.</p></div>
-        <div class="faq-item"><p class="faq-q">Czy kursy są w czasie rzeczywistym?</p><p class="faq-a">Mogą być opóźnione do 10 sekund i mają charakter wyłącznie orientacyjny.</p></div>
+        <div class="faq-item"><p class="faq-q">Czy mogę widzieć kursy krypto nad YouTube albo grą?</p><p class="faq-a">Tak. Pasek kursów unosi się nad innymi aplikacjami, gdy zezwolisz na „Wyświetlanie nad innymi aplikacjami”.</p></div>
+        <div class="faq-item"><p class="faq-q">Czy kursy są w czasie rzeczywistym?</p><p class="faq-a">Nie do końca. Są odświeżane co 30 sekund w wersji bezpłatnej i co 10 sekund w Pro i mają charakter wyłącznie informacyjny.</p></div>
       </div>
     </div>
   </section>
@@ -275,6 +276,19 @@
         <li><a href="/pl/guides/compare-clipboard-managers-android.html">Menedżery schowka na Androida: porównanie 6 aplikacji, darmowe limity i synchronizacja z komputerem</a></li>
         <li><a href="/pl/guides/compare-reading-ruler-apps-android.html">Linijki do czytania na Androida: porównanie 5 aplikacji, nakładki, reklamy i wersje płatne</a></li>
         <li><a href="/pl/guides/compare-reading-rulers-windows.html">Linijki do czytania w Windows: porównanie 7 narzędzi, które działają nad każdym programem</a></li>
+        <li><a href="/pl/guides/compare-floating-timer-apps-android.html">Pływające minutniki na Androida: porównanie 7 aplikacji, ile naraz na ekranie i reklamy</a></li>
+        <li><a href="/pl/guides/compare-always-on-top-timers-windows.html">Minutniki zawsze na wierzchu w Windows: porównanie 7 narzędzi, od aplikacji Zegar po pływające karteczki</a></li>
+        <li><a href="/pl/guides/compare-crypto-ticker-apps-android.html">Pływające kursy kryptowalut na Androida: porównanie 7 aplikacji, nakładki, widżety i alerty</a></li>
+        <li><a href="/pl/guides/compare-crypto-tickers-windows.html">Paski kursów kryptowalut do Windows: porównanie 6 sposobów na kursy zawsze na ekranie</a></li>
+        <li><a href="/pl/guides/compare-photo-redaction-apps-android.html">Aplikacje do ukrywania danych osobowych na zdjęciach na Androida: porównanie 7 opcji</a></li>
+        <li><a href="/pl/guides/compare-redaction-tools-windows.html">Narzędzia do zamazywania danych na zrzutach ekranu i w PDF w Windows: porównanie 7 opcji</a></li>
+        <li><a href="/pl/guides/compare-floating-browsers-android.html">Pływające przeglądarki na Androida: porównanie 7 aplikacji i tego, co telefon już potrafi</a></li>
+        <li><a href="/pl/guides/compare-always-on-top-browsers-windows.html">Jak utrzymać stronę internetową zawsze na wierzchu w Windows: porównanie 7 sposobów</a></li>
+        <li><a href="/pl/guides/compare-autostart-apps-android.html">Aplikacje uruchamiające inne aplikacje przy starcie Androida: porównanie 7 na telefon, radio samochodowe i kiosk</a></li>
+        <li><a href="/pl/guides/compare-screen-rotation-apps-android.html">Aplikacje do obracania ekranu na Androida: porównanie 6 aplikacji, reguły dla aplikacji i tablety z Androidem 16</a></li>
+        <li><a href="/pl/guides/compare-volume-booster-apps-android.html">Wzmacniacze głośności na Androida: porównanie 8 aplikacji i tego, co naprawdę potrafią</a></li>
+        <li><a href="/pl/guides/compare-floating-calculator-apps-android.html">Pływające kalkulatory na Androida: porównanie 8 aplikacji, przeliczniki, reklamy i wbudowane opcje</a></li>
+        <li><a href="/pl/guides/compare-teleprompter-apps-android.html">Telepromptery na Androida: porównanie 8 aplikacji, pływające okna, nagrywanie i przewijanie głosem</a></li>
       </ul>
     </div>
   </section>

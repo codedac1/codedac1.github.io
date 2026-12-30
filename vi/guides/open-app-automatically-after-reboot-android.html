@@ -63,8 +63,8 @@
   "headline": "Cách tự động mở ứng dụng sau khi khởi động lại Android (không cần root)",
   "description": "Android không có cài đặt nào để mở ứng dụng khi điện thoại khởi động. Đây là cách để ứng dụng tự mở sau khi khởi động lại mà không cần root — và cách thử mà không cần khởi động lại.",
   "inLanguage": "vi",
-  "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/vi/guides/open-app-automatically-after-reboot-android.html",
   "image": "https://codedac.com/images/icons/autostart.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Có cần root để tự khởi động ứng dụng trên Android không?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Không. AutoStart+ hoạt động không cần root; nó chỉ cần quyền “Hiển thị trên các ứng dụng khác”."
+        "text": "Không. AutoStart+ hoạt động không cần root; nó cần quyền “Hiển thị trên các ứng dụng khác”. Trên điện thoại Xiaomi, OPPO, vivo và HUAWEI, hãy cho phép thêm ở màn hình Tự khởi động của máy. AutoStart+ sẽ đưa bạn tới đó."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Vì sao sáng nào ứng dụng trên điện thoại Galaxy của tôi cũng bị đóng?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tính năng tự khởi động lại của Samsung có thể đang khởi động lại máy vào ban đêm. Bạn có thể tắt nó trong Settings > Device care > Automatic optimization, hoặc giữ nguyên và để AutoStart+ mở lại ứng dụng của bạn sau mỗi lần khởi động lại."
+        "text": "Tính năng tự khởi động lại của Samsung có thể đang khởi động lại máy trong lúc bạn ngủ. Bạn có thể tắt nó trong Cài đặt > Chăm sóc thiết bị > Tối ưu hóa tự động > Tự động khởi động lại, hoặc giữ nguyên và để AutoStart+ mở lại ứng dụng của bạn sau mỗi lần khởi động lại."
       }
     }
   ]
@@ -202,7 +202,7 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </nav>
       <h1>Cách tự động mở ứng dụng sau khi khởi động lại Android (không cần root)</h1>
-      <p class="guide-meta">Cập nhật <time datetime="2026-11-11">2026-11-11</time></p>
+      <p class="guide-meta">Cập nhật <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -215,21 +215,21 @@
         <p>Từ Android 10, ứng dụng không được tự mở màn hình từ chế độ nền. Vì vậy, ứng dụng muốn mở các ứng dụng khác sau khi khởi động lại cần quyền “Hiển thị trên các ứng dụng khác”, và chỉ có thể mở chúng sau khi điện thoại được mở khóa lần đầu.</p>
 
         <h2>Trước khi bắt đầu: điều gì đang khởi động lại điện thoại của bạn?</h2>
-        <p>Nếu sáng nào các ứng dụng cũng bị đóng, nguyên nhân có thể là tính năng tự khởi động lại trên điện thoại Samsung Galaxy, vốn khởi động lại máy vào ban đêm. Có khi chỉ cần tắt nó là đủ: vào Settings &gt; Device care &gt; Automatic optimization và tắt “Restart when needed” (“Auto restart” ở một số phiên bản). Tên trình đơn khác nhau tùy phiên bản One UI, và việc khởi động lại cũng giúp điện thoại chạy mượt, nên tắt nó không phải lúc nào cũng là lựa chọn đúng.</p>
+        <p>Nếu sáng nào các ứng dụng cũng bị đóng, nguyên nhân có thể là tính năng tự khởi động lại trên điện thoại Samsung Galaxy, vốn khởi động lại máy khi bạn không dùng đến. Có khi chỉ cần tắt nó là đủ: vào Cài đặt &gt; Chăm sóc thiết bị &gt; Tối ưu hóa tự động &gt; Tự động khởi động lại và tắt “Khởi động lại khi cần” (Restart when needed) cùng “Khởi động lại theo lịch” (Restart on schedule). Tên trình đơn khác nhau tùy mẫu máy và phiên bản phần mềm. Samsung nói rằng điện thoại đôi khi vẫn có thể khởi động lại dù đã tắt cả hai, và việc khởi động lại cũng giúp điện thoại chạy mượt, nên tắt nó không phải lúc nào cũng là lựa chọn đúng.</p>
         <p>Nếu bạn cần dẫn đường hoặc nghe nhạc trên ô tô, trước hết hãy kiểm tra xe có hỗ trợ Android Auto không: kết nối điện thoại là chúng hiện lên màn hình xe. Nếu xe không hỗ trợ, hoặc bạn đặt điện thoại trên giá đỡ, thì nên dùng ứng dụng tự khởi động.</p>
 
         <h2>Thiết lập bằng AutoStart+</h2>
-        <p>AutoStart+ (ứng dụng của chúng tôi) mở các ứng dụng bạn chọn sau mỗi lần khởi động lại, ngay khi bạn mở khóa điện thoại. Không cần root.</p>
+        <p>AutoStart+ (ứng dụng của chúng tôi) mở các ứng dụng bạn chọn sau mỗi lần khởi động lại, ngay khi bạn mở khóa điện thoại. Không cần root. Bản miễn phí mở một ứng dụng; Pro mở bao nhiêu ứng dụng tùy thích.</p>
         <ol class="guide-steps">
           <li>Cài AutoStart+ từ Google Play và mở nó.</li>
-          <li>Chạm Thêm ứng dụng và chọn các ứng dụng muốn mở sau khi khởi động lại. Kéo các hàng để quyết định ứng dụng nào mở trước.</li>
+          <li>Chọn các ứng dụng muốn mở sau khi khởi động lại. Bạn có thể thêm sau bằng nút +. Kéo các hàng để quyết định ứng dụng nào mở trước.</li>
           <li>Cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi — nếu không, Android sẽ chặn việc mở ứng dụng.</li>
           <li>Chạm Thử ngay để xem điều gì sẽ xảy ra mà không cần khởi động lại điện thoại.</li>
           <li>Khởi động lại điện thoại và mở khóa: các ứng dụng sẽ mở theo thứ tự bạn đã đặt.</li>
         </ol>
 
         <h2>Màn hình ô tô và thiết bị ngủ</h2>
-        <p>Nhiều màn hình Android ô tô không thật sự khởi động lại — chúng chuyển sang chế độ ngủ khi tắt máy xe. AutoStart+ có Chế độ ô tô, mở lại các ứng dụng của bạn mỗi khi màn hình thức dậy.</p>
+        <p>Nhiều màn hình Android ô tô không thật sự khởi động lại — chúng chuyển sang chế độ ngủ khi tắt máy xe. Bật “Chế độ ô tô” trong AutoStart+, các ứng dụng của bạn sẽ mở lại khi màn hình thức dậy sau khi đã tắt từ 3 phút trở lên. Hãy để tắt trên điện thoại bạn mang theo người.</p>
       </article>
     </div>
   </section>
@@ -255,9 +255,9 @@
     <div class="container">
       <h2 class="detail-title">Câu hỏi thường gặp</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Có cần root để tự khởi động ứng dụng trên Android không?</p><p class="faq-a">Không. AutoStart+ hoạt động không cần root; nó chỉ cần quyền “Hiển thị trên các ứng dụng khác”.</p></div>
+        <div class="faq-item"><p class="faq-q">Có cần root để tự khởi động ứng dụng trên Android không?</p><p class="faq-a">Không. AutoStart+ hoạt động không cần root; nó cần quyền “Hiển thị trên các ứng dụng khác”. Trên điện thoại Xiaomi, OPPO, vivo và HUAWEI, hãy cho phép thêm ở màn hình Tự khởi động của máy. AutoStart+ sẽ đưa bạn tới đó.</p></div>
         <div class="faq-item"><p class="faq-q">Vì sao ứng dụng không mở trước khi tôi mở khóa điện thoại?</p><p class="faq-a">Android không cho ứng dụng mở ứng dụng khác cho đến khi điện thoại được mở khóa một lần sau khi khởi động lại. Ứng dụng của bạn sẽ mở ngay sau khi bạn mở khóa.</p></div>
-        <div class="faq-item"><p class="faq-q">Vì sao sáng nào ứng dụng trên điện thoại Galaxy của tôi cũng bị đóng?</p><p class="faq-a">Tính năng tự khởi động lại của Samsung có thể đang khởi động lại máy vào ban đêm. Bạn có thể tắt nó trong Settings &gt; Device care &gt; Automatic optimization, hoặc giữ nguyên và để AutoStart+ mở lại ứng dụng của bạn sau mỗi lần khởi động lại.</p></div>
+        <div class="faq-item"><p class="faq-q">Vì sao sáng nào ứng dụng trên điện thoại Galaxy của tôi cũng bị đóng?</p><p class="faq-a">Tính năng tự khởi động lại của Samsung có thể đang khởi động lại máy trong lúc bạn ngủ. Bạn có thể tắt nó trong Cài đặt &gt; Chăm sóc thiết bị &gt; Tối ưu hóa tự động &gt; Tự động khởi động lại, hoặc giữ nguyên và để AutoStart+ mở lại ứng dụng của bạn sau mỗi lần khởi động lại.</p></div>
       </div>
     </div>
   </section>
@@ -291,6 +291,19 @@
         <li><a href="/vi/guides/compare-clipboard-managers-android.html">So sánh 6 ứng dụng quản lý bộ nhớ tạm (clipboard) Android: giới hạn miễn phí, đồng bộ máy tính</a></li>
         <li><a href="/vi/guides/compare-reading-ruler-apps-android.html">So sánh 5 ứng dụng thước đọc cho Android: hiển thị trên ứng dụng khác, quảng cáo và bản trả phí</a></li>
         <li><a href="/vi/guides/compare-reading-rulers-windows.html">So sánh 7 thước đọc cho Windows: các công cụ dùng được trên mọi chương trình</a></li>
+        <li><a href="/vi/guides/compare-floating-timer-apps-android.html">So sánh 7 ứng dụng hẹn giờ nổi cho Android: hiện được bao nhiêu bộ cùng lúc và quảng cáo</a></li>
+        <li><a href="/vi/guides/compare-always-on-top-timers-windows.html">So sánh 7 bộ hẹn giờ luôn ở trên cùng cho Windows: từ ứng dụng Clock đến thẻ nổi</a></li>
+        <li><a href="/vi/guides/compare-crypto-ticker-apps-android.html">So sánh 7 ứng dụng thanh giá crypto nổi cho Android: lớp nổi, tiện ích và cảnh báo giá</a></li>
+        <li><a href="/vi/guides/compare-crypto-tickers-windows.html">So sánh thanh giá crypto cho Windows: 6 cách giữ giá luôn trên màn hình</a></li>
+        <li><a href="/vi/guides/compare-photo-redaction-apps-android.html">So sánh 7 ứng dụng che thông tin cá nhân trong ảnh trên Android</a></li>
+        <li><a href="/vi/guides/compare-redaction-tools-windows.html">So sánh 7 công cụ che thông tin trong ảnh chụp màn hình và PDF trên Windows</a></li>
+        <li><a href="/vi/guides/compare-floating-browsers-android.html">So sánh 7 trình duyệt nổi cho Android và những gì điện thoại của bạn đã làm được</a></li>
+        <li><a href="/vi/guides/compare-always-on-top-browsers-windows.html">Cách giữ trang web luôn ở trên cùng trong Windows: so sánh 7 cách</a></li>
+        <li><a href="/vi/guides/compare-autostart-apps-android.html">So sánh 7 ứng dụng tự mở ứng dụng khác khi khởi động trên Android: cho điện thoại, màn hình ô tô và kiosk</a></li>
+        <li><a href="/vi/guides/compare-screen-rotation-apps-android.html">So sánh 6 ứng dụng xoay màn hình cho Android: quy tắc theo ứng dụng và máy tính bảng Android 16</a></li>
+        <li><a href="/vi/guides/compare-volume-booster-apps-android.html">So sánh 8 ứng dụng tăng âm lượng cho Android và những gì chúng thật sự làm được</a></li>
+        <li><a href="/vi/guides/compare-floating-calculator-apps-android.html">So sánh 8 ứng dụng máy tính nổi cho Android: bộ chuyển đổi, quảng cáo và tùy chọn có sẵn</a></li>
+        <li><a href="/vi/guides/compare-teleprompter-apps-android.html">So sánh 8 ứng dụng máy nhắc chữ cho Android: cửa sổ nổi, quay video và cuộn theo giọng nói</a></li>
       </ul>
     </div>
   </section>

@@ -63,8 +63,8 @@
   "headline": "Come forzare la rotazione dello schermo per singola app su Android (senza root)",
   "description": "La rotazione automatica di Android è un unico interruttore per tutto il telefono, e alcune app si rifiutano di girare. Ecco come tenere i video in orizzontale e le chat in verticale, app per app, senza root.",
   "inLanguage": "it",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/it/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Posso forzare l'orizzontale in un'app che supporta solo la verticale?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Di solito sì: Rotate+ serve proprio a questo. Mantiene l'orientamento scelto con una finestra invisibile di 1 pixel, senza root. Se l'app rigira lo schermo, «Mantieni l'orientamento» ripristina la tua scelta; se l'app continua a insistere, Rotate+ smette di riprovare perché lo schermo non giri all'infinito."
+        "text": "Di solito sì: Rotate+ serve proprio a questo. Mantiene l'orientamento scelto con una finestra invisibile di 1 pixel, senza root. L'app può apparire deformata o tagliata se è stata fatta solo per la verticale. Se l'app rigira lo schermo, «Mantieni orientamento» ripristina la tua scelta; se l'app continua a insistere, Rotate+ smette di riprovare perché lo schermo non giri all'infinito."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Perché Rotate+ chiede l'accessibilità?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Solo per sapere quale app è sullo schermo (per le regole per app) e per mantenere l'orientamento scelto con una finestra invisibile di 1 pixel. Rotate+ non legge mai contenuti dello schermo, testi o password. In alternativa puoi usare l'accesso ai dati di utilizzo, e nulla viene inviato da nessuna parte."
+        "text": "Solo per sapere quale app è sullo schermo (per le regole per app) e per mantenere l'orientamento scelto con una finestra invisibile di 1 pixel. Rotate+ non legge mai contenuti dello schermo, testi o password. In alternativa puoi usare «Accesso utilizzo»."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/it/guides/">Guide</a>
       </nav>
       <h1>Come forzare la rotazione dello schermo per singola app su Android (senza root)</h1>
-      <p class="guide-meta">Aggiornato <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Aggiornato <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>Cosa può fare Android da solo</h2>
         <p>La «Rotazione automatica» nelle impostazioni rapide fa girare lo schermo insieme al telefono, per tutte le app contemporaneamente. Se è disattivata, lo schermo resta fermo; su molti telefoni, quando giri il telefono, compare allora un piccolo pulsante di rotazione nella barra di navigazione, così puoi ruotare solo quella volta.</p>
-        <p>Quello che Android non sa fare è ricordare un orientamento diverso per ogni app, e un'app pensata solo per la verticale resta in verticale qualunque sia l'impostazione.</p>
+        <p>Android di per sé non ha un'impostazione che ricordi un orientamento diverso per ogni app. Sui telefoni Samsung Galaxy, una routine in Modalità e Routine può cambiare l'orientamento dello schermo quando si apre un'app. Sui telefoni, un'app pensata solo per la verticale resta in verticale anche con la rotazione automatica attiva.</p>
 
         <h2>Tablet e schermi grandi con Android 16</h2>
-        <p>Su Android 16 gli schermi grandi come i tablet ignorano la normale richiesta di rotazione delle app, la stessa che un'app di rotazione usa di solito per forzare l'orientamento. Rotate+ lo rileva e passa automaticamente all'impostazione di rotazione del sistema, così continua a funzionare anche lì.</p>
+        <p>Da Android 16 in poi gli schermi grandi, come i tablet e i pieghevoli aperti, ignorano la normale richiesta di rotazione delle app, la stessa che un'app di rotazione usa di solito per forzare l'orientamento. Rotate+ lo rileva e passa automaticamente all'impostazione di rotazione del sistema, così continua a funzionare anche lì. Molte app che prima restavano in verticale ora su questi schermi si girano da sole, ma i giochi possono ancora mantenere il proprio orientamento.</p>
 
         <h2>Configurazione con Rotate+</h2>
-        <p>Rotate+ (la nostra app) forza l'orientamento dello schermo per tutto il telefono o per ogni app, con un tocco e senza root.</p>
+        <p>Rotate+ (la nostra app) forza l'orientamento dello schermo per tutto il telefono o per ogni app, con un tocco e senza root. La versione gratuita include una regola per app; Pro non ha limiti.</p>
         <ol class="guide-steps">
           <li>Installa Rotate+ da Google Play, aprila e consenti «Mostra sopra altre app» quando ti viene chiesto.</li>
           <li>Tocca una modalità: Auto, Verticale, Orizzontale, Verticale capovolta, Orizzontale capovolta o Blocca attuale. Si applica subito a tutto il telefono.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Quando un'app rigira lo schermo</h2>
-        <p>Alcune app reimpostano da sole il proprio orientamento. «Mantieni l'orientamento» ripristina la tua scelta e smette di riprovare se un'app insiste: niente cicli.</p>
-        <p>Per una volta sola, «Ruota una volta» gira solo l'app corrente nell'altro orientamento e si annulla da solo quando cambi app o spegni lo schermo. Due riquadri delle impostazioni rapide, i widget della schermata Home e le scorciatoie dell'app lo tengono a portata di tocco.</p>
+        <p>Alcune app reimpostano da sole il proprio orientamento. «Mantieni orientamento» ripristina la tua scelta e smette di riprovare se un'app insiste: niente cicli. Se sul tuo dispositivo lo schermo non gira affatto, Rotate+ te lo segnala e il pulsante «Cambia» passa a un altro metodo di rotazione.</p>
+        <p>Per una volta sola, «Ruota questa app» gira solo l'app corrente nell'altro orientamento e si annulla da solo quando cambi app o spegni lo schermo. In Pro, due riquadri Impostazioni rapide, i widget della schermata Home e le scorciatoie dell'app tengono i comandi a portata di tocco.</p>
 
         <h2>Condizioni e pulsante fluttuante</h2>
-        <p>Rotate+ gestisce anche tutte le regole per app che ti servono, condizioni che cambiano l'orientamento da sole (in carica, con le cuffie, un dispositivo Bluetooth, un supporto auto o da scrivania, durante una chiamata o a orari stabiliti) e un pulsante di rotazione fluttuante sopra le altre app.</p>
+        <p>Pro aggiunge anche tutte le regole per app che ti servono, regole per categoria per tutti i giochi o le app video, condizioni che cambiano l'orientamento da sole (in carica, con le cuffie, un dispositivo Bluetooth, un supporto auto o da scrivania, durante una chiamata, a orari stabiliti, o quando un pieghevole viene chiuso o aperto) e un pulsante di rotazione fluttuante sopra le altre app.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Domande</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Posso forzare l'orizzontale in un'app che supporta solo la verticale?</p><p class="faq-a">Di solito sì: Rotate+ serve proprio a questo. Mantiene l'orientamento scelto con una finestra invisibile di 1 pixel, senza root. Se l'app rigira lo schermo, «Mantieni l'orientamento» ripristina la tua scelta; se l'app continua a insistere, Rotate+ smette di riprovare perché lo schermo non giri all'infinito.</p></div>
+        <div class="faq-item"><p class="faq-q">Posso forzare l'orizzontale in un'app che supporta solo la verticale?</p><p class="faq-a">Di solito sì: Rotate+ serve proprio a questo. Mantiene l'orientamento scelto con una finestra invisibile di 1 pixel, senza root. L'app può apparire deformata o tagliata se è stata fatta solo per la verticale. Se l'app rigira lo schermo, «Mantieni orientamento» ripristina la tua scelta; se l'app continua a insistere, Rotate+ smette di riprovare perché lo schermo non giri all'infinito.</p></div>
         <div class="faq-item"><p class="faq-q">Serve il root?</p><p class="faq-a">No. Rotate+ funziona senza root. Sugli schermi grandi con Android 16, che ignorano la normale richiesta di rotazione delle app, usa automaticamente l'impostazione di rotazione del sistema.</p></div>
-        <div class="faq-item"><p class="faq-q">Perché Rotate+ chiede l'accessibilità?</p><p class="faq-a">Solo per sapere quale app è sullo schermo (per le regole per app) e per mantenere l'orientamento scelto con una finestra invisibile di 1 pixel. Rotate+ non legge mai contenuti dello schermo, testi o password. In alternativa puoi usare l'accesso ai dati di utilizzo, e nulla viene inviato da nessuna parte.</p></div>
+        <div class="faq-item"><p class="faq-q">Perché Rotate+ chiede l'accessibilità?</p><p class="faq-a">Solo per sapere quale app è sullo schermo (per le regole per app) e per mantenere l'orientamento scelto con una finestra invisibile di 1 pixel. Rotate+ non legge mai contenuti dello schermo, testi o password. In alternativa puoi usare «Accesso utilizzo».</p></div>
         <div class="faq-item"><p class="faq-q">Funziona su tutte le schermate?</p><p class="faq-a">Non proprio. Alcune schermate di sistema, come certe pagine delle impostazioni sui telefoni Samsung, potrebbero non seguire l'orientamento che hai scelto. Torna appena le lasci.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/it/guides/compare-clipboard-managers-android.html">Gestori degli appunti per Android a confronto: 6 app, limiti gratuiti e sincronizzazione con il PC</a></li>
         <li><a href="/it/guides/compare-reading-ruler-apps-android.html">App con righello di lettura per Android a confronto: 5 app, overlay, pubblicità e versioni a pagamento</a></li>
         <li><a href="/it/guides/compare-reading-rulers-windows.html">Righelli di lettura per Windows a confronto: 7 strumenti che funzionano sopra qualsiasi programma</a></li>
+        <li><a href="/it/guides/compare-floating-timer-apps-android.html">App con timer flottante per Android a confronto: 7 app, quanti timer insieme e pubblicità</a></li>
+        <li><a href="/it/guides/compare-always-on-top-timers-windows.html">Timer sempre in primo piano per Windows a confronto: 7 strumenti, dall'app Orologio alle schede flottanti</a></li>
+        <li><a href="/it/guides/compare-crypto-ticker-apps-android.html">Ticker flottanti dei prezzi crypto per Android a confronto: 7 app, overlay, widget e avvisi</a></li>
+        <li><a href="/it/guides/compare-crypto-tickers-windows.html">Ticker dei prezzi crypto per Windows a confronto: 6 modi per tenere i prezzi sullo schermo</a></li>
+        <li><a href="/it/guides/compare-photo-redaction-apps-android.html">App per nascondere i dati personali nelle foto su Android a confronto: 7 opzioni</a></li>
+        <li><a href="/it/guides/compare-redaction-tools-windows.html">Strumenti per oscurare screenshot e PDF su Windows a confronto: 7 opzioni</a></li>
+        <li><a href="/it/guides/compare-floating-browsers-android.html">Browser flottanti per Android a confronto: 7 app e cosa sa già fare il tuo telefono</a></li>
+        <li><a href="/it/guides/compare-always-on-top-browsers-windows.html">Come tenere una pagina web sempre in primo piano su Windows: 7 modi a confronto</a></li>
+        <li><a href="/it/guides/compare-autostart-apps-android.html">App che aprono altre app all'avvio su Android: 7 a confronto per telefoni, autoradio e chioschi</a></li>
+        <li><a href="/it/guides/compare-screen-rotation-apps-android.html">App per la rotazione dello schermo su Android a confronto: 6 app, regole per app e tablet con Android 16</a></li>
+        <li><a href="/it/guides/compare-volume-booster-apps-android.html">App per aumentare il volume su Android a confronto: 8 app e cosa possono fare davvero</a></li>
+        <li><a href="/it/guides/compare-floating-calculator-apps-android.html">App con calcolatrice fluttuante per Android a confronto: 8 app, convertitori, pubblicità e opzioni integrate</a></li>
+        <li><a href="/it/guides/compare-teleprompter-apps-android.html">App teleprompter per Android a confronto: 8 app, finestre flottanti, registrazione e scorrimento vocale</a></li>
       </ul>
     </div>
   </section>

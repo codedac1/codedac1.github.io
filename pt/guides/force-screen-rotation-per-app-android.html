@@ -63,8 +63,8 @@
   "headline": "Como forçar a rotação da tela por app no Android (sem root)",
   "description": "A rotação automática do Android é um botão só para o celular inteiro, e alguns apps se recusam a girar. Veja como manter vídeos em paisagem e o chat em retrato, app por app, sem root.",
   "inLanguage": "pt-BR",
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
   "mainEntityOfPage": "https://codedac.com/pt/guides/force-screen-rotation-per-app-android.html",
   "image": "https://codedac.com/images/icons/rotate.png",
   "author": {
@@ -120,7 +120,7 @@
       "name": "Posso forçar paisagem em um app que só funciona em retrato?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Normalmente, sim — é para isso que serve o Rotate+. Ele mantém a orientação escolhida com uma janela invisível de 1 pixel, sem root. Se o app girar a tela de volta, Manter a orientação restaura a sua escolha; se ele insistir, o Rotate+ para de tentar, para a tela não ficar girando sem parar."
+        "text": "Normalmente, sim — é para isso que serve o Rotate+. Ele mantém a orientação escolhida com uma janela invisível de 1 pixel, sem root. O app pode ficar esticado ou cortado se foi feito só para retrato. Se o app girar a tela de volta, “Manter orientação” restaura a sua escolha; se ele insistir, o Rotate+ para de tentar, para a tela não ficar girando sem parar."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "Por que o Rotate+ pede acessibilidade?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Só para saber qual app está na tela, para as regras por app, e para manter a orientação escolhida com uma janela invisível de 1 pixel. O Rotate+ nunca lê o conteúdo da tela, textos ou senhas. Você pode usar o acesso ao uso no lugar, e nada é enviado para lugar nenhum."
+        "text": "Só para saber qual app está na tela, para as regras por app, e para manter a orientação escolhida com uma janela invisível de 1 pixel. O Rotate+ nunca lê o conteúdo da tela, textos ou senhas. Você pode usar o “Acesso ao uso” no lugar."
       }
     },
     {
@@ -210,7 +210,7 @@
         <a href="/pt/guides/">Guias</a>
       </nav>
       <h1>Como forçar a rotação da tela por app no Android (sem root)</h1>
-      <p class="guide-meta">Atualizado <time datetime="2026-11-03">2026-11-03</time></p>
+      <p class="guide-meta">Atualizado <time datetime="2026-12-30">2026-12-30</time></p>
     </div>
   </section>
 
@@ -221,13 +221,13 @@
 
         <h2>O que o Android faz sozinho</h2>
         <p>O “Girar automaticamente” nas configurações rápidas gira a tela junto com o celular, para todos os apps de uma vez. Com ele desligado, a tela fica parada; em muitos celulares, aparece então um pequeno botão de rotação na barra de navegação quando você vira o celular, para girar só daquela vez.</p>
-        <p>O que o Android não consegue é lembrar uma orientação diferente para cada app, e um app feito só para retrato continua em retrato, não importa o que diga a configuração.</p>
+        <p>O Android em si não tem uma configuração que lembre uma orientação diferente para cada app. Nos celulares Samsung Galaxy, uma rotina em Modos e Rotinas pode mudar a orientação da tela quando um app abre. Nos celulares, um app feito só para retrato continua em retrato mesmo com a rotação automática ativada.</p>
 
         <h2>Tablets e telas grandes com Android 16</h2>
-        <p>No Android 16, telas grandes como tablets ignoram o pedido de rotação comum dos apps — o mesmo pedido que um app de rotação normalmente usa para forçar uma orientação. O Rotate+ detecta isso e passa a usar a configuração de rotação do sistema automaticamente, então continua funcionando nelas.</p>
+        <p>No Android 16 e posteriores, telas grandes como tablets e dobráveis abertos ignoram o pedido de rotação comum dos apps — o mesmo pedido que um app de rotação normalmente usa para forçar uma orientação. O Rotate+ detecta isso e passa a usar a configuração de rotação do sistema automaticamente, então continua funcionando nelas. Muitos apps que antes ficavam em retrato agora giram sozinhos nessas telas, mas os jogos ainda podem manter a própria orientação.</p>
 
         <h2>Configure com o Rotate+</h2>
-        <p>O Rotate+ (nosso app) força a orientação da tela no celular inteiro ou em cada app, com um toque e sem root.</p>
+        <p>O Rotate+ (nosso app) força a orientação da tela no celular inteiro ou em cada app, com um toque e sem root. A versão gratuita inclui uma regra por app; o Pro não tem limite.</p>
         <ol class="guide-steps">
           <li>Instale o Rotate+ pelo Google Play, abra o app e permita “Sobrepor a outros apps” quando for solicitado.</li>
           <li>Toque em um modo — Auto, Retrato, Paisagem, Retrato invertido, Paisagem invertida ou Travar atual. Ele é aplicado na hora no celular inteiro.</li>
@@ -236,11 +236,11 @@
         </ol>
 
         <h2>Quando um app gira a tela de volta</h2>
-        <p>Alguns apps definem a própria orientação de novo. Manter a orientação restaura a sua escolha e para de tentar se o app insistir, então nada fica girando sem parar.</p>
-        <p>Para uma vez só, Girar uma vez gira só o app atual para a outra orientação e volta sozinho quando você troca de app ou desliga a tela. Dois blocos de configurações rápidas, widgets da tela inicial e atalhos do app deixam tudo a um toque.</p>
+        <p>Alguns apps definem a própria orientação de novo. “Manter orientação” restaura a sua escolha e para de tentar se o app insistir, então nada fica girando sem parar. Se a tela não girar de jeito nenhum no seu aparelho, o Rotate+ avisa, e um botão “Trocar” muda o método de rotação.</p>
+        <p>Para uma vez só, “Girar este app” gira só o app atual para a outra orientação e volta sozinho quando você troca de app ou desliga a tela. No Pro, dois blocos de Configurações rápidas, widgets da tela inicial e atalhos do app deixam os controles a um toque.</p>
 
         <h2>Condições e um botão flutuante</h2>
-        <p>O Rotate+ também aceita quantas regras por app você precisar, condições que mudam a orientação automaticamente (ao carregar, com fone de ouvido, um aparelho Bluetooth, suporte de carro ou de mesa, durante uma ligação ou em horários definidos) e um botão flutuante de rotação sobre outros apps.</p>
+        <p>O Pro também adiciona quantas regras por app você precisar, regras por categoria para todos os jogos ou apps de vídeo, condições que mudam a orientação automaticamente (ao carregar, com fone de ouvido, um dispositivo Bluetooth, suporte de carro ou de mesa, durante uma ligação, em horários definidos ou quando um dobrável é fechado ou aberto) e um botão flutuante de rotação sobre outros apps.</p>
       </article>
     </div>
   </section>
@@ -266,9 +266,9 @@
     <div class="container">
       <h2 class="detail-title">Perguntas</h2>
       <div class="faq-list">
-        <div class="faq-item"><p class="faq-q">Posso forçar paisagem em um app que só funciona em retrato?</p><p class="faq-a">Normalmente, sim — é para isso que serve o Rotate+. Ele mantém a orientação escolhida com uma janela invisível de 1 pixel, sem root. Se o app girar a tela de volta, Manter a orientação restaura a sua escolha; se ele insistir, o Rotate+ para de tentar, para a tela não ficar girando sem parar.</p></div>
+        <div class="faq-item"><p class="faq-q">Posso forçar paisagem em um app que só funciona em retrato?</p><p class="faq-a">Normalmente, sim — é para isso que serve o Rotate+. Ele mantém a orientação escolhida com uma janela invisível de 1 pixel, sem root. O app pode ficar esticado ou cortado se foi feito só para retrato. Se o app girar a tela de volta, “Manter orientação” restaura a sua escolha; se ele insistir, o Rotate+ para de tentar, para a tela não ficar girando sem parar.</p></div>
         <div class="faq-item"><p class="faq-q">Preciso de root?</p><p class="faq-a">Não. O Rotate+ funciona sem root. Em telas grandes com Android 16, que ignoram o pedido de rotação comum dos apps, ele passa a usar a configuração de rotação do sistema automaticamente.</p></div>
-        <div class="faq-item"><p class="faq-q">Por que o Rotate+ pede acessibilidade?</p><p class="faq-a">Só para saber qual app está na tela, para as regras por app, e para manter a orientação escolhida com uma janela invisível de 1 pixel. O Rotate+ nunca lê o conteúdo da tela, textos ou senhas. Você pode usar o acesso ao uso no lugar, e nada é enviado para lugar nenhum.</p></div>
+        <div class="faq-item"><p class="faq-q">Por que o Rotate+ pede acessibilidade?</p><p class="faq-a">Só para saber qual app está na tela, para as regras por app, e para manter a orientação escolhida com uma janela invisível de 1 pixel. O Rotate+ nunca lê o conteúdo da tela, textos ou senhas. Você pode usar o “Acesso ao uso” no lugar.</p></div>
         <div class="faq-item"><p class="faq-q">Funciona em todas as telas?</p><p class="faq-a">Não exatamente. Algumas telas do sistema, como certas páginas de configurações em celulares Samsung, podem não seguir a orientação escolhida. Ela volta assim que você sai delas.</p></div>
       </div>
     </div>
@@ -303,6 +303,19 @@
         <li><a href="/pt/guides/compare-clipboard-managers-android.html">Gerenciadores de área de transferência para Android: 6 apps comparados, limites grátis e sincronização com o PC</a></li>
         <li><a href="/pt/guides/compare-reading-ruler-apps-android.html">Apps de régua de leitura para Android: 5 apps comparados, sobreposição, anúncios e versões pagas</a></li>
         <li><a href="/pt/guides/compare-reading-rulers-windows.html">Réguas de leitura para Windows: 7 ferramentas comparadas que funcionam sobre qualquer programa</a></li>
+        <li><a href="/pt/guides/compare-floating-timer-apps-android.html">Apps de timer flutuante para Android: 7 apps comparados, quantos ao mesmo tempo e anúncios</a></li>
+        <li><a href="/pt/guides/compare-always-on-top-timers-windows.html">Timers sempre visíveis para Windows: 7 ferramentas comparadas, do app Relógio aos cartões flutuantes</a></li>
+        <li><a href="/pt/guides/compare-crypto-ticker-apps-android.html">Tickers flutuantes de preços de cripto para Android: 7 apps comparados, sobreposição, widgets e alertas</a></li>
+        <li><a href="/pt/guides/compare-crypto-tickers-windows.html">Tickers de preços de cripto para Windows: 6 formas comparadas de manter os preços na tela</a></li>
+        <li><a href="/pt/guides/compare-photo-redaction-apps-android.html">Apps para esconder dados pessoais em fotos no Android: 7 opções comparadas</a></li>
+        <li><a href="/pt/guides/compare-redaction-tools-windows.html">Ferramentas para ocultar dados em capturas de tela e PDFs no Windows: 7 opções comparadas</a></li>
+        <li><a href="/pt/guides/compare-floating-browsers-android.html">Navegadores flutuantes para Android: 7 apps comparados e o que o seu celular já faz</a></li>
+        <li><a href="/pt/guides/compare-always-on-top-browsers-windows.html">Como manter uma página da web sempre visível no Windows: 7 formas comparadas</a></li>
+        <li><a href="/pt/guides/compare-autostart-apps-android.html">Apps que abrem outros apps ao ligar o Android: 7 comparados para celulares, centrais multimídia e quiosques</a></li>
+        <li><a href="/pt/guides/compare-screen-rotation-apps-android.html">Apps de rotação de tela para Android: 6 apps comparados, regras por app e tablets com Android 16</a></li>
+        <li><a href="/pt/guides/compare-volume-booster-apps-android.html">Apps para aumentar o volume no Android: 8 apps comparados e o que eles realmente conseguem fazer</a></li>
+        <li><a href="/pt/guides/compare-floating-calculator-apps-android.html">Apps de calculadora flutuante para Android: 8 apps comparados, conversores, anúncios e opções do próprio celular</a></li>
+        <li><a href="/pt/guides/compare-teleprompter-apps-android.html">Apps de teleprompter para Android: 8 apps comparados, janelas flutuantes, gravação e rolagem por voz</a></li>
       </ul>
     </div>
   </section>
