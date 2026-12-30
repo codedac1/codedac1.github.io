@@ -469,15 +469,15 @@
     },
     "reading-ruler-windows": {
       "app": "readfocuswin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Paano gumamit ng reading ruler sa Windows (para sa dyslexia at ADHD)",
-      "desc": "May “Line focus” ang “Immersive Reader” ng Edge para sa mga web page. Para sa PDF, dokumento at lahat ng iba pang app, pinapanatili ng click-through na focus strip ang mga mata mo sa linya. Narito kung paano gamitin ang dalawa.",
+      "desc": "Pinapanatili ng click-through na focus strip ang mga mata mo sa linya sa PDF, dokumento, web page at lahat ng iba pang app. May Line Focus din ang Word sa web. Narito kung paano gamitin ang dalawa.",
       "intro": "Madaling mawala sa linya kapag nagbabasa ng mahahabang pahina sa monitor. Hina-highlight ng reading ruler ang linyang binabasa mo, o pinapadilim ang natitirang bahagi ng screen, para manatili sa tamang linya ang mga mata mo.",
       "sections": [
         {
-          "h": "Opsyon 1: “Line focus” sa Microsoft Edge",
+          "h": "Opsyon 1: Line Focus sa Word sa web",
           "p": [
-            "May “Immersive Reader” ang Microsoft Edge, isang malinis na reading view para sa mga web page. Sa reading preferences nito, hina-highlight ng “Line focus” ang isa, tatlo o limang linya nang sabay. Gumagana lang ito sa mga pahinang binuksan sa “Immersive Reader”, hindi sa PDF, dokumento o ibang app."
+            "Sa Word, Outlook at OneNote sa web, buksan ang View > Immersive Reader at i-on ang Line Focus para makita ang isa, tatlo o limang linya sa bawat pagkakataon. Gumagana lang ito sa teksto sa loob ng Immersive Reader. Dati ring may ganitong opsyon ang Microsoft Edge, pero hindi na ito binabanggit sa kasalukuyang help page ng Microsoft para sa Reading mode sa Edge."
           ]
         },
         {
@@ -487,22 +487,22 @@
           ],
           "steps": [
             "I-install ang ReadFocus+ mula sa Microsoft Store.",
-            "Simulan ito mula sa floating panel o gamit ang keyboard shortcut, at piliin ang Mask o Highlight.",
-            "Ilipat ang strip sa linya mo, o iusog ito pataas at pababa gamit ang shortcut habang nagbabasa.",
-            "I-lock, itago, o ilipat ito sa ibang monitor mula sa panel."
+            "Piliin ang Mask, Highlight o Ruler, at pindutin ang Ctrl+Alt+R para ipakita ang strip.",
+            "I-drag ang handle sa linya mo, o pindutin ang Ctrl+Alt+↑/↓ para ilipat ito habang nagbabasa ka.",
+            "I-click ang ⋮ sa handle para itago ang strip o baguhin ang taas at opacity nito. I-drag ang handle sa ibang monitor para ilipat doon ang strip."
           ]
         },
         {
           "h": "Ang makukuha mo",
           "p": [
-            "Ang dalawang mode, settings para sa taas at opacity ng strip, sampung color theme at pagpapanatiling nakabukas ng screen."
+            "Tatlong mode (Mask, Highlight at Ruler), mga setting para sa taas at opacity ng strip, sampung color theme o kahit anong kulay na piliin mo, at pagpapanatiling nakabukas ng screen."
           ]
         }
       ],
       "faq": [
         {
           "q": "May reading ruler ba ang Windows?",
-          "a": "May “Line focus” ang “Immersive Reader” ng Edge para sa mga web page. Para sa ibang app — PDF, Word, code editor — kailangan mo ng screen overlay gaya ng ReadFocus+ for Windows."
+          "a": "Walang sariling reading ruler ang Windows na gumagana sa lahat ng program. May Line Focus sa Immersive Reader ang Word, Outlook at OneNote sa web. Para sa mga PDF, desktop program at iba pang web page, kailangan mo ng screen overlay gaya ng ReadFocus+ for Windows."
         },
         {
           "q": "Haharangin ba ng strip ang mga click ko?",
@@ -1484,6 +1484,246 @@
         {
           "q": "Aling clipboard app ang may floating window kung saan ako makakapag-paste?",
           "a": "May floating panel ang Clipboard+ na bumubukas sa ibabaw ng kahit anong app at natitiklop bilang bubble. May binabanggit ding floating button o window ang Clipboard Pro, Clipboard, Retrace at ClipChain."
+        }
+      ]
+    },
+    "compare-reading-ruler-apps-android": {
+      "app": "readfocus",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga reading ruler app para sa Android: 5 app, overlay, ad at bayad na bersyon",
+      "desc": "Pinaghambing ang ReadFocus+, Readstrip, Dyslexia Reader, Moon+ Reader at Reading mode ng Google: alin ang gumagana sa ibabaw ng kahit anong app, alin ang sariling libro lang ang binubuksan, at ano ang libre.",
+      "intro": "Alamin muna kung saan ka nagbabasa. Para magkaroon ng ruler sa ibabaw ng mga app na ginagamit mo na, gaya ng browser, Kindle o PDF viewer, piliin ang ReadFocus+ o Readstrip. Kung sarili mong mga EPUB file ang binabasa mo, mas simple ang book reader na may kasama nang ruler: Moon+ Reader, o Dyslexia Reader kung gusto mo rin ng mga font para sa dyslexia. Kung mas nakakatulong sa iyo ang mas malaking teksto at pagbasa nang malakas kaysa sa ruler, magsimula sa libreng Reading mode ng Google.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng ReadFocus+, isa sa mga app sa ibaba. Galing ang impormasyon tungkol sa ibang app sa kanilang Google Play listing, na tiningnan namin noong Disyembre 30, 2026. Nakaayos ang listahan ayon sa dami ng download, hindi ayon sa gusto namin."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Mga download",
+              "Gumagana sa ibabaw ng ibang app",
+              "Reading ruler",
+              "Mga ad",
+              "Bayad na bersyon"
+            ],
+            "rows": [
+              [
+                "Moon+ Reader",
+                "10M+",
+                "Hindi, mga file ng libro mo ang binubuksan",
+                "Mayroon, 6 na estilo",
+                "Mayroon, inaalis sa Pro",
+                "Pro na bersyon"
+              ],
+              [
+                "Reading mode (Google)",
+                "1M+",
+                "Ipinapakita sa sarili nitong view ang teksto ng page na tinitingnan mo",
+                "Walang nakasaad sa listing",
+                "Wala",
+                "Wala"
+              ],
+              [
+                "ReadFocus+ (aming app)",
+                "1K+",
+                "Oo",
+                "Highlight sa linya, mask, o ruler na tumatakip sa mga linya sa ibaba",
+                "Mayroon, sa libreng bersyon",
+                "Pro"
+              ],
+              [
+                "Readstrip",
+                "10+",
+                "Oo",
+                "Mask na may mga button para lumipat nang linya-linya",
+                "Mayroon, pero hindi habang nagbabasa ka",
+                "Isang beses na bayad"
+              ],
+              [
+                "Dyslexia Reader",
+                "10+",
+                "Hindi, mga file ng libro mo ang binubuksan",
+                "Pinapadilim ang lahat ng linya maliban sa binabasa mo",
+                "Hindi ipinapakita sa listing",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Isang ruler para sa lahat ng app: ReadFocus+ o Readstrip. May tatlong mode at 10 color theme ang ReadFocus+, at may bersyon ito para sa Windows. Lumilipat nang isang linya sa bawat pagkakataon ang Readstrip gamit ang mga button, at kaya nitong tandaan ang hiwalay na strip para sa bawat app sa bayad na bersyon nito.",
+            "May kulay sa linyang binabasa: ReadFocus+. Puwede kang pumili ng kahit anong kulay at itakda kung gaano ito katingkad.",
+            "Ganap na madilim ang natitirang bahagi ng screen: Readstrip. May opsyonal itong mode na buong tinatakpan ang screen at gumagamit ng Accessibility permission.",
+            "Mga font para sa dyslexia at mas maluwag na spacing: Dyslexia Reader, para sa sarili mong mga libro. Hindi kayang palitan ng overlay ang font sa loob ng ibang app.",
+            "Malaking koleksyon ng libro sa maraming format: Moon+ Reader.",
+            "Nakikinig habang nagbabasa: binabasa nang malakas ng Reading mode ang mga web page at ang teksto sa mga app."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang ReadFocus+",
+          "p": [
+            "Ikaw mismo ang naglilipat ng strip sa pamamagitan ng pag-drag sa tab nito. Hindi nito sinusundan ang mga mata mo at hindi ito sumasabay sa pag-scroll ng teksto, at wala itong mga button para lumipat nang linya-linya gaya ng sa Readstrip. Hindi nito kayang baguhin ang font o spacing, at hindi ito nagbabasa nang malakas. May mga ad ang libreng bersyon; inaalis ng Pro ang mga ito. Malayong mas kaunti ang download nito kaysa sa Moon+ Reader. Walang bersyon para sa iPhone."
+          ]
+        },
+        {
+          "h": "Ang hindi kayang gawin ng kahit anong overlay sa Android 12 at mas bago",
+          "p": [
+            "Nililimitahan ng Android kung gaano kadilim ang isang overlay, sa humigit-kumulang 80%, para umabot pa rin ang mga tap mo sa app sa ilalim. Kaya karaniwang hindi ganap na itim ang pinadilim na bahagi. Mas madilim lang ang magagawa ng isang app kung may dagdag itong permission gaya ng Accessibility. Bago mo ito payagan, basahin kung para saan daw gagamitin ng app ang permission."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa ReadFocus+",
+          "p": [],
+          "steps": [
+            "I-install ang ReadFocus+ mula sa Google Play at payagan ang “Ipakita sa ibabaw ng ibang app”.",
+            "Piliin ang Highlight, Mask o Ruler, at i-on ang Focus Strip.",
+            "Buksan ang gusto mong basahin at i-drag ang tab sa linya mo. I-tap ang ⋮ sa tab para baguhin ang taas o opacity."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ano ang pinakamagandang reading ruler app para sa Android na gumagana sa ibabaw ng kahit anong app?",
+          "a": "Sa limang ito, ReadFocus+ at Readstrip lang ang naglalagay ng ruler sa ibabaw ng ibang app. Piliin ang ReadFocus+ para sa may kulay na highlight, pagpipiliang tatlong mode o bersyon para sa Windows, at ang Readstrip para sa mga button na lumilipat nang linya-linya."
+        },
+        {
+          "q": "May overlay ba na may kulay para sa Kindle at Chrome sa Android?",
+          "a": "Mayroon. Naglalagay ang ReadFocus+ ng strip na may kulay sa ibabaw ng app kung saan ka nagbabasa, kasama ang Kindle at Chrome. Ang linyang binabasa mo ang kinukulayan nito, hindi ang buong screen. Para makulayan ang buong screen, maghanap ng screen filter app, o ng color filter sa Accessibility settings ng ilang telepono."
+        },
+        {
+          "q": "Paano ako hindi mawawala sa linya sa mahabang PDF sa Android?",
+          "a": "Gamitin pa rin ang PDF app mo at maglagay ng ruler sa ibabaw nito gamit ang ReadFocus+ o Readstrip. Kung ang problema ay nakakalimutan ng app kung nasaang pahina ka na, kailangan mo ng reader na nagse-save ng puwesto mo, gaya ng Moon+ Reader."
+        },
+        {
+          "q": "Nakakagamot ba ng dyslexia o ADHD ang reading ruler?",
+          "a": "Hindi. Isa itong tulong sa pagbabasa, hindi gamutan. Marami ang nakakakitang mas madaling manatili sa linya kapag may ruler, kaya subukan ito at panatilihin ang mga setting na komportable para sa iyo."
+        }
+      ]
+    },
+    "compare-reading-rulers-windows": {
+      "app": "readfocuswin",
+      "updated": "2026-12-30",
+      "title": "Paghahambing ng mga reading ruler para sa Windows: 7 tool na gumagana sa ibabaw ng kahit anong program",
+      "desc": "Dismantle, FocusBand, ReadEase, ReadFocus+, Reading Mask, Sensory Ruler at Tint and Track: paano gumagalaw ang bawat isa, tumatagos ba ang mga click, at ano ang libre.",
+      "intro": "Naglalagay ang lahat ng pitong tool ng reading band sa ibabaw ng kahit anong program, kaya gumagana ang mga ito sa PDF, Word at browser. Ang pangunahing pagkakaiba ay kung paano gumagalaw ang band. Kung gusto mong sundan nito ang mouse, tingnan ang ReadEase, FocusBand, Reading Mask o Tint and Track. Kung gusto mong manatili ito kung saan mo inilagay at gumalaw gamit ang mga key, piliin ang ReadFocus+. Kung gusto mong umilaw ang mismong linya o pangungusap sa ilalim ng pointer, subukan ang Dismantle.",
+      "sections": [
+        {
+          "h": "Sino ang sumulat nito",
+          "p": [
+            "Kami ang gumagawa ng ReadFocus+, isa sa mga tool sa ibaba. Galing ang impormasyon tungkol sa iba sa kanilang Microsoft Store listing at sa sarili nilang website, na tiningnan namin noong Disyembre 30, 2026. Ang ibig sabihin ng “Hindi nakasaad” ay walang binabanggit tungkol dito ang mga page na iyon. Nakaayos ang listahan ayon sa alpabeto."
+          ]
+        },
+        {
+          "h": "Sa isang tingin",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "Paano gumagalaw ang band",
+              "Tumatagos ang mga click",
+              "Gastos"
+            ],
+            "rows": [
+              [
+                "Dismantle",
+                "Pinapailaw ang linya, pangungusap o talata sa ilalim ng mouse; naililipat din gamit ang mga key",
+                "Oo",
+                "Libre para sa personal na gamit"
+              ],
+              [
+                "FocusBand",
+                "Sumusunod sa mouse; puwedeng i-lock",
+                "Oo",
+                "May bayad"
+              ],
+              [
+                "ReadEase",
+                "Sumusunod sa mouse o sa text cursor",
+                "Oo",
+                "Isang beses na bayad, may maikling trial"
+              ],
+              [
+                "ReadFocus+ (aming app)",
+                "Nananatili sa puwesto; i-drag ang handle o gumamit ng mga shortcut",
+                "Oo",
+                "May libreng bersyon, at may bayad na Pro"
+              ],
+              [
+                "Reading Mask",
+                "Sumusunod sa mouse, o nananatiling naka-lock at gumagalaw gamit ang mga arrow key",
+                "Hindi nakasaad",
+                "Libre"
+              ],
+              [
+                "Sensory Ruler",
+                "Gumagalaw habang pinipindot mo ang mga cursor key sa isang dokumento",
+                "Hindi nakasaad",
+                "Isang beses na bayad, may 15 araw na trial"
+              ],
+              [
+                "Tint and Track",
+                "Sumusunod sa mouse; puwedeng i-lock",
+                "Oo",
+                "May bayad, may 14 na araw na trial"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Alin ang bagay sa iyo",
+          "p": [
+            "Dapat sumunod sa mouse ang band: ReadEase, FocusBand, Reading Mask o Tint and Track.",
+            "Dapat manatili sa puwesto ang band habang ini-scroll mo ang teksto sa loob nito: ReadFocus+, o isa sa mga tool na puwedeng i-lock.",
+            "Nagta-type ka habang nagbabasa: ReadEase, na kayang sumunod sa text cursor.",
+            "Gusto mo ring makulayan ang buong screen: ReadEase o Tint and Track.",
+            "Libre: Reading Mask, o Dismantle para sa personal na gamit.",
+            "Parehong reading ruler sa telepono mo: may Android app din ang ReadFocus+, at gumagana sa isa ang Pro na binili sa kabila gamit ang parehong Google account.",
+            "Gumagamit ka ng Mac: may bersyon para sa Mac ang Tint and Track at Sensory Ruler."
+          ]
+        },
+        {
+          "h": "Ano ang nangyari sa Line Focus sa Edge",
+          "p": [
+            "Maraming gabay, pati ang isang nauna naming gabay, ang nagmumungkahi ng Line Focus sa Microsoft Edge. Mula 2026, may mga nag-uulat sa sariling forum ng Microsoft na wala na ang opsyong ito, at hindi ito binabanggit sa kasalukuyang help page ng Microsoft para sa Reading mode sa Edge. Wala kaming nakitang opisyal na anunsyo.",
+            "Inilalarawan pa rin ng Microsoft ang Line Focus para sa Word, Outlook at OneNote sa web. Buksan ang View > Immersive Reader at i-on ang Line Focus para makita ang isa, tatlo o limang linya sa bawat pagkakataon. Gumagana lang ito sa teksto sa loob ng Immersive Reader."
+          ]
+        },
+        {
+          "h": "Kung saan kulang ang ReadFocus+",
+          "p": [
+            "Hindi sumusunod ang strip sa mouse o sa text cursor. Ida-drag mo ang handle nito, iikutin ang mouse wheel sa ibabaw ng handle, o pipindutin ang Ctrl+Alt+↑/↓. Hindi nito kinukulayan ang buong screen, at hindi nito kayang hanapin nang mag-isa ang mga linya ng teksto gaya ng Dismantle. Walang bersyon para sa Mac."
+          ]
+        },
+        {
+          "h": "Paano magsimula sa ReadFocus+",
+          "p": [],
+          "steps": [
+            "I-install ang ReadFocus+ mula sa Microsoft Store.",
+            "Piliin ang Mask, Highlight o Ruler, at pindutin ang Ctrl+Alt+R para ipakita ang strip.",
+            "I-drag ang handle sa linya mo, o pindutin ang Ctrl+Alt+↑/↓ para ilipat ito habang nagbabasa ka."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Paano ko mapapadilim ang lahat maliban sa linyang binabasa ko sa Windows?",
+          "a": "Gumamit ng reading mask na gumagana sa ibabaw ng kahit anong program. Ang ReadFocus+ sa Mask mode, FocusBand, ReadEase at Reading Mask ay pare-parehong nag-iiwan ng malinaw na band at nagpapadilim sa screen sa itaas at ibaba nito."
+        },
+        {
+          "q": "Ano ang puwede kong gamitin kapalit ng Line Focus sa Microsoft Edge?",
+          "a": "Isang overlay gaya ng ReadFocus+, ReadEase, FocusBand o Reading Mask. Gumagana ang mga ito sa ibabaw ng mga web page sa Edge, pati sa mga PDF at desktop program. Para sa mga dokumento sa Word para sa web, may Line Focus pa rin ang Immersive Reader."
+        },
+        {
+          "q": "May libreng reading ruler ba para sa Windows?",
+          "a": "Libre ang Reading Mask sa Microsoft Store, at libre ang Dismantle para sa personal na gamit. May libreng bersyon at may bayad na Pro ang ReadFocus+."
         }
       ]
     }

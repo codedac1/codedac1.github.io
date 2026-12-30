@@ -469,15 +469,15 @@
     },
     "reading-ruler-windows": {
       "app": "readfocuswin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Windows'ta okuma cetveli nasıl kullanılır (disleksi ve DEHB için)",
-      "desc": "Edge'in “Immersive Reader” görünümünde web sayfaları için “Line focus” vardır. PDF'ler, belgeler ve diğer tüm uygulamalar için tıklamayı geçiren bir odak şeridi gözlerinizi satırda tutar. İkisini de nasıl kullanacağınızı anlatıyoruz.",
+      "desc": "Tıklamaları geçiren bir odak şeridi PDF'lerde, belgelerde, web sayfalarında ve diğer tüm uygulamalarda gözünüzü satırda tutar. Web'deki Word'de Satır Odağı da vardır. İkisinin de nasıl kullanıldığını burada bulabilirsiniz.",
       "intro": "Monitörde uzun sayfalar okurken satırı kaybetmek kolaydır. Okuma cetveli bulunduğunuz satırı vurgular ya da ekranın geri kalanını karartır; böylece gözleriniz yolda kalır.",
       "sections": [
         {
-          "h": "1. yol: Microsoft Edge'de “Line focus”",
+          "h": "1. yol: Web'deki Word'de Satır Odağı",
           "p": [
-            "Microsoft Edge'de web sayfaları için sade bir okuma görünümü olan “Immersive Reader” bulunur. Okuma tercihlerindeki “Line focus”, aynı anda bir, üç veya beş satırı vurgular. Yalnızca “Immersive Reader”da açılan sayfalarda çalışır; PDF'lerde, belgelerde veya diğer uygulamalarda çalışmaz."
+            "Web'deki Word, Outlook ve OneNote'ta Görünüm > Tam Ekran Okuyucu'yu açın ve aynı anda bir, üç veya beş satır görmek için Satır Odağı'nı etkinleştirin. Yalnızca Tam Ekran Okuyucu içindeki metinde çalışır. Aynı seçenek eskiden Microsoft Edge'de de vardı, ancak Microsoft'un Edge'deki okuma moduyla ilgili güncel yardım sayfasında artık bundan söz edilmiyor."
           ]
         },
         {
@@ -487,22 +487,22 @@
           ],
           "steps": [
             "ReadFocus+'ı Microsoft Store'dan yükleyin.",
-            "Yüzen panelden ya da bir klavye kısayoluyla başlatın ve “Maske” veya “Vurgulama”yı seçin.",
-            "Şeridi satırınıza taşıyın ya da okurken kısayollarla yukarı aşağı kaydırın.",
-            "Panelden şeridi kilitleyin, gizleyin veya başka bir monitöre taşıyın."
+            "Maske, Vurgulama veya Cetvel'i seçin ve şeridi göstermek için Ctrl+Alt+R tuşlarına basın.",
+            "Tutamacı satırınıza sürükleyin ya da okudukça şeridi hareket ettirmek için Ctrl+Alt+↑/↓ tuşlarına basın.",
+            "Şeridi gizlemek ya da yüksekliğini ve opaklığını değiştirmek için tutamaçtaki ⋮ simgesine tıklayın. Şeridi başka bir monitöre taşımak için tutamacı oraya sürükleyin."
           ]
         },
         {
           "h": "Neler sunuyor",
           "p": [
-            "İki mod, şerit yüksekliği ile opaklık ayarları, on renk teması ve ekranı açık tutma."
+            "Üç mod (Maske, Vurgulama ve Cetvel), şerit yüksekliği ve opaklık ayarları, on renk teması veya seçtiğiniz herhangi bir renk ve ekranı açık tutma."
           ]
         }
       ],
       "faq": [
         {
           "q": "Windows'ta okuma cetveli var mı?",
-          "a": "Edge'in “Immersive Reader” görünümünde web sayfaları için “Line focus” vardır. Diğer uygulamalar (PDF'ler, Word, kod düzenleyicileri) için ReadFocus+ for Windows gibi bir ekran katmanına ihtiyacınız vardır."
+          "a": "Windows'un kendisinde her programda çalışan bir okuma cetveli yoktur. Web'deki Word, Outlook ve OneNote'ta Tam Ekran Okuyucu içinde Satır Odağı bulunur. PDF'ler, masaüstü programları ve diğer web sayfaları için ReadFocus+ for Windows gibi bir ekran katmanına ihtiyacınız vardır."
         },
         {
           "q": "Şerit tıklamalarımı engeller mi?",
@@ -1484,6 +1484,246 @@
         {
           "q": "Hangi pano uygulamasında içinden yapıştırabileceğim yüzen bir pencere var?",
           "a": "Clipboard+'ta her uygulamanın üstünde açılan ve küçülüp balona dönüşen yüzen bir panel vardır. Clipboard Pro, Clipboard, Retrace ve ClipChain de yüzen bir düğme veya pencereden söz ediyor."
+        }
+      ]
+    },
+    "compare-reading-ruler-apps-android": {
+      "app": "readfocus",
+      "updated": "2026-12-30",
+      "title": "Android için okuma cetveli uygulamaları: 5 uygulama, ekran katmanı, reklamlar ve ücretli sürümler",
+      "desc": "ReadFocus+, Readstrip, Dyslexia Reader, Moon+ Reader ve Google'ın Okuma modu karşılaştırması: hangileri her uygulamanın üzerinde çalışır, hangileri yalnızca kendi kitaplarını açar, neler ücretsiz.",
+      "intro": "Önce nerede okuduğunuza karar verin. Tarayıcı, Kindle veya PDF görüntüleyici gibi zaten kullandığınız uygulamaların üzerinde bir cetvel istiyorsanız ReadFocus+ ya da Readstrip'i seçin. Kendi EPUB dosyalarınızı okuyorsanız içinde cetvel bulunan bir kitap okuyucu daha pratiktir: Moon+ Reader ya da disleksi yazı tipleri de istiyorsanız Dyslexia Reader. Daha büyük metin ve sesli okuma size cetvelden daha çok yardımcı oluyorsa Google'ın ücretsiz Okuma modu ile başlayın.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki uygulamalardan biri olan ReadFocus+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler Google Play sayfalarından alındı ve 30 Aralık 2026'da kontrol edildi. Sıralama bizim tercihimize göre değil, indirme sayısına göredir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Uygulama",
+              "İndirme",
+              "Diğer uygulamaların üzerinde çalışır mı",
+              "Okuma cetveli",
+              "Reklam",
+              "Ücretli sürüm"
+            ],
+            "rows": [
+              [
+                "Moon+ Reader",
+                "10 Mn+",
+                "Hayır, kitap dosyalarınızı açar",
+                "Var, 6 stil",
+                "Var, Pro'da kaldırılır",
+                "Pro sürümü"
+              ],
+              [
+                "Okuma modu (Google)",
+                "1 Mn+",
+                "Bulunduğunuz sayfanın metnini kendi görünümünde gösterir",
+                "Mağaza sayfasında geçmiyor",
+                "Yok",
+                "Yok"
+              ],
+              [
+                "ReadFocus+ (bizim)",
+                "1 B+",
+                "Evet",
+                "Satır vurgulama, maske ya da alttaki satırları kapatan cetvel",
+                "Ücretsiz sürümde var",
+                "Pro"
+              ],
+              [
+                "Readstrip",
+                "10+",
+                "Evet",
+                "Satır satır ilerleten düğmeleri olan maske",
+                "Var, ama okurken gösterilmez",
+                "Tek seferlik"
+              ],
+              [
+                "Dyslexia Reader",
+                "10+",
+                "Hayır, kitap dosyalarınızı açar",
+                "Sizinki dışındaki tüm satırları karartır",
+                "Mağaza sayfasında görünmüyor",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Her uygulama için tek cetvel: ReadFocus+ ya da Readstrip. ReadFocus+'ta üç mod ve 10 renk teması bulunur, ayrıca Windows sürümü vardır. Readstrip düğmelerle birer satır ilerler ve ücretli sürümünde her uygulama için ayrı bir şerit hatırlayabilir.",
+            "Satırın üzerinde renkli bir ton: ReadFocus+. İstediğiniz rengi seçip yoğunluğunu ayarlayabilirsiniz.",
+            "Ekranın geri kalanı tamamen karanlık olsun: Readstrip. Erişilebilirlik iznini kullanan, isteğe bağlı bir tam kapatma modu vardır.",
+            "Disleksi yazı tipleri ve daha geniş aralıklar: kendi kitaplarınız için Dyslexia Reader. Ekran katmanı, başka bir uygulamanın içindeki yazı tipini değiştiremez.",
+            "Birçok biçimde büyük bir kitaplık: Moon+ Reader.",
+            "Okurken dinlemek: Okuma modu web sayfalarını ve uygulamalardaki metinleri sesli okur."
+          ]
+        },
+        {
+          "h": "ReadFocus+'ın zayıf kaldığı yerler",
+          "p": [
+            "Şeridi, tutamacını sürükleyerek kendiniz hareket ettirirsiniz. Gözlerinizi izlemez, metinle birlikte kaymaz ve Readstrip'teki gibi satır satır ilerleten düğmeleri yoktur. Yazı tipini veya aralıkları değiştiremez, sesli okuma yapmaz. Ücretsiz sürüm reklam gösterir; Pro reklamları kaldırır. Moon+ Reader'dan çok daha az indirilmiştir. iPhone sürümü yoktur."
+          ]
+        },
+        {
+          "h": "Android 12 ve sonrasında hiçbir ekran katmanının yapamadığı şey",
+          "p": [
+            "Dokunuşlarınızın alttaki uygulamaya ulaşması için Android, bir katmanın ne kadar koyu olabileceğini yaklaşık %80 ile sınırlar. Karartılan bölümün genellikle tam siyah olmamasının nedeni budur. Bir uygulama ancak Erişilebilirlik gibi ek bir izinle daha koyu olabilir. İzin vermeden önce, uygulamanın bu izni ne için kullandığını söylediğini okuyun."
+          ]
+        },
+        {
+          "h": "ReadFocus+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "ReadFocus+'ı Google Play'den yükleyin ve “Diğer uygulamaların üzerinde göster” iznini verin.",
+            "Vurgulama, Maske veya Cetvel'i seçip odak şeridini açın.",
+            "Okumak istediğiniz şeyi açın ve tutamacı satırınıza sürükleyin. Yüksekliği veya opaklığı değiştirmek için tutamaçtaki ⋮ simgesine dokunun."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Android'de her uygulamanın üzerinde çalışan en iyi okuma cetveli uygulaması hangisi?",
+          "a": "Bu beş uygulamadan yalnızca ReadFocus+ ve Readstrip diğer uygulamaların üzerine cetvel koyar. Renkli vurgu, üç mod arasından seçim ya da Windows sürümü istiyorsanız ReadFocus+'ı, satır satır ilerleten düğmeler istiyorsanız Readstrip'i seçin."
+        },
+        {
+          "q": "Android'de Kindle ve Chrome için renkli bir okuma katmanı var mı?",
+          "a": "Evet. ReadFocus+, Kindle ve Chrome dahil, okuduğunuz uygulamanın üzerine renkli bir şerit yerleştirir. Ekranın tamamını değil, bulunduğunuz satırı renklendirir. Tüm ekranı renklendirmek için bir ekran filtresi uygulamasına ya da bazı telefonların Erişilebilirlik ayarlarındaki renk filtresine bakın."
+        },
+        {
+          "q": "Android'de uzun bir PDF okurken satırımı kaybetmeyi nasıl önlerim?",
+          "a": "PDF uygulamanızı kullanmaya devam edin ve ReadFocus+ ya da Readstrip ile üzerine bir cetvel koyun. Sorun uygulamanın kaldığınız sayfayı unutmasıysa Moon+ Reader gibi, kaldığınız yeri kaydeden bir okuyucuya ihtiyacınız vardır."
+        },
+        {
+          "q": "Okuma cetveli disleksiyi veya DEHB'yi tedavi eder mi?",
+          "a": "Hayır. Bu bir okuma yardımcısıdır, tedavi değildir. Birçok kişi cetvelle yerini kaybetmeden okumayı daha kolay buluyor; siz de deneyin ve size rahat gelen ayarları kullanın."
+        }
+      ]
+    },
+    "compare-reading-rulers-windows": {
+      "app": "readfocuswin",
+      "updated": "2026-12-30",
+      "title": "Windows için okuma cetvelleri: her programın üzerinde çalışan 7 aracın karşılaştırması",
+      "desc": "Dismantle, FocusBand, ReadEase, ReadFocus+, Reading Mask, Sensory Ruler ve Tint and Track karşılaştırması: her biri nasıl hareket eder, tıklamaları geçirir mi, neler ücretsiz.",
+      "intro": "Yedi aracın hepsi her programın üzerine bir okuma bandı yerleştirir; bu yüzden PDF'lerde, Word'de ve tarayıcılarda çalışırlar. Asıl fark bandın nasıl hareket ettiğidir. Fareyi izlemesini istiyorsanız ReadEase, FocusBand, Reading Mask veya Tint and Track'e bakın. Koyduğunuz yerde kalmasını ve tuşlarla hareket etmesini istiyorsanız ReadFocus+'ı seçin. Tam olarak imlecin altındaki satırın veya cümlenin aydınlanmasını istiyorsanız Dismantle'ı deneyin.",
+      "sections": [
+        {
+          "h": "Bunu kim yazdı",
+          "p": [
+            "Aşağıdaki araçlardan biri olan ReadFocus+'ı biz geliştiriyoruz. Diğerleriyle ilgili bilgiler Microsoft Store sayfalarından ve kendi web sitelerinden alındı ve 30 Aralık 2026'da kontrol edildi. “Belirtilmemiş”, bu sayfalarda bilginin yer almadığı anlamına gelir. Sıralama alfabetiktir."
+          ]
+        },
+        {
+          "h": "Bir bakışta",
+          "p": [],
+          "table": {
+            "head": [
+              "Araç",
+              "Bant nasıl hareket eder",
+              "Tıklamaları geçirir mi",
+              "Ücret"
+            ],
+            "rows": [
+              [
+                "Dismantle",
+                "Farenin altındaki satırı, cümleyi veya paragrafı aydınlatır; tuşlarla da hareket eder",
+                "Evet",
+                "Kişisel kullanım için ücretsiz"
+              ],
+              [
+                "FocusBand",
+                "Fareyi izler; kilitlenebilir",
+                "Evet",
+                "Ücretli"
+              ],
+              [
+                "ReadEase",
+                "Fareyi veya metin imlecini izler",
+                "Evet",
+                "Tek seferlik, kısa bir deneme süresiyle"
+              ],
+              [
+                "ReadFocus+ (bizim)",
+                "Yerinde kalır; tutamacı sürükler veya kısayolları kullanırsınız",
+                "Evet",
+                "Ücretsiz sürüm ve ücretli Pro"
+              ],
+              [
+                "Reading Mask",
+                "Fareyi izler ya da kilitli kalıp ok tuşlarıyla hareket eder",
+                "Belirtilmemiş",
+                "Ücretsiz"
+              ],
+              [
+                "Sensory Ruler",
+                "Belgede imleç tuşlarına bastıkça hareket eder",
+                "Belirtilmemiş",
+                "Tek seferlik, 15 günlük denemeyle"
+              ],
+              [
+                "Tint and Track",
+                "Fareyi izler; kilitlenebilir",
+                "Evet",
+                "Ücretli, 14 günlük denemeyle"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Hangisi size uygun",
+          "p": [
+            "Bant fareyi izlesin: ReadEase, FocusBand, Reading Mask veya Tint and Track.",
+            "Metni kaydırırken bant sabit kalsın: ReadFocus+ ya da kilitlenebilen araçlardan biri.",
+            "Okurken yazıyorsanız: metin imlecini izleyebilen ReadEase.",
+            "Ekranın tamamı da renklensin: ReadEase veya Tint and Track.",
+            "Ücretsiz: Reading Mask ya da kişisel kullanım için Dismantle.",
+            "Telefonda da aynı okuma cetveli: ReadFocus+'ın Android uygulaması da vardır; birinde satın alınan Pro, aynı Google hesabıyla diğerinde de geçerlidir.",
+            "Mac kullanıyorsanız: Tint and Track ile Sensory Ruler'ın Mac sürümleri vardır."
+          ]
+        },
+        {
+          "h": "Edge'deki Satır Odağı'na ne oldu",
+          "p": [
+            "Bizim eski bir rehberimiz dahil birçok rehber, Microsoft Edge'deki Satır Odağı'nı önerir. 2026'dan beri kullanıcılar Microsoft'un kendi forumunda bu seçeneğin kalktığını yazıyor; Microsoft'un Edge'deki okuma moduyla ilgili güncel yardım sayfasında da bundan söz edilmiyor. Resmi bir duyuru bulamadık.",
+            "Microsoft, web'deki Word, Outlook ve OneNote için Satır Odağı'nı hâlâ anlatıyor. Görünüm > Tam Ekran Okuyucu'yu açın ve aynı anda bir, üç veya beş satır görmek için Satır Odağı'nı etkinleştirin. Yalnızca Tam Ekran Okuyucu içindeki metinde çalışır."
+          ]
+        },
+        {
+          "h": "ReadFocus+'ın zayıf kaldığı yerler",
+          "p": [
+            "Şerit, fareyi veya metin imlecini izlemez. Tutamacını sürükler, tutamacın üzerinde fare tekerleğini çevirir ya da Ctrl+Alt+↑/↓ tuşlarına basarsınız. Ekranın tamamını renklendirmez ve Dismantle gibi metin satırlarını kendi başına bulamaz. Mac sürümü yoktur."
+          ]
+        },
+        {
+          "h": "ReadFocus+ kullanmaya nasıl başlanır",
+          "p": [],
+          "steps": [
+            "ReadFocus+'ı Microsoft Store'dan yükleyin.",
+            "Maske, Vurgulama veya Cetvel'i seçin ve şeridi göstermek için Ctrl+Alt+R tuşlarına basın.",
+            "Tutamacı satırınıza sürükleyin ya da okudukça şeridi hareket ettirmek için Ctrl+Alt+↑/↓ tuşlarına basın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Windows'ta okuduğum satır dışındaki her şeyi nasıl karartabilirim?",
+          "a": "Her programın üzerinde çalışan bir okuma maskesi kullanın. Maske modundaki ReadFocus+, FocusBand, ReadEase ve Reading Mask açık bir bant bırakır, ekranın bu bandın üstünde ve altında kalan kısmını karartır."
+        },
+        {
+          "q": "Microsoft Edge'deki Satır Odağı yerine ne kullanabilirim?",
+          "a": "ReadFocus+, ReadEase, FocusBand veya Reading Mask gibi bir ekran katmanı. Edge'deki web sayfalarının yanı sıra PDF'lerin ve masaüstü programlarının üzerinde de çalışırlar. Web için Word'deki belgelerde Tam Ekran Okuyucu, Satır Odağı'nı sunmaya devam ediyor."
+        },
+        {
+          "q": "Windows için ücretsiz bir okuma cetveli var mı?",
+          "a": "Reading Mask, Microsoft Store'da ücretsizdir; Dismantle ise kişisel kullanım için ücretsizdir. ReadFocus+'ın ücretsiz bir sürümü ve ücretli bir Pro sürümü vardır."
         }
       ]
     }

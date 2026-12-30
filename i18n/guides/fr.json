@@ -469,15 +469,15 @@
     },
     "reading-ruler-windows": {
       "app": "readfocuswin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "Utiliser une règle de lecture sous Windows (dyslexie et TDAH)",
-      "desc": "Le Lecteur immersif d’Edge propose « Line focus » pour les pages web. Pour les PDF, les documents et toutes les autres applis, une bande de focus à clic traversant garde vos yeux sur la ligne. Voici comment utiliser les deux.",
+      "desc": "Une bande de focus qui laisse passer les clics garde vos yeux sur la ligne dans les PDF, les documents, les pages web et toutes les autres applis. Word sur le web propose aussi Focus sur lignes. Voici comment utiliser les deux.",
       "intro": "Sur un écran d’ordinateur, on perd facilement la ligne en lisant de longues pages. Une règle de lecture met en évidence la ligne où vous êtes, ou assombrit le reste de l’écran, pour que vos yeux restent sur la bonne ligne.",
       "sections": [
         {
-          "h": "Option 1 : « Line focus » dans Microsoft Edge",
+          "h": "Option 1 : Focus sur lignes dans Word sur le web",
           "p": [
-            "Microsoft Edge propose le Lecteur immersif (Immersive Reader), une vue de lecture épurée pour les pages web. Dans ses préférences de lecture, « Line focus » met en évidence une, trois ou cinq lignes à la fois. Cela ne fonctionne que sur les pages qui s’ouvrent dans le Lecteur immersif, pas dans les PDF, les documents ni les autres applis."
+            "Dans Word, Outlook et OneNote sur le web, ouvrez Affichage > Lecteur immersif et activez Focus sur lignes pour voir une, trois ou cinq lignes à la fois. Cela ne fonctionne que sur le texte ouvert dans le Lecteur immersif. Microsoft Edge avait autrefois la même option, mais la page d’aide actuelle de Microsoft sur le mode Lecture d’Edge n’en parle plus."
           ]
         },
         {
@@ -487,22 +487,22 @@
           ],
           "steps": [
             "Installez ReadFocus+ depuis le Microsoft Store.",
-            "Lancez-la depuis le panneau flottant ou avec un raccourci clavier, et choisissez Masque ou Surlignage.",
-            "Placez la bande sur votre ligne, ou décalez-la vers le haut ou le bas avec des raccourcis au fil de la lecture.",
-            "Verrouillez-la, masquez-la ou déplacez-la sur un autre écran depuis le panneau."
+            "Choisissez Masque, Surlignage ou Règle, puis appuyez sur Ctrl+Alt+R pour afficher la bande.",
+            "Faites glisser la poignée sur votre ligne, ou appuyez sur Ctrl+Alt+↑/↓ pour déplacer la bande au fil de la lecture.",
+            "Cliquez sur ⋮ sur la poignée pour masquer la bande ou changer sa hauteur et son opacité. Faites glisser la poignée vers un autre écran pour y déplacer la bande."
           ]
         },
         {
           "h": "Ce que vous obtenez",
           "p": [
-            "Les deux modes, les réglages de hauteur et d’opacité de la bande, dix thèmes de couleur et l’écran maintenu allumé."
+            "Trois modes (Masque, Surlignage et Règle), les réglages de hauteur et d’opacité de la bande, dix thèmes de couleur ou la couleur de votre choix, et l’écran maintenu allumé."
           ]
         }
       ],
       "faq": [
         {
           "q": "Windows a-t-il une règle de lecture ?",
-          "a": "Le Lecteur immersif d’Edge propose « Line focus » pour les pages web. Pour les autres applis — PDF, Word, éditeurs de code —, il vous faut une superposition à l’écran comme ReadFocus+ for Windows."
+          "a": "Windows n’a pas de règle de lecture intégrée qui fonctionne dans tous les programmes. Word, Outlook et OneNote sur le web proposent Focus sur lignes dans le Lecteur immersif. Pour les PDF, les programmes de bureau et les autres pages web, il vous faut une superposition à l’écran comme ReadFocus+ for Windows."
         },
         {
           "q": "La bande va-t-elle bloquer mes clics ?",
@@ -1484,6 +1484,246 @@
         {
           "q": "Quelle appli de presse-papiers a une fenêtre flottante depuis laquelle je peux coller ?",
           "a": "Clipboard+ a une fenêtre flottante qui s’ouvre par-dessus n’importe quelle appli et se replie en bulle. Clipboard Pro, Clipboard, Retrace et ClipChain décrivent aussi un bouton flottant ou une fenêtre flottante."
+        }
+      ]
+    },
+    "compare-reading-ruler-apps-android": {
+      "app": "readfocus",
+      "updated": "2026-12-30",
+      "title": "Règles de lecture pour Android comparées : 5 applis, superposition, publicités et versions payantes",
+      "desc": "ReadFocus+, Readstrip, Dyslexia Reader, Moon+ Reader et le mode Lecture de Google comparés : par-dessus toute appli ou seulement vos livres, et ce qui est gratuit.",
+      "intro": "Demandez-vous d’abord où vous lisez. Pour garder une règle par-dessus les applis que vous utilisez déjà, comme un navigateur, Kindle ou un lecteur de PDF, choisissez ReadFocus+ ou Readstrip. Si vous lisez vos propres fichiers EPUB, une liseuse avec règle intégrée est plus simple : Moon+ Reader, ou Dyslexia Reader si vous voulez aussi des polices pour la dyslexie. Si un texte plus grand et la lecture à voix haute vous aident plus qu’une règle, commencez par le mode Lecture de Google, gratuit.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons ReadFocus+, l’une des applis ci-dessous. Les informations sur les autres applis viennent de leurs fiches Google Play, consultées le 30 décembre 2026. Les applis sont classées par nombre de téléchargements, pas selon notre préférence."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Appli",
+              "Téléchargements",
+              "Fonctionne par-dessus les autres applis",
+              "Règle de lecture",
+              "Publicités",
+              "Version payante"
+            ],
+            "rows": [
+              [
+                "Moon+ Reader",
+                "10 M+",
+                "Non, ouvre vos fichiers de livres",
+                "Oui, 6 styles",
+                "Oui, supprimées dans Pro",
+                "Version Pro"
+              ],
+              [
+                "Mode Lecture (Google)",
+                "1 M+",
+                "Affiche le texte de la page en cours dans sa propre vue",
+                "Aucune mentionnée dans la fiche",
+                "Non",
+                "Aucune"
+              ],
+              [
+                "ReadFocus+ (la nôtre)",
+                "1 k+",
+                "Oui",
+                "Surlignage de ligne, masque, ou règle qui cache les lignes du dessous",
+                "Oui, dans la version gratuite",
+                "Pro"
+              ],
+              [
+                "Readstrip",
+                "10+",
+                "Oui",
+                "Masque avec des boutons pour avancer ligne par ligne",
+                "Oui, mais pas pendant la lecture",
+                "Paiement unique"
+              ],
+              [
+                "Dyslexia Reader",
+                "10+",
+                "Non, ouvre vos fichiers de livres",
+                "Assombrit toutes les lignes sauf la vôtre",
+                "Non indiqué dans la fiche",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Laquelle vous convient",
+          "p": [
+            "Une seule règle pour toutes les applis : ReadFocus+ ou Readstrip. ReadFocus+ propose trois modes et 10 thèmes de couleur, et existe aussi pour Windows. Readstrip avance d’une ligne à la fois avec des boutons et, dans sa version payante, peut mémoriser une bande différente pour chaque appli.",
+            "Une teinte de couleur sur la ligne : ReadFocus+. Vous pouvez choisir n’importe quelle couleur et régler son intensité.",
+            "Le reste de l’écran complètement noir : Readstrip. Il propose un mode facultatif de masquage complet, qui utilise l’autorisation d’Accessibilité.",
+            "Des polices pour la dyslexie et des espacements plus larges : Dyslexia Reader, pour vos propres livres. Une superposition ne peut pas changer la police d’une autre appli.",
+            "Une grande bibliothèque dans de nombreux formats : Moon+ Reader.",
+            "Écouter en lisant : le mode Lecture lit à voix haute les pages web et le texte des applis."
+          ]
+        },
+        {
+          "h": "Les points faibles de ReadFocus+",
+          "p": [
+            "Vous déplacez la bande vous-même, en faisant glisser sa poignée. Elle ne suit pas vos yeux, ne défile pas avec le texte et n’a pas de boutons pour avancer ligne par ligne comme Readstrip. ReadFocus+ ne peut changer ni les polices ni les espacements, et ne lit pas à voix haute. La version gratuite affiche des publicités ; Pro les supprime. ReadFocus+ compte bien moins de téléchargements que Moon+ Reader. Il n’y a pas de version iPhone."
+          ]
+        },
+        {
+          "h": "Ce qu’aucune superposition ne peut faire à partir d’Android 12",
+          "p": [
+            "Pour que vos appuis atteignent l’appli du dessous, Android limite l’opacité d’une superposition à environ 80 %. C’est pourquoi la partie assombrie n’est généralement pas tout à fait noire. Une appli ne peut aller plus loin qu’avec une autorisation supplémentaire, comme l’Accessibilité. Avant de l’accorder, lisez à quoi l’appli dit que cette autorisation sert."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec ReadFocus+",
+          "p": [],
+          "steps": [
+            "Installez ReadFocus+ depuis Google Play et autorisez « Superposition sur d’autres applis ».",
+            "Choisissez Surlignage, Masque ou Règle, puis activez la bande de focus.",
+            "Ouvrez ce que vous voulez lire et faites glisser la poignée sur votre ligne. Touchez ⋮ sur la poignée pour changer la hauteur ou l’opacité."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle est la meilleure règle de lecture Android qui fonctionne par-dessus toutes les applis ?",
+          "a": "Parmi ces cinq applis, seules ReadFocus+ et Readstrip placent une règle par-dessus les autres applis. Choisissez ReadFocus+ pour un surlignage en couleur, trois modes au choix ou une version Windows, et Readstrip pour ses boutons ligne par ligne."
+        },
+        {
+          "q": "Existe-t-il un filtre coloré pour Kindle et Chrome sur Android ?",
+          "a": "Oui. ReadFocus+ pose une bande colorée par-dessus l’appli dans laquelle vous lisez, y compris Kindle et Chrome. Elle colore la ligne où vous êtes, pas tout l’écran. Pour teinter tout l’écran, cherchez une appli de filtre d’écran, ou le filtre de couleur présent dans les réglages d’accessibilité de certains téléphones."
+        },
+        {
+          "q": "Comment ne plus perdre ma ligne dans un long PDF sur Android ?",
+          "a": "Gardez votre appli PDF et placez une règle par-dessus avec ReadFocus+ ou Readstrip. Si le problème est que l’appli oublie votre page, il vous faut un lecteur qui enregistre votre position, comme Moon+ Reader."
+        },
+        {
+          "q": "Une règle de lecture soigne-t-elle la dyslexie ou le TDAH ?",
+          "a": "Non. C’est une aide à la lecture, pas un traitement. Beaucoup de personnes trouvent plus facile de ne pas perdre leur ligne avec une règle : essayez, et gardez les réglages qui vous semblent confortables."
+        }
+      ]
+    },
+    "compare-reading-rulers-windows": {
+      "app": "readfocuswin",
+      "updated": "2026-12-30",
+      "title": "Règles de lecture pour Windows comparées : 7 outils qui fonctionnent par-dessus tout programme",
+      "desc": "Dismantle, FocusBand, ReadEase, ReadFocus+, Reading Mask, Sensory Ruler et Tint and Track comparés : comment chacun se déplace, s’il laisse passer les clics et ce qui est gratuit.",
+      "intro": "Les sept outils placent une bande de lecture par-dessus n’importe quel programme : ils fonctionnent donc dans les PDF, Word et les navigateurs. La principale différence tient à la façon dont la bande se déplace. Si vous voulez qu’elle suive la souris, regardez ReadEase, FocusBand, Reading Mask ou Tint and Track. Si vous voulez qu’elle reste où vous la mettez et se déplace au clavier, choisissez ReadFocus+. Si vous voulez éclairer précisément la ligne ou la phrase sous le pointeur, essayez Dismantle.",
+      "sections": [
+        {
+          "h": "Qui a écrit cette page",
+          "p": [
+            "Nous développons ReadFocus+, l’un des outils ci-dessous. Les informations sur les autres viennent de leurs fiches Microsoft Store et de leurs propres sites web, consultés le 30 décembre 2026. « Non précisé » signifie que ces pages n’en parlent pas. L’ordre est alphabétique."
+          ]
+        },
+        {
+          "h": "En un coup d’œil",
+          "p": [],
+          "table": {
+            "head": [
+              "Outil",
+              "Comment la bande se déplace",
+              "Laisse passer les clics",
+              "Prix"
+            ],
+            "rows": [
+              [
+                "Dismantle",
+                "Éclaire la ligne, la phrase ou le paragraphe sous la souris ; se déplace aussi au clavier",
+                "Oui",
+                "Gratuit pour un usage personnel"
+              ],
+              [
+                "FocusBand",
+                "Suit la souris ; peut être verrouillée",
+                "Oui",
+                "Payant"
+              ],
+              [
+                "ReadEase",
+                "Suit la souris ou le curseur de texte",
+                "Oui",
+                "Paiement unique, avec un court essai"
+              ],
+              [
+                "ReadFocus+ (la nôtre)",
+                "Reste en place ; faites glisser la poignée ou utilisez les raccourcis",
+                "Oui",
+                "Version gratuite, et Pro payant"
+              ],
+              [
+                "Reading Mask",
+                "Suit la souris, ou reste verrouillée et se déplace avec les touches fléchées",
+                "Non précisé",
+                "Gratuit"
+              ],
+              [
+                "Sensory Ruler",
+                "Se déplace quand vous appuyez sur les touches du curseur dans un document",
+                "Non précisé",
+                "Paiement unique, avec un essai de 15 jours"
+              ],
+              [
+                "Tint and Track",
+                "Suit la souris ; peut être verrouillée",
+                "Oui",
+                "Payant, avec un essai de 14 jours"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Lequel vous convient",
+          "p": [
+            "La bande doit suivre la souris : ReadEase, FocusBand, Reading Mask ou Tint and Track.",
+            "La bande doit rester fixe pendant que vous faites défiler le texte : ReadFocus+, ou l’un des outils qui peuvent être verrouillés.",
+            "Vous tapez en lisant : ReadEase, qui peut suivre le curseur de texte.",
+            "Une teinte sur tout l’écran en plus : ReadEase ou Tint and Track.",
+            "Gratuit : Reading Mask, ou Dismantle pour un usage personnel.",
+            "La même règle de lecture sur votre téléphone : ReadFocus+ existe aussi en appli Android, et Pro acheté sur l’un fonctionne sur l’autre avec le même compte Google.",
+            "Un Mac : Tint and Track et Sensory Ruler ont des versions Mac."
+          ]
+        },
+        {
+          "h": "Ce qu’est devenu Focus sur lignes dans Edge",
+          "p": [
+            "Beaucoup de guides, dont un ancien des nôtres, conseillent Focus sur lignes (Line focus) dans Microsoft Edge. Depuis 2026, des utilisateurs signalent sur le forum de Microsoft que l’option a disparu, et la page d’aide actuelle de Microsoft sur le mode Lecture d’Edge n’en parle pas. Nous n’avons trouvé aucune annonce officielle.",
+            "Microsoft décrit toujours Focus sur lignes pour Word, Outlook et OneNote sur le web. Ouvrez Affichage > Lecteur immersif et activez Focus sur lignes pour voir une, trois ou cinq lignes à la fois. Cela ne fonctionne que sur le texte ouvert dans le Lecteur immersif."
+          ]
+        },
+        {
+          "h": "Les points faibles de ReadFocus+",
+          "p": [
+            "La bande ne suit ni la souris ni le curseur de texte. Vous faites glisser sa poignée, tournez la molette de la souris au-dessus de la poignée ou appuyez sur Ctrl+Alt+↑/↓. ReadFocus+ ne teinte pas tout l’écran et ne repère pas les lignes de texte tout seul comme le fait Dismantle. Il n’y a pas de version Mac."
+          ]
+        },
+        {
+          "h": "Bien démarrer avec ReadFocus+",
+          "p": [],
+          "steps": [
+            "Installez ReadFocus+ depuis le Microsoft Store.",
+            "Choisissez Masque, Surlignage ou Règle, puis appuyez sur Ctrl+Alt+R pour afficher la bande.",
+            "Faites glisser la poignée sur votre ligne, ou appuyez sur Ctrl+Alt+↑/↓ pour déplacer la bande au fil de la lecture."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment assombrir tout l’écran sauf la ligne que je lis sous Windows ?",
+          "a": "Utilisez un masque de lecture qui fonctionne par-dessus n’importe quel programme. ReadFocus+ en mode Masque, FocusBand, ReadEase et Reading Mask laissent tous une bande claire et assombrissent l’écran au-dessus et en dessous."
+        },
+        {
+          "q": "Par quoi remplacer Focus sur lignes dans Microsoft Edge ?",
+          "a": "Par une superposition comme ReadFocus+, ReadEase, FocusBand ou Reading Mask. Ces outils fonctionnent par-dessus les pages web dans Edge, mais aussi par-dessus les PDF et les programmes de bureau. Pour les documents dans Word pour le web, le Lecteur immersif propose toujours Focus sur lignes."
+        },
+        {
+          "q": "Existe-t-il une règle de lecture gratuite pour Windows ?",
+          "a": "Reading Mask est gratuit dans le Microsoft Store, et Dismantle est gratuit pour un usage personnel. ReadFocus+ a une version gratuite et une version Pro payante."
         }
       ]
     }

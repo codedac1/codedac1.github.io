@@ -469,15 +469,15 @@
     },
     "reading-ruler-windows": {
       "app": "readfocuswin",
-      "updated": "2026-10-14",
+      "updated": "2026-12-30",
       "title": "How to use a reading ruler on Windows (for dyslexia and ADHD)",
-      "desc": "Edge's Immersive Reader has Line focus for web pages. For PDFs, documents and every other app, a click-through focus strip keeps your eyes on the line. Here is how to use both.",
+      "desc": "A click-through focus strip keeps your eyes on the line in PDFs, documents, web pages and every other app. Word on the web also has Line focus. Here is how to use both.",
       "intro": "Reading long pages on a monitor makes it easy to lose the line. A reading ruler highlights the line you are on, or dims the rest of the screen, so your eyes stay on track.",
       "sections": [
         {
-          "h": "Option 1: Line focus in Microsoft Edge",
+          "h": "Option 1: Line focus in Word on the web",
           "p": [
-            "Microsoft Edge has Immersive Reader, a clean reading view for web pages. In its reading preferences, Line focus highlights one, three or five lines at a time. It only works on pages that open in Immersive Reader, not in PDFs, documents or other apps."
+            "In Word, Outlook and OneNote on the web, open View > Immersive Reader and turn on Lines focus to see one, three or five lines at a time. It works only on text inside Immersive Reader. Microsoft Edge used to have the same option, but Microsoft's current help page for Reading mode in Edge no longer mentions it."
           ]
         },
         {
@@ -487,22 +487,22 @@
           ],
           "steps": [
             "Install ReadFocus+ from the Microsoft Store.",
-            "Start it from the floating panel or with a keyboard shortcut, and choose Mask or Highlight.",
-            "Move the strip to your line, or nudge it up and down with shortcuts as you read.",
-            "Lock it, hide it, or move it to another monitor from the panel."
+            "Choose Mask, Highlight or Ruler, and press Ctrl+Alt+R to show the strip.",
+            "Drag the handle to your line, or press Ctrl+Alt+↑/↓ to move it as you read.",
+            "Click ⋮ on the handle to hide the strip or change its height and opacity. Drag the handle to another monitor to move the strip there."
           ]
         },
         {
           "h": "What you get",
           "p": [
-            "Both modes, strip height and opacity settings, ten color themes and keep-screen-on."
+            "Three modes (Mask, Highlight and Ruler), strip height and opacity settings, ten color themes or any color you pick, and keep-screen-on."
           ]
         }
       ],
       "faq": [
         {
           "q": "Does Windows have a reading ruler?",
-          "a": "Edge's Immersive Reader has Line focus for web pages. For other apps — PDFs, Word, code editors — you need a screen overlay such as ReadFocus+ for Windows."
+          "a": "Windows itself has no reading ruler that works in every program. Word, Outlook and OneNote on the web have Line focus in Immersive Reader. For PDFs, desktop programs and other web pages, you need a screen overlay such as ReadFocus+ for Windows."
         },
         {
           "q": "Will the strip block my clicks?",
@@ -1484,6 +1484,246 @@
         {
           "q": "Which clipboard app has a floating window I can paste from?",
           "a": "Clipboard+ has a floating panel that opens over any app and folds into a bubble. Clipboard Pro, Clipboard, Retrace and ClipChain also describe a floating button or window."
+        }
+      ]
+    },
+    "compare-reading-ruler-apps-android": {
+      "app": "readfocus",
+      "updated": "2026-12-30",
+      "title": "Reading ruler apps for Android compared: 5 apps, overlays, ads and paid versions",
+      "desc": "ReadFocus+, Readstrip, Dyslexia Reader, Moon+ Reader and Google's Reading mode compared: which work over any app, which only open their own books, and what is free.",
+      "intro": "First decide where you read. To keep a ruler over the apps you already use, such as a browser, Kindle or a PDF viewer, choose ReadFocus+ or Readstrip. If you read your own EPUB files, a book reader with a ruler inside is simpler: Moon+ Reader, or Dyslexia Reader if you also want dyslexia fonts. If larger text and read-aloud help you more than a ruler, start with Google's free Reading mode.",
+      "sections": [
+        {
+          "h": "Who wrote this",
+          "p": [
+            "We make ReadFocus+, one of the apps below. The facts about the other apps come from their Google Play listings, checked on December 30, 2026. The order is by downloads, not by our preference."
+          ]
+        },
+        {
+          "h": "At a glance",
+          "p": [],
+          "table": {
+            "head": [
+              "App",
+              "Downloads",
+              "Works over other apps",
+              "Reading ruler",
+              "Ads",
+              "Paid version"
+            ],
+            "rows": [
+              [
+                "Moon+ Reader",
+                "10M+",
+                "No, opens your book files",
+                "Yes, 6 styles",
+                "Yes, removed in Pro",
+                "Pro version"
+              ],
+              [
+                "Reading mode (Google)",
+                "1M+",
+                "Shows the text of the page you are on in its own view",
+                "None in the listing",
+                "No",
+                "None"
+              ],
+              [
+                "ReadFocus+ (ours)",
+                "1K+",
+                "Yes",
+                "Line highlight, mask, or a ruler that covers the lines below",
+                "Yes, in the free version",
+                "Pro"
+              ],
+              [
+                "Readstrip",
+                "10+",
+                "Yes",
+                "Mask with buttons to move line by line",
+                "Yes, but not while you read",
+                "One-time"
+              ],
+              [
+                "Dyslexia Reader",
+                "10+",
+                "No, opens your book files",
+                "Dims every line except yours",
+                "Not shown in the listing",
+                "Pro"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Which one fits you",
+          "p": [
+            "One ruler for every app: ReadFocus+ or Readstrip. ReadFocus+ has three modes and 10 color themes, and there is a Windows version. Readstrip moves one line at a time with buttons and can remember a separate strip for each app in its paid version.",
+            "A colored tint on the line: ReadFocus+. You can pick any color and set how strong it is.",
+            "The rest of the screen fully dark: Readstrip. It has an optional full cover mode that uses the Accessibility permission.",
+            "Dyslexia fonts and wider spacing: Dyslexia Reader for your own books. An overlay cannot change the font inside another app.",
+            "A large library in many formats: Moon+ Reader.",
+            "Listening while you read: Reading mode reads web pages and app text aloud."
+          ]
+        },
+        {
+          "h": "Where ReadFocus+ is weaker",
+          "p": [
+            "You move the strip yourself by dragging its tab. It does not follow your eyes or scroll with the text, and it has no line-by-line buttons like Readstrip. It cannot change fonts or spacing, and it does not read aloud. The free version shows ads; Pro removes them. It has far fewer downloads than Moon+ Reader. There is no iPhone version."
+          ]
+        },
+        {
+          "h": "What no overlay can do on Android 12 and later",
+          "p": [
+            "Android limits how dark an overlay can be, to about 80%, if your taps are to reach the app underneath. That is why the dimmed part is usually not fully black. An app can go darker only with an extra permission such as Accessibility. Before you allow it, read what the app says it uses the permission for."
+          ]
+        },
+        {
+          "h": "How to start with ReadFocus+",
+          "p": [],
+          "steps": [
+            "Install ReadFocus+ from Google Play and allow \"Display over other apps\".",
+            "Choose Highlight, Mask or Ruler, and turn on the focus strip.",
+            "Open what you want to read and drag the tab to your line. Tap ⋮ on the tab to change the height or opacity."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the best reading ruler app for Android that works over any app?",
+          "a": "Among these five, only ReadFocus+ and Readstrip put a ruler over other apps. Choose ReadFocus+ for a colored highlight, a choice of three modes or a Windows version, and Readstrip for line-by-line buttons."
+        },
+        {
+          "q": "Is there a colored overlay for Kindle and Chrome on Android?",
+          "a": "Yes. ReadFocus+ lays a colored strip over the app you are reading in, including Kindle and Chrome. It colors the line you are on, not the whole screen. For a tint over the whole screen, look for a screen filter app, or the color filter in the Accessibility settings of some phones."
+        },
+        {
+          "q": "How do I stop losing my line in a long PDF on Android?",
+          "a": "Keep your PDF app and put a ruler over it with ReadFocus+ or Readstrip. If the problem is that the app forgets your page, you need a reader that saves your place, such as Moon+ Reader."
+        },
+        {
+          "q": "Does a reading ruler treat dyslexia or ADHD?",
+          "a": "No. It is a reading aid, not a treatment. Many people find it easier to keep their place with one, so try it and keep the settings that feel comfortable."
+        }
+      ]
+    },
+    "compare-reading-rulers-windows": {
+      "app": "readfocuswin",
+      "updated": "2026-12-30",
+      "title": "Reading rulers for Windows compared: 7 tools that work over any program",
+      "desc": "Dismantle, FocusBand, ReadEase, ReadFocus+, Reading Mask, Sensory Ruler and Tint and Track compared: how each one moves, whether clicks pass through, and what is free.",
+      "intro": "All seven tools put a reading band over any program, so they work in PDFs, Word and browsers. The main difference is how the band moves. If you want it to follow the mouse, look at ReadEase, FocusBand, Reading Mask or Tint and Track. If you want it to stay where you put it and move with keys, choose ReadFocus+. If you want the exact line or sentence under the pointer lit up, try Dismantle.",
+      "sections": [
+        {
+          "h": "Who wrote this",
+          "p": [
+            "We make ReadFocus+, one of the tools below. The facts about the others come from their Microsoft Store listings and their own websites, checked on December 30, 2026. \"Not stated\" means those pages do not say. The order is alphabetical."
+          ]
+        },
+        {
+          "h": "At a glance",
+          "p": [],
+          "table": {
+            "head": [
+              "Tool",
+              "How the band moves",
+              "Clicks pass through",
+              "Cost"
+            ],
+            "rows": [
+              [
+                "Dismantle",
+                "Lights the line, sentence or paragraph under the mouse; keys also move it",
+                "Yes",
+                "Free for personal use"
+              ],
+              [
+                "FocusBand",
+                "Follows the mouse; can be locked",
+                "Yes",
+                "Paid"
+              ],
+              [
+                "ReadEase",
+                "Follows the mouse or the text cursor",
+                "Yes",
+                "One-time, with a short trial"
+              ],
+              [
+                "ReadFocus+ (ours)",
+                "Stays in place; drag the handle or use shortcuts",
+                "Yes",
+                "Free version, and a paid Pro"
+              ],
+              [
+                "Reading Mask",
+                "Follows the mouse, or stays locked and moves with the arrow keys",
+                "Not stated",
+                "Free"
+              ],
+              [
+                "Sensory Ruler",
+                "Moves as you press the cursor keys in a document",
+                "Not stated",
+                "One-time, with a 15-day trial"
+              ],
+              [
+                "Tint and Track",
+                "Follows the mouse; can be locked",
+                "Yes",
+                "Paid, with a 14-day trial"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Which one fits you",
+          "p": [
+            "The band should follow the mouse: ReadEase, FocusBand, Reading Mask or Tint and Track.",
+            "The band should stay still while you scroll the text through it: ReadFocus+, or one of the tools that can be locked.",
+            "You type while you read: ReadEase, which can follow the text cursor.",
+            "A tint over the whole screen as well: ReadEase or Tint and Track.",
+            "Free: Reading Mask, or Dismantle for personal use.",
+            "The same reading ruler on your phone: ReadFocus+ also has an Android app, and Pro bought on one works on the other with the same Google account.",
+            "A Mac: Tint and Track and Sensory Ruler have Mac versions."
+          ]
+        },
+        {
+          "h": "What happened to Line focus in Edge",
+          "p": [
+            "Many guides, including an earlier one of ours, suggest Line focus in Microsoft Edge. People have reported in Microsoft's own forum since 2026 that the option is gone, and Microsoft's current help page for Reading mode in Edge does not mention it. We found no official announcement.",
+            "Microsoft still describes Line focus for Word, Outlook and OneNote on the web. Open View > Immersive Reader and turn on Lines focus to see one, three or five lines at a time. It works only on text inside Immersive Reader."
+          ]
+        },
+        {
+          "h": "Where ReadFocus+ is weaker",
+          "p": [
+            "The strip does not follow the mouse or the text cursor. You drag its handle, turn the mouse wheel over the handle, or press Ctrl+Alt+↑/↓. It does not tint the whole screen, and it cannot find lines of text by itself as Dismantle does. There is no Mac version."
+          ]
+        },
+        {
+          "h": "How to start with ReadFocus+",
+          "p": [],
+          "steps": [
+            "Install ReadFocus+ from the Microsoft Store.",
+            "Choose Mask, Highlight or Ruler, and press Ctrl+Alt+R to show the strip.",
+            "Drag the handle to your line, or press Ctrl+Alt+↑/↓ to move it as you read."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How can I dim everything except the line I am reading on Windows?",
+          "a": "Use a reading mask that works over any program. ReadFocus+ in Mask mode, FocusBand, ReadEase and Reading Mask all leave a clear band and dim the screen above and below it."
+        },
+        {
+          "q": "What can I use instead of Line focus in Microsoft Edge?",
+          "a": "An overlay such as ReadFocus+, ReadEase, FocusBand or Reading Mask. They work over web pages in Edge and also over PDFs and desktop programs. For documents on Word for the web, Immersive Reader still offers Line focus."
+        },
+        {
+          "q": "Is there a free reading ruler for Windows?",
+          "a": "Reading Mask is free in the Microsoft Store, and Dismantle is free for personal use. ReadFocus+ has a free version and a paid Pro."
         }
       ]
     }
