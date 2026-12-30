@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Android-Wandtablet: Dashboard-App nach Stromausfall automatisch wieder öffnen",
+  "desc": "Nach einem Stromausfall zeigt das Tablet an der Wand den Startbildschirm statt deines Dashboards. Was bei einem Web-Dashboard hilft, was bei einer App, und wie du an ein Tablet kommst, das sich selbst wieder einschaltet.",
+  "intro": "Es kommt darauf an, was dein Dashboard ist. Ist es eine Webseite, nimm Fully Kiosk Browser: Er kann von selbst starten und die Seite neu laden, wenn das Netzwerk wieder da ist. Ist es eine eigene Android-App, etwa für Smart Home, Kamera oder Kalender, kann eine Autostart-App wie AutoStart+ (unsere App) sie nach einem Neustart öffnen. Ein Tablet einschalten, das ausgegangen ist, kann keine von beiden.",
+  "sections": [
+   {
+    "h": "Was bei einem Stromausfall passiert",
+    "p": [
+     "Kurzer Ausfall: Das Tablet läuft mit seinem Akku weiter und dein Dashboard bleibt offen. Nur das WLAN ist eine Weile weg, deshalb zeigt das Dashboard vielleicht einen Fehler, bis die Verbindung wieder steht. Neu gestartet werden muss nichts.",
+     "Langer Ausfall: Der Akku ist irgendwann leer und das Tablet geht aus. Wenn der Strom zurückkommt, muss es sich erst einschalten und dann das Dashboard starten. Das sind zwei verschiedene Probleme."
+    ]
+   },
+   {
+    "h": "Schaltet sich das Tablet von selbst ein?",
+    "p": [
+     "Viele Tablets laden nur, wenn der Strom zurückkommt, und warten, bis jemand die Ein/Aus-Taste drückt. Manche Modelle, meist solche für Geschäfte und Büros, haben eine Einstellung, die sie einschaltet, sobald sie Strom bekommen. Such danach in den Einstellungen oder der Anleitung des Tablets, bevor du es an die Wand hängst.",
+     "Wenn deins das nicht kann, kann auch keine App das ändern. Mit einer kleinen Notstromversorgung (USV) für das Ladegerät des Tablets und den Router überstehst du die meisten Ausfälle."
+    ]
+   },
+   {
+    "h": "Das Dashboard ist eine eigene App: AutoStart+",
+    "p": [],
+    "steps": [
+     "Installiere AutoStart+ und wähle deine Dashboard-App.",
+     "Erlaube „Über anderen Apps einblenden“, wenn du gefragt wirst. Ohne diese Berechtigung blockiert Android den Start.",
+     "Stell die Displaysperre des Tablets auf „Keine“, denn Apps können sich erst nach dem ersten Entsperren öffnen. Mach das nur dort, wo ruhig jeder in der Nähe das Tablet nutzen darf.",
+     "Stell in der App-Info von AutoStart+ den Akku auf „Uneingeschränkt“.",
+     "Tippe auf „Jetzt testen“, starte das Tablet dann einmal neu und prüfe, ob sich das Dashboard öffnet."
+    ]
+   },
+   {
+    "h": "Das Dashboard ist eine Webseite, oder das Tablet muss gesperrt bleiben",
+    "p": [
+     "Für eine Webseite ist Fully Kiosk Browser die bessere Wahl. Er lässt auch den Bildschirm an und kann das Tablet auf die Seite beschränken. Die Schwester-App Fully Single App Kiosk beschränkt ein Tablet auf eine App deiner Wahl.",
+     "AutoStart+ öffnet deine App einmal nach einem Neustart. Es sperrt das Tablet nicht und öffnet die App nicht erneut, wenn jemand sie schließt oder sie abstürzt."
+    ]
+   },
+   {
+    "h": "Wenn sich das Dashboard öffnet, aber einen Fehler zeigt",
+    "p": [
+     "Der Router braucht zum Starten oft länger als das Tablet, die App öffnet sich also, bevor es eine Verbindung gibt. In AutoStart+ kannst du „Warten vor dem Öffnen“ einstellen (Teil von Pro), um dem Router Zeit zu geben. Schau auch nach, ob die Dashboard-App eine eigene Einstellung zum erneuten Verbinden hat.",
+     "Damit der Bildschirm nicht dunkel wird, nutze die Einstellung der Dashboard-App oder schalte in den Entwickleroptionen von Android „Bildschirm aktiv lassen“ ein. Dann bleibt der Bildschirm an, solange das Tablet lädt."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welche App eignet sich, um nach einem Stromausfall eine Dashboard-App auf einem Android-Wandtablet zu starten?",
+    "a": "Für ein Web-Dashboard Fully Kiosk Browser. Ist das Dashboard eine eigene Android-App, öffnet AutoStart+ sie nach dem Neustart. Muss das Tablet auf diese App beschränkt sein, nimm eine Kiosk-App wie Fully Single App Kiosk."
+   },
+   {
+    "q": "Kann eine App mein Tablet einschalten, wenn der Strom wieder da ist?",
+    "a": "Nein. Solange das Tablet aus ist, läuft keine App. Das geht nur über die Einstellungen des Tablets selbst, und nicht jedes Modell hat so eine Einstellung."
+   },
+   {
+    "q": "Warum öffnet sich das Dashboard erst, wenn ich das Tablet entsperre?",
+    "a": "Nach einem Neustart lässt Android Apps erst dann andere öffnen, wenn das Tablet einmal entsperrt wurde. Steht die Displaysperre auf „Keine“, gibt es nichts zu entsperren."
+   },
+   {
+    "q": "Öffnet AutoStart+ das Dashboard wieder, wenn es abstürzt?",
+    "a": "Nein. Es öffnet die App nach einem Neustart. Für ein Tablet, das immer zum Dashboard zurückkehren muss, nimm eine Kiosk-App."
+   }
+  ]
+ }
+}

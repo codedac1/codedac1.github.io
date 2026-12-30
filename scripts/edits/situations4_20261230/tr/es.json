@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Cómo volver a abrir la app del panel en una tablet Android de pared tras un corte de luz",
+  "desc": "Después de un corte de luz, la tablet de la pared muestra la pantalla de inicio en vez de tu panel. Qué usar para un panel web, qué usar para una app y cómo conseguir una tablet que se vuelva a encender sola.",
+  "intro": "Depende de qué sea tu panel. Si es una página web, usa Fully Kiosk Browser: puede iniciarse solo y recargar la página cuando vuelve la red. Si es una app de Android aparte, por ejemplo de domótica, de cámaras o de calendario, una app de inicio automático como AutoStart+ (nuestra app) puede abrirla tras un reinicio. Ninguna de las dos puede encender una tablet que se ha apagado.",
+  "sections": [
+   {
+    "h": "Qué pasa cuando se va la luz",
+    "p": [
+     "Corte breve: la tablet sigue funcionando con su batería y tu panel sigue abierto. Solo falta el wifi durante un rato, así que el panel puede mostrar un error hasta que se vuelva a conectar. No hay que iniciar nada de nuevo.",
+     "Corte largo: la batería se agota y la tablet se apaga. Cuando vuelve la luz, primero tiene que encenderse y después iniciar el panel. Son dos problemas distintos."
+    ]
+   },
+   {
+    "h": "¿Se encenderá sola la tablet?",
+    "p": [
+     "Muchas tablets solo se cargan cuando vuelve la luz y esperan a que alguien pulse el botón de encendido. Algunos modelos, sobre todo los pensados para tiendas y oficinas, tienen un ajuste que los enciende cuando reciben corriente. Búscalo en los ajustes o en el manual de la tablet antes de montarla en la pared.",
+     "Si la tuya no puede hacerlo, ninguna app puede cambiarlo. Una pequeña batería de respaldo (SAI o UPS) para el cargador de la tablet y el router te permite aguantar la mayoría de los cortes."
+    ]
+   },
+   {
+    "h": "El panel es una app aparte: AutoStart+",
+    "p": [],
+    "steps": [
+     "Instala AutoStart+ y elige la app de tu panel.",
+     "Permite «Mostrar sobre otras apps» cuando se te pida. Sin ese permiso, Android bloquea la apertura.",
+     "Pon el bloqueo de pantalla de la tablet en «Ninguno», porque las apps solo pueden abrirse después del primer desbloqueo. Hazlo solo donde no haya riesgo en que cualquiera que esté cerca use la tablet.",
+     "En «Información de aplicación» de AutoStart+, pon la batería en «Sin restricciones».",
+     "Toca «Probar ahora», reinicia después la tablet una vez y comprueba que el panel se abre."
+    ]
+   },
+   {
+    "h": "El panel es una página web, o la tablet debe quedar bloqueada",
+    "p": [
+     "Para una página web, Fully Kiosk Browser es la mejor opción. También mantiene la pantalla encendida y puede bloquear la tablet en esa página. Su app hermana, Fully Single App Kiosk, bloquea una tablet en la app que elijas.",
+     "AutoStart+ abre tu app una vez tras un reinicio. No bloquea la tablet ni vuelve a abrir la app si alguien la cierra o si falla."
+    ]
+   },
+   {
+    "h": "Si el panel se abre pero muestra un error",
+    "p": [
+     "El router suele tardar más en arrancar que la tablet, así que la app se abre antes de que haya conexión. En AutoStart+ puedes ajustar «Esperar antes de abrir» (parte de Pro) para darle tiempo al router. Mira también si la app del panel tiene su propio ajuste para volver a conectarse.",
+     "Para que la pantalla no se apague, usa el ajuste de la propia app del panel o activa «Pantalla activa» en las opciones para desarrolladores de Android, que mantiene la pantalla encendida mientras la tablet se carga."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "¿Qué app sirve para iniciar un panel en una tablet Android de pared después de un corte de luz?",
+    "a": "Para un panel web, Fully Kiosk Browser. Si el panel es una app de Android propia, AutoStart+ la abre tras el reinicio. Si la tablet debe quedar bloqueada en esa app, usa una app de quiosco como Fully Single App Kiosk."
+   },
+   {
+    "q": "¿Puede una app encender mi tablet cuando vuelve la luz?",
+    "a": "No. Mientras la tablet está apagada, no funciona ninguna app. Solo pueden hacerlo los ajustes de la propia tablet, y no todos los modelos tienen esa opción."
+   },
+   {
+    "q": "¿Por qué el panel solo se abre después de desbloquear la tablet?",
+    "a": "Tras un reinicio, Android solo deja que las apps abran otras cuando la tablet ya se ha desbloqueado. Con el bloqueo de pantalla en «Ninguno», no hay nada que desbloquear."
+   },
+   {
+    "q": "¿AutoStart+ vuelve a abrir el panel si falla?",
+    "a": "No. Abre la app tras un reinicio. Para una tablet que deba volver siempre al panel, usa una app de quiosco."
+   }
+  ]
+ }
+}

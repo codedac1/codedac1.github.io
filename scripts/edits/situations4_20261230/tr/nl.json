@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Dashboard-app op een Android-wandtablet weer openen na een stroomstoring",
+  "desc": "Na een stroomstoring toont de tablet aan de muur het startscherm in plaats van je dashboard. Wat je gebruikt voor een webdashboard, wat voor een app, en hoe je aan een tablet komt die zichzelf weer aanzet.",
+  "intro": "Het hangt ervan af wat je dashboard is. Is het een webpagina, gebruik dan Fully Kiosk Browser: die kan vanzelf starten en de pagina opnieuw laden als het netwerk terug is. Is het een aparte Android-app, bijvoorbeeld voor smart home, camera’s of je agenda, dan kan een autostart-app zoals AutoStart+ (onze app) die na een herstart openen. Geen van beide kan een tablet aanzetten die is uitgevallen.",
+  "sections": [
+   {
+    "h": "Wat er gebeurt bij een stroomstoring",
+    "p": [
+     "Korte storing: de tablet blijft op zijn accu werken en je dashboard blijft open. Alleen de wifi is even weg, dus het dashboard kan een fout tonen tot er weer verbinding is. Je hoeft niets opnieuw te starten.",
+     "Lange storing: de accu raakt leeg en de tablet gaat uit. Als de stroom terug is, moet de tablet eerst aangaan en daarna het dashboard starten. Dat zijn twee aparte problemen."
+    ]
+   },
+   {
+    "h": "Gaat de tablet vanzelf aan?",
+    "p": [
+     "Veel tablets laden alleen op als de stroom terugkomt en wachten tot iemand op de aan/uit-knop drukt. Sommige modellen, vooral die voor winkels en kantoren, hebben een instelling waarmee ze aangaan zodra ze stroom krijgen. Zoek die op in de instellingen of de handleiding van de tablet voordat je hem ophangt.",
+     "Kan die van jou dit niet, dan kan geen enkele app dat veranderen. Met een kleine noodvoeding (UPS) voor de oplader van de tablet en de router kom je de meeste storingen door."
+    ]
+   },
+   {
+    "h": "Het dashboard is een aparte app: AutoStart+",
+    "p": [],
+    "steps": [
+     "Installeer AutoStart+ en kies je dashboard-app.",
+     "Sta ‘Weergeven over andere apps’ toe als daarom gevraagd wordt. Zonder die toestemming blokkeert Android het starten.",
+     "Zet de schermvergrendeling van de tablet op ‘Geen’, want apps kunnen pas na de eerste ontgrendeling openen. Doe dat alleen waar het veilig is dat iedereen in de buurt de tablet kan gebruiken.",
+     "Zet in de App-info van AutoStart+ de batterij op ‘Onbeperkt’.",
+     "Tik op ‘Nu testen’, start de tablet daarna één keer opnieuw op en controleer of het dashboard opent."
+    ]
+   },
+   {
+    "h": "Het dashboard is een webpagina, of de tablet moet vergrendeld blijven",
+    "p": [
+     "Voor een webpagina is Fully Kiosk Browser de betere keuze. Die houdt ook het scherm aan en kan de tablet op de pagina vergrendelen. De zuster-app Fully Single App Kiosk vergrendelt een tablet op één app naar keuze.",
+     "AutoStart+ opent je app één keer na een herstart. Het vergrendelt de tablet niet, en het opent de app niet opnieuw als iemand die sluit of als die crasht."
+    ]
+   },
+   {
+    "h": "Als het dashboard opent maar een fout toont",
+    "p": [
+     "De router heeft vaak meer tijd nodig om op te starten dan de tablet, dus de app opent voordat er verbinding is. In AutoStart+ kun je ‘Wachten voor openen’ instellen (onderdeel van Pro) om de router tijd te geven. Kijk ook of de dashboard-app zelf een instelling heeft om opnieuw verbinding te maken.",
+     "Wil je dat het scherm niet uitgaat, gebruik dan de instelling van de dashboard-app zelf, of zet in de ontwikkelaarsopties van Android ‘Stand-by’ aan. Ondanks de naam houdt die optie het scherm juist aan zolang de tablet oplaadt."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wat is een goede app om na een stroomstoring een dashboard-app te starten op een Android-wandtablet?",
+    "a": "Voor een webdashboard Fully Kiosk Browser. Is je dashboard een eigen Android-app, dan opent AutoStart+ die na de herstart. Moet de tablet op die app vergrendeld zijn, gebruik dan een kiosk-app zoals Fully Single App Kiosk."
+   },
+   {
+    "q": "Kan een app mijn tablet aanzetten als de stroom terug is?",
+    "a": "Nee. Zolang de tablet uit staat, draait er geen enkele app. Het kan alleen met een instelling van de tablet zelf, en niet elk model heeft die."
+   },
+   {
+    "q": "Waarom opent het dashboard pas als ik de tablet ontgrendel?",
+    "a": "Na een herstart laat Android apps pas andere apps openen als de tablet is ontgrendeld. Staat de schermvergrendeling op ‘Geen’, dan valt er niets te ontgrendelen."
+   },
+   {
+    "q": "Opent AutoStart+ het dashboard opnieuw als het crasht?",
+    "a": "Nee. Het opent de app na een herstart. Voor een tablet die altijd naar het dashboard moet terugkeren, gebruik je een kiosk-app."
+   }
+  ]
+ }
+}

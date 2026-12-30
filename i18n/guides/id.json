@@ -4229,6 +4229,72 @@
           "a": "Tidak, aplikasi ini hanya untuk Android."
         }
       ]
+    },
+    "reopen-dashboard-app-after-power-cut-android-tablet": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Cara membuka lagi aplikasi dasbor di tablet Android dinding setelah mati listrik",
+      "desc": "Setelah mati listrik, tablet di dinding menampilkan layar utama, bukan dasbor Anda? Apa yang dipakai untuk dasbor web, apa untuk aplikasi, dan cara mendapatkan tablet yang bisa menyala sendiri.",
+      "intro": "Tergantung dasbor Anda berupa apa. Jika berupa halaman web, pakai Fully Kiosk Browser: aplikasi ini bisa mulai sendiri dan memuat ulang halaman saat jaringan kembali. Jika berupa aplikasi Android tersendiri, misalnya aplikasi rumah pintar, kamera, atau kalender, aplikasi auto start seperti AutoStart+ (aplikasi kami) bisa membukanya setelah restart. Keduanya tidak bisa menyalakan tablet yang sudah mati.",
+      "sections": [
+        {
+          "h": "Apa yang terjadi saat mati listrik",
+          "p": [
+            "Mati listrik sebentar: tablet tetap berjalan dengan baterai dan dasbor Anda tetap terbuka. Hanya Wi-Fi yang hilang sementara, jadi dasbor mungkin menampilkan error sampai tersambung lagi. Tidak ada yang perlu dibuka ulang.",
+            "Mati listrik lama: baterai habis dan tablet mati. Saat listrik kembali, tablet harus menyala dulu, baru kemudian membuka dasbor. Ini dua masalah yang berbeda."
+          ]
+        },
+        {
+          "h": "Apakah tablet bisa menyala sendiri?",
+          "p": [
+            "Banyak tablet hanya mengisi daya saat listrik kembali dan menunggu seseorang menekan tombol daya. Beberapa model, kebanyakan yang dibuat untuk toko dan kantor, punya setelan yang menyalakannya saat mendapat daya. Cari setelan ini di pengaturan atau buku panduan tablet sebelum memasangnya di dinding.",
+            "Jika tablet Anda tidak bisa, tidak ada aplikasi yang dapat mengubahnya. Baterai cadangan kecil (UPS) untuk charger tablet dan router cukup untuk melewati sebagian besar mati listrik."
+          ]
+        },
+        {
+          "h": "Dasbor berupa aplikasi tersendiri: AutoStart+",
+          "p": [],
+          "steps": [
+            "Pasang AutoStart+ dan pilih aplikasi dasbor Anda.",
+            "Izinkan “Tampilkan di atas aplikasi lain” saat diminta. Tanpa izin ini, Android memblokir peluncuran.",
+            "Atur kunci layar tablet ke “Tidak ada”, karena aplikasi baru bisa terbuka setelah buka kunci pertama. Lakukan ini hanya jika aman bagi siapa pun di sekitar untuk memakai tablet tersebut.",
+            "Di “Info aplikasi” AutoStart+, setel Baterai ke “Tidak dibatasi”.",
+            "Ketuk “Uji sekarang”, lalu restart tablet sekali dan pastikan dasbor terbuka."
+          ]
+        },
+        {
+          "h": "Dasbor berupa halaman web, atau tablet harus tetap terkunci",
+          "p": [
+            "Untuk halaman web, Fully Kiosk Browser adalah pilihan yang lebih baik. Aplikasi ini juga menjaga layar tetap menyala dan bisa mengunci tablet ke halaman tersebut. Aplikasi saudaranya, Fully Single App Kiosk, mengunci tablet ke satu aplikasi pilihan Anda.",
+            "AutoStart+ membuka aplikasi Anda satu kali setelah restart. Aplikasi ini tidak mengunci tablet, dan tidak membuka aplikasi lagi jika ada yang menutupnya atau jika aplikasi itu crash."
+          ]
+        },
+        {
+          "h": "Jika dasbor terbuka tetapi menampilkan error",
+          "p": [
+            "Router sering butuh waktu lebih lama untuk menyala daripada tablet, sehingga aplikasi terbuka sebelum ada koneksi. Di AutoStart+ Anda bisa mengatur “Tunggu sebelum membuka” (bagian dari Pro) untuk memberi waktu pada router. Periksa juga apakah aplikasi dasbor punya setelan sendiri untuk menyambung ulang.",
+            "Agar layar tidak mati, pakai setelan di aplikasi dasbor itu sendiri, atau aktifkan “Tetap terjaga” (Stay awake) di Opsi developer Android, yang menjaga layar tetap menyala selama tablet mengisi daya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aplikasi apa yang bagus untuk membuka aplikasi dasbor di tablet Android dinding setelah mati listrik?",
+          "a": "Untuk dasbor web, Fully Kiosk Browser. Untuk dasbor yang berupa aplikasi Android tersendiri, AutoStart+ membukanya setelah restart. Jika tablet harus dikunci ke aplikasi itu, pakai aplikasi kios seperti Fully Single App Kiosk."
+        },
+        {
+          "q": "Bisakah aplikasi menyalakan tablet saya saat listrik kembali?",
+          "a": "Tidak. Selama tablet mati, tidak ada aplikasi yang berjalan. Hanya setelan bawaan tablet yang bisa melakukannya, dan tidak semua model memilikinya."
+        },
+        {
+          "q": "Mengapa dasbor baru terbuka setelah saya membuka kunci tablet?",
+          "a": "Setelah restart, Android baru mengizinkan aplikasi membuka aplikasi lain setelah kunci tablet dibuka. Jika kunci layar diatur ke “Tidak ada”, tidak ada yang perlu dibuka kuncinya."
+        },
+        {
+          "q": "Apakah AutoStart+ membuka lagi dasbor jika crash?",
+          "a": "Tidak. AutoStart+ membuka aplikasi setelah restart. Untuk tablet yang harus selalu kembali ke dasbor, pakai aplikasi kios."
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "How to reopen a dashboard app on a wall-mounted Android tablet after a power cut",
+  "desc": "The tablet on the wall shows the home screen instead of your dashboard after a power cut. What to use for a web dashboard, what to use for an app, and how to get a tablet that switches itself back on.",
+  "intro": "It depends on what your dashboard is. If it is a web page, use Fully Kiosk Browser: it can start by itself and reload the page when the network comes back. If it is a separate Android app, such as a smart home, camera or calendar app, an auto-start app like AutoStart+ (our app) can open it after a restart. Neither can switch on a tablet that has turned itself off.",
+  "sections": [
+   {
+    "h": "What happens in a power cut",
+    "p": [
+     "Short cut: the tablet keeps running on its battery and your dashboard stays open. Only the Wi-Fi is gone for a while, so the dashboard may show an error until it reconnects. Nothing has to be started again.",
+     "Long cut: the battery runs empty and the tablet turns off. When the power returns, it has to switch on first, then start the dashboard. These are two separate problems."
+    ]
+   },
+   {
+    "h": "Will the tablet switch itself on?",
+    "p": [
+     "Many tablets only charge when power returns and wait for someone to press the power button. Some models, mostly those made for shops and offices, have a setting that turns them on when they get power. Look for it in the tablet's settings or manual before you mount it.",
+     "If yours cannot do this, no app can change it. A small backup battery (UPS) for the tablet's charger and the router gets you through most cuts."
+    ]
+   },
+   {
+    "h": "Dashboard is a separate app: AutoStart+",
+    "p": [],
+    "steps": [
+     "Install AutoStart+ and choose your dashboard app.",
+     "Allow \"Display over other apps\" when asked. Without it, Android blocks the launch.",
+     "Set the tablet's screen lock to None, because apps can open only after the first unlock. Do this only where it is safe for anyone nearby to use the tablet.",
+     "In App info for AutoStart+, set Battery to Unrestricted.",
+     "Tap Test it now, then restart the tablet once and check that the dashboard opens."
+    ]
+   },
+   {
+    "h": "Dashboard is a web page, or the tablet must stay locked",
+    "p": [
+     "Fully Kiosk Browser is the better choice for a web page. It also keeps the screen on and can lock the tablet to the page. Its sister app, Fully Single App Kiosk, locks a tablet to one app of your choice.",
+     "AutoStart+ opens your app once after a restart. It does not lock the tablet, and it does not open the app again if someone closes it or it crashes."
+    ]
+   },
+   {
+    "h": "If the dashboard opens but shows an error",
+    "p": [
+     "The router often needs longer to start than the tablet, so the app opens before there is a connection. In AutoStart+ you can set Wait before opening (part of Pro) to give the router time. Also check whether the dashboard app has its own setting for reconnecting.",
+     "To keep the screen from going dark, use the dashboard app's own setting, or turn on Stay awake in Android's developer options, which keeps the screen on while the tablet charges."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a good app to start a dashboard app on a wall-mounted Android tablet after a power cut?",
+    "a": "For a web dashboard, Fully Kiosk Browser. For a dashboard that is its own Android app, AutoStart+ opens it after the restart. If the tablet must be locked to that app, use a kiosk app such as Fully Single App Kiosk."
+   },
+   {
+    "q": "Can an app turn on my tablet when the power comes back?",
+    "a": "No. While the tablet is off, no app runs. Only the tablet's own settings can do this, and not every model has one."
+   },
+   {
+    "q": "Why does the dashboard open only after I unlock the tablet?",
+    "a": "After a restart, Android lets apps open others only once the tablet has been unlocked. With the screen lock set to None, there is nothing to unlock."
+   },
+   {
+    "q": "Does AutoStart+ reopen the dashboard if it crashes?",
+    "a": "No. It opens the app after a restart. For a tablet that must always return to the dashboard, use a kiosk app."
+   }
+  ]
+ }
+}

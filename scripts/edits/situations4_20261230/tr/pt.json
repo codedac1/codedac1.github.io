@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Como reabrir o app do painel em um tablet Android de parede depois de uma queda de energia",
+  "desc": "Depois de uma queda de energia, o tablet na parede mostra a tela inicial em vez do seu painel. O que usar para um painel da web, o que usar para um app e como ter um tablet que liga sozinho de novo.",
+  "intro": "Depende do que é o seu painel. Se for uma página da web, use o Fully Kiosk Browser: ele pode iniciar sozinho e recarregar a página quando a rede volta. Se for um app Android separado, como um app de casa inteligente, de câmeras ou de agenda, um app de início automático como o AutoStart+ (nosso app) pode abri-lo depois de um reinício. Nenhum dos dois consegue ligar um tablet que desligou.",
+  "sections": [
+   {
+    "h": "O que acontece quando falta energia",
+    "p": [
+     "Queda curta: o tablet continua funcionando na bateria e seu painel fica aberto. Só o Wi-Fi some por um tempo, então o painel pode mostrar um erro até se reconectar. Não é preciso iniciar nada de novo.",
+     "Queda longa: a bateria acaba e o tablet desliga. Quando a energia volta, ele precisa primeiro ligar e depois iniciar o painel. São dois problemas separados."
+    ]
+   },
+   {
+    "h": "O tablet vai ligar sozinho?",
+    "p": [
+     "Muitos tablets só carregam quando a energia volta e esperam alguém apertar o botão liga/desliga. Alguns modelos, principalmente os feitos para lojas e escritórios, têm uma configuração que os liga quando recebem energia. Procure por ela nas configurações ou no manual do tablet antes de instalá-lo na parede.",
+     "Se o seu não faz isso, nenhum app pode mudar a situação. Um pequeno nobreak para o carregador do tablet e o roteador dá conta da maioria das quedas."
+    ]
+   },
+   {
+    "h": "O painel é um app separado: AutoStart+",
+    "p": [],
+    "steps": [
+     "Instale o AutoStart+ e escolha o app do seu painel.",
+     "Permita “Sobrepor a outros apps” quando for solicitado. Sem isso, o Android bloqueia a abertura.",
+     "Defina o bloqueio de tela do tablet como “Nenhum”, porque os apps só podem abrir depois do primeiro desbloqueio. Faça isso só onde for seguro que qualquer pessoa por perto use o tablet.",
+     "Em “Informações do app” do AutoStart+, defina a bateria como “Sem restrições”.",
+     "Toque em “Testar agora”, depois reinicie o tablet uma vez e confira se o painel abre."
+    ]
+   },
+   {
+    "h": "O painel é uma página da web, ou o tablet precisa ficar travado",
+    "p": [
+     "Para uma página da web, o Fully Kiosk Browser é a melhor escolha. Ele também mantém a tela ligada e pode travar o tablet na página. O app irmão, Fully Single App Kiosk, trava um tablet em um único app à sua escolha.",
+     "O AutoStart+ abre seu app uma vez depois de um reinício. Ele não trava o tablet e não abre o app de novo se alguém o fechar ou se ele fechar por causa de um erro."
+    ]
+   },
+   {
+    "h": "Se o painel abre, mas mostra um erro",
+    "p": [
+     "O roteador costuma demorar mais para iniciar do que o tablet, então o app abre antes de haver conexão. No AutoStart+, você pode definir “Esperar antes de abrir” (parte do Pro) para dar tempo ao roteador. Veja também se o app do painel tem uma configuração própria para reconectar.",
+     "Para a tela não apagar, use a configuração do próprio app do painel ou ative “Permanecer ativo” nas opções do desenvolvedor do Android, que mantém a tela ligada enquanto o tablet carrega."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Qual é um bom app para iniciar um painel em um tablet Android de parede depois de uma queda de energia?",
+    "a": "Para um painel da web, o Fully Kiosk Browser. Se o painel for um app Android próprio, o AutoStart+ o abre depois do reinício. Se o tablet precisar ficar travado nesse app, use um app de quiosque como o Fully Single App Kiosk."
+   },
+   {
+    "q": "Um app pode ligar meu tablet quando a energia volta?",
+    "a": "Não. Enquanto o tablet está desligado, nenhum app funciona. Só as configurações do próprio tablet podem fazer isso, e nem todo modelo tem essa opção."
+   },
+   {
+    "q": "Por que o painel só abre depois que eu desbloqueio o tablet?",
+    "a": "Depois de um reinício, o Android só deixa um app abrir outros quando o tablet já foi desbloqueado. Com o bloqueio de tela definido como “Nenhum”, não há nada para desbloquear."
+   },
+   {
+    "q": "O AutoStart+ abre o painel de novo se ele fechar por causa de um erro?",
+    "a": "Não. Ele abre o app depois de um reinício. Para um tablet que precisa sempre voltar ao painel, use um app de quiosque."
+   }
+  ]
+ }
+}

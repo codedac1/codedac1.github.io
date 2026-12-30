@@ -4229,6 +4229,72 @@
           "a": "Không, ứng dụng chỉ dành cho Android."
         }
       ]
+    },
+    "reopen-dashboard-app-after-power-cut-android-tablet": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Cách tự mở lại ứng dụng bảng điều khiển trên máy tính bảng Android treo tường sau khi mất điện",
+      "desc": "Sau khi mất điện, máy tính bảng trên tường hiện màn hình chính thay vì bảng điều khiển của bạn. Nên dùng gì cho bảng điều khiển dạng web, dùng gì cho ứng dụng, và làm sao để có máy tính bảng tự bật lại.",
+      "intro": "Điều này tùy vào bảng điều khiển của bạn là gì. Nếu là trang web, hãy dùng Fully Kiosk Browser: nó có thể tự khởi động và tải lại trang khi có mạng trở lại. Nếu là một ứng dụng Android riêng, chẳng hạn ứng dụng nhà thông minh, camera hay lịch, một ứng dụng tự khởi động như AutoStart+ (ứng dụng của chúng tôi) có thể mở nó sau khi khởi động lại. Cả hai đều không thể bật một máy tính bảng đã tắt nguồn.",
+      "sections": [
+        {
+          "h": "Điều gì xảy ra khi mất điện",
+          "p": [
+            "Mất điện ngắn: máy tính bảng vẫn chạy bằng pin và bảng điều khiển vẫn mở. Chỉ có Wi-Fi bị mất một lúc, nên bảng điều khiển có thể báo lỗi cho đến khi kết nối lại. Không cần khởi động lại gì cả.",
+            "Mất điện lâu: pin cạn và máy tính bảng tắt nguồn. Khi có điện lại, máy phải bật lên trước, rồi mới mở bảng điều khiển. Đây là hai vấn đề riêng biệt."
+          ]
+        },
+        {
+          "h": "Máy tính bảng có tự bật lên không?",
+          "p": [
+            "Nhiều máy tính bảng chỉ sạc khi có điện lại và chờ ai đó nhấn nút nguồn. Một số mẫu, chủ yếu là loại làm cho cửa hàng và văn phòng, có cài đặt tự bật máy khi được cấp điện. Hãy tìm cài đặt này trong máy hoặc trong sách hướng dẫn trước khi treo máy lên tường.",
+            "Nếu máy của bạn không làm được việc này, không ứng dụng nào thay đổi được. Một bộ lưu điện nhỏ (UPS) cho bộ sạc của máy tính bảng và bộ định tuyến sẽ giúp bạn vượt qua hầu hết các lần mất điện."
+          ]
+        },
+        {
+          "h": "Bảng điều khiển là ứng dụng riêng: AutoStart+",
+          "p": [],
+          "steps": [
+            "Cài AutoStart+ và chọn ứng dụng bảng điều khiển của bạn.",
+            "Cho phép “Hiển thị trên các ứng dụng khác” khi được hỏi. Nếu không, Android sẽ chặn việc mở ứng dụng.",
+            "Đặt khóa màn hình của máy tính bảng thành Không, vì ứng dụng chỉ mở được sau lần mở khóa đầu tiên. Chỉ làm vậy ở nơi mà bất kỳ ai ở gần dùng máy cũng an toàn.",
+            "Trong Thông tin ứng dụng của AutoStart+, đặt Pin thành “Không hạn chế”.",
+            "Chạm “Thử ngay”, sau đó khởi động lại máy tính bảng một lần và kiểm tra xem bảng điều khiển có mở không."
+          ]
+        },
+        {
+          "h": "Bảng điều khiển là trang web, hoặc máy tính bảng phải luôn bị khóa",
+          "p": [
+            "Với trang web, Fully Kiosk Browser là lựa chọn tốt hơn. Nó còn giữ màn hình luôn sáng và có thể khóa máy tính bảng vào trang đó. Ứng dụng cùng nhà, Fully Single App Kiosk, khóa máy tính bảng vào một ứng dụng do bạn chọn.",
+            "AutoStart+ mở ứng dụng của bạn một lần sau khi khởi động lại. Nó không khóa máy tính bảng, và không mở lại ứng dụng nếu có người đóng hoặc ứng dụng bị treo."
+          ]
+        },
+        {
+          "h": "Nếu bảng điều khiển mở nhưng báo lỗi",
+          "p": [
+            "Bộ định tuyến thường khởi động lâu hơn máy tính bảng, nên ứng dụng mở ra khi chưa có kết nối. Trong AutoStart+, bạn có thể đặt “Chờ trước khi mở” (thuộc bản Pro) để bộ định tuyến có thời gian khởi động. Cũng nên xem ứng dụng bảng điều khiển có cài đặt kết nối lại riêng hay không.",
+            "Để màn hình không tắt, hãy dùng cài đặt của chính ứng dụng bảng điều khiển, hoặc bật “Không khóa màn hình” trong Tùy chọn nhà phát triển của Android. Cài đặt này giữ màn hình sáng trong khi máy tính bảng đang sạc."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ứng dụng nào phù hợp để tự mở ứng dụng bảng điều khiển trên máy tính bảng Android treo tường sau khi mất điện?",
+          "a": "Với bảng điều khiển dạng web, hãy dùng Fully Kiosk Browser. Với bảng điều khiển là một ứng dụng Android riêng, AutoStart+ sẽ mở nó sau khi khởi động lại. Nếu máy tính bảng phải bị khóa vào ứng dụng đó, hãy dùng ứng dụng kiosk như Fully Single App Kiosk."
+        },
+        {
+          "q": "Ứng dụng có thể bật máy tính bảng của tôi khi có điện lại không?",
+          "a": "Không. Khi máy tính bảng đang tắt, không ứng dụng nào chạy. Chỉ cài đặt của chính máy tính bảng mới làm được việc này, và không phải mẫu nào cũng có."
+        },
+        {
+          "q": "Vì sao bảng điều khiển chỉ mở sau khi tôi mở khóa máy tính bảng?",
+          "a": "Sau khi khởi động lại, Android chỉ cho ứng dụng mở ứng dụng khác khi máy tính bảng đã được mở khóa một lần. Khi khóa màn hình được đặt thành Không, bạn không cần mở khóa gì cả."
+        },
+        {
+          "q": "AutoStart+ có mở lại bảng điều khiển nếu nó bị treo không?",
+          "a": "Không. AutoStart+ mở ứng dụng sau khi khởi động lại. Với máy tính bảng phải luôn quay về bảng điều khiển, hãy dùng ứng dụng kiosk."
+        }
+      ]
     }
   }
 }

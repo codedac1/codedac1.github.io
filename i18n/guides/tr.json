@@ -4229,6 +4229,72 @@
           "a": "Hayır, yalnızca Android içindir."
         }
       ]
+    },
+    "reopen-dashboard-app-after-power-cut-android-tablet": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Elektrik kesintisinden sonra duvardaki Android tablette panel uygulaması otomatik nasıl açılır",
+      "desc": "Elektrik kesintisinden sonra duvardaki tablet paneliniz yerine ana ekranı mı gösteriyor? Web paneli için ne, uygulama için ne kullanmalı ve kendi kendine açılan bir tablet nasıl bulunur?",
+      "intro": "Bu, panelinizin ne olduğuna bağlı. Bir web sayfasıysa Fully Kiosk Browser'ı kullanın: kendiliğinden başlayabilir ve ağ geri geldiğinde sayfayı yenileyebilir. Akıllı ev, kamera veya takvim uygulaması gibi ayrı bir Android uygulamasıysa AutoStart+ (bizim uygulamamız) gibi bir otomatik başlatma uygulaması onu yeniden başlatmadan sonra açabilir. İkisi de kapanmış bir tableti açamaz.",
+      "sections": [
+        {
+          "h": "Elektrik kesilince ne olur?",
+          "p": [
+            "Kısa kesinti: tablet pille çalışmaya devam eder ve paneliniz açık kalır. Yalnızca Wi-Fi bir süre gider; bu yüzden panel yeniden bağlanana kadar hata gösterebilir. Hiçbir şeyi yeniden başlatmanız gerekmez.",
+            "Uzun kesinti: pil biter ve tablet kapanır. Elektrik geldiğinde önce tabletin açılması, sonra panelin başlaması gerekir. Bunlar iki ayrı sorundur."
+          ]
+        },
+        {
+          "h": "Tablet kendi kendine açılır mı?",
+          "p": [
+            "Birçok tablet elektrik gelince yalnızca şarj olur ve birinin güç düğmesine basmasını bekler. Çoğunlukla mağaza ve ofisler için üretilen bazı modellerde, güç geldiğinde tableti açan bir ayar bulunur. Tableti duvara takmadan önce bu ayarı tabletin ayarlarında veya kılavuzunda arayın.",
+            "Tabletinizde bu özellik yoksa hiçbir uygulama bunu değiştiremez. Tabletin şarj cihazı ve modem için küçük bir kesintisiz güç kaynağı (UPS), çoğu kesintiyi atlatmanızı sağlar."
+          ]
+        },
+        {
+          "h": "Panel ayrı bir uygulamaysa: AutoStart+",
+          "p": [],
+          "steps": [
+            "AutoStart+'ı yükleyin ve panel uygulamanızı seçin.",
+            "İstendiğinde “Diğer uygulamaların üzerinde göster” iznini verin. Bu izin olmadan Android açılışı engeller.",
+            "Tabletin ekran kilidini “Yok” olarak ayarlayın; çünkü uygulamalar ancak kilit ilk kez açıldıktan sonra açılabilir. Bunu yalnızca tableti çevredeki herkesin kullanmasının güvenli olduğu yerlerde yapın.",
+            "AutoStart+ için “Uygulama bilgileri” ekranında Pil'i “Kısıtlanmamış” yapın.",
+            "“Şimdi dene”ye dokunun, ardından tableti bir kez yeniden başlatıp panelin açıldığını kontrol edin."
+          ]
+        },
+        {
+          "h": "Panel bir web sayfasıysa veya tabletin kilitli kalması gerekiyorsa",
+          "p": [
+            "Web sayfası için Fully Kiosk Browser daha iyi bir seçimdir. Ayrıca ekranı açık tutar ve tableti o sayfaya kilitleyebilir. Aynı geliştiricinin Fully Single App Kiosk uygulaması ise tableti seçtiğiniz tek bir uygulamaya kilitler.",
+            "AutoStart+ uygulamanızı yeniden başlatmadan sonra bir kez açar. Tableti kilitlemez; biri uygulamayı kapatırsa veya uygulama çökerse onu tekrar açmaz."
+          ]
+        },
+        {
+          "h": "Panel açılıyor ama hata gösteriyorsa",
+          "p": [
+            "Modemin açılması genellikle tabletten uzun sürer, bu yüzden uygulama bağlantı gelmeden açılır. Modeme zaman tanımak için AutoStart+'ta “Açmadan önce bekle” ayarını (Pro'ya dahil) kullanabilirsiniz. Panel uygulamasının kendi yeniden bağlanma ayarı olup olmadığına da bakın.",
+            "Ekranın kararmaması için panel uygulamasının kendi ayarını kullanın veya Android'in geliştirici seçeneklerinde “Uyanık kal”ı açın; bu ayar, tablet şarj olurken ekranı açık tutar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Elektrik kesintisinden sonra duvardaki Android tablette panel uygulamasını başlatmak için hangi uygulama iyi?",
+          "a": "Web paneli için Fully Kiosk Browser. Paneliniz ayrı bir Android uygulamasıysa AutoStart+ onu yeniden başlatmadan sonra açar. Tabletin o uygulamaya kilitlenmesi gerekiyorsa Fully Single App Kiosk gibi bir kiosk uygulaması kullanın."
+        },
+        {
+          "q": "Elektrik gelince bir uygulama tabletimi açabilir mi?",
+          "a": "Hayır. Tablet kapalıyken hiçbir uygulama çalışmaz. Bunu yalnızca tabletin kendi ayarı yapabilir ve bu ayar her modelde yoktur."
+        },
+        {
+          "q": "Panel neden ancak tabletin kilidini açtıktan sonra açılıyor?",
+          "a": "Android, yeniden başlatmadan sonra uygulamaların başka uygulamaları açmasına ancak tabletin kilidi açıldıktan sonra izin verir. Ekran kilidi “Yok” olarak ayarlıysa açılacak bir kilit de olmaz."
+        },
+        {
+          "q": "Panel çökerse AutoStart+ onu yeniden açar mı?",
+          "a": "Hayır. Uygulamayı yeniden başlatmadan sonra açar. Her zaman panele dönmesi gereken bir tablet için kiosk uygulaması kullanın."
+        }
+      ]
     }
   }
 }

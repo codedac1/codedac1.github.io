@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Tablette Android murale : rouvrir l’appli de tableau de bord après une coupure de courant",
+  "desc": "Après une coupure de courant, la tablette au mur affiche l’écran d’accueil au lieu de votre tableau de bord. Que choisir pour un tableau de bord web, que choisir pour une appli, et comment avoir une tablette qui se rallume toute seule.",
+  "intro": "Tout dépend de ce qu’est votre tableau de bord. Si c’est une page web, utilisez Fully Kiosk Browser : il peut démarrer tout seul et recharger la page quand le réseau revient. Si c’est une appli Android à part, par exemple de domotique, de caméra ou d’agenda, une appli de démarrage automatique comme AutoStart+ (notre appli) peut l’ouvrir après un redémarrage. Aucune des deux ne peut allumer une tablette qui s’est éteinte.",
+  "sections": [
+   {
+    "h": "Ce qui se passe pendant une coupure de courant",
+    "p": [
+     "Coupure courte : la tablette continue de fonctionner sur sa batterie et votre tableau de bord reste ouvert. Seul le Wi-Fi disparaît un moment : le tableau de bord peut donc afficher une erreur jusqu’à ce qu’il se reconnecte. Il n’y a rien à relancer.",
+     "Coupure longue : la batterie se vide et la tablette s’éteint. Quand le courant revient, elle doit d’abord s’allumer, puis lancer le tableau de bord. Ce sont deux problèmes distincts."
+    ]
+   },
+   {
+    "h": "La tablette va-t-elle s’allumer toute seule ?",
+    "p": [
+     "Au retour du courant, beaucoup de tablettes se contentent de charger et attendent que quelqu’un appuie sur le bouton marche/arrêt. Certains modèles, surtout ceux conçus pour les magasins et les bureaux, ont un réglage qui les allume dès qu’ils sont alimentés. Cherchez-le dans les paramètres ou le manuel de la tablette avant de la fixer au mur.",
+     "Si la vôtre ne sait pas le faire, aucune appli ne peut y changer quoi que ce soit. Une petite batterie de secours (onduleur) pour le chargeur de la tablette et la box ou le routeur permet de tenir pendant la plupart des coupures."
+    ]
+   },
+   {
+    "h": "Le tableau de bord est une appli à part : AutoStart+",
+    "p": [],
+    "steps": [
+     "Installez AutoStart+ et choisissez votre appli de tableau de bord.",
+     "Autorisez « Superposition sur d’autres applis » quand on vous le demande. Sans cela, Android bloque le lancement.",
+     "Réglez le verrouillage de l’écran de la tablette sur Aucun, car les applis ne peuvent s’ouvrir qu’après le premier déverrouillage. Ne le faites que là où toute personne à proximité peut utiliser la tablette sans risque.",
+     "Dans « Infos sur l’appli » pour AutoStart+, réglez la batterie sur « Sans restriction ».",
+     "Touchez « Tester maintenant », puis redémarrez une fois la tablette et vérifiez que le tableau de bord s’ouvre."
+    ]
+   },
+   {
+    "h": "Le tableau de bord est une page web, ou la tablette doit rester verrouillée",
+    "p": [
+     "Pour une page web, Fully Kiosk Browser est le meilleur choix. Il garde aussi l’écran allumé et peut verrouiller la tablette sur la page. Du même éditeur, Fully Single App Kiosk verrouille une tablette sur une seule appli de votre choix.",
+     "AutoStart+ ouvre votre appli une fois après un redémarrage. Elle ne verrouille pas la tablette et ne rouvre pas l’appli si quelqu’un la ferme ou si elle plante."
+    ]
+   },
+   {
+    "h": "Si le tableau de bord s’ouvre mais affiche une erreur",
+    "p": [
+     "Le routeur met souvent plus de temps à démarrer que la tablette, et l’appli s’ouvre donc avant que la connexion soit là. Dans AutoStart+, vous pouvez régler « Attente avant l’ouverture » (inclus dans Pro) pour laisser au routeur le temps de démarrer. Regardez aussi si l’appli de tableau de bord a son propre réglage de reconnexion.",
+     "Pour que l’écran ne s’éteigne pas, utilisez le réglage de l’appli de tableau de bord, ou activez « Laisser activé » dans les options pour les développeurs d’Android : l’écran reste alors allumé tant que la tablette est en charge."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quelle appli choisir pour lancer un tableau de bord sur une tablette Android murale après une coupure de courant ?",
+    "a": "Pour un tableau de bord web, Fully Kiosk Browser. Si le tableau de bord est une appli Android à part entière, AutoStart+ l’ouvre après le redémarrage. Si la tablette doit être verrouillée sur cette appli, utilisez une appli de kiosque comme Fully Single App Kiosk."
+   },
+   {
+    "q": "Une appli peut-elle allumer ma tablette quand le courant revient ?",
+    "a": "Non. Tant que la tablette est éteinte, aucune appli ne fonctionne. Seuls les paramètres de la tablette elle-même le permettent, et tous les modèles n’ont pas ce réglage."
+   },
+   {
+    "q": "Pourquoi le tableau de bord ne s’ouvre-t-il qu’après le déverrouillage de la tablette ?",
+    "a": "Après un redémarrage, Android ne laisse les applis en ouvrir d’autres qu’une fois la tablette déverrouillée. Avec le verrouillage de l’écran réglé sur Aucun, il n’y a rien à déverrouiller."
+   },
+   {
+    "q": "AutoStart+ rouvre-t-elle le tableau de bord s’il plante ?",
+    "a": "Non. Elle ouvre l’appli après un redémarrage. Pour une tablette qui doit toujours revenir au tableau de bord, utilisez une appli de kiosque."
+   }
+  ]
+ }
+}

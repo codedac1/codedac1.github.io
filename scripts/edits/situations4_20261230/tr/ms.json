@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Cara membuka semula aplikasi papan pemuka pada tablet Android di dinding selepas bekalan elektrik terputus",
+  "desc": "Selepas bekalan elektrik terputus, tablet di dinding memaparkan skrin utama dan bukan papan pemuka anda? Apa yang sesuai untuk papan pemuka web, apa untuk aplikasi, dan cara mendapatkan tablet yang hidup sendiri.",
+  "intro": "Bergantung pada jenis papan pemuka anda. Jika ia halaman web, gunakan Fully Kiosk Browser: ia boleh bermula sendiri dan memuat semula halaman apabila rangkaian kembali. Jika ia aplikasi Android yang berasingan, seperti aplikasi rumah pintar, kamera atau kalendar, aplikasi auto start seperti AutoStart+ (aplikasi kami) boleh membukanya selepas mula semula. Kedua-duanya tidak boleh menghidupkan tablet yang sudah mati.",
+  "sections": [
+   {
+    "h": "Apa yang berlaku apabila bekalan elektrik terputus",
+    "p": [
+     "Gangguan singkat: tablet terus berjalan dengan bateri dan papan pemuka anda kekal terbuka. Hanya Wi-Fi yang hilang seketika, jadi papan pemuka mungkin menunjukkan ralat sehingga ia bersambung semula. Tiada apa-apa yang perlu dibuka semula.",
+     "Gangguan lama: bateri habis dan tablet mati. Apabila elektrik kembali, tablet perlu hidup dahulu, kemudian barulah membuka papan pemuka. Ini dua masalah yang berasingan."
+    ]
+   },
+   {
+    "h": "Adakah tablet akan hidup sendiri?",
+    "p": [
+     "Banyak tablet hanya mengecas apabila elektrik kembali dan menunggu seseorang menekan butang kuasa. Sesetengah model, kebanyakannya dibuat untuk kedai dan pejabat, mempunyai tetapan yang menghidupkannya apabila menerima kuasa. Cari tetapan ini dalam tetapan atau manual tablet sebelum anda memasangnya di dinding.",
+     "Jika tablet anda tidak boleh berbuat demikian, tiada aplikasi yang dapat mengubahnya. Bateri sandaran kecil (UPS) untuk pengecas tablet dan penghala sudah cukup untuk mengatasi kebanyakan gangguan."
+    ]
+   },
+   {
+    "h": "Papan pemuka ialah aplikasi berasingan: AutoStart+",
+    "p": [],
+    "steps": [
+     "Pasang AutoStart+ dan pilih aplikasi papan pemuka anda.",
+     "Benarkan “Papar di atas apl lain” apabila diminta. Tanpanya, Android menyekat pelancaran.",
+     "Tetapkan kunci skrin tablet kepada “Tiada”, kerana aplikasi hanya boleh dibuka selepas buka kunci pertama. Lakukan ini hanya di tempat yang selamat untuk sesiapa sahaja yang berdekatan menggunakan tablet itu.",
+     "Dalam “Maklumat apl” untuk AutoStart+, tetapkan Bateri kepada “Tiada sekatan”.",
+     "Ketik “Uji sekarang”, kemudian mulakan semula tablet sekali dan pastikan papan pemuka dibuka."
+    ]
+   },
+   {
+    "h": "Papan pemuka ialah halaman web, atau tablet mesti kekal terkunci",
+    "p": [
+     "Untuk halaman web, Fully Kiosk Browser ialah pilihan yang lebih baik. Ia juga memastikan skrin sentiasa menyala dan boleh mengunci tablet kepada halaman itu. Satu lagi aplikasi daripada pembangun yang sama, Fully Single App Kiosk, mengunci tablet kepada satu aplikasi pilihan anda.",
+     "AutoStart+ membuka aplikasi anda sekali selepas mula semula. Ia tidak mengunci tablet, dan tidak membuka aplikasi itu lagi jika seseorang menutupnya atau jika aplikasi itu ranap."
+    ]
+   },
+   {
+    "h": "Jika papan pemuka dibuka tetapi menunjukkan ralat",
+    "p": [
+     "Penghala selalunya memerlukan masa lebih lama untuk bermula berbanding tablet, jadi aplikasi dibuka sebelum ada sambungan. Dalam AutoStart+ anda boleh menetapkan “Tunggu sebelum membuka” (sebahagian daripada Pro) untuk memberi masa kepada penghala. Semak juga sama ada aplikasi papan pemuka mempunyai tetapan sendiri untuk menyambung semula.",
+     "Supaya skrin tidak menjadi gelap, gunakan tetapan dalam aplikasi papan pemuka itu sendiri, atau hidupkan “Tetap berjaga” (Stay awake) dalam pilihan pembangun Android, yang memastikan skrin terus menyala semasa tablet mengecas."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Aplikasi apa yang bagus untuk membuka aplikasi papan pemuka pada tablet Android di dinding selepas bekalan elektrik terputus?",
+    "a": "Untuk papan pemuka web, Fully Kiosk Browser. Untuk papan pemuka yang merupakan aplikasi Android tersendiri, AutoStart+ membukanya selepas mula semula. Jika tablet mesti dikunci kepada aplikasi itu, gunakan aplikasi kios seperti Fully Single App Kiosk."
+   },
+   {
+    "q": "Bolehkah aplikasi menghidupkan tablet saya apabila elektrik kembali?",
+    "a": "Tidak. Semasa tablet mati, tiada aplikasi yang berjalan. Hanya tetapan tablet itu sendiri yang boleh melakukannya, dan bukan setiap model memilikinya."
+   },
+   {
+    "q": "Mengapakah papan pemuka hanya dibuka selepas saya membuka kunci tablet?",
+    "a": "Selepas mula semula, Android hanya membenarkan aplikasi membuka aplikasi lain setelah kunci tablet dibuka. Apabila kunci skrin ditetapkan kepada “Tiada”, tiada kunci yang perlu dibuka."
+   },
+   {
+    "q": "Adakah AutoStart+ membuka semula papan pemuka jika ia ranap?",
+    "a": "Tidak. Ia membuka aplikasi selepas mula semula. Untuk tablet yang mesti sentiasa kembali ke papan pemuka, gunakan aplikasi kios."
+   }
+  ]
+ }
+}

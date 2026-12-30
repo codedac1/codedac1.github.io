@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Tablet z Androidem na ścianie: jak ponownie otworzyć aplikację z panelem po przerwie w zasilaniu",
+  "desc": "Po przerwie w zasilaniu tablet na ścianie pokazuje ekran główny zamiast panelu. Czego użyć do panelu internetowego, czego do aplikacji i jak mieć tablet, który sam się włączy.",
+  "intro": "To zależy od tego, czym jest Twój panel. Jeśli to strona internetowa, użyj Fully Kiosk Browser: może uruchomić się sam i ponownie wczytać stronę, gdy wróci sieć. Jeśli to osobna aplikacja na Androida, na przykład do inteligentnego domu, kamer albo kalendarza, aplikacja do autostartu, taka jak AutoStart+ (nasza aplikacja), może otworzyć ją po restarcie. Żadna z nich nie włączy tabletu, który się wyłączył.",
+  "sections": [
+   {
+    "h": "Co się dzieje podczas przerwy w zasilaniu",
+    "p": [
+     "Krótka przerwa: tablet dalej działa na baterii, a panel pozostaje otwarty. Na chwilę znika tylko Wi-Fi, więc panel może pokazywać błąd, dopóki nie połączy się ponownie. Niczego nie trzeba uruchamiać od nowa.",
+     "Długa przerwa: bateria się rozładowuje i tablet się wyłącza. Gdy wróci prąd, najpierw musi się włączyć, a dopiero potem uruchomić panel. To dwa osobne problemy."
+    ]
+   },
+   {
+    "h": "Czy tablet sam się włączy?",
+    "p": [
+     "Wiele tabletów po powrocie prądu tylko się ładuje i czeka, aż ktoś naciśnie przycisk zasilania. Niektóre modele, głównie te przeznaczone do sklepów i biur, mają ustawienie, które włącza je po podłączeniu zasilania. Poszukaj go w ustawieniach lub instrukcji tabletu, zanim zamontujesz go na ścianie.",
+     "Jeśli Twój tablet tego nie potrafi, żadna aplikacja tego nie zmieni. Mały zasilacz awaryjny (UPS) dla ładowarki tabletu i routera pozwoli przetrwać większość przerw."
+    ]
+   },
+   {
+    "h": "Panel to osobna aplikacja: AutoStart+",
+    "p": [],
+    "steps": [
+     "Zainstaluj AutoStart+ i wybierz aplikację z panelem.",
+     "Gdy pojawi się prośba, zezwól na „Wyświetlanie nad innymi aplikacjami”. Bez tego Android zablokuje uruchomienie.",
+     "Ustaw blokadę ekranu tabletu na Brak, bo aplikacje mogą się otwierać dopiero po pierwszym odblokowaniu. Zrób to tylko tam, gdzie każdy w pobliżu może bezpiecznie korzystać z tabletu.",
+     "W „Informacjach o aplikacji” AutoStart+ ustaw baterię na „Bez ograniczeń”.",
+     "Dotknij „Przetestuj teraz”, a potem raz uruchom tablet ponownie i sprawdź, czy panel się otwiera."
+    ]
+   },
+   {
+    "h": "Panel to strona internetowa albo tablet musi być zablokowany",
+    "p": [
+     "Do strony internetowej lepiej nadaje się Fully Kiosk Browser. Utrzymuje też włączony ekran i może zablokować tablet na tej stronie. Siostrzana aplikacja Fully Single App Kiosk blokuje tablet na jednej wybranej aplikacji.",
+     "AutoStart+ otwiera aplikację raz po restarcie. Nie blokuje tabletu i nie otwiera aplikacji ponownie, jeśli ktoś ją zamknie lub jeśli ulegnie ona awarii."
+    ]
+   },
+   {
+    "h": "Jeśli panel się otwiera, ale pokazuje błąd",
+    "p": [
+     "Router często uruchamia się dłużej niż tablet, więc aplikacja otwiera się, zanim pojawi się połączenie. W AutoStart+ możesz ustawić „Czekaj przed otwarciem” (część Pro), aby dać routerowi czas. Sprawdź też, czy aplikacja z panelem ma własne ustawienie ponownego łączenia.",
+     "Aby ekran nie gasł, użyj ustawienia w samej aplikacji z panelem albo włącz „Nie usypiaj” w opcjach programisty Androida. Ekran pozostanie wtedy włączony, dopóki tablet się ładuje."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jaka aplikacja uruchomi panel na tablecie ściennym z Androidem po przerwie w zasilaniu?",
+    "a": "Do panelu internetowego: Fully Kiosk Browser. Jeśli panel jest osobną aplikacją na Androida, AutoStart+ otworzy ją po restarcie. Jeśli tablet ma być zablokowany na tej aplikacji, użyj aplikacji kioskowej, takiej jak Fully Single App Kiosk."
+   },
+   {
+    "q": "Czy aplikacja może włączyć tablet, gdy wróci prąd?",
+    "a": "Nie. Gdy tablet jest wyłączony, nie działa żadna aplikacja. Umożliwiają to tylko ustawienia samego tabletu, a nie każdy model ma taką opcję."
+   },
+   {
+    "q": "Dlaczego panel otwiera się dopiero po odblokowaniu tabletu?",
+    "a": "Po restarcie Android pozwala aplikacjom otwierać inne dopiero wtedy, gdy tablet zostanie odblokowany. Gdy blokada ekranu jest ustawiona na Brak, nie ma czego odblokowywać."
+   },
+   {
+    "q": "Czy AutoStart+ otworzy panel ponownie po awarii?",
+    "a": "Nie. Otwiera aplikację po restarcie. Jeśli tablet ma zawsze wracać do panelu, użyj aplikacji kioskowej."
+   }
+  ]
+ }
+}

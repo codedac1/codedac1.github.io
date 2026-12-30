@@ -1,0 +1,68 @@
+{
+ "reopen-dashboard-app-after-power-cut-android-tablet": {
+  "app": "autostart",
+  "updated": "2026-12-30",
+  "title": "Paano muling buksan ang dashboard app sa Android tablet sa dingding pagkatapos ng brownout",
+  "desc": "Home screen ba ang nasa tablet sa dingding sa halip na dashboard mo pagkatapos ng brownout? Ano ang gagamitin para sa web dashboard, ano para sa app, at paano makakuha ng tablet na kusang nag-o-on.",
+  "intro": "Depende ito sa kung ano ang dashboard mo. Kung web page ito, gamitin ang Fully Kiosk Browser: kaya nitong kusang mag-start at i-reload ang page kapag bumalik ang network. Kung hiwalay itong Android app, gaya ng app para sa smart home, camera o kalendaryo, mabubuksan ito pagkatapos mag-restart ng isang auto start app gaya ng AutoStart+ (aming app). Walang isa man sa mga ito ang makakapag-on ng tablet na namatay na.",
+  "sections": [
+   {
+    "h": "Ano ang nangyayari kapag nawalan ng kuryente",
+    "p": [
+     "Maikling brownout: tuloy ang tablet gamit ang baterya nito at nananatiling bukas ang dashboard mo. Wi-Fi lang ang nawawala sandali, kaya maaaring magpakita ng error ang dashboard hanggang makakonekta ulit. Walang kailangang simulan ulit.",
+     "Mahabang brownout: nauubos ang baterya at namamatay ang tablet. Pagbalik ng kuryente, kailangan muna nitong mag-on, saka buksan ang dashboard. Dalawang magkahiwalay na problema ito."
+    ]
+   },
+   {
+    "h": "Kusa bang mag-o-on ang tablet?",
+    "p": [
+     "Maraming tablet ang nagcha-charge lang pagbalik ng kuryente at naghihintay na may pumindot sa power button. May ilang modelo, karamihan ay gawa para sa mga tindahan at opisina, na may setting para mag-on kapag nagkakuryente. Hanapin ito sa settings o manual ng tablet bago mo ito ikabit sa dingding.",
+     "Kung hindi ito kaya ng tablet mo, walang app na makakabago niyon. Sa maliit na backup na baterya (UPS) para sa charger ng tablet at sa router, malalampasan mo ang karamihan ng brownout."
+    ]
+   },
+   {
+    "h": "Hiwalay na app ang dashboard: AutoStart+",
+    "p": [],
+    "steps": [
+     "I-install ang AutoStart+ at piliin ang dashboard app mo.",
+     "Payagan ang “Ipakita sa ibabaw ng ibang app” kapag hiningi. Kung wala ito, haharangin ng Android ang pagbukas.",
+     "Itakda sa “Wala” (None) ang screen lock ng tablet, dahil makakabukas lang ang mga app pagkatapos ng unang pag-unlock. Gawin lang ito kung ligtas na magamit ng kahit sinong nasa malapit ang tablet.",
+     "Sa “Impormasyon ng app” (App info) ng AutoStart+, itakda ang Baterya sa “Hindi pinaghihigpitan” (Unrestricted).",
+     "I-tap ang “Subukan ngayon”, saka i-restart nang isang beses ang tablet at tingnan kung bumubukas ang dashboard."
+    ]
+   },
+   {
+    "h": "Web page ang dashboard, o dapat manatiling naka-lock ang tablet",
+    "p": [
+     "Mas bagay ang Fully Kiosk Browser para sa web page. Pinananatili rin nitong bukas ang screen at kaya nitong i-lock ang tablet sa page na iyon. Ang kapatid nitong app na Fully Single App Kiosk naman ay nagla-lock ng tablet sa isang app na pipiliin mo.",
+     "Isang beses binubuksan ng AutoStart+ ang app mo pagkatapos mag-restart. Hindi nito nila-lock ang tablet, at hindi nito binubuksan ulit ang app kung may nagsara nito o kung nag-crash ito."
+    ]
+   },
+   {
+    "h": "Kung bumubukas ang dashboard pero may error",
+    "p": [
+     "Madalas na mas matagal mag-start ang router kaysa sa tablet, kaya bumubukas ang app bago pa magkaroon ng koneksyon. Sa AutoStart+, puwede mong itakda ang “Maghintay bago magbukas” (bahagi ng Pro) para mabigyan ng oras ang router. Tingnan din kung may sariling setting ang dashboard app para sa muling pagkonekta.",
+     "Para hindi mamatay ang screen, gamitin ang sariling setting ng dashboard app, o i-on ang “Manatiling gumagana” (Stay awake) sa Developer options ng Android. Pinananatili nitong bukas ang screen habang nagcha-charge ang tablet."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Anong app ang magandang gamitin para buksan ang dashboard app sa Android tablet sa dingding pagkatapos ng brownout?",
+    "a": "Para sa web dashboard, Fully Kiosk Browser. Kung sariling Android app ang dashboard, binubuksan ito ng AutoStart+ pagkatapos mag-restart. Kung dapat naka-lock ang tablet sa app na iyon, gumamit ng kiosk app gaya ng Fully Single App Kiosk."
+   },
+   {
+    "q": "Kaya ba ng app na i-on ang tablet ko pagbalik ng kuryente?",
+    "a": "Hindi. Habang patay ang tablet, walang app na gumagana. Sariling setting lang ng tablet ang makakagawa nito, at hindi lahat ng modelo ay mayroon niyon."
+   },
+   {
+    "q": "Bakit bumubukas lang ang dashboard pagkatapos kong i-unlock ang tablet?",
+    "a": "Pagkatapos mag-restart, pinapayagan lang ng Android ang mga app na magbukas ng iba kapag na-unlock na ang tablet. Kapag nakatakda sa “Wala” (None) ang screen lock, wala nang kailangang i-unlock."
+   },
+   {
+    "q": "Binubuksan ba ulit ng AutoStart+ ang dashboard kapag nag-crash ito?",
+    "a": "Hindi. Binubuksan nito ang app pagkatapos mag-restart. Para sa tablet na dapat laging bumalik sa dashboard, gumamit ng kiosk app."
+   }
+  ]
+ }
+}

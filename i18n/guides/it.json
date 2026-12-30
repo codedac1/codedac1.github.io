@@ -4229,6 +4229,72 @@
           "a": "No, è solo per Android."
         }
       ]
+    },
+    "reopen-dashboard-app-after-power-cut-android-tablet": {
+      "app": "autostart",
+      "updated": "2026-12-30",
+      "title": "Come riaprire l'app della dashboard su un tablet Android a parete dopo un blackout",
+      "desc": "Dopo un'interruzione di corrente il tablet a parete mostra la schermata Home invece della tua dashboard. Cosa usare per una dashboard web, cosa usare per un'app e come avere un tablet che si riaccende da solo.",
+      "intro": "Dipende da cos'è la tua dashboard. Se è una pagina web, usa Fully Kiosk Browser: può avviarsi da solo e ricaricare la pagina quando torna la rete. Se è un'app Android a sé, per esempio per la casa smart, le telecamere o il calendario, un'app di avvio automatico come AutoStart+ (la nostra app) può aprirla dopo un riavvio. Nessuna delle due può accendere un tablet che si è spento.",
+      "sections": [
+        {
+          "h": "Cosa succede quando manca la corrente",
+          "p": [
+            "Interruzione breve: il tablet continua a funzionare a batteria e la dashboard resta aperta. Manca solo il Wi-Fi per un po', quindi la dashboard può mostrare un errore finché non si ricollega. Non c'è nulla da riavviare.",
+            "Interruzione lunga: la batteria si scarica e il tablet si spegne. Quando torna la corrente, deve prima accendersi e poi avviare la dashboard. Sono due problemi distinti."
+          ]
+        },
+        {
+          "h": "Il tablet si accende da solo?",
+          "p": [
+            "Quando torna la corrente, molti tablet si limitano a ricaricarsi e aspettano che qualcuno prema il tasto di accensione. Alcuni modelli, soprattutto quelli pensati per negozi e uffici, hanno un'impostazione che li accende quando ricevono corrente. Cercala nelle impostazioni o nel manuale del tablet prima di montarlo a parete.",
+            "Se il tuo non può farlo, nessuna app può cambiare le cose. Un piccolo gruppo di continuità (UPS) per il caricabatterie del tablet e il router basta per superare la maggior parte delle interruzioni."
+          ]
+        },
+        {
+          "h": "La dashboard è un'app a sé: AutoStart+",
+          "p": [],
+          "steps": [
+            "Installa AutoStart+ e scegli l'app della tua dashboard.",
+            "Consenti «Mostra sopra altre app» quando ti viene chiesto. Senza questo permesso Android blocca l'avvio.",
+            "Imposta il blocco schermo del tablet su Nessuno, perché le app possono aprirsi solo dopo il primo sblocco. Fallo solo dove non è un problema che chiunque si trovi lì vicino usi il tablet.",
+            "In «Informazioni app» di AutoStart+, imposta la batteria su «Senza limitazioni».",
+            "Tocca «Prova ora», poi riavvia una volta il tablet e controlla che la dashboard si apra."
+          ]
+        },
+        {
+          "h": "La dashboard è una pagina web, o il tablet deve restare bloccato",
+          "p": [
+            "Per una pagina web Fully Kiosk Browser è la scelta migliore. Tiene anche lo schermo acceso e può bloccare il tablet su quella pagina. L'app sorella, Fully Single App Kiosk, blocca un tablet su una sola app a tua scelta.",
+            "AutoStart+ apre la tua app una volta dopo un riavvio. Non blocca il tablet e non riapre l'app se qualcuno la chiude o se va in crash."
+          ]
+        },
+        {
+          "h": "Se la dashboard si apre ma mostra un errore",
+          "p": [
+            "Spesso il router impiega più tempo del tablet ad avviarsi, quindi l'app si apre prima che ci sia la connessione. In AutoStart+ puoi impostare «Attesa prima dell'apertura» (inclusa in Pro) per dare tempo al router. Controlla anche se l'app della dashboard ha una propria impostazione per riconnettersi.",
+            "Per evitare che lo schermo si spenga, usa l'impostazione dell'app della dashboard oppure attiva «Rimani attivo» nelle opzioni sviluppatore di Android, che tiene lo schermo acceso mentre il tablet è in carica."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual è una buona app per avviare la dashboard su un tablet Android a parete dopo un blackout?",
+          "a": "Per una dashboard web, Fully Kiosk Browser. Se la dashboard è un'app Android a sé, AutoStart+ la apre dopo il riavvio. Se il tablet deve restare bloccato su quell'app, usa un'app da chiosco come Fully Single App Kiosk."
+        },
+        {
+          "q": "Un'app può accendere il tablet quando torna la corrente?",
+          "a": "No. Finché il tablet è spento, nessuna app è in funzione. Possono farlo solo le impostazioni del tablet stesso, e non tutti i modelli hanno questa opzione."
+        },
+        {
+          "q": "Perché la dashboard si apre solo dopo che sblocco il tablet?",
+          "a": "Dopo un riavvio, Android permette alle app di aprirne altre solo quando il tablet è stato sbloccato. Con il blocco schermo impostato su Nessuno, non c'è nulla da sbloccare."
+        },
+        {
+          "q": "AutoStart+ riapre la dashboard se va in crash?",
+          "a": "No. Apre l'app dopo un riavvio. Per un tablet che deve tornare sempre alla dashboard, usa un'app da chiosco."
+        }
+      ]
     }
   }
 }
