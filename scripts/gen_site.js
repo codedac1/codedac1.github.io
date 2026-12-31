@@ -21,7 +21,7 @@ const BASE = 'https://codedac.com';
 // 공개 연락처. 개인정보처리방침(i18n/privacy/*.json)에도 같은 주소가 있으니 바꿀 땐 함께.
 const EMAIL = 'contact@codedac.com';
 const V = '150'; // 자산 캐시 버전 (css/js/아이콘). 자산 변경 시 올릴 것.
-const TODAY = new Date().toISOString().slice(0, 10);
+const TODAY = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10); // 이 PC 날짜(indexnow.py --changed 와 같게)
 
 // ---------------------------------------------------------------------
 //  sitemap 의 <lastmod> — 페이지별 '실제로 바뀐 날'
@@ -43,7 +43,8 @@ const LASTMOD_BY_URL = {};
 let lastmodChanged = 0;
 
 const contentHash = (html) => crypto.createHash('sha1')
-  .update(html.replace(/\?v=\d+/g, ''))
+  // 꼬리말 연도는 해가 바뀌면 전 페이지가 바뀌므로 비교에서 뺀다(2026 으로 고정 — 옛 해시와 이어지게).
+  .update(html.replace(/\?v=\d+/g, '').replace(/(<span id="year">)\d{4}/g, (_, y) => `${y}2026`))
   .digest('hex')
   .slice(0, 16);
 
